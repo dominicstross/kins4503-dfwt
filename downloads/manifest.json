@@ -14,13 +14,409 @@
       "title": "NSCA Certification & Resources",
       "url": "https://www.nsca.com",
       "description": "National Strength and Conditioning Association standards, journals, and CSCS resources",
-      "scope": "general"
+      "scope": "Course-Wide Resources"
     },
     {
       "title": "PubMed Exercise Science Literature",
       "url": "https://pubmed.ncbi.nlm.nih.gov",
       "description": "Peer-reviewed strength, conditioning, and sports physiology research database",
-      "scope": "general"
+      "scope": "Course-Wide Resources"
+    },
+    {
+      "title": "Muscle Structure and Function",
+      "url": "https://www.youtube.com/watch?v=an2QkXlnmtk&list=PLyGCjLw9mQcMnnzsQ1MfGdo2aaCXSRnI9&index=20",
+      "description": "Movement System",
+      "scope": "ch01"
+    },
+    {
+      "title": "Structure & Function of Muscle",
+      "url": "https://www.youtube.com/watch?v=xZ3EvSn6ARA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=3",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch01"
+    },
+    {
+      "title": "Neuromuscular System - Rate Coding, Motor Units, & Fiber Types",
+      "url": "https://www.youtube.com/watch?v=KNoc23sgWFA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=4",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch01"
+    },
+    {
+      "title": "Sliding Filament Theory, Muscle Spindle vs GTO",
+      "url": "https://www.youtube.com/watch?v=-dq3W3T2IPM&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch01"
+    },
+    {
+      "title": "Biomechanics and Muscle Leverage",
+      "url": "https://www.youtube.com/watch?v=j2uYPNjmsHo&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=6",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch02"
+    },
+    {
+      "title": "Biomechanical Definitions of Strength, Power, & Work",
+      "url": "https://www.youtube.com/watch?v=UBOjpYy8je4&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=7",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch02"
+    },
+    {
+      "title": "Factors Affecting Muscle Strength and Power",
+      "url": "https://www.youtube.com/watch?v=v2UP700CqA0&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=9",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch02"
+    },
+    {
+      "title": "Three Classes of Levers, Moment Arm, Anatomical Planes",
+      "url": "https://www.youtube.com/watch?v=JpFAqqQzJUM&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=2",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch02"
+    },
+    {
+      "title": "Bioenergetics of Training: Three Energy Systems",
+      "url": "https://www.youtube.com/watch?v=W7xg-U1yLWE&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=10",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch03"
+    },
+    {
+      "title": "Bioenergetics of the Lactate Threshold",
+      "url": "https://www.youtube.com/watch?v=lyJxyUaqRUU&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=11",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch03"
+    },
+    {
+      "title": "Metabolic Training Specificity",
+      "url": "https://www.youtube.com/watch?v=yDLff_Zrmoo&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=12",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch03"
+    },
+    {
+      "title": "Substrate Depletion and Repletion",
+      "url": "https://www.youtube.com/watch?v=hH62gJVqs6k&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=13",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch03"
+    },
+    {
+      "title": "Three ATP Energy Systems, Oxygen Deficit, Interval Training",
+      "url": "https://www.youtube.com/watch?v=l7A9kfjbk-0&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=3",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch03"
+    },
+    {
+      "title": "Hormone-Muscle Interactions",
+      "url": "https://www.youtube.com/watch?v=lDUfvVZgdJc&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=14",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch04"
+    },
+    {
+      "title": "Primary Anabolic Hormones",
+      "url": "https://www.youtube.com/watch?v=W9Fsf0R3vuU&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=15",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch04"
+    },
+    {
+      "title": "Endocrine Response to Resistance Exercise",
+      "url": "https://www.youtube.com/watch?v=pjh9i36nrLY&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=4",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch04"
+    },
+    {
+      "title": "Neural Adaptations to Anaerobic Training (Henneman's Size Principle)",
+      "url": "https://www.youtube.com/watch?v=RhhCKpum8yM&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=16",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch05"
+    },
+    {
+      "title": "Muscular Adaptations to Anaerobic Training",
+      "url": "https://www.youtube.com/watch?v=l1tJHth9LdA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=17",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch05"
+    },
+    {
+      "title": "Connective Tissue, Endocrine, and Cardiovascular Adaptations to Anaerobic Training",
+      "url": "https://www.youtube.com/watch?v=EtJ43R6Qe5I&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=18",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch05"
+    },
+    {
+      "title": "Adaptations to Anaerobic & Aerobic Endurance Training",
+      "url": "https://www.youtube.com/watch?v=w2EeAYUc318&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=5",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch05"
+    },
+    {
+      "title": "Acute Responses to Aerobic Training",
+      "url": "https://www.youtube.com/watch?v=I84W3a1U4DM&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=19",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch06"
+    },
+    {
+      "title": "Adaptations to Aerobic Training",
+      "url": "https://www.youtube.com/watch?v=yecoJKnGhoQ&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=20",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch06"
+    },
+    {
+      "title": "Altitude Training, Blood Doping, and Overtraining",
+      "url": "https://www.youtube.com/watch?v=EmVCHlP0-VQ&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=21",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch06"
+    },
+    {
+      "title": "Adaptations to Anaerobic & Aerobic Endurance Training",
+      "url": "https://www.youtube.com/watch?v=w2EeAYUc318&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=5",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch06"
+    },
+    {
+      "title": "Don't Train Kids Like Small Adults",
+      "url": "https://www.youtube.com/watch?v=y-u5pR6THek&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=22",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch07"
+    },
+    {
+      "title": "Should Men & Women Train Differently",
+      "url": "https://www.youtube.com/watch?v=MhtzxwyVhes&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=2",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch07"
+    },
+    {
+      "title": "Is it Safe for Seniors to Lift Weights",
+      "url": "https://www.youtube.com/watch?v=5gpYLa2cS-0&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=24",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch07"
+    },
+    {
+      "title": "Should Children Lift Weights? Here's What The Experts Say",
+      "url": "https://www.youtube.com/watch?v=b6heeXYS1Io&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=25",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch07"
+    },
+    {
+      "title": "Age & Sex Related Differences for Resistance Exercise",
+      "url": "https://www.youtube.com/watch?v=MYyXfztvODQ&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=6",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch07"
+    },
+    {
+      "title": "Arousal, Anxiety, & Stress",
+      "url": "https://www.youtube.com/watch?v=J0WbDtpgHRA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=26",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch08"
+    },
+    {
+      "title": "Attention, Motivation, & Focus",
+      "url": "https://www.youtube.com/watch?v=h_FcxPVLlNA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=27",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch08"
+    },
+    {
+      "title": "Psychological Techniques for Improved Sport Performance",
+      "url": "https://www.youtube.com/watch?v=WCVwEkU7IKI&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=28",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch08"
+    },
+    {
+      "title": "Enhancing Motor Skill Acquisition & Learning",
+      "url": "https://www.youtube.com/watch?v=yJSzy-pSriE&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=29",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch08"
+    },
+    {
+      "title": "Psychological Foundations of Performance",
+      "url": "https://www.youtube.com/watch?v=bammUd0DJn4&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=7",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch08"
+    },
+    {
+      "title": "Nutrition Factors for Health",
+      "url": "https://www.youtube.com/watch?v=lgBpWxkdBdc&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=30",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch09"
+    },
+    {
+      "title": "Basic Nutrition Factors in Health",
+      "url": "https://www.youtube.com/watch?v=a0N_t2DzGzs&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=8",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch09"
+    },
+    {
+      "title": "Pre-, During, and Post-Competition Nutrition Strategies",
+      "url": "https://www.youtube.com/watch?v=hppgpdK8rp8&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=31",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch10"
+    },
+    {
+      "title": "Body Composition Alteration",
+      "url": "https://www.youtube.com/watch?v=CQWtXm5BWPc&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=32",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch10"
+    },
+    {
+      "title": "Eating Disorders",
+      "url": "https://www.youtube.com/watch?v=3OWNItuOpdY&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=33",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch10"
+    },
+    {
+      "title": "Nutrition Strategies for Maximizing Performance",
+      "url": "https://www.youtube.com/watch?v=GTDK0N1OOVA&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=9",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch10"
+    },
+    {
+      "title": "Ergogenic Aids & Dietary Supplements for Sports Performance",
+      "url": "https://www.youtube.com/watch?v=tsCKbdy2fr0&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=34",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch11"
+    },
+    {
+      "title": "Performance Enhancing Substances and Methods",
+      "url": "https://www.youtube.com/watch?v=ShNOY25t9ow&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=10",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch11"
+    },
+    {
+      "title": "Performance Testing | Validity & Reliability",
+      "url": "https://www.youtube.com/watch?v=DYIvBUd--Bk&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=35",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch12"
+    },
+    {
+      "title": "Performance Testing | Safety Factors",
+      "url": "https://www.youtube.com/watch?v=oBcmCDi6Mno&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=36",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch12"
+    },
+    {
+      "title": "Principles of Test Selection & Administration",
+      "url": "https://www.youtube.com/watch?v=Joe8-V2uo2c&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=11",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch12"
+    },
+    {
+      "title": "Sport Performance Testing",
+      "url": "https://www.youtube.com/watch?v=5qENfn9v-1U&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=37",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch13"
+    },
+    {
+      "title": "Performance Testing Order & Methods",
+      "url": "https://www.youtube.com/watch?v=8G8JCrohDzk&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=38",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch13"
+    },
+    {
+      "title": "Administration, Scoring, and Interpretation of Selected Tests",
+      "url": "https://www.youtube.com/watch?v=enD6YGWNHjQ&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=12",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch13"
+    },
+    {
+      "title": "How Should I Warm Up? RAMP Protocol Explained",
+      "url": "https://www.youtube.com/watch?v=BDn2b52i4pE&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=39",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch14"
+    },
+    {
+      "title": "Performance Preparation, Mobility, and Flexibility",
+      "url": "https://www.youtube.com/watch?v=Ff2ONaH1WrU&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=13",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch14"
+    },
+    {
+      "title": "Exercise Technique for Free Weight and Machine Training",
+      "url": "https://www.youtube.com/watch?v=MtoDSKRtj5M&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=14",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch15"
+    },
+    {
+      "title": "Alt. Modes of Resistance Training: Odd-Object, Calisthenics, & Core Stability",
+      "url": "https://www.youtube.com/watch?v=SYc4fnCsDPo&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=40",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch16"
+    },
+    {
+      "title": "Alt. Modes of Resistance Training: Accommodating Resistance Using Bands and Chains",
+      "url": "https://www.youtube.com/watch?v=0PFqF35H-OQ&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=41",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch16"
+    },
+    {
+      "title": "Exercise Technique for Alternative Modes & Nontraditional Implement Training",
+      "url": "https://www.youtube.com/watch?v=hA8xjWT_UbM&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=15",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch16"
+    },
+    {
+      "title": "CSCS Test Prep - Strength and Conditioning Program Designed for Power",
+      "url": "https://www.youtube.com/watch?v=ThJH8Q_8rfQ&list=PLyGCjLw9mQcMnnzsQ1MfGdo2aaCXSRnI9&index=3",
+      "description": "Movement System",
+      "scope": "ch17"
+    },
+    {
+      "title": "Programming for Resistance Training | Needs Analysis",
+      "url": "https://www.youtube.com/watch?v=E6ZbXI7rexk&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=42",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch17"
+    },
+    {
+      "title": "Programming for Resistance Training | Exercise Selection",
+      "url": "https://www.youtube.com/watch?v=aywmAfZFiDk&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=43",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch17"
+    },
+    {
+      "title": "Programming for Resistance Training | Training Frequency",
+      "url": "https://www.youtube.com/watch?v=I5WdvYLPyyQ&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=44",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch17"
+    },
+    {
+      "title": "Program Design for Resistance Training | Exercise Order",
+      "url": "https://www.youtube.com/watch?v=_cs56HmyqC8&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=45",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch17"
+    },
+    {
+      "title": "Program Design for Resistance Training | Training Load & Repetitions",
+      "url": "https://www.youtube.com/watch?v=lqNKJPNNzBg&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=46",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch17"
+    },
+    {
+      "title": "Program Design for Resistance Training | Volume and Rest Period",
+      "url": "https://www.youtube.com/watch?v=HgCqnDA6cio&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=47",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch17"
+    },
+    {
+      "title": "Program Design for Resistance Training",
+      "url": "https://www.youtube.com/watch?v=0Hr04YIvwlc&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=16",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch17"
+    },
+    {
+      "title": "How to Incorporate Plyometrics Into Training (4 Methods, with Demos)",
+      "url": "https://www.youtube.com/watch?v=DEwh2mRg3EU&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=48",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch18"
+    },
+    {
+      "title": "What are Plyometrics?",
+      "url": "https://www.youtube.com/watch?v=v6HRpVecPuA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=49",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch18"
+    },
+    {
+      "title": "Plyometric Programming Guidelines",
+      "url": "https://www.youtube.com/watch?v=YyapIa_LbRU&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=50",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch18"
+    },
+    {
+      "title": "Program Design for Plyometric Training",
+      "url": "https://www.youtube.com/watch?v=KmhWTXghAfc&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=22",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch18"
     },
     {
       "title": "World Athletics Biomechanics Reports",
@@ -29,9 +425,21 @@
       "scope": "ch19"
     },
     {
-      "title": "Dr. Jacob Goodin | Speed & Agility – RFD, Impulse, and Stride Characteristics | CSCS Chapter 19",
-      "url": "https://www.youtube.com/watch?v=6nsV6N8erlc",
-      "description": "Video lecture covering rate of force development, impulse, and stride mechanics",
+      "title": "Speed & Agility - RFD, Impulse, and Stride Characteristics",
+      "url": "https://www.youtube.com/watch?v=6nsV6N8erlc&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=51",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch19"
+    },
+    {
+      "title": "Speed & Agility - Technique and Programming Considerations",
+      "url": "https://www.youtube.com/watch?v=qfGrGDoLQYc&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=52",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch19"
+    },
+    {
+      "title": "Program Design for Speed and Agility Training",
+      "url": "https://www.youtube.com/watch?v=Ad_628Pt0ok&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=17",
+      "description": "CSCS Study with Dr. Jin",
       "scope": "ch19"
     },
     {
@@ -39,6 +447,84 @@
       "url": "https://www.nsca.com/education/articles/",
       "description": "Supplemental readings on linear sprinting, change-of-direction mechanics, and reactive agility",
       "scope": "19.1"
+    },
+    {
+      "title": "Programming for Aerobic Endurance",
+      "url": "https://www.youtube.com/watch?v=2OJhTTrIM24&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=53",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch20"
+    },
+    {
+      "title": "Aerobic Endurance Training Methods: Long Runs, Threshold, Intervals, Fartlek",
+      "url": "https://www.youtube.com/watch?v=XkNEElf3upY&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=54",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch20"
+    },
+    {
+      "title": "Program Design for Aerobic Endurance Training",
+      "url": "https://www.youtube.com/watch?v=rgRNvEcfs7I&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=18",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch20"
+    },
+    {
+      "title": "CSCS Periodization",
+      "url": "https://www.youtube.com/watch?v=-QOkUVmlUO4&list=PLyGCjLw9mQcMnnzsQ1MfGdo2aaCXSRnI9&index=24",
+      "description": "Movement System",
+      "scope": "ch21"
+    },
+    {
+      "title": "Strongman Annual Training Plan Walkthrough in Excel",
+      "url": "https://www.youtube.com/watch?v=p3lLMcKEZsU&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=56",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch21"
+    },
+    {
+      "title": "Distance Runner Annual Training Plan Walkthrough in Excel",
+      "url": "https://www.youtube.com/watch?v=aIZa5375uaA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=57",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch21"
+    },
+    {
+      "title": "Creating an Annual Plan in Excel",
+      "url": "https://www.youtube.com/watch?v=ZtjuyHrbrBY&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=58",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch21"
+    },
+    {
+      "title": "Periodization: General Adaptation Syndrome, SRAI Curve, Fitness Fatigue Paradigm",
+      "url": "https://www.youtube.com/watch?v=nQ_olvdRvuo&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=71",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch21"
+    },
+    {
+      "title": "Periodization: Macrocycles, Mesocycles, and Microcycles",
+      "url": "https://www.youtube.com/watch?v=iFu_uB0S-go&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=73",
+      "description": "Dr. Jacob Goodin",
+      "scope": "ch21"
+    },
+    {
+      "title": "Periodization",
+      "url": "https://www.youtube.com/watch?v=iwQQczM9Nkk&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=19",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch21"
+    },
+    {
+      "title": "Rehabilitation & Reconditioning",
+      "url": "https://www.youtube.com/watch?v=cL5z9PiNRJw&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=20",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch22"
+    },
+    {
+      "title": "Chapter 25 & 26 Summary",
+      "url": "https://www.youtube.com/watch?v=DD8Vk4EbWVg&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=21",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch23"
+    },
+    {
+      "title": "Chapter 25 & 26 Summary",
+      "url": "https://www.youtube.com/watch?v=DD8Vk4EbWVg&list=PLyysUnx67etGzSPw5du_kLJPtvy7Ld5M0&index=21",
+      "description": "CSCS Study with Dr. Jin",
+      "scope": "ch24"
     }
   ]
 }
