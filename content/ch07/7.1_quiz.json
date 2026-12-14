@@ -1,0 +1,812 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which term specifically describes the process of becoming mature and fully functional, as opposed to an increase in body size?",
+        "opts": [
+          "Growth",
+          "Development",
+          "Maturation",
+          "Puberty"
+        ],
+        "correct": 2,
+        "rationale": "Maturation refers to the process of becoming mature and fully functional. Growth refers to an increase in body size or a particular body part, development describes the natural progression from prenatal life to adulthood, and puberty is the period when secondary sex characteristics develop."
+      },
+      {
+        "id": 2,
+        "q": "In a group of 14-year-old children, interindividual differences in physical development can produce height and weight differences as great as:",
+        "opts": [
+          "3 inches (8 cm) and 15 pounds (7 kg)",
+          "6 inches (15 cm) and 25 pounds (11 kg)",
+          "9 inches (23 cm) and 40 pounds (18 kg)",
+          "12 inches (30 cm) and 55 pounds (25 kg)"
+        ],
+        "correct": 2,
+        "rationale": "The textbook states that a group of 14-year-old children can have a height difference as great as 9 inches (23 cm) and a weight difference up to 40 pounds (18 kg) due to variations in the timing, tempo, and magnitude of pubertal growth."
+      },
+      {
+        "id": 3,
+        "q": "Which method is considered the gold standard for determining biological maturation, despite being unrealistic for most practitioners due to cost, equipment, and radiography expertise?",
+        "opts": [
+          "Tanner staging of secondary sex characteristics",
+          "Left-wrist skeletal age radiograph assessment",
+          "Longitudinal somatic height curve analysis",
+          "Prediction of age from peak height velocity"
+        ],
+        "correct": 1,
+        "rationale": "Skeletal age assessment using left-wrist x-rays compared against reference radiographs to evaluate ossification by osteoblasts is the gold standard for biological maturation, though cost, equipment, time, and expertise limit its routine use."
+      },
+      {
+        "id": 4,
+        "q": "At approximately what chronological ages does peak height velocity (PHV) typically occur in females and males, respectively?",
+        "opts": [
+          "Age 10 in females and age 12 in males",
+          "Age 12 in females and age 14 in males",
+          "Age 14 in females and age 16 in males",
+          "Age 11 in females and age 15 in males"
+        ],
+        "correct": 1,
+        "rationale": "Peak height velocity (PHV), the age at maximum rate of growth during the pubertal growth spurt, usually occurs around age 12 in females and age 14 in males."
+      },
+      {
+        "id": 5,
+        "q": "Throughout adolescence, increases in skeletal muscle mass in both boys and girls occur primarily through:",
+        "opts": [
+          "Hyperplasia of muscle fibers",
+          "Hypertrophy of individual muscle fibers",
+          "Conversion of Type II fibers to Type I fibers",
+          "Ossification of apophyseal insertions"
+        ],
+        "correct": 1,
+        "rationale": "The textbook specifies that throughout growth and adolescence, increases in muscle mass in both sexes are due to hypertrophy of individual muscle fibers rather than hyperplasia."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is NOT one of the three sites where growth cartilage (secondary ossification center) is located in a child?",
+        "opts": [
+          "The epiphyseal (growth) plate",
+          "The joint surface",
+          "The apophyseal insertions of muscle-tendon units",
+          "The central shaft of the diaphysis"
+        ],
+        "correct": 3,
+        "rationale": "The diaphysis is the primary ossification center (central shaft of a long bone). Growth cartilage (secondary ossification center) is located at three sites: the epiphyseal (growth) plate, the joint surface, and the apophyseal insertions of muscle-tendon units."
+      },
+      {
+        "id": 7,
+        "q": "In boys, peak gains in muscular strength typically occur approximately how long after peak height velocity (PHV) and peak weight velocity?",
+        "opts": [
+          "0.5 years after PHV and 0.2 years after peak weight velocity",
+          "1.2 years after PHV and 0.8 years after peak weight velocity",
+          "2.0 years after PHV and 1.5 years after peak weight velocity",
+          "Simultaneously with PHV and 1.0 year before peak weight velocity"
+        ],
+        "correct": 1,
+        "rationale": "In boys, peak strength gains typically occur about 1.2 years after peak height velocity and 0.8 years after peak weight velocity, indicating that muscle increases first in mass and later in force expression."
+      },
+      {
+        "id": 8,
+        "q": "Why are children unable to reach adult-level reaction speed, skilled movement execution, and high levels of strength and power until sexual maturation?",
+        "opts": [
+          "Growth cartilage prevents any concentric muscle contraction",
+          "Myelination of many motor neurons is incomplete until sexual maturation",
+          "Skeletal muscle mass is less than 10% of body weight before puberty",
+          "Epiphyseal plates inhibit calcium release from the sarcoplasmic reticulum"
+        ],
+        "correct": 1,
+        "rationale": "If myelination of motor neurons is absent or incomplete, fast reactions, skilled movements, and high strength and power are impossible. Myelination of many motor neurons remains incomplete until sexual maturation."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are valid dimensions used to assess biological age in children? (Select all that apply)",
+        "opts": [
+          "Skeletal age",
+          "Somatic (physique) maturity",
+          "Sexual maturation",
+          "Chronological birth-month percentile",
+          "Resting heart rate variability"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Biological age can be measured in terms of skeletal age, somatic (physique) maturity, or sexual maturation. Chronological age is distinct from biological age, and resting HRV is not a maturation index in this section."
+      },
+      {
+        "id": 2,
+        "q": "Which somatic assessment techniques are realistic and feasible for strength and conditioning practitioners to estimate biological age? (Select all that apply)",
+        "opts": [
+          "Longitudinal growth curve analysis",
+          "Percentages and predictions of final adult height",
+          "Prediction of age from peak height velocity (PHV)",
+          "Tanner visual staging of genital development",
+          "Left-wrist radiographic ossification scoring"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Somatic assessments (longitudinal growth curves, percentages/predictions of final adult height, and predicted age from PHV) are noninvasive and feasible. Tanner staging is invasive and restricted to clinicians, and left-wrist radiography is costly and requires specialist expertise."
+      },
+      {
+        "id": 3,
+        "q": "Which factors contribute to an increased risk of overuse injuries in young athletes during peak height velocity (PHV)? (Select all that apply)",
+        "opts": [
+          "Alterations in center of mass",
+          "Muscle imbalances",
+          "Relative tightening of muscle-tendon units spanning rapidly growing bones",
+          "Complete ossification and fusion of all long bones",
+          "Accelerated myelination of all peripheral sensory nerves"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "During PHV, alterations in center of mass, muscle imbalances, and relative tightening of muscle-tendon units spanning rapidly growing bones elevate overuse injury risk. Long bones have not yet completely fused during PHV."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe muscle and bone growth timelines from birth to adulthood? (Select all that apply)",
+        "opts": [
+          "Muscle mass increases from roughly 25% of body weight at birth to about 40% in adulthood",
+          "Peak muscle mass occurs between 16 and 20 years in females and 18 and 25 years in males",
+          "Girls generally achieve full bone maturity 2 to 3 years before boys",
+          "Most bones are completely fused by age 12",
+          "Preadolescent epiphyseal plates appear less resistant to shearing forces than adolescent plates"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Muscle mass rises from ~25% at birth to ~40% in adulthood; peak muscle mass occurs at 16-20 years (females) and 18-25 years (males); and girls reach full bone maturity 2-3 years before boys. Most bones fuse by the early 20s, and younger preadolescent plates may actually be stronger and more resistant to shearing forces."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In adequately nourished children, scientific evidence shows that physical training neither delays nor accelerates growth or maturation in boys and girls.",
+        "ans": true,
+        "feedback": "True. In adequately nourished children, there is no scientific evidence that physical training delays or accelerates growth or maturation, and weight-bearing compressive forces are essential for skeletal remodeling."
+      },
+      {
+        "id": 2,
+        "q": "Strength and conditioning professionals should routinely use Tanner staging in the weight room to classify athletes' sexual maturation.",
+        "ans": false,
+        "feedback": "False. Because Tanner staging involves visually assessing secondary sex characteristics and raises invasiveness concerns for children and parents, it should NOT be used by strength and conditioning professionals and should be performed only when necessary by qualified clinicians."
+      },
+      {
+        "id": 3,
+        "q": "If a young athlete complains of pain during a pubertal growth spurt, coaches should reassure the athlete that it is normal 'growing pains' and maintain current training loads.",
+        "ans": false,
+        "feedback": "False. Coaches should consider the possibility of an overuse injury rather than labeling pain 'growing pains' and, in consultation with parents or guardians, refer the child to a medical practitioner."
+      },
+      {
+        "id": 4,
+        "q": "Late-maturing adolescents who tend to have an ectomorphic somatotype (long legs and long torso) face a biomechanical disadvantage in squatting movements compared with athletes who have shorter limbs.",
+        "ans": true,
+        "feedback": "True. Long legs and a long torso are a biomechanical disadvantage in squatting movements, whereas short arms and a large chest cavity confer a biomechanical advantage in upper-body pressing exercises."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The onset of puberty can vary from **8 to 13 years** in girls and from **9 to 15 years** in boys, with girls typically beginning puberty approximately two years earlier.",
+        "targets": [
+          "8 to 13 years",
+          "9 to 15 years"
+        ],
+        "optionsBank": [
+          "8 to 13 years",
+          "9 to 15 years",
+          "6 to 10 years",
+          "12 to 18 years",
+          "14 to 19 years"
+        ],
+        "hint": "Puberty onset spans a 5-year window in girls and a 6-year window in boys, starting earlier in females."
+      },
+      {
+        "id": 2,
+        "statement": "Bone formation occurs in the central shaft known as the **diaphysis** and in secondary ossification centers called **growth cartilage**, which includes the epiphyseal plate, joint surface, and apophyseal insertions.",
+        "targets": [
+          "diaphysis",
+          "growth cartilage"
+        ],
+        "optionsBank": [
+          "diaphysis",
+          "growth cartilage",
+          "periosteum",
+          "trabecular marrow",
+          "articular capsule"
+        ],
+        "hint": "One term denotes the primary ossification center in the shaft; the other denotes the three vulnerable secondary ossification sites."
+      },
+      {
+        "id": 3,
+        "statement": "A child's **training age** reflects how long they have consistently followed a formalized, supervised resistance program, whereas **somatic age** reflects growth in overall stature or limb dimensions.",
+        "targets": [
+          "training age",
+          "somatic age"
+        ],
+        "optionsBank": [
+          "training age",
+          "somatic age",
+          "chronological age",
+          "skeletal age",
+          "Tanner stage"
+        ],
+        "hint": "Distinguish accumulated formal training history from noninvasive body-dimension maturity estimation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A 12-year-old female basketball player experiencing rapid vertical growth reports persistent anterior knee discomfort during practice. Explain why her chronological age is insufficient to evaluate her risk, what physiological mechanisms during peak height velocity (PHV) explain her symptoms, and how the strength and conditioning professional should respond.",
+        "model": "Chronological age is inaccurate because children vary widely in pubertal timing, tempo, and magnitude, and PHV typically occurs around age 12 in females. During PHV, rapid bone lengthening produces alterations in center of mass, muscle imbalances, and relative tightening of muscle-tendon units spanning growing bones (including apophyseal insertions of growth cartilage), elevating overuse injury risk. The coach must not dismiss her pain as 'growing pains'; instead, the coach should modify training (reinforce high-quality movement patterns, target flexibility restrictions, correct muscle imbalances, and reduce volume and/or intensity) and, in consultation with her parents or guardians, refer her to a medical practitioner.",
+        "criteria": [
+          "Identifies why chronological age is inadequate and notes PHV occurs around age 12 in females",
+          "Explains PHV risk mechanisms: altered center of mass, muscle imbalances, and relative tightening of muscle-tendon units across growing bones/growth cartilage",
+          "States that pain must not be dismissed as 'growing pains' and requires medical referral in consultation with parents/guardians",
+          "Specifies training modifications (movement quality, flexibility, imbalance correction, reduced volume/intensity)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare skeletal age assessment, Tanner staging, and somatic age assessment for evaluating biological maturity in youth athletes, specifying which method strength and conditioning professionals should use in practice and why.",
+        "model": "Skeletal age assessment uses left-wrist radiographs to evaluate bone ossification by osteoblasts and is the gold standard for accuracy and reliability, but high cost, specialist equipment, time constraints, and radiography expertise make it impractical for most coaches. Tanner staging visually evaluates secondary sex characteristics (breast, genital, pubic hair across Stages 1 to 5), but its invasive nature creates child and parent concerns, so it must only be performed by qualified clinicians when necessary and never by S&C professionals. Somatic age assessment (longitudinal growth curves, % predicted adult height, and predicted age from PHV) is noninvasive, inexpensive, requires minimal equipment, and can be repeated every 3 months, making it the most realistic and feasible method for practitioners.",
+        "criteria": [
+          "Describes skeletal age (left-wrist x-ray ossification) as the gold standard but impractical due to cost, equipment, and expertise",
+          "Describes Tanner staging (5 stages of secondary sex characteristics) as invasive and prohibited for S&C coaches",
+          "Identifies somatic age (growth curves, adult height prediction, PHV prediction) as noninvasive, low-equipment, and the practical standard for S&C professionals"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In untrained preadolescent children following a short-term (8- to 20-week) resistance training program, what range of strength gains is typically observed?",
+        "opts": [
+          "5% to 10%",
+          "15% to 20%",
+          "30% to 40%",
+          "75% to 90%"
+        ],
+        "correct": 2,
+        "rationale": "While maximum strength gains across studies range from roughly 10% to 90%, untrained preadolescents typically achieve strength gains of approximately 30% to 40% following 8- to 20-week programs."
+      },
+      {
+        "id": 2,
+        "q": "In a study comparing children who resistance trained 1 day per week versus 2 days per week, the 1-day-per-week group averaged what percentage of the 2-day group's strength gains?",
+        "opts": [
+          "33%",
+          "50%",
+          "67%",
+          "85%"
+        ],
+        "correct": 2,
+        "rationale": "Children who resistance trained only 1 day per week averaged 67% of the strength gains achieved by participants who trained 2 days per week."
+      },
+      {
+        "id": 3,
+        "q": "What is the primary physiological mechanism responsible for training-induced strength gains in preadolescents during programs lasting up to 20 weeks?",
+        "opts": [
+          "Marked muscle fiber hyperplasia",
+          "Large surges in serum testosterone to 600 ng/100 ml",
+          "Neural factors such as motor unit activation, synchronization, recruitment, and firing frequency",
+          "Rapid ossification of the epiphyseal plate"
+        ],
+        "correct": 2,
+        "rationale": "Because preadolescents have low circulating anabolic hormones (testosterone 20-60 ng/100 ml), strength gains up to 20 weeks are driven primarily by neural factors (motor unit activation, synchronization, recruitment, firing frequency) and motor skill coordination rather than hypertrophy."
+      },
+      {
+        "id": 4,
+        "q": "How do circulating testosterone concentrations compare between preadolescent children and adolescent males versus adolescent females?",
+        "opts": [
+          "Preadolescents have 20-60 ng/100 ml; adolescent males rise to ~600 ng/100 ml while adolescent females remain unchanged",
+          "Preadolescents have 200 ng/100 ml; both adolescent males and females rise to 600 ng/100 ml",
+          "Preadolescents have <5 ng/100 ml; adolescent females rise to 300 ng/100 ml",
+          "Testosterone remains at 20-60 ng/100 ml in both sexes until age 25"
+        ],
+        "correct": 0,
+        "rationale": "In preadolescent boys and girls, testosterone is 20 to 60 ng/100 ml; during adolescence, male levels rise to about 600 ng/100 ml while female levels remain unchanged."
+      },
+      {
+        "id": 5,
+        "q": "According to U.S. data from 2011-2012 cited in the textbook, what percentage of American youth aged 2 through 19 years were classified as obese?",
+        "opts": [
+          "8.4%",
+          "16.9%",
+          "25.0%",
+          "32.5%"
+        ],
+        "correct": 1,
+        "rationale": "U.S. data from 2011 and 2012 indicate that 16.9% (95% CI: 14.9%-19.2%) of American youth aged 2 through 19 years were obese."
+      },
+      {
+        "id": 6,
+        "q": "Experts estimate that more than what percentage of overuse injuries sustained by children in sport could be prevented through coaching education, preparatory conditioning, and delayed specialization?",
+        "opts": [
+          "15%",
+          "25%",
+          "50%",
+          "90%"
+        ],
+        "correct": 2,
+        "rationale": "It is estimated that more than 50% of overuse injuries sustained by children could be prevented with coaching education, preparatory conditioning, and delayed specialization."
+      },
+      {
+        "id": 7,
+        "q": "Which postcompetition recovery strategy produced a more favorable response in youth athletes compared with passive stretching and raising the legs?",
+        "opts": [
+          "Complete bed rest for 48 hours",
+          "A combination of active recovery and cold-water therapy",
+          "High-intensity eccentric plyometrics",
+          "Static sauna exposure without hydration"
+        ],
+        "correct": 1,
+        "rationale": "Research cited in the textbook shows that youth athletes responded more favorably to a combination of active recovery and cold-water therapy compared with passive postcompetition regimens such as stretching and raising the legs."
+      },
+      {
+        "id": 8,
+        "q": "Which statement accurately reflects the documented evidence regarding epiphyseal plate fractures in prospective youth resistance training studies?",
+        "opts": [
+          "Epiphyseal plate fractures occur in roughly 15% of supervised youth lifters",
+          "No epiphyseal plate fracture has been reported in any prospective youth resistance training study adhering to established guidelines",
+          "1RM testing is the leading cause of epiphyseal plate fractures in supervised youth research",
+          "Resistance training generates higher joint forces than contact and field sports"
+        ],
+        "correct": 1,
+        "rationale": "Case-study epiphyseal plate fractures occurred in unsupervised heavy overhead lifting settings; no epiphyseal plate fracture has been reported in any prospective youth resistance training study that adhered to established guidelines, and supervised 1RM testing has proven safe."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors contribute to muscular strength adaptations and performance in the theoretical interactive model (Figure 7.2)? (Select all that apply)",
+        "opts": [
+          "Fat-free mass",
+          "Testosterone concentrations",
+          "Nervous system development",
+          "Differentiation of fast-twitch and slow-twitch muscle fibers",
+          "Early single-position sport specialization"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Figure 7.2 highlights four contributing factors: fat-free mass, testosterone concentrations, nervous system development, and the differentiation of fast-twitch and slow-twitch muscle fibers."
+      },
+      {
+        "id": 2,
+        "q": "Which clinical and musculoskeletal benefits are supported for regular youth resistance training? (Select all that apply)",
+        "opts": [
+          "Decreased body fat in obese children and adolescents",
+          "Improved insulin sensitivity and enhanced cardiac function in obese youth",
+          "Enhanced bone mineral density, especially protective against later-life osteoporosis in girls",
+          "Increased genotypic maximum adult stature",
+          "Improved motor performance skills such as vertical jump, long jump, 30 m dash, and agility run"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Youth resistance training decreases body fat, improves insulin sensitivity and cardiac function in obese youth, enhances bone mineral density (protecting against osteoporosis), and improves jump, sprint, and agility performance. It does not alter an individual's genotypic maximum."
+      },
+      {
+        "id": 3,
+        "q": "Which negative outcomes are associated with early single-sport or single-position specialization in youth? (Select all that apply)",
+        "opts": [
+          "Muscle imbalances",
+          "Overuse injuries",
+          "Overtraining and potential burnout",
+          "Guaranteed elite adult athletic success",
+          "Complete prevention of detraining"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Early single-sport or single-position specialization increases the risk of muscle imbalances, overuse injuries, overtraining, and burnout, whereas late specialization and multi-sport involvement better support later sporting success."
+      },
+      {
+        "id": 4,
+        "q": "Which conditions make 1-repetition maximum (1RM) testing safe for children and adolescents? (Select all that apply)",
+        "opts": [
+          "Adequate warm-up periods",
+          "Individual progression of loads",
+          "Close supervision by qualified professionals",
+          "Eliminating all technique instruction prior to maximal attempts",
+          "Testing fatigued athletes immediately after a tournament"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "1RM testing in children and adolescents is safe when established guidelines are followed: adequate warm-up periods, individual progression of loads, and close supervision."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "When children stop resistance training (detraining), participation in regular physical education classes and organized sports is sufficient to maintain their training-induced strength gains.",
+        "ans": false,
+        "feedback": "False. Data show that training-induced strength gains in children are impermanent and tend to regress toward untrained control values during detraining, and PE classes and organized sports alone did not maintain those gains."
+      },
+      {
+        "id": 2,
+        "q": "In adolescent females, because testosterone remains low, other hormones and growth factors such as growth hormone and insulin-like growth factor may be partly responsible for muscle development.",
+        "ans": true,
+        "feedback": "True. Lower testosterone levels in adolescent females limit training-induced hypertrophy magnitude, so other hormones and growth factors (such as GH and IGF) contribute to their muscle development."
+      },
+      {
+        "id": 3,
+        "q": "Obese youth often dislike resistance training because it is more aerobically taxing than endurance running.",
+        "ans": false,
+        "feedback": "False. Obese youth often enjoy resistance training because it is NOT aerobically taxing and gives all participants an opportunity to experience success and feel good about their performance."
+      },
+      {
+        "id": 4,
+        "q": "Joint forces generated during organized youth sport participation can be far greater and harder to anticipate than those generated during properly prescribed resistance training.",
+        "ans": true,
+        "feedback": "True. Forces placed on young athletes' joints during sport participation are often far greater and more unpredictable than those generated in supervised resistance training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The temporary reduction or withdrawal of a training stimulus is called **detraining**, and in children its evaluation is complicated by concurrent **growth-related** strength increases.",
+        "targets": [
+          "detraining",
+          "growth-related"
+        ],
+        "optionsBank": [
+          "detraining",
+          "growth-related",
+          "overreaching",
+          "hypertrophy-driven",
+          "pubertal-arrest"
+        ],
+        "hint": "Identify the term for stimulus withdrawal and the natural confounder in growing youth."
+      },
+      {
+        "id": 2,
+        "statement": "Strength gains in preadolescents up to 20 weeks are driven primarily by **neural factors** (such as motor unit activation, synchronization, recruitment, and **firing frequency**) rather than muscle hypertrophy.",
+        "targets": [
+          "neural factors",
+          "firing frequency"
+        ],
+        "optionsBank": [
+          "neural factors",
+          "firing frequency",
+          "hyperplasia",
+          "sarcoplasmic swelling",
+          "osteoblast density"
+        ],
+        "hint": "Preadolescent testosterone is low (20-60 ng/100 ml), so early gains stem from nervous system efficiency."
+      },
+      {
+        "id": 3,
+        "statement": "Elite adolescent weightlifters demonstrate superior **bone mineral density**, which is particularly protective for girls at higher risk of developing **osteoporosis** later in life.",
+        "targets": [
+          "bone mineral density",
+          "osteoporosis"
+        ],
+        "optionsBank": [
+          "bone mineral density",
+          "osteoporosis",
+          "myelination",
+          "pennation angle",
+          "sarcopenia"
+        ],
+        "hint": "Weight-bearing multijoint training strengthens skeletal tissue and guards against adult low bone mass."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why early studies concluded that resistance training was ineffective for preadolescents, and contrast the primary physiological mechanisms driving strength gains in preadolescents versus postpubertal adolescents.",
+        "model": "Early studies failed to show strength gains due to methodological shortcomings—specifically short study durations or inadequate training volume and intensity—making training effects indistinguishable from normal growth. Subsequent studies prove preadolescents (even age 5) gain ~30% to 40% strength over 8-20 weeks. In preadolescents (testosterone 20-60 ng/100 ml), gains up to 20 weeks are driven primarily by neural factors (motor unit activation, synchronization, recruitment, firing frequency, motor skill, and coordination) rather than hypertrophy. During and after puberty, male testosterone surges to ~600 ng/100 ml to drive marked hypertrophy alongside neural gains, whereas adolescent females (whose testosterone stays low) rely on neural maturation plus other factors like growth hormone and IGF.",
+        "criteria": [
+          "Identifies methodological flaws of early studies (short duration, inadequate volume/intensity) vs. normal growth confounding",
+          "States preadolescent gains (typically 30-40% in 8-20 weeks) are primarily neural (activation, synchronization, recruitment, firing frequency, coordination) due to low testosterone (20-60 ng/100 ml)",
+          "Contrasts postpubertal hypertrophy driven by testosterone (~600 ng/100 ml) in boys and GH/IGF in girls"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Address a parent's concern that weight training and 1RM testing will fracture their 13-year-old's growth plates. Use evidence from Section 7.1 to evaluate actual injury risk and necessary safeguards.",
+        "model": "Appropriately prescribed youth resistance training is relatively safe; joint forces during organized sports are often far greater and less predictable than those in the weight room. Weight room injuries in children are mostly accidental and stem from inadequate supervision, poor instruction, low technical competency, or excessive loads. Reported epiphyseal plate fractures occurred in case studies of unsupervised heavy overhead lifting—no epiphyseal plate fracture has been reported in any prospective youth resistance training study adhering to established guidelines. Likewise, 1RM testing is safe when accompanied by adequate warm-ups, individualized load progression, and close qualified supervision.",
+        "criteria": [
+          "Compares weight room joint forces favorably against unpredictable, higher forces in sport participation",
+          "Distinguishes unsupervised case-study fractures from zero epiphyseal fractures in prospective guideline-compliant studies",
+          "Specifies safeguards for safe training and 1RM testing: adequate warm-up, individualized progression, proper technique, and close supervision"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the minimum prerequisite for a child to begin participating in a structured youth resistance training program?",
+        "opts": [
+          "Reaching chronological age 12",
+          "Reaching Tanner Stage 3",
+          "Having the emotional maturity to receive and follow directions and wanting to try the activity",
+          "Completing a mandatory hospital cardiac stress test"
+        ],
+        "correct": 2,
+        "rationale": "There is no minimal chronological age requirement; children must have the emotional maturity to receive and follow directions and want to try the activity, alongside screening for injury or illness."
+      },
+      {
+        "id": 2,
+        "q": "Which statement accurately describes medical examination and screening requirements for apparently healthy children entering a youth resistance training program?",
+        "opts": [
+          "A pretraining medical examination is legally mandatory for every healthy child",
+          "A pretraining medical examination is not mandatory for apparently healthy children, though all participants should be screened for limiting injury or illness",
+          "No screening of any kind is needed before organized sport or training",
+          "Only left-wrist radiographs are required before starting"
+        ],
+        "correct": 1,
+        "rationale": "A pretraining medical examination is not mandatory for apparently healthy children, but all participants should be screened for any injury or illness that may limit or prevent safe participation (note: before organized/recreational sport, a sports medicine physician evaluation is recommended)."
+      },
+      {
+        "id": 3,
+        "q": "What are the two most important areas of concern when developing youth resistance training programs?",
+        "opts": [
+          "Maximal absolute load and daily 1RM testing",
+          "Quality of instruction and rate of progression",
+          "Early sport specialization and peer competition",
+          "Supplement timing and anaerobic threshold intervals"
+        ],
+        "correct": 1,
+        "rationale": "The textbook identifies quality of instruction and rate of progression as two important areas of concern in developing youth resistance training programs."
+      },
+      {
+        "id": 4,
+        "q": "Why should strength and conditioning professionals be cautious when using submaximal repetition-maximum (e.g., 5RM or 10RM) predictive equations to estimate 1RM in children?",
+        "opts": [
+          "Submaximal repetitions never correlate with strength in humans",
+          "Cumulative fatiguing effects of multiple repetitions may degrade technical form and increase risk",
+          "Predictive equations require invasive blood sampling",
+          "Children cannot perform more than 2 repetitions of any exercise"
+        ],
+        "correct": 1,
+        "rationale": "Although 5RM or 10RM predictive equations can estimate 1RM where direct testing is impractical, cumulative fatigue across multiple repetitions may compromise technical form and place the child at heightened risk."
+      },
+      {
+        "id": 5,
+        "q": "Which field-based measures have been shown to correlate significantly with 1RM values in youth without the fatiguing effects of repetition-maximum testing?",
+        "opts": [
+          "Resting blood pressure and skinfold thickness",
+          "Jump protocols (vertical jump or long jump) and handgrip strength",
+          "20-minute treadmill time trials and sit-and-reach",
+          "Tanner staging and circumference measurements"
+        ],
+        "correct": 1,
+        "rationale": "Field-based jump protocols (vertical jump or long jump) and handgrip strength are significantly correlated to 1RM values in youth and provide surrogate strength measures without RM fatigue."
+      },
+      {
+        "id": 6,
+        "q": "When children are learning new exercises or preparing for advanced multijoint lifts, what implement should they start with?",
+        "opts": [
+          "85% of predicted 1RM on a standard barbell",
+          "An unloaded barbell, a long wooden stick, or PVC piping",
+          "Heavy kettlebells for maximal power output",
+          "Drop jumps from a 48-inch box"
+        ],
+        "correct": 1,
+        "rationale": "When learning new exercises, children should start with an unloaded barbell, a long wooden stick, or PVC piping to learn correct technique before adding load."
+      },
+      {
+        "id": 7,
+        "q": "How should trained observers primarily evaluate youth lifters during practice or physical education?",
+        "opts": [
+          "By ranking athletes solely on the heaviest load lifted",
+          "By regularly grading and evaluating technical performance rather than simply load lifted or movement velocity",
+          "By comparing chronological peers on maximal bench press",
+          "By eliminating feedback so athletes self-discover mechanics"
+        ],
+        "correct": 1,
+        "rationale": "Youth training should involve regular grading and evaluation of technical performance by a trained observer rather than simply assessing load lifted or movement velocity."
+      },
+      {
+        "id": 8,
+        "q": "According to the overuse injury reduction guidelines, how should youth training programs be structured across the year?",
+        "opts": [
+          "Single-sport, single-mode high-volume training year-round",
+          "Multidimensional (resistance, fundamental movement, speed, plyometrics, agility, dynamic stabilization) and varied in type, volume, and intensity",
+          "Identical intensity and volume every session to maximize stress",
+          "Exclusively passive recovery without between-season breaks"
+        ],
+        "correct": 1,
+        "rationale": "Programs should be multidimensional—incorporating resistance training, fundamental movement skills, speed, plyometric and agility development, and dynamic stabilization—and vary in type, volume, and intensity throughout the year to meet individual needs."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Beyond increasing muscular strength, which goals should be included in youth resistance training programs? (Select all that apply)",
+        "opts": [
+          "Teaching children about their bodies",
+          "Promoting an interest in physical activity",
+          "Teaching weight room etiquette",
+          "Having fun",
+          "Maximizing head-to-head weight lifted competition among peers"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Youth resistance training goals include teaching children about their bodies, promoting interest in physical activity, teaching weight room etiquette, and having fun. Coaches should play down peer competition and focus on technique."
+      },
+      {
+        "id": 2,
+        "q": "Which coaching practices support appropriate rate of progression and motivation in youth weight rooms? (Select all that apply)",
+        "opts": [
+          "Using individualized workout logs to teach individual progression",
+          "Focusing on intrinsic factors such as skill improvement and personal success",
+          "Lowering resistance immediately if proper technique cannot be maintained",
+          "Increasing intensity or volume every single session without exception",
+          "Waiting until foundational strength and technique progressions are completed before introducing snatch or clean and jerk"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Individualized logs, intrinsic motivation, lowering resistance when form falters, and mastering foundational progressions before advanced Olympic lifts are all recommended. Not every session needs to be heavier or higher in volume than the previous one."
+      },
+      {
+        "id": 3,
+        "q": "Which elements are part of a multidimensional youth program designed to reduce overuse injury risk? (Select all that apply)",
+        "opts": [
+          "Resistance training",
+          "Fundamental movement skills",
+          "Speed, plyometric, and agility development",
+          "Dynamic stabilization",
+          "Early single-position specialization at age 7"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Multidimensional youth programs incorporate resistance training, fundamental movement skills, speed, plyometric and agility development, and dynamic stabilization, while delaying early sport specialization until adolescence if possible."
+      },
+      {
+        "id": 4,
+        "q": "Which topics should youth sport coaches study through continued professional development to reduce overuse injuries? (Select all that apply)",
+        "opts": [
+          "Conditioning, sport skills, safety rules, and equipment",
+          "The psychosocial needs of children",
+          "The physiology of growth and development",
+          "Advanced pharmacology for adolescent ergogenic dosing",
+          "How to pressure athletes beyond their current capabilities"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Youth coaches should pursue professional development covering conditioning, sport skills, safety rules, equipment, psychosocial needs of children, and physiology of growth and development—never pressuring youth beyond their capabilities."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In children, the number of repetitions that can be performed at a given percentage of 1RM is consistent across all exercises and muscle groups.",
+        "ans": false,
+        "feedback": "False. The number of repetitions performed at a given %1RM in children is exercise-specific, so the minimal strength threshold expressed as %1RM may vary between muscle groups (possibly due to muscle mass involved)."
+      },
+      {
+        "id": 2,
+        "q": "When teaching children new resistance exercises, it is unnecessary for every training session to be more intense or higher in volume than the previous session.",
+        "ans": true,
+        "feedback": "True. Although progressive resistance or set increases are needed over time, not every session needs to be more intense or higher volume than the last; children must have opportunities to develop proper form and technique."
+      },
+      {
+        "id": 3,
+        "q": "Advanced multijoint exercises such as the snatch and clean and jerk should never be included in a youth resistance training program.",
+        "ans": false,
+        "feedback": "False. Advanced multijoint exercises like the snatch and clean and jerk can be incorporated at the appropriate time—after foundational strength and technique progressions are completed—with primary focus on form and technique."
+      },
+      {
+        "id": 4,
+        "q": "To reduce overuse injuries, youth should follow healthy lifestyle habits including appropriate nutrition, hydration, and sleep quality, alongside planned recovery between hard workouts and competitions.",
+        "ans": true,
+        "feedback": "True. Healthy nutrition, hydration, sleep quality, and well-planned recovery between workouts, competitions, and sport seasons are core guidelines for maximizing maturation and preventing overtraining and burnout."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Although there is no minimal age requirement, children must have the **emotional maturity** to follow directions and should be **screened** for any injury or illness before participating.",
+        "targets": [
+          "emotional maturity",
+          "screened"
+        ],
+        "optionsBank": [
+          "emotional maturity",
+          "screened",
+          "Tanner Stage 4",
+          "radiographed",
+          "specialized"
+        ],
+        "hint": "Readiness depends on behavioral ability to follow directions and basic health screening rather than a fixed birthday."
+      },
+      {
+        "id": 2,
+        "statement": "When learning new exercises, children should begin with an **unloaded barbell**, long wooden stick, or **PVC piping**, and coaches should regularly grade technical performance.",
+        "targets": [
+          "unloaded barbell",
+          "PVC piping"
+        ],
+        "optionsBank": [
+          "unloaded barbell",
+          "PVC piping",
+          "85% 1RM load",
+          "10RM predictive chart",
+          "weighted vest"
+        ],
+        "hint": "Zero- or minimal-load implements allow mastery of movement mechanics before adding resistance."
+      },
+      {
+        "id": 3,
+        "statement": "When 1RM testing is impractical, field-based **jump protocols** or **handgrip strength** correlate significantly with 1RM in youth without repetition-maximum fatigue.",
+        "targets": [
+          "jump protocols",
+          "handgrip strength"
+        ],
+        "optionsBank": [
+          "jump protocols",
+          "handgrip strength",
+          "10RM equations",
+          "skinfold calipers",
+          "VO2max tests"
+        ],
+        "hint": "Non-fatiguing field surrogates avoid the technical breakdown caused by multi-rep fatigue."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A middle school physical education teacher has 30 students and limited time, making direct 1RM testing impossible. Compare the pros and cons of submaximal repetition-maximum predictive equations (5RM or 10RM) versus field-based surrogate tests (vertical jump, long jump, handgrip strength), and explain how technical evaluation should be handled.",
+        "model": "Predictive equations using 5RM or 10RM submaximal repetitions can estimate 1RM when direct testing is impractical due to time, class size, or coach expertise, but they place children at heightened risk because cumulative fatigue across multiple repetitions can degrade technical form (and rep-to-%1RM relationships vary by exercise). Field-based jump protocols (vertical jump, long jump) and handgrip strength correlate significantly with 1RM in youth while avoiding repetition-maximum fatigue. Regardless of which test is chosen, the child must demonstrate and maintain correct technical competency throughout the entire test under qualified supervision, and coaches should regularly grade technical performance rather than merely load lifted.",
+        "criteria": [
+          "Identifies 5RM/10RM predictive equations as practical alternatives but warns of cumulative fatigue degrading technical form",
+          "Identifies vertical jump, long jump, and handgrip strength as valid field-based surrogates correlated with youth 1RM without RM fatigue",
+          "Emphasizes mandatory technical competency during testing and regular grading of technical performance by a trained observer"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline five key strategies from Section 7.1's overuse injury reduction guidelines that a youth sport organization should implement across athletes, parents, coaches, and program structure.",
+        "model": "First, require a sports medicine physician evaluation before organized or recreational sport participation to identify preexisting medical issues. Second, educate parents on competitive sport benefits/risks and the importance of preparatory conditioning. Third, design multidimensional, year-round varied programs (resistance training, fundamental movement skills, speed, plyometrics, agility, dynamic stabilization) individualized to each child, with planned recovery between workouts, competitions, and sport seasons. Fourth, promote healthy lifestyle habits (nutrition, hydration, sleep) and delay early single-sport specialization until adolescence while encouraging sport variety. Fifth, ensure coaches complete ongoing professional development (conditioning, safety, psychosocial needs, growth physiology) and support youth without excessive pressure.",
+        "criteria": [
+          "Includes physician preparticipation evaluation and parent education on preparatory conditioning",
+          "Describes multidimensional, varied training and planned recovery between sessions, competitions, and seasons",
+          "Includes healthy lifestyle habits (nutrition, hydration, sleep), delayed specialization/multi-sport sampling, and coach education/child-centered support"
+        ]
+      }
+    ]
+  }
+}

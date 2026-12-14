@@ -1,0 +1,796 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which stimulus directly activates the inner adrenal medulla to produce a fast and almost immediate hormonal response during exercise stress?",
+        "opts": [
+          "Adrenocorticotropic hormone (ACTH) from the anterior pituitary",
+          "Direct stimulation by the nervous system",
+          "Circulating insulin-like growth factor I from the liver",
+          "Negative feedback from muscle glycogen stores"
+        ],
+        "correct": 1,
+        "rationale": "The adrenal medulla (center) is stimulated directly by the nervous system, producing a fast and almost immediate response, whereas the adrenal cortex (shell) is stimulated by ACTH from the anterior pituitary."
+      },
+      {
+        "id": 2,
+        "q": "What is the primary physiological role of peptide F, a proenkephalin fragment secreted by the adrenal medulla?",
+        "opts": [
+          "Stimulating glycogenesis in resting Type I muscle fibers",
+          "Blocking testosterone nuclear receptors in the testis",
+          "Enhancing immune cell functions during recovery from exercise stress",
+          "Increasing proteolytic enzyme breakdown of Type II fiber actin"
+        ],
+        "correct": 2,
+        "rationale": "Peptide F is an enkephalin-containing polypeptide (proenkephalin fragment) from the adrenal medulla that plays an important role in enhancing immune cell functions during recovery."
+      },
+      {
+        "id": 3,
+        "q": "When muscle glycogen concentrations fall during exercise, how does cortisol primarily help maintain blood glucose concentrations?",
+        "opts": [
+          "By stimulating glycogenesis inside skeletal muscle fibers",
+          "By stimulating the conversion of amino acids to carbohydrates",
+          "By increasing insulin translocation of GLUT4 to the sarcolemma",
+          "By inhibiting proteolytic enzymes in Type II muscle fibers"
+        ],
+        "correct": 1,
+        "rationale": "Cortisol acts as a primary signal hormone for carbohydrate metabolism; when glycogen concentrations are low, it stimulates the conversion of amino acids to carbohydrates and increases proteolytic enzymes to maintain blood glucose."
+      },
+      {
+        "id": 4,
+        "q": "When comparing blood cortisol measurements across training days, why must the time of day be strictly standardized?",
+        "opts": [
+          "Cortisol peaks around midnight and reaches its nadir at dawn",
+          "Cortisol concentrations are greatest in the early morning and drop throughout the day",
+          "Cortisol is secreted only during the 1-hour post-exercise recovery window",
+          "Cortisol displays no circadian pattern unless combined with ACTH"
+        ],
+        "correct": 1,
+        "rationale": "Cortisol concentrations display a strong circadian pattern, peaking in the early morning and dropping throughout the day, making time of day critical when comparing results."
+      },
+      {
+        "id": 5,
+        "q": "Why does cortisol exert greater catabolic effects on Type II muscle fibers than on Type I muscle fibers?",
+        "opts": [
+          "Type I fibers lack intracellular glucocorticoid receptors",
+          "Type II fibers contain more protein than Type I fibers",
+          "Type II fibers rely exclusively on reducing protein degradation for hypertrophy",
+          "Cortisol only enters Type I fibers during joint immobilization"
+        ],
+        "correct": 1,
+        "rationale": "Cortisol has greater catabolic effects on Type II fibers at least in part because Type II fibers have more protein than Type I fibers, though cortisol may still help control degradation in Type I fibers."
+      },
+      {
+        "id": 6,
+        "q": "How do Type I muscle fibers differ from Type II muscle fibers in their primary strategy for developing hypertrophy?",
+        "opts": [
+          "Type I fibers rely more on reducing degradation, whereas Type II fibers use dramatic increases in synthesis",
+          "Type I fibers rely on dramatic increases in synthesis, whereas Type II fibers rely on reducing degradation",
+          "Both fiber types rely solely on cortisol-mediated glycogenesis",
+          "Neither fiber type responds to testosterone or insulin signaling"
+        ],
+        "correct": 0,
+        "rationale": "Type I fibers rely more on reducing protein degradation to develop hypertrophy, in contrast to the dramatic increases in protein synthesis used by Type II fibers."
+      },
+      {
+        "id": 7,
+        "q": "In situations of disease, joint immobilization, or injury, elevated cortisol produces muscle atrophy and reduced force production primarily by mediating what effect?",
+        "opts": [
+          "A nitrogen-wasting effect with a net loss of contractile protein",
+          "Excessive glycogen accumulation inside the sarcoplasm",
+          "Permanent disinhibition of testosterone at the testis",
+          "Hyper-activation of B and T immune cells"
+        ],
+        "correct": 0,
+        "rationale": "In disease, joint immobilization, or injury, elevated cortisol mediates a nitrogen-wasting effect with a net loss of contractile protein, causing muscle atrophy and lower force production."
+      },
+      {
+        "id": 8,
+        "q": "At the DNA level inside skeletal muscle, how does testosterone conserve or enhance muscle protein against cortisol's catabolic actions?",
+        "opts": [
+          "Testosterone converts cortisol into peptide F in the cytosol",
+          "The testosterone–receptor complex blocks the genetic element on DNA to which the cortisol–receptor complex binds",
+          "Testosterone degrades proteolytic enzymes inside the anterior pituitary",
+          "Testosterone prevents ACTH from entering the sarcolemma"
+        ],
+        "correct": 1,
+        "rationale": "When a greater number of receptors bind testosterone and that complex blocks the genetic element on DNA to which cortisol and its receptor complex bind, muscle protein is conserved or enhanced."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately distinguish the adrenal medulla from the adrenal cortex? (Select all that apply)",
+        "opts": [
+          "The adrenal medulla is the center division stimulated directly by the nervous system",
+          "The adrenal cortex is the outer shell stimulated by ACTH from the anterior pituitary",
+          "The adrenal cortex secretes epinephrine, norepinephrine, and peptide F",
+          "The adrenal medulla secretes hormones involved in both immediate stress reaction and subsequent recovery"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "The adrenal medulla (center) is directly stimulated by the nervous system to secrete catecholamines and peptide F for immediate reaction and recovery, while the adrenal cortex (shell) is stimulated by ACTH to secrete cortisol."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are mechanisms by which cortisol exerts its major catabolic effects in skeletal muscle? (Select all that apply)",
+        "opts": [
+          "Stimulating the conversion of amino acids to carbohydrates",
+          "Increasing the level of proteolytic enzymes",
+          "Inhibiting protein synthesis",
+          "Suppressing glucose-dependent processes such as glycogenesis and immune cell function"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four listed mechanisms are explicitly described as major catabolic actions of cortisol in skeletal muscle."
+      },
+      {
+        "id": 3,
+        "q": "Which hormones counter cortisol's catabolic effects within skeletal muscle? (Select all that apply)",
+        "opts": [
+          "Testosterone",
+          "Insulin",
+          "Adrenocorticotropic hormone (ACTH)",
+          "Epinephrine"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "In skeletal muscle, the anabolic effects of testosterone and insulin directly counter cortisol's catabolic effects."
+      },
+      {
+        "id": 4,
+        "q": "Which roles are accurately attributed to acute post-exercise cortisol elevations? (Select all that apply)",
+        "opts": [
+          "Signaling carbohydrate metabolism when muscle glycogen is low",
+          "Implicating acute inflammatory response mechanisms in tissue remodeling",
+          "Enhancing B-cell antibody production immediately after heavy exercise",
+          "Supporting blood glucose maintenance through substrate mobilization"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Cortisol signals carbohydrate metabolism, supports blood glucose maintenance, and participates in acute inflammatory tissue remodeling, whereas it suppresses rather than enhances immune cell function."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The adrenal cortex provides a fast and almost immediate hormonal response because it is stimulated directly by the nervous system.",
+        "ans": false,
+        "feedback": "False. The adrenal medulla (center) is stimulated directly by the nervous system for an immediate response, whereas the adrenal cortex (shell) is stimulated by ACTH from the anterior pituitary."
+      },
+      {
+        "id": 2,
+        "q": "Cortisol concentrations are highest in the early morning and decline throughout the day.",
+        "ans": true,
+        "feedback": "True. Cortisol displays a strong circadian pattern with peak concentrations in the early morning and declining values across the day."
+      },
+      {
+        "id": 3,
+        "q": "Type I muscle fibers rely more on dramatic increases in protein synthesis than on reducing protein degradation to develop hypertrophy.",
+        "ans": false,
+        "feedback": "False. Type I fibers rely more on reducing degradation to develop hypertrophy, whereas Type II fibers use dramatic increases in synthesis."
+      },
+      {
+        "id": 4,
+        "q": "If a greater number of receptors are bound to cortisol rather than testosterone, muscle protein is degraded and lost.",
+        "ans": true,
+        "feedback": "True. When cortisol–receptor complexes outcompete testosterone–receptor complexes at DNA genetic elements, protein is degraded and lost."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The adrenal gland has two divisions: the inner **medulla**, stimulated directly by the nervous system, and the outer **cortex**, stimulated by ACTH.",
+        "targets": [
+          "medulla",
+          "cortex"
+        ],
+        "optionsBank": [
+          "medulla",
+          "cortex",
+          "pituitary",
+          "hypothalamus",
+          "sarcolemma"
+        ],
+        "hint": "Identify the center and outer shell divisions of the adrenal gland."
+      },
+      {
+        "id": 2,
+        "statement": "**Peptide F**, a proenkephalin fragment from the adrenal medulla, plays an important role in enhancing **immune** cell functions.",
+        "targets": [
+          "Peptide F",
+          "immune"
+        ],
+        "optionsBank": [
+          "Peptide F",
+          "immune",
+          "Cortisol",
+          "glycogen",
+          "ACTH"
+        ],
+        "hint": "Recall the enkephalin-containing polypeptide involved in recovery."
+      },
+      {
+        "id": 3,
+        "statement": "Cortisol increases **proteolytic** enzymes that break down proteins and suppresses glucose-dependent processes such as **glycogenesis**.",
+        "targets": [
+          "proteolytic",
+          "glycogenesis"
+        ],
+        "optionsBank": [
+          "proteolytic",
+          "glycogenesis",
+          "anabolic",
+          "lipolysis",
+          "transcription"
+        ],
+        "hint": "Name the protein-degrading enzymes and the glycogen-building process suppressed by cortisol."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the anatomical stimulation pathways and primary exercise roles of the adrenal medulla and adrenal cortex.",
+        "model": "The adrenal medulla (center) is stimulated directly by the nervous system, producing a fast, almost immediate response by secreting catecholamines (epinephrine, norepinephrine, dopamine) for acute stress reactions and enkephalin-containing polypeptides (such as peptide F) to enhance immune cell function during recovery. The adrenal cortex (outer shell) is stimulated hormonally by ACTH from the anterior pituitary to secrete cortisol, a glucocorticoid that regulates carbohydrate metabolism, blood glucose maintenance, and protein turnover/remodeling.",
+        "criteria": [
+          "Distinguishes adrenal medulla (center, direct nervous system stimulation) from adrenal cortex (shell, ACTH stimulation).",
+          "Identifies catecholamines and peptide F from the medulla versus cortisol from the cortex.",
+          "Explains immediate stress reaction plus recovery (medulla) versus carbohydrate/protein regulation (cortex)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how testosterone and cortisol compete at the cellular level in skeletal muscle and how this balance differs between Type I and Type II fibers.",
+        "model": "In skeletal muscle, testosterone and insulin counter cortisol's catabolic actions. When more receptors bind testosterone and block the DNA genetic element targeted by cortisol–receptor complexes, muscle protein is conserved or enhanced; when cortisol–receptor complexes dominate, protein is degraded. Cortisol exerts greater catabolic effects on Type II fibers (which contain more protein) than Type I fibers, and Type I fibers rely more on reducing degradation for hypertrophy whereas Type II fibers rely on large increases in protein synthesis.",
+        "criteria": [
+          "Describes receptor/DNA genetic element competition between testosterone and cortisol complexes.",
+          "Notes greater catabolic effect of cortisol on Type II fibers due to higher protein content.",
+          "Contrasts Type I hypertrophy (reducing degradation) with Type II hypertrophy (dramatic increases in synthesis)."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which resistance exercise protocol configuration produces the most dramatic acute increases in serum cortisol?",
+        "opts": [
+          "Low volume with long rest periods (>5 minutes) and small muscle groups",
+          "Short rest periods, large muscle groups, and high total volume of work",
+          "Single-joint wrist curls for 2 sets of 15 with 4 minutes rest",
+          "Isometric contractions at 20% 1RM with 3 minutes rest"
+        ],
+        "correct": 1,
+        "rationale": "Like 22 kDa GH, cortisol increases most dramatically when rest periods are short, large muscle groups are used, and the total volume of work is high—creating a strong anaerobic metabolic stimulus."
+      },
+      {
+        "id": 2,
+        "q": "In men who have adapted to a period of consistent resistance training, why might acute cortisol increases no longer produce negative anabolic effects?",
+        "opts": [
+          "The adrenal cortex stops responding to ACTH during exercise",
+          "Adaptation disinhibits cortisol at the level of the testis, maintaining testosterone's primary influence on nuclear receptors",
+          "Cortisol is converted directly into 22 kDa GH in the liver",
+          "Type II muscle fibers lose all glucocorticoid receptors after training"
+        ],
+        "correct": 1,
+        "rationale": "Training adaptation disinhibits cortisol at the level of the testis, thereby maintaining testosterone's primary influence on its nuclear receptors despite acute cortisol rises."
+      },
+      {
+        "id": 3,
+        "q": "How can acute post-exercise increases in cortisol contribute positively to skeletal muscle remodeling?",
+        "opts": [
+          "By completely blocking all proteolytic enzyme activity",
+          "By helping to remove damaged proteins when muscle is disrupted below injury levels",
+          "By stimulating maximal glycogenesis during the workout",
+          "By permanently suppressing B and T immune cell populations"
+        ],
+        "correct": 1,
+        "rationale": "Muscle must be disrupted to a certain extent (below injury levels) to remodel and enlarge, and acute cortisol elevations help this remodeling process by removing damaged proteins."
+      },
+      {
+        "id": 4,
+        "q": "Above what serum concentration may cortisol need to rise to indicate potential overtraining problems?",
+        "opts": [
+          "Greater than 150 nmol/L",
+          "Greater than 350 nmol/L",
+          "Greater than 800 nmol/L",
+          "Greater than 1,500 nmol/L"
+        ],
+        "correct": 2,
+        "rationale": "While cortisol is used as a whole-body marker of tissue breakdown, the magnitude of increase may need to be greater than 800 nmol/L to indicate potential overtraining problems."
+      },
+      {
+        "id": 5,
+        "q": "What has research shown regarding the effectiveness of serum cortisol and the testosterone-to-cortisol (T:C) ratio for predicting changes in strength and power?",
+        "opts": [
+          "They reliably predict strength gains across all training phases",
+          "They have met with only limited success in predicting or monitoring changes in strength and power capabilities",
+          "They are exact indicators of muscle fiber hypertrophy in women only",
+          "They replace the need for performance testing in elite athletes"
+        ],
+        "correct": 1,
+        "rationale": "Serum cortisol measurements and the testosterone-to-cortisol ratio have met with only limited success in predicting or monitoring changes in strength and power capabilities, likely due to the multiple roles of these hormones."
+      },
+      {
+        "id": 6,
+        "q": "Over a 70-minute post-exercise recovery period, how do trained men and women differ in muscle glucocorticoid receptor concentrations?",
+        "opts": [
+          "Trained men have significantly lower glucocorticoid receptor concentrations at rest and over 70 minutes recovery than women",
+          "Trained men have significantly higher glucocorticoid receptor concentrations than women",
+          "Both sexes show identical glucocorticoid receptor concentrations before and after exercise",
+          "Women lack glucocorticoid receptors in skeletal muscle"
+        ],
+        "correct": 0,
+        "rationale": "Trained men show significantly lower concentrations of muscle glucocorticoid receptors at rest and over a 70-minute post-exercise recovery period compared with women."
+      },
+      {
+        "id": 7,
+        "q": "In a heavy 5RM resistance exercise protocol, how did blood cortisol and B-lymphocyte glucocorticoid receptor responses compare between men and women?",
+        "opts": [
+          "Both sexes increased blood cortisol, but only men upregulated B-cell receptors",
+          "Women did not exhibit an increase in blood cortisol whereas men did, yet both sexes showed anticipatory, during, and 1-hour post B-cell receptor upregulation",
+          "Neither sex showed any change in B-lymphocyte glucocorticoid receptors",
+          "Only women showed blood cortisol increases after the 5RM protocol"
+        ],
+        "correct": 1,
+        "rationale": "With a heavy 5RM protocol, women did not show an increase in blood cortisol whereas men did, yet B-lymphocyte glucocorticoid receptor upregulation occurred before (anticipatory), during, and 1 hour after exercise in both sexes."
+      },
+      {
+        "id": 8,
+        "q": "What is the principal impact of cortisol on immune cells (such as B and T cells) after intense resistance exercise?",
+        "opts": [
+          "Activating B-cell proliferation during the 1-hour recovery window",
+          "Inactivating immune cell functions, contributing to post-exercise immune suppression",
+          "Stimulating peptide F synthesis inside T lymphocytes",
+          "Increasing blood glucose uptake by B lymphocytes"
+        ],
+        "correct": 1,
+        "rationale": "Cortisol's main effect on B and T immune cells is 'inactivating' immune cell functions, which partially contributes to immune suppression after intense exercise stress."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which acute program variables produce both the highest cortisol responses and the greatest 22 kDa GH responses? (Select all that apply)",
+        "opts": [
+          "Short rest periods",
+          "High total volume of work",
+          "Large muscle group exercises",
+          "Light loads with 5-minute rest intervals"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "High volume, large muscle groups, and short rest periods strongly stimulate anaerobic metabolism and drive both high cortisol and high 22 kDa GH responses."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe sex differences in muscle androgen and glucocorticoid receptors during the 70-minute recovery window? (Select all that apply)",
+        "opts": [
+          "Women decreased and then increased androgen binding capacity over 70 minutes post-exercise",
+          "Men showed continual downregulation of androgen binding capacity over 70 minutes",
+          "Women's glucocorticoid receptors were already upregulated before the workout",
+          "Trained men had higher muscle glucocorticoid receptor concentrations than women"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Women's androgen binding decreased then increased (rapid upregulation) with pre-upregulated glucocorticoid receptors, whereas men showed continual androgen binding downregulation and lower glucocorticoid receptor concentrations."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately contrast acute versus chronic physiological roles of cortisol? (Select all that apply)",
+        "opts": [
+          "Acute cortisol responses may reflect the immediate metabolic stress of the exercise",
+          "Chronic cortisol aspects may be primarily involved with tissue homeostasis entailing protein metabolism",
+          "Chronic high cortisol may be critical in overtraining, detraining, or injury when atrophy occurs",
+          "Acute cortisol increases always prevent skeletal muscle remodeling"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Acute cortisol reflects immediate metabolic stress and aids remodeling, whereas chronic cortisol governs tissue homeostasis and can contribute to atrophy in overtraining, detraining, or injury."
+      },
+      {
+        "id": 4,
+        "q": "Which findings describe B-lymphocyte glucocorticoid receptor expression during heavy resistance exercise and recovery? (Select all that apply)",
+        "opts": [
+          "Glucocorticoid receptor expression in B cells decreased with exercise",
+          "Glucocorticoid receptor expression in B cells increased during recovery",
+          "Greater recovery binding reduces B-cell activity during recovery",
+          "The effects were somewhat attenuated in women compared with men of similar training levels"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements accurately reflect the textbook findings on B-lymphocyte glucocorticoid receptor kinetics and sex attenuation."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Selection among acute program variables that produces the highest catabolic cortisol response also produces the greatest 22 kDa growth hormone response.",
+        "ans": true,
+        "feedback": "True. Protocols with high volume, large muscle groups, and short rest periods stimulate anaerobic metabolism and elevate both cortisol and 22 kDa GH."
+      },
+      {
+        "id": 2,
+        "q": "Both serum cortisol and the testosterone-to-cortisol ratio have proven highly accurate in predicting changes in strength and power capabilities.",
+        "ans": false,
+        "feedback": "False. Both serum cortisol and the testosterone-to-cortisol ratio have met with only limited success in predicting or monitoring changes in strength and power."
+      },
+      {
+        "id": 3,
+        "q": "With a heavy 5RM protocol, women exhibited no increase in blood cortisol yet still showed B-lymphocyte glucocorticoid receptor upregulation.",
+        "ans": true,
+        "feedback": "True. Women did not show a blood cortisol increase on the 5RM protocol, unlike men, but immune cell receptor upregulation occurred in both sexes."
+      },
+      {
+        "id": 4,
+        "q": "Cortisol's primary effect on B and T immune cells is to inactivate immune cell functions, contributing to post-exercise immune suppression.",
+        "ans": true,
+        "feedback": "True. Inactivation of B and T cell functions by cortisol partially explains immune suppression following intense exercise stress."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "To indicate potential overtraining problems, serum cortisol may need to exceed **800** nmol/L, and the **testosterone-to-cortisol** ratio has shown limited predictive success.",
+        "targets": [
+          "800",
+          "testosterone-to-cortisol"
+        ],
+        "optionsBank": [
+          "800",
+          "testosterone-to-cortisol",
+          "200",
+          "GH-to-insulin",
+          "ACTH"
+        ],
+        "hint": "Recall the quantitative threshold for cortisol and the classic anabolic–catabolic ratio."
+      },
+      {
+        "id": 2,
+        "statement": "After training adaptation in men, cortisol is **disinhibited** at the level of the **testis**, preserving testosterone's influence on nuclear receptors.",
+        "targets": [
+          "disinhibited",
+          "testis"
+        ],
+        "optionsBank": [
+          "disinhibited",
+          "testis",
+          "upregulated",
+          "adrenal cortex",
+          "liver"
+        ],
+        "hint": "Identify the adaptive mechanism that protects testosterone signaling in trained men."
+      },
+      {
+        "id": 3,
+        "statement": "With heavy resistance exercise, glucocorticoid receptor expression in **B** cells decreased during exercise and increased during **recovery**, reducing B-cell activity.",
+        "targets": [
+          "B",
+          "recovery"
+        ],
+        "optionsBank": [
+          "B",
+          "recovery",
+          "Type II",
+          "sleep",
+          "preload"
+        ],
+        "hint": "Recall the immune cell type and the post-exercise window when cortisol binding increases."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why acute cortisol spikes from high-volume, short-rest resistance training can aid muscle remodeling, whereas chronic cortisol elevation is detrimental.",
+        "model": "High-volume, large-muscle, short-rest protocols elevate both cortisol and 22 kDa GH via anaerobic metabolic stress. Acutely, muscle must be disrupted below injury levels to remodel and enlarge, and acute cortisol elevations help clear damaged proteins while maintaining blood glucose. In adapted men, cortisol is also disinhibited at the testis. Chronically, however, persistently high cortisol (e.g., >800 nmol/L) drives net contractile protein loss, muscle atrophy, and immune suppression by inactivating B and T cells.",
+        "criteria": [
+          "Identifies high volume, large muscle groups, and short rest as acute cortisol drivers.",
+          "Explains acute protein-clearance remodeling role and testicular disinhibition in adapted men.",
+          "Contrasts this with chronic catabolic atrophy and immune inactivation."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Evaluate the practical limitations of using serum cortisol (>800 nmol/L) and the testosterone-to-cortisol (T:C) ratio to monitor strength and power athletes.",
+        "model": "Although cortisol (>800 nmol/L) and the T:C ratio are conceptually attractive markers of anabolic–catabolic balance and tissue breakdown, both have achieved only limited success in predicting or monitoring changes in strength and power capabilities. This limitation arises because cortisol and testosterone serve multiple physiological roles (such as carbohydrate metabolism, circadian variation, and tissue-specific receptor kinetics across muscle and B lymphocytes) that are not captured by a single peripheral blood ratio.",
+        "criteria": [
+          "Cites the >800 nmol/L overtraining threshold and the T:C ratio concept.",
+          "States that both have had limited success predicting strength and power changes.",
+          "Attributes this limitation to multiple hormonal roles and tissue-specific receptor dynamics."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which hormones are the three catecholamines secreted by the adrenal medulla?",
+        "opts": [
+          "Cortisol, aldosterone, and peptide F",
+          "Epinephrine, norepinephrine, and dopamine",
+          "Testosterone, estradiol, and dihydrotestosterone",
+          "Growth hormone, IGF-I, and insulin"
+        ],
+        "correct": 1,
+        "rationale": "The catecholamines—primarily epinephrine, along with norepinephrine and dopamine—are secreted by the adrenal medulla."
+      },
+      {
+        "id": 2,
+        "q": "How do catecholamines support the acute expression of strength and power during resistance exercise?",
+        "opts": [
+          "By acting as central motor stimulators and peripheral vascular dilators while enhancing enzyme systems and calcium release",
+          "By inhibiting intracellular calcium release in the sarcoplasmic reticulum",
+          "By stimulating glycogenesis and lowering blood pressure during heavy sets",
+          "By blocking testosterone secretion from the gonads"
+        ],
+        "correct": 0,
+        "rationale": "Catecholamines act as central motor stimulators and peripheral vascular dilators and enhance enzyme systems and calcium release in muscle, producing fight-or-flight physiological support."
+      },
+      {
+        "id": 3,
+        "q": "What advantage was observed in men who had a higher catecholamine release immediately before and during a heavy resistance exercise session?",
+        "opts": [
+          "They experienced complete suppression of blood lactate accumulation",
+          "They were better able to maintain force output throughout the session",
+          "They showed zero post-exercise cortisol elevation",
+          "They decreased muscle contraction rate to conserve ATP"
+        ],
+        "correct": 1,
+        "rationale": "Men with higher catecholamine release immediately before and during a heavy resistance exercise session were better able to maintain force output throughout the session."
+      },
+      {
+        "id": 4,
+        "q": "In a high-intensity bodybuilding routine (10 exercises, 3 sets at 10RM, 10–60 s rest), how long do plasma norepinephrine, epinephrine, and dopamine remain elevated?",
+        "opts": [
+          "Only during the first 30 seconds of the workout",
+          "For 5 minutes into recovery",
+          "For 4 to 8 hours after the final set",
+          "For 24 hours post-exercise"
+        ],
+        "correct": 1,
+        "rationale": "A 10-exercise, 3-set, 10RM bodybuilding protocol with 10- to 60-second rest intervals maintained elevated plasma norepinephrine, epinephrine, and dopamine levels for 5 minutes into recovery."
+      },
+      {
+        "id": 5,
+        "q": "Which metabolic variable has epinephrine been shown to correlate with during exercise stress?",
+        "opts": [
+          "Resting liver glycogen content",
+          "Blood lactate concentrations",
+          "Basal IGFBP-1 levels",
+          "Serum calcium binding protein"
+        ],
+        "correct": 1,
+        "rationale": "Epinephrine has been correlated with blood lactate concentrations during exercise stress."
+      },
+      {
+        "id": 6,
+        "q": "What occurs if training stress is never varied and the adrenal gland remains continuously engaged over the long term?",
+        "opts": [
+          "Adrenal exhaustion, where the adrenal medulla's ability to release catecholamines is diminished",
+          "Permanent doubling of resting epinephrine and dopamine secretion",
+          "Elimination of secondary cortisol responses during recovery",
+          "Immediate hypertrophy of Type II muscle fibers without rest"
+        ],
+        "correct": 0,
+        "rationale": "Continued high stress delays recovery via secondary cortisol effects on immune cells and proteins, and long-term continued high stress can lead to adrenal exhaustion, diminishing catecholamine release."
+      },
+      {
+        "id": 7,
+        "q": "How does heavy resistance training adapt an athlete's epinephrine response during maximal exercise versus a single bench press workout?",
+        "opts": [
+          "It decreases maximal epinephrine capacity and increases bench press epinephrine",
+          "It increases the ability to secrete greater epinephrine during maximal exercise while reducing epinephrine responses to a single bench press workout",
+          "It eliminates epinephrine secretion during both maximal and submaximal lifts",
+          "It alters only dopamine and has no effect on epinephrine"
+        ],
+        "correct": 1,
+        "rationale": "Heavy resistance training increases the ability to secrete greater amounts of epinephrine during maximal exercise, while training reduces epinephrine responses to a single bench press workout."
+      },
+      {
+        "id": 8,
+        "q": "Why must resistance training protocols be varied systematically across a training cycle?",
+        "opts": [
+          "To prevent the adrenal medulla from ever releasing catecholamines",
+          "To allow the adrenal gland to engage in recovery processes and prevent secondary cortisol responses that harm immune cells and protein structures",
+          "To ensure blood pressure remains depressed during heavy lifts",
+          "To block proenkephalin secretion after workouts"
+        ],
+        "correct": 1,
+        "rationale": "Adrenal responses do not shift into recovery until stress is removed; varying protocols lets the adrenal gland engage in recovery processes and prevents secondary cortisol damage to immune cells and proteins."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are physiological functions of epinephrine and norepinephrine in muscle? (Select all that apply)",
+        "opts": [
+          "Increase force production via central mechanisms and increased metabolic enzyme activity",
+          "Increase muscle contraction rate and blood pressure",
+          "Increase energy availability and muscle blood flow via vasodilation",
+          "Augment secretion rates of other hormones, such as testosterone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four choices accurately represent the six textbook physiological functions of epinephrine and norepinephrine."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe the adrenal medulla's response to high-intensity, short-rest bodybuilding workouts? (Select all that apply)",
+        "opts": [
+          "Ten exercises for 3 sets at 10RM with 10–60 s rest kept norepinephrine, epinephrine, and dopamine elevated for 5 minutes into recovery",
+          "Epinephrine concentrations correlate with lactate concentrations during exercise stress",
+          "Adrenal recovery responses begin immediately mid-set before exercise stress is removed",
+          "Endogenous opioid peptides (proenkephalins) secreted by the adrenal medulla affect the immune system during recovery"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "The 10RM bodybuilding protocol elevates all three catecholamines for 5 minutes into recovery, epinephrine correlates with lactate, and proenkephalins support immune recovery—but adrenal recovery responses do not occur until stress is removed."
+      },
+      {
+        "id": 3,
+        "q": "Which statements explain why catecholamine stimulation is likely one of the first endocrine mechanisms in resistance exercise? (Select all that apply)",
+        "opts": [
+          "Epinephrine is involved in metabolic control",
+          "Epinephrine supports acute force production",
+          "Epinephrine participates in the response mechanisms of other hormones (testosterone, GHs, IGFs)",
+          "Epinephrine is secreted slowly by the adrenal cortex via ACTH"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Epinephrine is secreted rapidly by the adrenal medulla (not the cortex) and is involved in metabolic control, force production, and downstream hormonal responses (testosterone, GHs, IGFs)."
+      },
+      {
+        "id": 4,
+        "q": "Which consequences can result from unvaried, long-term high resistance training stress? (Select all that apply)",
+        "opts": [
+          "Delayed recovery due to secondary cortisol responses",
+          "Negative cortisol effects on immune system cells and protein structures",
+          "Adrenal exhaustion with diminished catecholamine release",
+          "Enhanced acute maintenance of maximal force output"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Unvaried high stress keeps the adrenal gland engaged, delays recovery via secondary cortisol effects on immune cells and proteins, and can lead to adrenal exhaustion."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Men with higher catecholamine release immediately before and during a heavy resistance exercise session were better able to maintain force output throughout the session.",
+        "ans": true,
+        "feedback": "True. Higher pre- and intra-session catecholamine release supports central motor stimulation, enzyme activity, and calcium release to sustain force output."
+      },
+      {
+        "id": 2,
+        "q": "Adrenal recovery responses are fully active while high-intensity exercise stress is still ongoing.",
+        "ans": false,
+        "feedback": "False. Adrenal responses are not involved in recovery responses until the exercise stress is removed."
+      },
+      {
+        "id": 3,
+        "q": "Heavy resistance training increases an athlete's ability to secrete greater amounts of epinephrine during maximal exercise.",
+        "ans": true,
+        "feedback": "True. Heavy resistance training increases maximal epinephrine secretion capacity while reducing epinephrine responses to a single submaximal bench press workout."
+      },
+      {
+        "id": 4,
+        "q": "Long-term continued high stress without training variation can lead to adrenal exhaustion, diminishing the adrenal medulla's ability to release catecholamines.",
+        "ans": true,
+        "feedback": "True. Chronic unvaried stress can progress to adrenal exhaustion and impair catecholamine release."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Catecholamines act as **central motor** stimulators and **peripheral vascular** dilators while enhancing enzyme systems and calcium release in muscle.",
+        "targets": [
+          "central motor",
+          "peripheral vascular"
+        ],
+        "optionsBank": [
+          "central motor",
+          "peripheral vascular",
+          "nuclear DNA",
+          "anterior pituitary",
+          "glycogenic"
+        ],
+        "hint": "Recall the two primary nervous and vascular roles of catecholamines."
+      },
+      {
+        "id": 2,
+        "statement": "A 10-exercise, 3-set **10RM** routine with **10-60** seconds rest maintained elevated plasma catecholamines for 5 minutes into recovery.",
+        "targets": [
+          "10RM",
+          "10-60"
+        ],
+        "optionsBank": [
+          "10RM",
+          "10-60",
+          "1RM",
+          "180-300",
+          "28%"
+        ],
+        "hint": "Recall the load and rest interval of the classic bodybuilding protocol."
+      },
+      {
+        "id": 3,
+        "statement": "Long-term unvaried stress can lead to **adrenal exhaustion**, diminishing the adrenal medulla's ability to release **catecholamines**.",
+        "targets": [
+          "adrenal exhaustion",
+          "catecholamines"
+        ],
+        "optionsBank": [
+          "adrenal exhaustion",
+          "catecholamines",
+          "disinhibition",
+          "glycogenesis",
+          "somatomedins"
+        ],
+        "hint": "Name the chronic fatigue state of the adrenal medulla and the hormones it loses capacity to release."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "List four physiological functions of epinephrine and norepinephrine in skeletal muscle and explain why catecholamines are considered one of the earliest endocrine responders to resistance exercise.",
+        "model": "Epinephrine and norepinephrine (1) increase force production via central mechanisms and metabolic enzyme activity, (2) increase muscle contraction rate, (3) increase blood pressure, (4) increase energy availability, (5) increase muscle blood flow via vasodilation, and (6) augment secretion rates of other hormones such as testosterone. Because epinephrine is stimulated directly by the nervous system and governs metabolic control, force production, and the response mechanisms of testosterone, GHs, and IGFs, catecholamine stimulation is likely one of the earliest endocrine mechanisms triggered by resistance exercise.",
+        "criteria": [
+          "Accurately lists at least four of the six textbook physiological functions of epinephrine and norepinephrine.",
+          "Notes direct nervous system stimulation of the adrenal medulla.",
+          "Connects epinephrine to metabolic control, force production, and downstream testosterone, GH, and IGF responses."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why training protocols must be varied to protect adrenal recovery, referencing proenkephalins, cortisol, and adrenal exhaustion.",
+        "model": "Adrenal responses do not shift into recovery mode until exercise stress is removed, at which point endogenous opioid peptides (proenkephalins such as peptide F) from the adrenal medulla support immune system recovery. If training stress is not varied, the adrenal gland stays continuously engaged, delaying recovery due to secondary cortisol responses that negatively affect immune cells and muscle protein structures. Over the long term, unrelieved high stress can cause adrenal exhaustion, diminishing the adrenal medulla's ability to release catecholamines.",
+        "criteria": [
+          "States that adrenal recovery begins only after exercise stress is removed.",
+          "References proenkephalin/peptide F immune recovery versus secondary cortisol suppression of immune cells and proteins.",
+          "Identifies long-term adrenal exhaustion and diminished catecholamine release."
+        ]
+      }
+    ]
+  }
+}

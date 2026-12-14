@@ -1,0 +1,90 @@
+{
+  "chapterId": "20.2",
+  "title": "20.2 Designing an Aerobic Endurance Program",
+  "cards": [
+    {
+      "id": "20.2-01",
+      "tag": "Program Design Variables",
+      "reference": "Section 20.2",
+      "front": "What are the five sequential steps of <b>aerobic endurance program design</b>?",
+      "back": "<ul><li><b>Step 1:</b> Exercise mode</li><li><b>Step 2:</b> Training frequency</li><li><b>Step 3:</b> Training intensity</li><li><b>Step 4:</b> Exercise duration</li><li><b>Step 5:</b> Exercise progression</li></ul>"
+    },
+    {
+      "id": "20.2-02",
+      "tag": "Individualization & Sex Parity",
+      "reference": "Section 20.2",
+      "front": "How should coaches tailor aerobic programs for athletes with specific limiters, and how do <b>male and female</b> programs differ?",
+      "back": "Programs must be individualized after evaluating aerobic performance factors (e.g., <b>technique-focused intervals with long rest</b> for poor exercise economy; <b>higher-intensity training</b> to raise lactate threshold). <b>Female and male programs do not need to differ</b>, as both sexes respond similarly to aerobic training."
+    },
+    {
+      "id": "20.2-03",
+      "tag": "Step 1: Exercise Mode",
+      "reference": "Section 20.2",
+      "front": "Why is <b>exercise mode specificity</b> critical, and when is <b>cross-training</b> warranted?",
+      "back": "Selecting a mode that mimics the competitive movement pattern recruits the exact <b>muscle fibers</b> and adapts the <b>energy systems</b> used in competition. <b>Cross-training</b> (multiple aerobic modes) is warranted for multi-sport athletes (e.g., triathletes) or general aerobic fitness."
+    },
+    {
+      "id": "20.2-04",
+      "tag": "Step 2: Training Frequency",
+      "reference": "Section 20.2",
+      "front": "What are the minimum and upper-risk thresholds for <b>training frequency</b> in aerobic endurance programs?",
+      "back": "<ul><li><b>Minimum for VO<sub>2</sub>max gain:</b> Training <b>more than twice per week</b> is required to increase VO<sub>2</sub>max.</li><li><b>Injury threshold:</b> Training <b>more than 5 times per week</b> is linked to increased injury rates in broad active populations.</li><li><b>Maintenance:</b> Fewer sessions are needed to maintain fitness than to attain it initially.</li></ul>"
+    },
+    {
+      "id": "20.2-05",
+      "tag": "Glycogen-Depleted Training",
+      "reference": "Section 20.2",
+      "front": "What did <b>Hansen et al.</b> find regarding training twice every other day vs. once daily, and what was their caution?",
+      "back": "Training twice every other day (in a glycogen-depleted state) produced greater increases in <b>time to exhaustion</b>, <b>resting muscle glycogen</b>, and <b>citrate synthase activity</b>. However, researchers cautioned against routine use because low glycogen reduces trainable duration and increases <b>overtraining risk</b>."
+    },
+    {
+      "id": "20.2-06",
+      "tag": "Recovery & Fueling",
+      "reference": "Section 20.2",
+      "front": "What are the three primary components of <b>post-session recovery</b> after long or intense aerobic workouts?",
+      "back": "<ul><li><b>Relative rest &amp; relaxation:</b> Avoiding strenuous physical activity following hard sessions.</li><li><b>Rehydration:</b> Replacing fluids lost during training.</li><li><b>Carbohydrate replenishment:</b> Restoring depleted muscle and liver glycogen stores.</li></ul>"
+    },
+    {
+      "id": "20.2-07",
+      "tag": "Step 3: Training Intensity",
+      "reference": "Section 20.2",
+      "front": "How does increasing <b>training intensity</b> affect skeletal muscle fiber recruitment, and what are the two most accurate lab methods to monitor it?",
+      "back": "Higher intensity increases recruitment of <b>Type II muscle fibers</b>, allowing them to become more aerobically trained. The two most accurate monitoring methods are <b>%VO<sub>2</sub>max</b> (oxygen consumption) and periodic <b>blood lactate</b> measurement relative to lactate threshold."
+    },
+    {
+      "id": "20.2-08",
+      "tag": "Heart Rate Prescription",
+      "reference": "Section 20.2",
+      "front": "Write the formulas for the <b>Karvonen Method</b> and the <b>Percentage of Maximal Heart Rate (%MHR) Method</b>.",
+      "back": "<b>Karvonen Method:</b><br>APMHR = 220 - age<br>HRR = APMHR - RHR<br>THR = (HRR &times; exercise intensity) + RHR<br><br><b>%MHR Method:</b><br>THR = APMHR &times; exercise intensity<br><i>(Divide THRR by 6 for a 10-second pulse count.)</i>"
+    },
+    {
+      "id": "20.2-09",
+      "tag": "Heart Rate Limitations",
+      "reference": "Section 20.2",
+      "front": "What are the key limitations of using <b>age-predicted maximal heart rate (220 - age)</b> to prescribe intensity?",
+      "back": "<ul><li>Age accounts for only <b>75%</b> of heart rate variability (mode and fitness level also affect HR).</li><li>Estimated maximal HR equations provide <b>no information about the lactate threshold</b>, which is essential for optimal endurance programming.</li></ul>"
+    },
+    {
+      "id": "20.2-10",
+      "tag": "RPE & METs",
+      "reference": "Section 20.2",
+      "front": "Define <b>1 MET</b> and list factors that can influence the 1–10 <b>RPE scale</b>.",
+      "back": "<b>1 MET</b> = <b>3.5 ml&middot;kg<sup>-1</sup>&middot;min<sup>-1</sup></b> of resting oxygen consumption (a 10.0 MET activity requires 10&times; resting oxygen uptake).<br><b>RPE confounders:</b> age, sex, training status, fitness level, music, TV/video, temperature, altitude, nutrition, and external feedback."
+    },
+    {
+      "id": "20.2-11",
+      "tag": "Step 4: Exercise Duration",
+      "reference": "Section 20.2",
+      "front": "How does <b>exercise duration</b> relate to intensity above versus below the <b>maximal lactate steady state (MLSS)</b>?",
+      "back": "Duration is <b>inversely related</b> to intensity. Exercising <b>above MLSS</b> (e.g., 85% VO<sub>2</sub>max) limits duration to ~<b>20–30 minutes</b> due to lactate accumulation, whereas exercising <b>below MLSS</b> (e.g., 70% VO<sub>2</sub>max) can be sustained for several hours."
+    },
+    {
+      "id": "20.2-12",
+      "tag": "Step 5: Exercise Progression",
+      "reference": "Section 20.2",
+      "front": "What are the core rules for <b>exercise progression</b> and maintaining fitness when frequency or duration are capped?",
+      "back": "<ul><li><b>10% Rule:</b> Do not increase frequency, intensity, or duration by more than <b>10% per week</b>.</li><li><b>Rest:</b> Include at least <b>1 recovery or active rest day</b> per week.</li><li><b>Maintenance:</b> Fitness does not drop for up to <b>5 weeks</b> if intensity is maintained at &ge;2 sessions/week.</li><li><b>Capped schedule:</b> When frequency/duration cannot rise further, progress solely via <b>intensity manipulation</b>.</li></ul>"
+    }
+  ]
+}

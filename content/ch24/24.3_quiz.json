@@ -1,0 +1,805 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How can a strength and conditioning staff be effectively aligned to build a performance team?",
+        "opts": [
+          "By hiring practitioners with identical generalist degrees and rotating all duties weekly",
+          "By hiring practitioners with formal education and specialization in specific scientific foundations",
+          "By outsourcing all program design and testing to external team coaches",
+          "By restricting staff members from learning outside their primary area of specialization"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that strength and conditioning staff can be aligned through hiring practitioners with formal education and specialization in specific scientific foundations (e.g., anatomy, exercise physiology, biomechanics), allowing cooperative expertise and cross-specialty learning."
+      },
+      {
+        "id": 2,
+        "q": "Which four core duty areas is the director of strength and conditioning responsible for delineating to the performance team staff?",
+        "opts": [
+          "Program design, exercise technique, organization and administration, and testing and evaluation",
+          "Medical diagnosis, dietary prescription, athletic training, and sport coaching",
+          "Facility construction, media relations, athletic recruiting, and legal defense",
+          "Equipment sales, academic advising, injury surgery, and compliance auditing"
+        ],
+        "correct": 0,
+        "rationale": "The director of strength and conditioning is responsible for delineating duties and responsibilities to the staff for program design, exercise technique, organization and administration, and testing and evaluation."
+      },
+      {
+        "id": 3,
+        "q": "According to Guideline 2.3 of Strength and Conditioning Professionals Standards and Guidelines, how should Practical/Applied domain activities and liaison assignments be delegated?",
+        "opts": [
+          "Randomly by seniority within the athletic department",
+          "Exclusively to the head strength and conditioning coach",
+          "According to each member's particular Scientific Foundations expertise",
+          "Based solely on which sport team has the largest roster"
+        ],
+        "correct": 2,
+        "rationale": "Guideline 2.3 states that Practical/Applied domain activities and liaison assignments should be delegated according to each member's particular Scientific Foundations expertise."
+      },
+      {
+        "id": 4,
+        "q": "In Table 24.1, which Practical and Applied activities correspond to the 'Exercise and sport anatomy; biomechanics' scientific foundation?",
+        "opts": [
+          "Program design and organization and administration only",
+          "Exercise techniques; testing and evaluation; rehabilitation and reconditioning",
+          "Nutritionist counseling and dietary supplementation",
+          "Program design and testing and evaluation only"
+        ],
+        "correct": 1,
+        "rationale": "Table 24.1 assigns exercise techniques, testing and evaluation, and rehabilitation and reconditioning to practitioners with expertise in exercise and sport anatomy and biomechanics."
+      },
+      {
+        "id": 5,
+        "q": "According to Table 24.1, which liaison assignment(s) pair with 'Exercise and sport physiology'?",
+        "opts": [
+          "Sports medicine team only",
+          "Exercise and sport science faculty; athletic administration",
+          "Exercise and sport science faculty; team coaches",
+          "Exercise and sport science faculty only"
+        ],
+        "correct": 2,
+        "rationale": "In Table 24.1, a practitioner specializing in exercise and sport physiology handles program design and testing and evaluation, with liaison assignments to exercise and sport science faculty and team coaches."
+      },
+      {
+        "id": 6,
+        "q": "In Table 24.1, which scientific foundation is paired with 'Exercise and sport science faculty; athletic administration' as its liaison assignments?",
+        "opts": [
+          "Exercise and sport pedagogy (as well as Training methodology)",
+          "Exercise and sports nutrition",
+          "Kinesiology; physiotherapy; sports medicine",
+          "Exercise and sport psychology; motor learning"
+        ],
+        "correct": 0,
+        "rationale": "Both 'Exercise and sport pedagogy' and 'Training methodology' list 'Exercise and sport science faculty; athletic administration' as their liaison assignments in Table 24.1."
+      },
+      {
+        "id": 7,
+        "q": "Which liaison assignment is listed in Table 24.1 for a team member specializing in 'Kinesiology; physiotherapy; sports medicine'?",
+        "opts": [
+          "Team coaches only",
+          "Athletic administration only",
+          "Sports medicine team",
+          "Exercise and sport science faculty"
+        ],
+        "correct": 2,
+        "rationale": "Table 24.1 lists 'Rehabilitation and reconditioning' as the practical/applied responsibility and 'Sports medicine team' as the liaison assignment for kinesiology, physiotherapy, and sports medicine."
+      },
+      {
+        "id": 8,
+        "q": "What dual benefit does an assembled performance team provide according to Section 24.3?",
+        "opts": [
+          "It eliminates the need for a director of strength and conditioning and removes written policies",
+          "It allows cooperative expertise by practitioners with complementary skills and provides an educational opportunity to gain knowledge outside one's specialization",
+          "It replaces the sports medicine team and allows S&C coaches to diagnose injuries",
+          "It reduces continuing education requirements for all staff members"
+        ],
+        "correct": 1,
+        "rationale": "An assembled performance team allows for cooperative expertise by practitioners with complementary skills and provides an educational opportunity for staff members to gain knowledge outside their specialization."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are among the four core duty areas the director delegates to the strength and conditioning staff? (Select all that apply)",
+        "opts": [
+          "Program design",
+          "Exercise technique",
+          "Organization and administration",
+          "Testing and evaluation",
+          "Medical diagnosis and surgery"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The director is responsible for delineating duties across program design, exercise technique, organization and administration, and testing and evaluation. Medical diagnosis and surgery belong to physicians, not S&C staff."
+      },
+      {
+        "id": 2,
+        "q": "According to Guideline 2.3, aligning a performance team with interdependent expertise and shared leadership roles enhances which outcomes? (Select all that apply)",
+        "opts": [
+          "Productivity of the strength and conditioning staff",
+          "Learning of individual members",
+          "Skill development of individual members",
+          "Elimination of all certification requirements"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Guideline 2.3 explicitly states that staff productivity, as well as learning and skill development of individual members, is enhanced by aligning a performance team with interdependent expertise and shared leadership roles."
+      },
+      {
+        "id": 3,
+        "q": "In Table 24.1, which scientific foundations include 'Rehabilitation and reconditioning' among their practical and applied activities? (Select all that apply)",
+        "opts": [
+          "Exercise and sport anatomy; biomechanics",
+          "Exercise and sport psychology; motor learning",
+          "Kinesiology; physiotherapy; sports medicine",
+          "Exercise and sports nutrition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Table 24.1 lists rehabilitation and reconditioning under exercise and sport anatomy/biomechanics, exercise and sport psychology/motor learning, and kinesiology/physiotherapy/sports medicine. Exercise and sports nutrition lists 'Nutritionist'."
+      },
+      {
+        "id": 4,
+        "q": "Which scientific foundations in Table 24.1 include 'Program design' among their practical and applied activities? (Select all that apply)",
+        "opts": [
+          "Exercise and sport physiology",
+          "Exercise and sport pedagogy",
+          "Training methodology",
+          "Kinesiology; physiotherapy; sports medicine"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Table 24.1 assigns program design to exercise and sport physiology, exercise and sport pedagogy, and training methodology, whereas kinesiology/physiotherapy/sports medicine focuses on rehabilitation and reconditioning."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "True or False: According to Guideline 2.3, Practical/Applied domain activities are derived from the Certified Strength and Conditioning Specialist Examination Content Description.",
+        "ans": true,
+        "feedback": "True. Guideline 2.3 explicitly references delegating activities and responsibilities from the 'Practical/Applied' domain identified in the Certified Strength and Conditioning Specialist Examination Content Description."
+      },
+      {
+        "id": 2,
+        "q": "True or False: In Table 24.1, a practitioner with expertise in exercise and sports nutrition has liaison assignments with both the sports medicine team and athletic administration.",
+        "ans": false,
+        "feedback": "False. In Table 24.1, 'Exercise and sports nutrition' lists 'Nutritionist' under practical/applied activities and 'Exercise and sport science faculty' as its liaison assignment."
+      },
+      {
+        "id": 3,
+        "q": "True or False: Job responsibilities for a strength and conditioning performance team are identical across every institution regardless of setting.",
+        "ans": false,
+        "feedback": "False. Section 24.3 explicitly notes that job responsibilities vary according to institution, which is why consulting Strength and Conditioning Professionals Standards and Guidelines (Guideline 2.3) is recommended."
+      },
+      {
+        "id": 4,
+        "q": "True or False: Assembling a performance team with complementary skills provides staff members with an educational opportunity to gain knowledge outside their primary specialization.",
+        "ans": true,
+        "feedback": "True. Cooperative expertise among practitioners with complementary skills creates an educational environment where staff members learn outside their own specialization."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Guideline 2.3 recommends aligning a performance team comprised of qualified practitioners with **interdependent expertise** and **shared leadership** roles.",
+        "targets": [
+          "interdependent expertise",
+          "shared leadership"
+        ],
+        "optionsBank": [
+          "interdependent expertise",
+          "shared leadership",
+          "autocratic management",
+          "identical credentials",
+          "solo supervision"
+        ],
+        "hint": "These two organizational features enhance staff productivity and individual learning."
+      },
+      {
+        "id": 2,
+        "statement": "Under Guideline 2.3, **Practical/Applied** domain activities and **liaison assignments** are delegated according to each member's Scientific Foundations expertise.",
+        "targets": [
+          "Practical/Applied",
+          "liaison assignments"
+        ],
+        "optionsBank": [
+          "Practical/Applied",
+          "liaison assignments",
+          "budgetary audits",
+          "media relations",
+          "clinical diagnoses"
+        ],
+        "hint": "Derived from the CSCS Examination Content Description and external communication links."
+      },
+      {
+        "id": 3,
+        "statement": "In Table 24.1, a specialist in **Exercise and sport physiology** is assigned program design and **testing and evaluation**, liaising with faculty and team coaches.",
+        "targets": [
+          "Exercise and sport physiology",
+          "testing and evaluation"
+        ],
+        "optionsBank": [
+          "Exercise and sport physiology",
+          "testing and evaluation",
+          "Exercise and sports nutrition",
+          "rehabilitation and reconditioning",
+          "organization and administration"
+        ],
+        "hint": "Match the physiological foundation in Table 24.1 with its two practical responsibilities."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A university athletic department is expanding its strength and conditioning staff from one generalist coach to a four-person performance team. Explain how the director should structure and delegate duties using Guideline 2.3 and Table 24.1.",
+        "model": "The director should hire practitioners with formal education and specialization in distinct Scientific Foundations (e.g., anatomy/biomechanics, exercise physiology, pedagogy/training methodology, and psychology/motor learning). Following Guideline 2.3, the director should foster interdependent expertise and shared leadership, delegating Practical/Applied duties (program design, exercise technique, organization and administration, testing and evaluation) and liaison assignments (with team coaches, sports medicine, athletic administration, and exercise science faculty) according to each member's specific scientific foundation as modeled in Table 24.1.",
+        "criteria": [
+          "Recommends hiring practitioners with specialized formal education in specific scientific foundations",
+          "Applies Guideline 2.3 principles of interdependent expertise and shared leadership",
+          "Maps Practical/Applied duties and liaison assignments to each member's Scientific Foundations expertise per Table 24.1"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why a performance team with complementary scientific specializations benefits both staff development and athlete support, referencing at least two examples from Table 24.1.",
+        "model": "A performance team with complementary skills allows cooperative expertise—practitioners lead in their area of strength while learning from colleagues outside their specialization. For example, an exercise and sport anatomy/biomechanics specialist can lead exercise techniques, testing and evaluation, and rehabilitation/reconditioning while liaising with team coaches and sports medicine, whereas an exercise and sport pedagogy specialist can focus on program design, exercise technique, and organization/administration while liaising with athletic administration and faculty.",
+        "criteria": [
+          "Identifies cooperative expertise and cross-specialty staff learning",
+          "Accurately cites at least two scientific foundations from Table 24.1",
+          "Correctly pairs the corresponding practical/applied duties and liaison assignments"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which statement best describes the dual role of the director of strength and conditioning (head strength and conditioning coach)?",
+        "opts": [
+          "Exclusively an on-floor coach with no budgetary or administrative authority",
+          "Both a practitioner and an administrator responsible for the program, facility, equipment, staff, budget, proposals, and media/administration relations",
+          "An external consultant hired only during facility construction",
+          "A medical officer responsible for surgical clearance"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.3 states that the director of strength and conditioning is both a practitioner and an administrator responsible for the overall program, facility, equipment, staff, budgeting, equipment purchasing, proposals, and working with administration and media."
+      },
+      {
+        "id": 2,
+        "q": "In the sample Director of Strength and Conditioning Job Listing (Figure 24.1), who assigns the director's responsibilities and duties?",
+        "opts": [
+          "The team captains",
+          "The director of athletics",
+          "The city planning department",
+          "The student interns"
+        ],
+        "correct": 1,
+        "rationale": "Figure 24.1 states: 'Responsibilities and duties as assigned by the director of athletics include developing and monitoring performance training programs for athletic teams...'"
+      },
+      {
+        "id": 3,
+        "q": "What are the minimum education and experience requirements listed in the sample Director of Strength and Conditioning Job Listing (Figure 24.1)?",
+        "opts": [
+          "High school diploma and 6 months of internship experience",
+          "Bachelor's degree required (master's preferred in exercise sciences) and 2 years' experience in progressively responsible positions",
+          "Master's degree required and 10 years' head coaching experience",
+          "Associate degree and 1 year of volunteer experience"
+        ],
+        "correct": 1,
+        "rationale": "Figure 24.1 specifies that a bachelor's degree is required, a master's degree is preferred (with emphasis in the exercise sciences), and 2 years' experience in progressively responsible positions is required."
+      },
+      {
+        "id": 4,
+        "q": "Which emergency certifications are explicitly required in the Director of Strength and Conditioning Job Listing (Figure 24.1)?",
+        "opts": [
+          "First aid, cardiopulmonary resuscitation (CPR), and automated external defibrillator (AED) certifications",
+          "Advanced cardiac life support and EMT licensure",
+          "Lifeguard certification only",
+          "No emergency certifications are required for directors"
+        ],
+        "correct": 0,
+        "rationale": "Figure 24.1 states: 'First aid, cardiopulmonary resuscitation, and automated external defibrillator certifications required.'"
+      },
+      {
+        "id": 5,
+        "q": "According to Figure 24.2 (Responsibilities of the Strength and Conditioning Director), which of the following is part of the director's role?",
+        "opts": [
+          "Conducting orientation meetings for student-athletes on facility rules, proper training and nutrition, and dangers of banned substances",
+          "Prescribing prescription medications for injured athletes",
+          "Replacing sport coaches during competitive games",
+          "Avoiding committee and task force service"
+        ],
+        "correct": 0,
+        "rationale": "Figure 24.2 explicitly lists conducting orientation meetings for student-athletes on facility rules, the value of proper training and nutrition, and the dangers of banned substances."
+      },
+      {
+        "id": 6,
+        "q": "How does the director ensure that staff are properly trained and prepared according to Section 24.3?",
+        "opts": [
+          "By relying solely on informal word-of-mouth feedback without meetings",
+          "By holding staff and student-athlete orientation meetings and periodically evaluating staff performance and goal attainment",
+          "By delegating all training to student interns without supervision",
+          "By eliminating written policies and procedures"
+        ],
+        "correct": 1,
+        "rationale": "The director ensures staff are properly trained and prepared by conducting staff and student-athlete orientation meetings and periodically evaluating staff performance and attainment of professional goals."
+      },
+      {
+        "id": 7,
+        "q": "In the Student Staff Evaluation form (Figure 24.3), what does a rating of '2' indicate?",
+        "opts": [
+          "Significantly below performance expectations",
+          "Minimally acceptable performance",
+          "Meets performance expectations",
+          "Exceeds performance expectations"
+        ],
+        "correct": 1,
+        "rationale": "In the Figure 24.3 Key: 1 = Significantly below performance expectations, 2 = Minimally acceptable performance, 3 = Meets performance expectations, 4 = Exceeds performance expectations, and 5 = Clearly exceptional performance."
+      },
+      {
+        "id": 8,
+        "q": "Under which competency category in Figure 24.3 (Student Staff Evaluation) is 'Adjusts training activity to fit skill or age level of the athlete' evaluated?",
+        "opts": [
+          "Communication",
+          "Assumes Responsibility and Leadership",
+          "Attitude",
+          "Emergency Response"
+        ],
+        "correct": 1,
+        "rationale": "In Figure 24.3, 'Adjusts training activity to fit skill or age level of the athlete' is listed under 'Assumes Responsibility and Leadership'."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which administrative and operational duties belong to the director of strength and conditioning per Figure 24.2? (Select all that apply)",
+        "opts": [
+          "Develop and submit the annual budget and ensure budgetary compliance",
+          "Generate income and budget available funds for facility maintenance and improvement",
+          "Coordinate time schedules for facility use by each sport team and individual student-athletes",
+          "Travel with sport teams (if applicable) and provide remote-site performance training programs, including pregame warm-up",
+          "Diagnose fractures and clear athletes medically for competition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four first options are explicit responsibilities in Figure 24.2. Medical diagnosis and clearance belong to the team physician, not the strength and conditioning director."
+      },
+      {
+        "id": 2,
+        "q": "What are the three main competency categories on the Student Staff Evaluation form (Figure 24.3)? (Select all that apply)",
+        "opts": [
+          "Communication",
+          "Assumes Responsibility and Leadership",
+          "Attitude",
+          "Financial Auditing"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Figure 24.3 organizes evaluation criteria into three categories: Communication, Assumes Responsibility and Leadership, and Attitude."
+      },
+      {
+        "id": 3,
+        "q": "Which behaviors are evaluated under the 'Communication' section of Figure 24.3? (Select all that apply)",
+        "opts": [
+          "Has the respect of the athletes while maintaining discipline",
+          "Teaches proper resistance training exercise technique",
+          "Enforces the weight room rules",
+          "Does not subject athletes to verbal or physical abuse",
+          "Submits paperwork on time as requested"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Respect/discipline, teaching proper resistance technique, enforcing weight room rules, and avoiding verbal/physical abuse are all in Communication. Timely paperwork is under Assumes Responsibility and Leadership."
+      },
+      {
+        "id": 4,
+        "q": "Which behaviors are evaluated under the 'Attitude' section of Figure 24.3? (Select all that apply)",
+        "opts": [
+          "Functions compatibly with all staff, athletes, and other departments",
+          "Is trustworthy with sensitive information",
+          "Does not gossip about coaches, athletic trainers, or athletes",
+          "Strives for objectives as stated in department's role and mission statement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four items are the exact four criteria listed under Attitude in Figure 24.3."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "True or False: According to Figure 24.2, the director of strength and conditioning may perform the duties of the assistant strength and conditioning professional and facility supervisor as needed.",
+        "ans": true,
+        "feedback": "True. Figure 24.2 explicitly includes 'Perform the duties of the assistant strength and conditioning professional and facility supervisor as needed' among the director's responsibilities."
+      },
+      {
+        "id": 2,
+        "q": "True or False: The Student Staff Evaluation form in Figure 24.3 can only be used for student interns and cannot be adapted for other members of the performance team.",
+        "ans": false,
+        "feedback": "False. Section 24.3 notes that Figure 24.3 can be used to evaluate student interns and adapted to apply more specifically and effectively to members of the strength and conditioning performance team."
+      },
+      {
+        "id": 3,
+        "q": "True or False: In Figure 24.1, a master's degree is required for the director of strength and conditioning position, while a bachelor's degree is insufficient.",
+        "ans": false,
+        "feedback": "False. Figure 24.1 states that a bachelor's degree is required, with a master's degree preferred (with emphasis in the exercise sciences)."
+      },
+      {
+        "id": 4,
+        "q": "True or False: Maintaining a performance training library for professional development is one of the director's responsibilities in Figure 24.2.",
+        "ans": true,
+        "feedback": "True. Figure 24.2 explicitly lists 'Maintain a performance training library for professional development.'"
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The director of strength and conditioning is both a **practitioner** and an **administrator**, overseeing the program, facility, equipment, staff, and budgets.",
+        "targets": [
+          "practitioner",
+          "administrator"
+        ],
+        "optionsBank": [
+          "practitioner",
+          "administrator",
+          "physician",
+          "dietitian",
+          "architect"
+        ],
+        "hint": "Captures the coaching and management duality of the head S&C coach."
+      },
+      {
+        "id": 2,
+        "statement": "In Figure 24.1, a **bachelor's degree** is required, a **master's degree** is preferred, and 2 years of progressively responsible experience is required.",
+        "targets": [
+          "bachelor's degree",
+          "master's degree"
+        ],
+        "optionsBank": [
+          "bachelor's degree",
+          "master's degree",
+          "doctoral degree",
+          "associate degree",
+          "high school diploma"
+        ],
+        "hint": "Required versus preferred academic credentials in the job listing."
+      },
+      {
+        "id": 3,
+        "statement": "The Student Staff Evaluation (Figure 24.3) assesses **Communication**, **Assumes Responsibility and Leadership**, and Attitude on a 1–5 scale.",
+        "targets": [
+          "Communication",
+          "Assumes Responsibility and Leadership"
+        ],
+        "optionsBank": [
+          "Communication",
+          "Assumes Responsibility and Leadership",
+          "Financial Compliance",
+          "Equipment Maintenance",
+          "Emergency Triage"
+        ],
+        "hint": "Two of the three competency headings on Figure 24.3."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate athletics director is drafting a job posting for a new Head Strength and Conditioning Coach. Based on Figures 24.1 and 24.2, outline the essential qualifications and key administrative/operational duties that should be included.",
+        "model": "The posting should require a bachelor's degree (master's preferred in exercise sciences), 2 years' progressively responsible experience, independent accredited certification (e.g., CSCS from the NSCA) with continuing education, and current first aid, CPR, and AED certifications, plus strong management/supervisory skills. Key duties include directing all staff, program, and facility operations; designing/reviewing scientifically grounded training programs; ensuring institutional/conference/governing body compliance; developing and managing the annual budget; overseeing equipment selection and maintenance; conducting athlete orientations; scheduling teams and staff; collaborating with sport coaches and medical staff; and maintaining a performance training library.",
+        "criteria": [
+          "Specifies education (bachelor's required, master's preferred) and 2 years' experience",
+          "Includes CSCS/accredited certification, continuing education, and first aid/CPR/AED requirements",
+          "Covers core operational duties from Figure 24.2 (budget, compliance, scheduling, equipment, orientation, staff/program oversight)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An intern on your strength and conditioning staff consistently arrives late, gossips about athletic trainers, and struggles to adjust lifts for younger athletes. Explain how you would address this using the Student Staff Evaluation process (Figure 24.3).",
+        "model": "Using Figure 24.3, the director should document these deficiencies during periodic performance evaluation to stimulate development and determine appropriate personnel actions. Specifically, arriving late and failing to adjust training to athlete skill/age level fall under 'Assumes Responsibility and Leadership,' while gossiping about athletic trainers falls under 'Attitude' (where staff must be trustworthy with sensitive information and not gossip about coaches, athletic trainers, or athletes). Scoring these items as 1 or 2 on the 1–5 scale provides clear, objective feedback and a corrective plan.",
+        "criteria": [
+          "Identifies the purpose of Figure 24.3 (identifying deficiencies, improving performance, guiding personnel actions)",
+          "Correctly maps lateness and skill/age adjustment to 'Assumes Responsibility and Leadership'",
+          "Correctly maps gossiping about athletic trainers to 'Attitude' and references the 1–5 rating key"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What does possessing a certification from an independently accredited organization, such as the CSCS credential, establish for a strength and conditioning professional?",
+        "opts": [
+          "A medical license to diagnose musculoskeletal injuries",
+          "A standard of care",
+          "Exemption from first aid and CPR requirements",
+          "Automatic tenure within an athletic department"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.3 states that possessing a certification from an independently accredited organization, such as the Certified Strength and Conditioning Specialist certification, establishes a standard of care."
+      },
+      {
+        "id": 2,
+        "q": "What did NCAA Division I legislation adopted on August 1, 2015 specify regarding strength and conditioning coaches?",
+        "opts": [
+          "That only head coaches need CPR certification",
+          "That a strength and conditioning coach shall be certified and maintain current certification through a nationally accredited strength and conditioning certification program",
+          "That strength and conditioning coaches must hold a physical therapy license",
+          "That continuing education is optional after 5 years of experience"
+        ],
+        "correct": 1,
+        "rationale": "On August 1, 2015, NCAA Division I adopted legislation specifying that a strength and conditioning coach shall be certified and maintain current certification through a nationally accredited strength and conditioning certification program."
+      },
+      {
+        "id": 3,
+        "q": "Why is continuing education critical for strength and conditioning staff beyond simply keeping a credential active?",
+        "opts": [
+          "It reduces liability exposure, especially in supervision and instruction, where litigation often questions 'professional instructor qualifications'",
+          "It replaces the need for an AED in the weight room",
+          "It eliminates the need for preparticipation screening",
+          "It allows assistant coaches to bypass facility orientation"
+        ],
+        "correct": 0,
+        "rationale": "Continuing education is necessary to maintain certification and reduce liability exposure, especially in supervision and instruction, because litigation in this area often involves questions of 'professional instructor qualifications,' which include continuing education."
+      },
+      {
+        "id": 4,
+        "q": "According to Appendix A of Strength and Conditioning Professional Standards and Guidelines, how does a CSCS professional's expertise relate to medical, dietetic, athletic training, and sport coaching fields?",
+        "opts": [
+          "It replaces all four fields in collegiate athletics",
+          "It is separate and distinct from those fields, requiring CSCS professionals to consult with and refer athletes to them when appropriate",
+          "It is legally identical to athletic training and dietetics",
+          "It prohibits CSCS professionals from communicating with sport coaches"
+        ],
+        "correct": 1,
+        "rationale": "Appendix A states that CSCS professionals recognize their area of expertise is separate and distinct from the medical, dietetic, athletic training, and sport coaching fields, and they consult with and refer athletes to these professionals when appropriate."
+      },
+      {
+        "id": 5,
+        "q": "Under Figure 24.4 (Staff Preparedness), how often should rudimentary first aid procedures be reviewed under Emergency Response Procedures?",
+        "opts": [
+          "Every 5 years",
+          "Annually",
+          "Only upon initial hire",
+          "Every decade"
+        ],
+        "correct": 1,
+        "rationale": "Point 3a of Figure 24.4 (Review of emergency response procedures) specifies reviewing 'Rudimentary first aid procedures annually.'"
+      },
+      {
+        "id": 6,
+        "q": "In Figure 24.4 (Staff Preparedness), which sub-topics are included under Point 4: 'Knowledge and understanding of program policies and procedures'?",
+        "opts": [
+          "Room capacity and safe supervision ratios; preparticipation screening and clearance procedure; personal and professional liability, negligence, and insurance coverage issues",
+          "Building evacuation plan and common facility injuries only",
+          "Body composition guidelines and nutritional consultation only",
+          "Cleaning supplies inventory and equipment warranty claims"
+        ],
+        "correct": 0,
+        "rationale": "Point 4 of Figure 24.4 includes: (a) review of room capacity and safe supervision ratios, (b) review of preparticipation screening and clearance procedure, and (c) review of personal and professional liability, negligence, and insurance coverage issues."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is listed as a 'Motivational issue' under Point 7c of Figure 24.4 (Staff Preparedness)?",
+        "opts": [
+          "Pushing athletes beyond physical limits, athletes who overtrain, and athletes who refuse to follow program recommendations",
+          "Selecting flooring surfaces and mirror heights",
+          "Negotiating architect bid prices",
+          "Writing NCAA Division I national legislation"
+        ],
+        "correct": 0,
+        "rationale": "Point 7c (Motivational issues) under Figure 24.4 lists three specific issues: pushing athletes beyond physical limits, athletes who overtrain, and athletes who refuse to follow program recommendations."
+      },
+      {
+        "id": 8,
+        "q": "Which emergency certifications must assistant strength and conditioning professionals achieve and maintain alongside their professional certification?",
+        "opts": [
+          "Standard first aid, cardiopulmonary resuscitation (CPR), and automated external defibrillation (AED)",
+          "Only standard first aid",
+          "Phlebotomy and EKG interpretation",
+          "No emergency certifications are required for assistants"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.3 states that assistant strength and conditioning professionals should achieve and maintain a professional certification including standard first aid, cardiopulmonary resuscitation (CPR), and automated external defibrillation (AED)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "According to Appendix A, what primary functions do Certified Strength and Conditioning Specialists perform? (Select all that apply)",
+        "opts": [
+          "Assess, motivate, educate, and train athletes to improve sports performance",
+          "Conduct sport-specific testing sessions",
+          "Design and implement safe and effective strength training and conditioning programs",
+          "Provide guidance for athletes in nutrition and injury prevention",
+          "Diagnose acute fractures and prescribe clinical medications"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Appendix A defines CSCS professionals as applying foundational knowledge to assess, motivate, educate, and train athletes for sports performance, conduct sport-specific testing, design/implement safe and effective programs, and guide nutrition and injury prevention—while referring medical issues to appropriate specialists."
+      },
+      {
+        "id": 2,
+        "q": "Which items are part of Point 3 ('Review of emergency response procedures') in Figure 24.4? (Select all that apply)",
+        "opts": [
+          "Rudimentary first aid procedures annually",
+          "Common training facility injuries and their prevention",
+          "Building evacuation plan",
+          "Body composition guidelines and nutritional consultation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Point 3 of Figure 24.4 covers (a) rudimentary first aid procedures annually, (b) common training facility injuries and their prevention, and (c) building evacuation plan. Body composition and nutrition are under Point 7b."
+      },
+      {
+        "id": 3,
+        "q": "Which three motivational issues are explicitly highlighted under Point 7c of Figure 24.4 (Staff Preparedness)? (Select all that apply)",
+        "opts": [
+          "Pushing athletes beyond physical limits",
+          "Athletes who overtrain",
+          "Athletes who refuse to follow program recommendations",
+          "Athletes who arrive early for warm-ups"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Point 7c of Figure 24.4 specifically identifies pushing athletes beyond physical limits, athletes who overtrain, and athletes who refuse to follow program recommendations."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following are among the 7 main points of Staff Preparedness in Figure 24.4? (Select all that apply)",
+        "opts": [
+          "Maintenance of professional certification",
+          "Maintenance of certification in standard first aid, CPR, and AED",
+          "Knowledge and understanding of governing body rules and regulations",
+          "Knowledge and understanding of cleaning and maintenance issues and needs",
+          "Architectural blueprint drafting"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Points 1, 2, 5, and 6 of Figure 24.4 cover professional certification, first aid/CPR/AED, governing body rules, and cleaning/maintenance. Blueprint drafting is not part of staff preparedness."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "True or False: Litigation in supervision and instruction often involves questions of 'professional instructor qualifications,' which include continuing education.",
+        "ans": true,
+        "feedback": "True. Section 24.3 explicitly notes that litigation issues in supervision and instruction often involve questions of 'professional instructor qualifications,' which include continuing education."
+      },
+      {
+        "id": 2,
+        "q": "True or False: Because CSCS professionals provide guidance in nutrition and injury prevention, Appendix A classifies their expertise as identical to dietetics and athletic training.",
+        "ans": false,
+        "feedback": "False. Appendix A explicitly states that a CSCS professional's area of expertise is separate and distinct from the medical, dietetic, athletic training, and sport coaching fields, requiring consultation and referral when appropriate."
+      },
+      {
+        "id": 3,
+        "q": "True or False: Under Figure 24.4, staff preparedness includes reviewing personal and professional liability, negligence, and insurance coverage issues.",
+        "ans": true,
+        "feedback": "True. Point 4c of Figure 24.4 requires reviewing personal and professional liability, negligence, and insurance coverage issues."
+      },
+      {
+        "id": 4,
+        "q": "True or False: Assistant strength and conditioning professionals are exempt from holding professional certification as long as the director is CSCS certified.",
+        "ans": false,
+        "feedback": "False. Section 24.3 states that assistant strength and conditioning professionals should also achieve and maintain a professional certification including standard first aid, CPR, and AED."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Holding a certification from an independently accredited organization such as the CSCS establishes a **standard of care** and helps reduce **liability exposure**.",
+        "targets": [
+          "standard of care",
+          "liability exposure"
+        ],
+        "optionsBank": [
+          "standard of care",
+          "liability exposure",
+          "budget surplus",
+          "architectural code",
+          "sport-specific skill"
+        ],
+        "hint": "Legal and professional benchmarks protected by accredited certification and CEUs."
+      },
+      {
+        "id": 2,
+        "statement": "On August 1, 2015, **NCAA Division I** adopted legislation requiring strength and conditioning coaches to maintain current certification through a **nationally accredited** program.",
+        "targets": [
+          "NCAA Division I",
+          "nationally accredited"
+        ],
+        "optionsBank": [
+          "NCAA Division I",
+          "nationally accredited",
+          "municipal",
+          "unaccredited",
+          "high school"
+        ],
+        "hint": "The collegiate governing body and certification standard enacted in 2015."
+      },
+      {
+        "id": 3,
+        "statement": "Under Appendix A, CSCS professionals recognize their expertise is **separate and distinct** from medical, dietetic, athletic training, and sport coaching fields, and **consult with and refer** athletes when appropriate.",
+        "targets": [
+          "separate and distinct",
+          "consult with and refer"
+        ],
+        "optionsBank": [
+          "separate and distinct",
+          "consult with and refer",
+          "legally identical",
+          "diagnose and treat",
+          "replace and override"
+        ],
+        "hint": "Defines scope-of-practice boundaries and interprofessional referral."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An assistant strength and conditioning coach's CSCS and CPR/AED certifications expired two months ago, and the coach has not completed any continuing education. Explain the legal, regulatory, and standard-of-care risks to the program.",
+        "model": "Allowing an uncertified coach to supervise or instruct violates the standard of care established by accredited certification and contravenes the August 1, 2015 NCAA Division I legislation requiring current certification through a nationally accredited program. Furthermore, lacking continuing education and current CPR/AED credentials increases liability exposure in supervision and instruction, where litigation frequently scrutinizes 'professional instructor qualifications.' It also violates Points 1 and 2 of Staff Preparedness (Figure 24.4).",
+        "criteria": [
+          "Identifies violation of the standard of care and August 1, 2015 NCAA Division I legislation",
+          "Explains increased liability exposure tied to 'professional instructor qualifications' and continuing education",
+          "Notes non-compliance with first aid/CPR/AED and Figure 24.4 staff preparedness requirements"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "During a training session, an athlete reports persistent dizzy spells and asks the CSCS coach for a clinical diet plan for a suspected eating disorder. Using Appendix A and Figure 24.4, explain how the coach should respond.",
+        "model": "Under Appendix A, while CSCS professionals provide general guidance in nutrition and injury prevention, their expertise is separate and distinct from the medical, dietetic, athletic training, and sport coaching fields. Therefore, the coach must not attempt to diagnose dizziness or prescribe a clinical eating-disorder diet, and must immediately consult with and refer the athlete to the appropriate sports medicine/medical staff and registered dietitian. Additionally, per Figure 24.4 (Points 3, 4, and 7), the coach should follow preparticipation screening/clearance and emergency response procedures while avoiding pushing the athlete beyond physical limits.",
+        "criteria": [
+          "Cites Appendix A scope-of-practice boundaries (separate and distinct from medical and dietetic fields)",
+          "States the duty to consult with and refer the athlete to medical/sports medicine and dietetic professionals",
+          "Connects to Figure 24.4 preparedness (screening/clearance, emergency response, not pushing beyond physical limits)"
+        ]
+      }
+    ]
+  }
+}

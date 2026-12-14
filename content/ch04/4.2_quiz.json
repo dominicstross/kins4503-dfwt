@@ -1,0 +1,543 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In Section 4.2, hormonal mechanisms mediating metabolic and cellular changes in muscle after resistance exercise are best described as:",
+        "opts": [
+          "An isolated pathway acting independently of neural or immune input",
+          "Part of an integrated signaling system",
+          "A passive byproduct unrelated to muscle remodeling",
+          "A process restricted strictly to resting recovery days"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 states that hormonal mechanisms are part of an integrated signaling system that mediates change in the metabolic and cellular processes of muscle as a result of resistance exercise and training."
+      },
+      {
+        "id": 2,
+        "q": "Which sequence accurately reflects the muscle remodeling steps described in Section 4.2?",
+        "opts": [
+          "New protein synthesis -> fiber disruption -> inflammatory response -> degradation of damaged proteins",
+          "Disruption and damage of muscle fibers -> inflammatory response -> degradation of damaged proteins -> hormonal and other signal interactions -> synthesis and orderly incorporation of new proteins into sarcomeres",
+          "Inflammatory response -> sarcomere incorporation -> hormonal signaling -> degradation of damaged proteins",
+          "Degradation of damaged proteins -> fiber disruption -> immune suppression -> sarcomere disassembly"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 specifies that muscle remodeling involves disruption and damage of muscle fibers, an inflammatory response, degradation of damaged proteins, hormonal and other signal (e.g., growth factors, cytokines) interactions, and ultimately the synthesis of new proteins and their orderly incorporation into existing or new sarcomeres."
+      },
+      {
+        "id": 3,
+        "q": "Which non-hormonal signals are explicitly cited in Section 4.2 alongside hormones during muscle remodeling?",
+        "opts": [
+          "Neurotransmitters and bile salts",
+          "Growth factors and cytokines",
+          "Hemoglobin and plasma albumin",
+          "Electrolytes and lactic acid"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 explicitly lists growth factors and cytokines as examples of other signals that interact with hormones during muscle remodeling."
+      },
+      {
+        "id": 4,
+        "q": "Where are newly synthesized proteins orderly incorporated at the end of the muscle remodeling sequence?",
+        "opts": [
+          "Into the extracellular tendon sheath only",
+          "Into existing or new sarcomeres",
+          "Into circulating red blood cells",
+          "Into the nuclear envelope exclusively"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 states that muscle remodeling culminates in the synthesis of new proteins and their orderly incorporation into existing or new sarcomeres."
+      },
+      {
+        "id": 5,
+        "q": "Which specific immune cells are named in Section 4.2 as participating in the inflammatory process and being influenced by the endocrine system?",
+        "opts": [
+          "Erythrocytes and platelets",
+          "T and B cells",
+          "Osteoblasts and osteoclasts",
+          "Schwann cells and astrocytes"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 explicitly states that the inflammatory process involves the immune system and various immune cells (e.g., T and B cells), which are influenced by the endocrine system."
+      },
+      {
+        "id": 6,
+        "q": "What is the formal definition of neuroendocrine immunology according to Section 4.2?",
+        "opts": [
+          "The study of how resistance exercise alters bone mineral density",
+          "The study of the connection between the neural, endocrine, and immune systems",
+          "The study of hormone-binding proteins in plasma circulation",
+          "The study of motor unit recruitment order during maximal lifts"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 defines neuroendocrine immunology as the study of the connection between the neural, endocrine, and immune systems."
+      },
+      {
+        "id": 7,
+        "q": "What key conceptual takeaway does the term 'neuroendocrine immunology' demonstrate regarding biological processes in muscle remodeling?",
+        "opts": [
+          "Each physiological system operates autonomously without cross-talk",
+          "The interdependence of the neural, endocrine, and immune systems and the integrative nature of muscle remodeling",
+          "Only the immune system determines whether hypertrophy occurs",
+          "Endocrine signaling replaces neural activation during resistance training"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 explains that neuroendocrine immunology demonstrates the interdependence of the neural, endocrine, and immune systems and the integrative nature of the remodeling process in muscle, noting that we cannot limit our thinking about biological processes to one system."
+      },
+      {
+        "id": 8,
+        "q": "During muscle remodeling, what happens to damaged proteins prior to the synthesis and incorporation of new sarcomeric proteins?",
+        "opts": [
+          "They are permanently stored in the sarcoplasmic reticulum",
+          "They undergo degradation",
+          "They are converted directly into cytokines",
+          "They are exported to the liver for glycogen storage"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 lists degradation of damaged proteins following fiber disruption and the inflammatory response, preceding hormonal/signal interactions and new protein synthesis."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are explicitly listed as stages or components of muscle remodeling in Section 4.2? (Select all that apply)",
+        "opts": [
+          "Disruption and damage of muscle fibers",
+          "An inflammatory response",
+          "Degradation of damaged proteins",
+          "Orderly incorporation of new proteins into existing or new sarcomeres",
+          "Elimination of all T and B cells prior to repair"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.2 lists fiber disruption/damage, an inflammatory response, degradation of damaged proteins, hormonal and other signal interactions, and synthesis/orderly incorporation of new proteins into existing or new sarcomeres. T and B cells participate in the inflammatory process rather than being eliminated prior to repair."
+      },
+      {
+        "id": 2,
+        "q": "Which three physiological systems are connected within the field of neuroendocrine immunology? (Select all that apply)",
+        "opts": [
+          "Neural system",
+          "Endocrine system",
+          "Immune system",
+          "Integumentary system",
+          "Digestive system"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.2 defines neuroendocrine immunology as the study of the connection between the neural, endocrine, and immune systems."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately reflect the inflammatory process during muscle remodeling in Section 4.2? (Select all that apply)",
+        "opts": [
+          "It involves the immune system",
+          "It involves immune cells such as T and B cells",
+          "The participating immune cells are influenced by the endocrine system",
+          "It occurs completely independently of endocrine regulation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.2 states that the inflammatory process involves the immune system and various immune cells (e.g., T and B cells), which are influenced by the endocrine system."
+      },
+      {
+        "id": 4,
+        "q": "Which signal types interact during muscle remodeling according to Section 4.2? (Select all that apply)",
+        "opts": [
+          "Hormones",
+          "Growth factors",
+          "Cytokines",
+          "Exogenous radiowaves"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.2 explicitly mentions hormonal and other signal (e.g., growth factors, cytokines) interactions during muscle remodeling."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Hormonal mechanisms act as part of an integrated signaling system that mediates changes in metabolic and cellular processes of muscle after resistance exercise.",
+        "ans": true,
+        "feedback": "True. Section 4.2 states that hormonal mechanisms are part of an integrated signaling system mediating metabolic and cellular changes in muscle resulting from resistance exercise and training."
+      },
+      {
+        "id": 2,
+        "q": "The inflammatory process in muscle remodeling involves T and B cells that are completely uninfluenced by the endocrine system.",
+        "ans": false,
+        "feedback": "False. Section 4.2 explicitly notes that the immune cells involved in the inflammatory process (e.g., T and B cells) are influenced by the endocrine system."
+      },
+      {
+        "id": 3,
+        "q": "Neuroendocrine immunology demonstrates the interdependence of the neural, endocrine, and immune systems in muscle remodeling.",
+        "ans": true,
+        "feedback": "True. Section 4.2 defines neuroendocrine immunology as the study of the connection between these three systems, demonstrating their interdependence and the integrative nature of muscle remodeling."
+      },
+      {
+        "id": 4,
+        "q": "Because biological processes in resistance training are highly specialized, exercise scientists should limit their thinking about muscle remodeling to a single physiological system.",
+        "ans": false,
+        "feedback": "False. Section 4.2 explicitly states that we cannot limit our thinking about biological processes to one system."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Muscle remodeling involves the disruption and damage of muscle fibers, an **inflammatory response**, degradation of damaged proteins, and the orderly incorporation of new proteins into existing or new **sarcomeres**.",
+        "targets": [
+          "inflammatory response",
+          "sarcomeres"
+        ],
+        "optionsBank": [
+          "inflammatory response",
+          "sarcomeres",
+          "motor end plates",
+          "mitochondrial cristae",
+          "osteoclast activation"
+        ],
+        "hint": "Recall the sequence of tissue repair and the contractile unit where new proteins are incorporated."
+      },
+      {
+        "id": 2,
+        "statement": "The inflammatory process involves the immune system and immune cells such as **T and B cells**, which are influenced by the **endocrine system**.",
+        "targets": [
+          "T and B cells",
+          "endocrine system"
+        ],
+        "optionsBank": [
+          "T and B cells",
+          "endocrine system",
+          "platelets",
+          "renal tubules",
+          "lymph nodes only"
+        ],
+        "hint": "Identify the specific lymphocytes named in Section 4.2 and the hormone-secreting system that regulates them."
+      },
+      {
+        "id": 3,
+        "statement": "The study of the connection between the neural, endocrine, and immune systems is called **neuroendocrine immunology**, which demonstrates the **interdependence** of these systems.",
+        "targets": [
+          "neuroendocrine immunology",
+          "interdependence"
+        ],
+        "optionsBank": [
+          "neuroendocrine immunology",
+          "interdependence",
+          "biomechanics",
+          "isolation",
+          "sarcoplasmic hypertrophy"
+        ],
+        "hint": "Name the integrative discipline and the relationship among the three systems."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Outline the five-step muscle remodeling sequence triggered by resistance exercise as described in Section 4.2, and explain why multiple signaling molecules are required.",
+        "model": "According to Section 4.2, muscle remodeling following resistance exercise and training involves: (1) disruption and damage of muscle fibers, (2) an inflammatory response involving the immune system (such as T and B cells), (3) degradation of damaged proteins, (4) interactions among hormones and other signals including growth factors and cytokines, and (5) synthesis of new proteins and their orderly incorporation into existing or new sarcomeres. Multiple signaling molecules are required because hormonal mechanisms operate as part of an integrated signaling system rather than in isolation.",
+        "criteria": [
+          "Identifies fiber disruption/damage, inflammatory response, and degradation of damaged proteins",
+          "Includes interactions among hormones, growth factors, and cytokines",
+          "Notes synthesis of new proteins and orderly incorporation into existing or new sarcomeres",
+          "Explains that hormonal mechanisms function within an integrated signaling system"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Define neuroendocrine immunology and explain its practical implication for how strength and conditioning professionals view biological adaptation to resistance training.",
+        "model": "Neuroendocrine immunology is the study of the connection between the neural, endocrine, and immune systems. In muscle remodeling, the inflammatory process engages immune cells (such as T and B cells) that are directly influenced by the endocrine system, while neural activation initiates the exercise stimulus. This demonstrates the interdependence of these systems and the integrative nature of muscle remodeling, meaning professionals cannot limit their thinking about biological processes to a single system.",
+        "criteria": [
+          "Accurately defines neuroendocrine immunology as connecting neural, endocrine, and immune systems",
+          "Cites immune cells (e.g., T and B cells) influenced by the endocrine system during inflammation",
+          "Highlights system interdependence and the integrative nature of muscle remodeling",
+          "States that biological processes cannot be understood by focusing on one system alone"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which pair of proteins are identified in Section 4.2 as contractile proteins incorporated into the sarcomere during muscle remodeling?",
+        "opts": [
+          "Desmin and titin",
+          "Actin and myosin",
+          "Collagen and elastin",
+          "Hemoglobin and myoglobin"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 explicitly identifies actin and myosin as contractile proteins, whereas desmin and titin are identified as structural proteins."
+      },
+      {
+        "id": 2,
+        "q": "Which pair of proteins are cited in Section 4.2 as structural proteins incorporated into the sarcomere?",
+        "opts": [
+          "Actin and myosin",
+          "Desmin and titin",
+          "Insulin and glucagon",
+          "Albumin and globulin"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 explicitly names desmin and titin as examples of structural proteins produced and incorporated into the sarcomere."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following is classified in Section 4.2 as an anabolic hormone (promoting tissue building)?",
+        "opts": [
+          "Cortisol",
+          "Progesterone",
+          "Insulin-like growth factors (IGFs)",
+          "Thyroid hormone"
+        ],
+        "correct": 2,
+        "rationale": "Section 4.2 lists insulin, insulin-like growth factors (IGFs), testosterone, and growth hormone as anabolic hormones. Cortisol and progesterone are catabolic hormones, and thyroid hormones act as permissive hormones."
+      },
+      {
+        "id": 4,
+        "q": "What is the specific classification and role of thyroid hormones in Section 4.2?",
+        "opts": [
+          "Catabolic hormones that degrade cell proteins",
+          "Permissive hormones that allow the actions of other hormones to take place",
+          "Immune-inactivating hormones that block mTOR",
+          "Primary contractile proteins within the sarcomere"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 states that thyroid hormones act as important permissive hormones that allow the actions of other hormones to take place."
+      },
+      {
+        "id": 5,
+        "q": "Which hormones are identified in Section 4.2 as catabolic hormones that can degrade cell proteins?",
+        "opts": [
+          "Testosterone and growth hormone",
+          "Insulin and IGFs",
+          "Cortisol and progesterone",
+          "Thyroxine and calcitonin"
+        ],
+        "correct": 2,
+        "rationale": "Section 4.2 identifies cortisol and progesterone as catabolic hormones that can degrade cell proteins."
+      },
+      {
+        "id": 6,
+        "q": "Besides directly blocking catabolic protein degradation, how do anabolic hormones support tissue building according to Section 4.2?",
+        "opts": [
+          "By eliminating all thyroid hormone activity",
+          "By blocking the negative effects on protein metabolism of catabolic hormones",
+          "By preventing actin and myosin incorporation",
+          "By stopping mRNA translation initiation"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 explains that as another important action in the building of tissue, anabolic hormones block the negative effects on protein metabolism of catabolic hormones such as cortisol and progesterone."
+      },
+      {
+        "id": 7,
+        "q": "Which intracellular signaling pathway involved in mRNA translation initiation can be blocked by cortisol?",
+        "opts": [
+          "The phosphagen-creatine kinase pathway",
+          "The Akt/mechanistic target of rapamycin (mTOR) pathway",
+          "The beta-oxidation shuttle",
+          "The sinoatrial nodal conduction pathway"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 states that the negative effects of cortisol on skeletal muscle include inactivating immune cells or blocking signaling pathways such as the Akt/mechanistic target of rapamycin (mTOR) pathway involved in mRNA translation initiation."
+      },
+      {
+        "id": 8,
+        "q": "How does Section 4.2 characterize the overall contribution of hormones to skeletal muscle adaptation to resistance training?",
+        "opts": [
+          "Hormones are the sole mechanism responsible for hypertrophy",
+          "Hormones represent only one of the possible mechanisms for skeletal muscle adaptation to resistance training",
+          "Hormones have no measurable role in hypertrophy or protein metabolism",
+          "Hormones act only during aerobic endurance training"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.2 concludes that the effect of hormones represents only one of the possible mechanisms for skeletal muscle adaptation to resistance training."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following hormones are listed in Section 4.2 as anabolic hormones? (Select all that apply)",
+        "opts": [
+          "Insulin",
+          "Insulin-like growth factors (IGFs)",
+          "Testosterone",
+          "Growth hormone",
+          "Cortisol"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.2 explicitly lists insulin, insulin-like growth factors (IGFs), testosterone, and growth hormone as anabolic hormones. Cortisol is a catabolic hormone."
+      },
+      {
+        "id": 2,
+        "q": "Which negative effects of cortisol on skeletal muscle are described in Section 4.2? (Select all that apply)",
+        "opts": [
+          "Degrading cell proteins as a catabolic hormone",
+          "Inactivating immune cells",
+          "Blocking the Akt/mechanistic target of rapamycin (mTOR) pathway",
+          "Acting as a permissive hormone to stimulate myosin synthesis"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.2 describes cortisol as a catabolic hormone that can degrade cell proteins, inactivate immune cells, and block signaling pathways such as the Akt/mTOR pathway involved in mRNA translation initiation."
+      },
+      {
+        "id": 3,
+        "q": "Which proteins are produced and incorporated into the sarcomere to complete muscle remodeling at the molecular level? (Select all that apply)",
+        "opts": [
+          "Actin (contractile protein)",
+          "Myosin (contractile protein)",
+          "Desmin (structural protein)",
+          "Titin (structural protein)",
+          "Progesterone (catabolic protein)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.2 states that the production of contractile proteins (actin and myosin) and structural proteins (e.g., desmin and titin), and their incorporation into the sarcomere, complete the process at the molecular level. Progesterone is a catabolic hormone, not a sarcomeric protein."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe hormone interactions in Section 4.2? (Select all that apply)",
+        "opts": [
+          "Thyroid hormones act as permissive hormones allowing other hormones' actions to occur",
+          "Anabolic hormones block the negative protein-metabolism effects of cortisol and progesterone",
+          "The Akt/mTOR pathway is involved in mRNA translation initiation",
+          "Hormones are the only mechanism driving skeletal muscle adaptation to resistance training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Thyroid hormones are permissive, anabolic hormones block catabolic effects of cortisol and progesterone, and Akt/mTOR drives mRNA translation initiation. However, hormones are explicitly noted as only one of the possible mechanisms for skeletal muscle adaptation."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Thyroid hormones act as important permissive hormones that allow the actions of other hormones to take place.",
+        "ans": true,
+        "feedback": "True. Section 4.2 explicitly identifies thyroid hormones as important permissive hormones enabling the actions of other hormones."
+      },
+      {
+        "id": 2,
+        "q": "Desmin and titin are classified in Section 4.2 as contractile proteins, whereas actin and myosin are structural proteins.",
+        "ans": false,
+        "feedback": "False. Actin and myosin are the contractile proteins, whereas desmin and titin are examples of structural proteins."
+      },
+      {
+        "id": 3,
+        "q": "Cortisol can negatively affect skeletal muscle by inactivating immune cells and blocking the Akt/mTOR pathway involved in mRNA translation initiation.",
+        "ans": true,
+        "feedback": "True. Section 4.2 states that cortisol's negative effects on skeletal muscle include inactivating immune cells and blocking signaling pathways such as Akt/mTOR involved in mRNA translation initiation."
+      },
+      {
+        "id": 4,
+        "q": "Hormonal signaling is the sole mechanism responsible for skeletal muscle adaptation to resistance training.",
+        "ans": false,
+        "feedback": "False. Section 4.2 explicitly concludes that the effect of hormones represents only one of the possible mechanisms for skeletal muscle adaptation to resistance training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "At the molecular level, muscle remodeling is completed by producing the contractile proteins **actin** and **myosin** along with structural proteins such as desmin and titin and incorporating them into the **sarcomere**.",
+        "targets": [
+          "actin",
+          "myosin",
+          "sarcomere"
+        ],
+        "optionsBank": [
+          "actin",
+          "myosin",
+          "sarcomere",
+          "cortisol",
+          "progesterone",
+          "cytokines"
+        ],
+        "hint": "Identify the two primary contractile myofilament proteins and the functional unit into which they are assembled."
+      },
+      {
+        "id": 2,
+        "statement": "Anabolic hormones such as insulin, IGFs, testosterone, and growth hormone block the negative protein-metabolism effects of **catabolic hormones** such as **cortisol** and progesterone.",
+        "targets": [
+          "catabolic hormones",
+          "cortisol"
+        ],
+        "optionsBank": [
+          "catabolic hormones",
+          "cortisol",
+          "permissive hormones",
+          "thyroid hormones",
+          "desmin"
+        ],
+        "hint": "Recall the hormone class that degrades cell proteins and its primary stress-related member."
+      },
+      {
+        "id": 3,
+        "statement": "**Thyroid hormones** act as permissive hormones that allow other hormones to work, whereas cortisol can block the **Akt/mTOR** pathway involved in mRNA translation initiation.",
+        "targets": [
+          "Thyroid hormones",
+          "Akt/mTOR"
+        ],
+        "optionsBank": [
+          "Thyroid hormones",
+          "Akt/mTOR",
+          "Progesterone",
+          "T and B cells",
+          "Titin"
+        ],
+        "hint": "Identify the permissive hormone group and the translational signaling pathway inhibited by cortisol."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the roles of anabolic, permissive, and catabolic hormones in skeletal muscle protein metabolism following resistance exercise, citing specific hormones from Section 4.2.",
+        "model": "Anabolic hormones—including insulin, insulin-like growth factors (IGFs), testosterone, and growth hormone—promote tissue building and protein synthesis (producing actin, myosin, desmin, and titin for sarcomere incorporation) and block the negative effects of catabolic hormones on protein metabolism. Permissive hormones, specifically thyroid hormones, allow the actions of other hormones to take place. Catabolic hormones, such as cortisol and progesterone, can degrade cell proteins; cortisol also inactivates immune cells and blocks signaling pathways such as Akt/mTOR involved in mRNA translation initiation.",
+        "criteria": [
+          "Names anabolic hormones (insulin, IGFs, testosterone, growth hormone) and their tissue-building/anti-catabolic actions",
+          "Identifies thyroid hormones as permissive hormones enabling other hormones' actions",
+          "Identifies cortisol and progesterone as catabolic hormones that degrade cell proteins",
+          "Explains cortisol's inactivation of immune cells and blockade of Akt/mTOR mRNA translation initiation"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how cortisol can impair skeletal muscle hypertrophy at both the cellular signaling level and the immune level, and clarify why hormones are not the sole driver of resistance training adaptation.",
+        "model": "Cortisol impairs skeletal muscle remodeling by acting as a catabolic hormone that degrades cell proteins, inactivating immune cells needed for the inflammatory remodeling phase, and blocking intracellular signaling pathways such as the Akt/mechanistic target of rapamycin (mTOR) pathway involved in mRNA translation initiation. While the interrelatedness of hormones, muscle fibers, and functional changes forms the basis for hormonal influence on hypertrophy, Section 4.2 emphasizes that hormonal effects represent only one of the possible mechanisms driving skeletal muscle adaptation to resistance training.",
+        "criteria": [
+          "Describes cortisol-mediated protein degradation",
+          "Notes cortisol's inactivation of immune cells",
+          "Explains cortisol's blockade of the Akt/mTOR pathway for mRNA translation initiation",
+          "States that hormonal effects are only one of the possible mechanisms for skeletal muscle adaptation"
+        ]
+      }
+    ]
+  }
+}

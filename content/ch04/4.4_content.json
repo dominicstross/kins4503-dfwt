@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "4",
+    "section": "4.4",
+    "ch": "4",
+    "mod": "4.4",
+    "moduleTitle": "4.4 Categories of Hormones"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Hormone Categories and Steroid Hormone Interactions",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Molecular Categories of Hormones</h2><p>In terms of molecular structure, hormones are classified into three main categories: <strong>steroid</strong>, <strong>polypeptide</strong> (or simply peptide), and <strong>amine</strong> hormones. Each category interacts with skeletal muscle cells through distinct receptor and signaling mechanisms. In exercise endocrinology, primary emphasis is placed on steroid hormones, polypeptide hormones, and the most prominent amine hormones involved with exercise: the <strong>catecholamines</strong>.</p><table class=\"data-table\"><thead><tr><th>Hormone Category</th><th>Molecular Basis / Examples</th><th>Receptor &amp; Signaling Mechanism</th><th>Feedback / Key Distinction</th></tr></thead><tbody><tr><td><strong>Steroid Hormones</strong></td><td>Fat-soluble lipids; adrenal cortex (cortisol) and gonads (testosterone, estradiol)</td><td>Passively diffuse across sarcolemma; form cytosolic H-RC that binds DNA</td><td>Action completes at genetic transcription level</td></tr><tr><td><strong>Polypeptide Hormones</strong></td><td>Chains of amino acids; growth hormone, insulin</td><td>Cannot cross membrane; bind membrane receptors and activate secondary messengers</td><td>Modulate metabolism, DNA transcription, or mRNA translation initiation</td></tr><tr><td><strong>Amine Hormones</strong></td><td>Synthesized from tyrosine (epinephrine, norepinephrine, dopamine) or tryptophan (serotonin)</td><td>Bind membrane receptors and act via secondary messengers</td><td>Not regulated directly via negative feedback</td></tr></tbody></table><h2>Steroid Hormone Interactions</h2><p>Steroid hormones—including hormones from the adrenal cortex (e.g., <strong>cortisol</strong>) and the gonads (e.g., <strong>testosterone</strong> and <strong>estradiol</strong>)—are <strong>fat soluble</strong> and passively diffuse across the cell membrane, although possible transport mechanisms have also been described. The basic sequence of events leading to a biological effect is identical across steroid hormones:</p><ol><li><strong>Membrane Diffusion:</strong> The steroid hormone passively diffuses across the muscle cell membrane (<strong>sarcolemma</strong>).</li><li><strong>Complex Formation &amp; Activation:</strong> Inside the cell, the hormone binds with its receptor to form a <strong>hormone–receptor complex (H-RC)</strong>, causing a conformational shift in the receptor that activates it.</li><li><strong>Dimerization &amp; Nuclear Translocation:</strong> The activated H-RC binds to another H-RC and moves to the <strong>nucleus</strong>, where it arrives at the DNA.</li><li><strong>DNA Opening &amp; Enhancer Recognition:</strong> The H-RC \"opens\" the double-stranded DNA to expose transcriptional units that code for the synthesis of specific proteins. It recognizes <strong>specific enhancers</strong> (upstream regulatory elements) of the gene promoted by that hormone, and that specific DNA segment is transcribed.</li><li><strong>mRNA Export &amp; Ribosomal Translation:</strong> The resultant <strong>messenger RNA (mRNA)</strong> moves into the <strong>sarcoplasm</strong> of the cell, where it is translated by the <strong>ribosome</strong> into the specific protein promoted by the steroid hormone.</li></ol><p>Figure 4.3 illustrates typical steroid migration into a target cell by either <strong>testosterone</strong> in skeletal muscle or <strong>dihydrotestosterone</strong> in sex-linked tissues. Only one hormone pathway (testosterone or dihydrotestosterone) is targeted for a given cell, and each produces different physiological outcomes.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>With its interaction at the genetic level of the cell, the action of a steroid hormone is completed. However, producing <strong>mRNA</strong> for a specific protein (such as <strong>actin</strong>) does not necessarily mean that the protein will be synthesized by the ribosome and incorporated into the <strong>sarcomere</strong>. The hormonal message to transcribe mRNA is only the first part of the entire process of protein synthesis—requiring downstream translational and mechanical support to yield hypertrophy.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Polypeptide Hormone Interactions",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Polypeptide Structure and Secondary Messenger Activation</h2><p><strong>Polypeptide hormones</strong> are composed of chains of amino acids; key exercise-related examples include <strong>growth hormone</strong> and <strong>insulin</strong>. Because polypeptide hormones are <strong>not fat soluble</strong>, they cannot cross the cell membrane. Instead, hormone binding induces a conformational change in a membrane-bound receptor, which activates <strong>secondary messengers</strong> inside the cell.</p><p>Through this mechanism, membrane receptors transmit the hormonal signal to the cell interior, where it propagates through a cascade of intracellular signaling events. In general, signaling cascades initiated by polypeptide hormones affect three major cellular domains: <strong>metabolic processes</strong>, <strong>DNA transcription</strong>, or <strong>mRNA translation initiation</strong> at the ribosome.</p><h2>Applied Signaling Examples: Insulin and Growth Hormone</h2><table class=\"data-table\"><thead><tr><th>Polypeptide Hormone</th><th>Signaling Mechanism / Pathway</th><th>Key Intracellular Effect</th></tr></thead><tbody><tr><td><strong>Insulin</strong></td><td>Membrane receptor conformational change and intracellular signaling cascade</td><td>Induces translocation of specific glucose transporters (<strong>GLUT4</strong>) from the cytosol to the cell membrane, increasing glucose uptake</td></tr><tr><td><strong>Growth Hormone</strong></td><td>Cytokine-activated <strong>Janus kinase (JAK)/signal transducer and activator of transcription (STAT)</strong> pathway (Figure 4.4)</td><td>Activates secondary messenger <strong>STAT</strong> (with tyrosinase-related protein, Tyr-P), which enters the cell nucleus to influence gene transcription</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Even though growth hormone binds exclusively to an external receptor on the cell surface, the cytokine-activated <strong>JAK/STAT</strong> pathway converts that surface event into a nuclear signal via <strong>STAT</strong>. Similarly, insulin's membrane signal rapidly mobilizes <strong>GLUT4</strong> from the cytosol to the sarcolemma to support glucose uptake for energy metabolism and glycogen replenishment.</p></div>"
+    },
+    {
+      "id": "p3",
+      "title": "Part 3: Amine Hormone Interactions",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Amine Hormone Synthesis and Precursors</h2><p><strong>Amine hormones</strong> are synthesized from single amino acid precursors: either <strong>tyrosine</strong> or <strong>tryptophan</strong>. Amine hormones derived from tyrosine include the <strong>catecholamines</strong>—<strong>epinephrine</strong>, <strong>norepinephrine</strong>, and <strong>dopamine</strong>—which are the most prominent amine hormones involved with exercise. Amine hormones derived from tryptophan include <strong>serotonin</strong>.</p><table class=\"data-table\"><thead><tr><th>Amino Acid Precursor</th><th>Derived Amine Hormones</th><th>Receptor &amp; Signaling Mechanism</th><th>Regulatory Contrast vs. Peptides</th></tr></thead><tbody><tr><td><strong>Tyrosine</strong></td><td>Epinephrine, norepinephrine, dopamine (catecholamines)</td><td>Bind membrane receptors; act via secondary messengers</td><td>Not regulated directly via negative feedback</td></tr><tr><td><strong>Tryptophan</strong></td><td>Serotonin</td><td>Bind membrane receptors; act via secondary messengers</td><td>Not regulated directly via negative feedback</td></tr></tbody></table><h2>Membrane Signaling and Feedback Contrast</h2><p>Similarly to peptide (polypeptide) hormones, amine hormones bind to <strong>membrane receptors</strong> and act via <strong>secondary messengers</strong> inside the target cell. However, in contrast to peptide hormones, amine hormones are <strong>not regulated directly via negative feedback</strong>.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Recognizing that catecholamines (epinephrine, norepinephrine, dopamine) share membrane-receptor and secondary-messenger signaling with polypeptide hormones—yet lack direct negative feedback regulation—helps explain how neural sympathetic drive can rapidly sustain acute exercise responses without the same direct hormonal feedback loop.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Steroid hormones",
+      "def": "Fat-soluble hormones (e.g., cortisol from the adrenal cortex; testosterone and estradiol from the gonads) that passively diffuse across the cell membrane and bind intracellular receptors to form a hormone-receptor complex (H-RC) that acts at DNA."
+    },
+    {
+      "term": "Hormone-receptor complex (H-RC)",
+      "def": "The activated complex formed when a steroid hormone binds its receptor inside the target cell, undergoing a conformational shift, binding another H-RC, and moving to the nucleus to expose DNA transcriptional units."
+    },
+    {
+      "term": "Polypeptide hormones",
+      "def": "Hormones made up of chains of amino acids (e.g., growth hormone, insulin) that are not fat soluble, bind membrane receptors, and activate intracellular secondary messengers."
+    },
+    {
+      "term": "GLUT4",
+      "def": "Specific glucose transporters that translocate from the cytosol to the cell membrane in response to insulin signaling, allowing for increased cellular glucose uptake."
+    },
+    {
+      "term": "JAK/STAT signaling pathway",
+      "def": "The cytokine-activated Janus kinase (JAK)/signal transducer and activator of transcription (STAT) pathway by which growth hormone binds an external membrane receptor and activates STAT as a secondary messenger that enters the cell nucleus."
+    },
+    {
+      "term": "Amine hormones",
+      "def": "Hormones synthesized from the amino acid tyrosine (epinephrine, norepinephrine, dopamine) or tryptophan (serotonin) that bind membrane receptors, act via secondary messengers, and are not regulated directly via negative feedback."
+    },
+    {
+      "term": "Catecholamines",
+      "def": "The most prominent amine hormones involved with exercise (epinephrine, norepinephrine, and dopamine), synthesized from the amino acid tyrosine."
+    }
+  ]
+}

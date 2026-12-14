@@ -1,0 +1,90 @@
+{
+  "chapterId": "22.4",
+  "title": "Goals of Rehabilitation and Reconditioning",
+  "cards": [
+    {
+      "id": "22.4-01",
+      "tag": "Rehabilitation Principles",
+      "reference": "Section 22.4",
+      "front": "What three factors must be considered when selecting a <b>controlled therapeutic stress</b> load during tissue healing?",
+      "back": "<ul><li><b>Phase of healing:</b> A load insufficient during maturation–remodeling may overstress the inflammatory phase.</li><li><b>Athlete type:</b> A load too light for a pro basketball center may overload an amateur cross-country runner.</li><li><b>Plane of movement:</b> E.g., avoid frontal-plane valgus stress early in an MCL injury, then reintroduce later.</li></ul>"
+    },
+    {
+      "id": "22.4-02",
+      "tag": "Rehabilitation Principles",
+      "reference": "Section 22.4",
+      "front": "What determines when an athlete progresses from one phase of healing to the next, and who establishes these guidelines?",
+      "back": "Progression requires meeting <b>specific predetermined objectives</b> based on <b>range of motion (ROM), strength, or activity</b>—established by the <b>team physician, athletic trainer, physical therapist</b>, or a combination of these professionals."
+    },
+    {
+      "id": "22.4-03",
+      "tag": "Inflammatory Response Phase",
+      "reference": "Section 22.4",
+      "front": "What is the primary treatment goal and modality approach during the <b>inflammatory response phase</b>?",
+      "back": "<ul><li><b>Primary goal:</b> Prevent disruption of new tissue (maximal protection of injured structures) and prevent prolonged inflammation.</li><li><b>Modalities &amp; care:</b> Relative rest, ice, compression, elevation, and electrical stimulation (though efficacy results are mixed).</li><li><b>Injured site exercise:</b> <i>No active exercise</i> directly stressing the injured area.</li></ul>"
+    },
+    {
+      "id": "22.4-04",
+      "tag": "Inflammatory Response Phase",
+      "reference": "Section 22.4",
+      "front": "How is systemic fitness maintained during the <b>inflammatory response phase</b> without stressing the injured site?",
+      "back": "After consulting the athletic trainer on indications/contraindications, prescribe general aerobic/anaerobic training, resistance training of <b>uninjured extremities</b> (e.g., upper-body lifts for lower-body injury, single-leg work on the uninvolved limb), and non-stressful <b>proximal/distal</b> exercises (e.g., hip abduction/rotation for knee injury; scapular stabilization for glenohumeral injury)."
+    },
+    {
+      "id": "22.4-05",
+      "tag": "Fibroblastic Repair Phase",
+      "reference": "Section 22.4",
+      "front": "What delicate balance defines the treatment goal during the <b>fibroblastic repair phase</b> (up to 8 weeks)?",
+      "back": "Prevent <b>excessive muscle atrophy and joint deterioration</b> while avoiding disruption of weak new collagen fibers—avoiding active resistive exercise of the damaged tissue while introducing <b>early protected motion</b> (low-load stress) to align collagen fibers and prevent <b>adhesions</b>. Modalities (ultrasound, electrical stimulation, ice) are continued."
+    },
+    {
+      "id": "22.4-06",
+      "tag": "Repair Phase Exercise",
+      "reference": "Section 22.4",
+      "front": "What is the key advantage and limitation of <b>submaximal isometric exercise</b> during the fibroblastic repair phase?",
+      "back": "<ul><li><b>Advantage:</b> Pain-free submaximal isometrics maintain neuromuscular function and improve strength at low intensity without disrupting newly formed collagen fibers.</li><li><b>Limitation:</b> Strength gains are <b>joint-angle specific</b> (occurring only at the angles trained), so multi-angle isometrics may be necessary.</li></ul>"
+    },
+    {
+      "id": "22.4-07",
+      "tag": "Repair Phase Exercise",
+      "reference": "Section 22.4",
+      "front": "Why is <b>isokinetic exercise</b> (e.g., 60 deg/s or 120 deg/s) limited in real-world athletic application?",
+      "back": "Isokinetic equipment provides accommodating resistance at a single constant speed, whereas <b>sport is not performed at a single consistent speed</b>; additionally, most isokinetic machines allow <b>single-joint exercise only</b>, limiting functional transfer."
+    },
+    {
+      "id": "22.4-08",
+      "tag": "Repair Phase Exercise",
+      "reference": "Section 22.4",
+      "front": "How do <b>eccentric</b> and <b>concentric</b> isotonic actions compare in force production and energy cost?",
+      "back": "<b>Eccentric exercise</b> allows for <b>greater force production</b> and requires <b>less energy expenditure</b> compared to concentric exercise. In isotonic exercise (gravity, dumbbells, barbells, weight stacks), internal force varies with joint angle and agonist muscle length, and slower movement speeds suit acute injuries."
+    },
+    {
+      "id": "22.4-09",
+      "tag": "Neuromuscular Control",
+      "reference": "Section 22.4",
+      "front": "Define <b>neuromuscular control</b> and <b>proprioception</b>, and name the three variables manipulated to train them post-injury.",
+      "back": "<ul><li><b>Neuromuscular control:</b> Ability of muscles to respond to afferent sensory information to maintain joint stability.</li><li><b>Proprioception:</b> Afferent sensory input from receptors in skin, muscles, tendons, ligaments, and joint capsule guiding posture, balance, stability, and position sense.</li><li><b>Training variables:</b> <b>Surface stability</b> (mini-trampolines, balance boards, stability balls), <b>vision</b> (eyes closed), and <b>speed</b>.</li></ul>"
+    },
+    {
+      "id": "22.4-10",
+      "tag": "Maturation–Remodeling Phase",
+      "reference": "Section 22.4",
+      "front": "According to <b>Figure 22.3</b>, why must return-to-play decisions not rely solely on pain resolution?",
+      "back": "In a typical soft tissue injury response, <b>pain levels decrease well before tissue healing is complete</b>, tempting athletes to do <i>'too much too soon'</i> and risk re-injury. Return-to-play must use normal healing time frames and <b>criteria-based progression</b> (ROM, strength, functional testing, and patient-reported outcome forms)."
+    },
+    {
+      "id": "22.4-11",
+      "tag": "Sport Specificity",
+      "reference": "Section 22.4",
+      "front": "Describe the sport-specific <b>velocity progression</b> for a sprinter recovering from a hamstring muscle strain.",
+      "back": "Progression moves sequentially from: <b>hamstring flexibility</b> to <b>eccentric strength</b> to <b>concentric strength</b> to <b>dynamic stretching</b>, and finally to <b>rapid isotonic strengthening</b> (plus manually resisted, plyometric, and speed training) to match sprinting velocity demands."
+    },
+    {
+      "id": "22.4-12",
+      "tag": "Kinetic Chain",
+      "reference": "Section 22.4",
+      "front": "Contrast <b>closed kinetic chain (CKC)</b> and <b>open kinetic chain (OKC)</b> exercises with examples.",
+      "back": "<ul><li><b>Closed Kinetic Chain (CKC):</b> Terminal joint meets considerable resistance restraining free motion (e.g., squat, upper-extremity closed-chain push-up); increases joint stability and multi-joint coordination.</li><li><b>Open Kinetic Chain (OKC):</b> Terminal joint is free to move (e.g., leg/knee extension); isolates a specific joint or muscle.</li><li><b>Integration:</b> Sprinting uses both simultaneously (stance leg = CKC; swing leg = OKC).</li></ul>"
+    }
+  ]
+}

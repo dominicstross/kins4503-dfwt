@@ -1,0 +1,104 @@
+{
+  "chapterId": "9.3",
+  "title": "9.3 Macronutrients",
+  "cards": [
+    {
+      "id": "9.3-01",
+      "tag": "Protein Architecture",
+      "reference": "Section 9.3",
+      "front": "What are the three nutritional categories of the <b>20 amino acids</b>, and how are body protein reserves distributed?",
+      "back": "<ul><li><b>Essential (9):</b> Cannot be synthesized by the body; must come from diet (histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine).</li><li><b>Nonessential (4):</b> Synthesized by the body (alanine, asparagine, aspartic acid, glutamic acid).</li><li><b>Conditionally essential (8):</b> Normally nonessential, but required in the diet during <i>illness and stress</i> (arginine, cysteine/cystine, glutamine, glycine, proline, serine, tyrosine).</li><li><b>Reserves:</b> Nearly half in skeletal muscle, ~15% in skin/blood, and the rest in visceral tissues (liver, kidney) and bones.</li></ul>"
+    },
+    {
+      "id": "9.3-02",
+      "tag": "Protein Quality",
+      "reference": "Section 9.3",
+      "front": "What determines <b>protein quality</b>, and what limitation does <b>PDCAAS</b> have regarding <b>antinutritional factors</b>?",
+      "back": "<b>Protein quality</b> is determined by amino acid content and <b>protein digestibility</b> (nitrogen absorbed during digestion). Animal proteins and <b>soy</b> supply all essential amino acids; other plant proteins must be varied daily. While <b>PDCAAS</b> accounts for digestibility and essential amino acid adequacy, it does <i>not</i> account for <b>antinutritional factors</b> (e.g., cooking-induced <b>Maillard reaction</b> browning) that reduce amino acid bioavailability."
+    },
+    {
+      "id": "9.3-03",
+      "tag": "Protein RDA & AMDR",
+      "reference": "Section 9.3",
+      "front": "What is the adult <b>RDA</b> for protein, and how do protein needs shift during <b>negative calorie balance</b> under the <b>AMDR</b>?",
+      "back": "<ul><li><b>Adult RDA (>=19 yr):</b> 0.80 g/kg body weight/day based on nitrogen balance studies.</li><li><b>Adult AMDR (>18 yr):</b> 10% to 35% of total calories (averages ~15%).</li><li><b>Negative calorie balance:</b> Protein is oxidized for energy (1–6% normally; up to 10% during prolonged glycogen-depleted exercise), so protein needs rise inversely—by ~<b>1%</b> of total calories for every <b>100-calorie</b> drop below 2,000 kcal.</li></ul>"
+    },
+    {
+      "id": "9.3-04",
+      "tag": "Athletic Protein Targets",
+      "reference": "Section 9.3",
+      "front": "What daily protein intakes (g/kg/day) are recommended across general fitness, endurance, strength, and calorie-restricted athletes?",
+      "back": "<ul><li><b>General fitness (young adults):</b> 0.8 to 1.0 g/kg/day</li><li><b>Aerobic endurance athletes:</b> 1.0 to 1.6 g/kg/day</li><li><b>Strength &amp; combined sprint/endurance:</b> 1.4 to 1.7 g/kg/day</li><li><b>Athletes on reduced-calorie diets:</b> ~1.8 to 2.7 g/kg/day (to preserve lean muscle)</li><li><i>Note:</i> Intakes up to 2.8 g/kg/day showed no renal impairment in athletes.</li></ul>"
+    },
+    {
+      "id": "9.3-05",
+      "tag": "Post-Exercise Protein",
+      "reference": "Section 9.3",
+      "front": "How do <b>timing</b>, <b>dose</b>, and <b>leucine</b> shape post-exercise muscle protein synthesis (MPS)?",
+      "back": "Muscle sensitivity to amino acids stays elevated for up to <b>48 hours</b> post-exercise but declines over time, making prompt intake superior to waiting (especially since fasted exercise leaves net protein balance negative).<ul><li><b>Resistance training:</b> 20 to 48 g protein maximally stimulates acute MPS (moderated by <b>leucine</b> content and reduced sensitivity in older adults).</li><li><b>Aerobic endurance:</b> General guideline of a <b>4:1 or 3:1</b> carbohydrate-to-protein ratio.</li></ul>"
+    },
+    {
+      "id": "9.3-06",
+      "tag": "Carbohydrate Classification",
+      "reference": "Section 9.3",
+      "front": "Why is carbohydrate technically nonessential, and what are the three classes of saccharides?",
+      "back": "The body can synthesize glucose from amino acid carbon skeletons via <b>gluconeogenesis</b>.<ul><li><b>Monosaccharides:</b> Glucose (dextrose), fructose (sweeter, less insulin secretion), galactose.</li><li><b>Disaccharides:</b> Sucrose (glucose + fructose), lactose (glucose + galactose), maltose (glucose + glucose).</li><li><b>Polysaccharides:</b> Starch (plant storage), dietary fiber, and glycogen (~15 g/kg BW: <b>3/4 skeletal muscle</b>, <b>1/4 liver</b> via glycogenesis).</li></ul>"
+    },
+    {
+      "id": "9.3-07",
+      "tag": "Glycemic Index vs. Glycemic Load",
+      "reference": "Section 9.3",
+      "front": "How do <b>Glycemic Index (GI)</b> and <b>Glycemic Load (GL)</b> differ, and how should athletes apply GI around training?",
+      "back": "<b>GI</b> ranks blood glucose response over 2 hours for a fixed 25 or 50 g CHO portion relative to white bread/glucose (100): low (&lt;=55), medium (55–69), high (&gt;=70). <b>GL = (GI x g CHO per serving) / 100</b>, making GL more realistic because it accounts for portion size.<ul><li><b>Application:</b> Test low- vs. high-GI pre-exercise in training (evidence is mixed), use <b>high-GI</b> during exercise for immediate fuel and immediately post-exercise for rapid glycogen replenishment.</li></ul>"
+    },
+    {
+      "id": "9.3-08",
+      "tag": "Dietary Fiber",
+      "reference": "Section 9.3",
+      "front": "What are the <b>DRI targets</b> and key physiological benefits of <b>dietary fiber</b>?",
+      "back": "<ul><li><b>DRI:</b> 21–29 g/day for women; 30–38 g/day for men.</li><li><b>Effects:</b> Delays gastric emptying (fullness), increases fecal bulk/water to reduce constipation and transit time, lowers cholesterol absorption (soluble fiber), and stimulates beneficial gut bacteria (prebiotic fiber).</li><li>Low-fiber diets are linked to constipation, heart disease, colon cancer, and type 2 diabetes.</li></ul>"
+    },
+    {
+      "id": "9.3-09",
+      "tag": "Athletic Carbohydrate Fueling",
+      "reference": "Section 9.3",
+      "front": "What are the daily and post-exercise <b>carbohydrate requirements</b> for endurance versus strength/sprint/skill athletes?",
+      "back": "<ul><li><b>Endurance (&gt;=90 min/day at 70–80% VO2max) &amp; high-intensity intermittent (e.g., soccer):</b> 8 to 10 g/kg/day.</li><li><b>Strength, sprint, and skill athletes:</b> ~5 to 6 g/kg/day.</li><li><b>Post-endurance recovery:</b> ~1.5 g/kg of higher-glycemic CHO within 30 minutes (or CHO meals/snacks every ~2 hours; 24 hours if not training daily).</li></ul>"
+    },
+    {
+      "id": "9.3-10",
+      "tag": "Fatty Acid Types & Omega-3s",
+      "reference": "Section 9.3",
+      "front": "How do <b>saturated</b>, <b>monounsaturated</b>, and <b>polyunsaturated</b> fatty acids differ, and how efficient is <b>ALA</b> conversion?",
+      "back": "Fats provide ~<b>9 kcal/g</b> (vs. 4 kcal/g for CHO/protein).<ul><li><b>Saturated:</b> No double bonds; body can synthesize them (no dietary requirement).</li><li><b>Monounsaturated (1 double bond):</b> Olive, peanut, canola oils.</li><li><b>Polyunsaturated (&gt;=2 double bonds):</b> Includes essential <b>omega-6</b> and <b>omega-3</b>. Fatty fish supply <b>EPA</b> and <b>DHA</b> (lower triglycerides, modest BP drop, antiarrhythmic). Plant <b>ALA</b> converts poorly in adults (~<b>5% to EPA</b>, <b>&lt;0.5% to DHA</b>).</li></ul>"
+    },
+    {
+      "id": "9.3-11",
+      "tag": "Cholesterol & Lipoproteins",
+      "reference": "Section 9.3",
+      "front": "What are the physiological roles of <b>cholesterol</b>, and what are the Table 9.7 thresholds for <b>LDL</b>, <b>Total</b>, and <b>HDL</b> cholesterol?",
+      "back": "Cholesterol builds cell membranes and synthesizes bile salts, vitamin D, sex hormones (estrogen, androgen, progesterone), and cortisol, but excess promotes <b>atherosclerosis</b>.<ul><li><b>LDL:</b> &lt;100 mg/dL Optimal (smaller, denser <b>VLDL</b> is more atherogenic and rises with high CHO).</li><li><b>Total Cholesterol:</b> &lt;200 mg/dL Desirable.</li><li><b>HDL:</b> &gt;60 mg/dL High/Protective (&lt;40 mg/dL Low; not a direct therapy target).</li></ul>"
+    },
+    {
+      "id": "9.3-12",
+      "tag": "Fat Oxidation & Performance",
+      "reference": "Section 9.3",
+      "front": "How large are body fat energy stores, and how does <b>exercise intensity</b> and <b>training/diet</b> affect fat oxidation?",
+      "back": "A lean 160 lb (72 kg) runner at 4% body fat stores ~<b>22,400 kcal</b> in fat tissue.<ul><li><b>Intensity shift:</b> Fat oxidation dominates at rest and low intensity, shifting progressively toward carbohydrate as intensity rises.</li><li><b>Adaptation:</b> Consistent aerobic training and chronic high-fat, low-carbohydrate diets increase muscle capacity to oxidize fatty acids (with variable individual performance effects).</li></ul>"
+    },
+    {
+      "id": "9.3-13",
+      "tag": "Bone & Weight-Management Protein",
+      "reference": "Section 9.3",
+      "front": "How does dietary protein support <b>bone health</b> and <b>weight management</b>?",
+      "back": "<ul><li><b>Bone health:</b> Protein forms 50% of bone volume and 33% of bone mass (via liver <b>IGF-I</b>); low intake (0.7 g/kg/day) suppresses intestinal calcium absorption, whereas 0.7–2.1 g/kg raises both absorption and urinary excretion.</li><li><b>Weight management:</b> Dose-dependent increase in <b>satiety</b>, highest <b>thermic effect of feeding</b>, and muscle sparing during caloric restriction.</li></ul>"
+    },
+    {
+      "id": "9.3-14",
+      "tag": "Macronutrient & Alcohol Guidelines",
+      "reference": "Section 9.3",
+      "front": "What are the 2015 DGAC and Section 9.3 limits for <b>saturated fat</b>, <b>trans fat</b>, <b>added sugars</b>, and <b>post-exercise alcohol</b>?",
+      "back": "<ul><li><b>Saturated fat:</b> &lt;10% of total calories (replace with unsaturated, especially polyunsaturated fats).</li><li><b>Trans fat:</b> Avoid partially hydrogenated oils.</li><li><b>Added sugars:</b> Maximum 10% of total calories; make &gt;=50% of grains whole grains.</li><li><b>Alcohol:</b> Moderate if legal age (&lt;=1 drink/day women, &lt;=2/day men); avoid during pregnancy and <b>post-exercise</b> because alcohol reduces <b>muscle protein synthesis</b>.</li></ul>"
+    }
+  ]
+}

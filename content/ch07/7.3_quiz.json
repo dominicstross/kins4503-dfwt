@@ -1,0 +1,815 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "At approximately what annual rate does competitive weightlifting ability decline after age 30 until roughly age 70?",
+        "opts": [
+          "0.2% to 0.5% per year",
+          "1% to 1.5% per year",
+          "3% to 4% per year",
+          "5% to 6% per year"
+        ],
+        "correct": 1,
+        "rationale": "Competitive weightlifting ability declines at approximately 1% to 1.5% per year until roughly age 70, after which a more dramatic decrease occurs. The other rates do not match the textbook data."
+      },
+      {
+        "id": 2,
+        "q": "How is osteopenia clinically defined in terms of bone mineral density relative to the young adult mean?",
+        "opts": [
+          "Above +1.0 standard deviation",
+          "Between 0 and -1.0 standard deviation",
+          "Between -1 and -2.5 standard deviations",
+          "Below -2.5 standard deviations"
+        ],
+        "correct": 2,
+        "rationale": "Osteopenia is defined by a bone mineral density between -1 and -2.5 standard deviations (SD) of the young adult mean, whereas osteoporosis is defined as below -2.5 SD."
+      },
+      {
+        "id": 3,
+        "q": "Which skeletal sites are highlighted as having particularly heightened fracture risk during a fall in older adults with deteriorated bone mineral content?",
+        "opts": [
+          "Clavicle, scapula, and sternum",
+          "Hip, spine, and wrist",
+          "Tibia, fibula, and patella",
+          "Humerus, ulna, and cranium"
+        ],
+        "correct": 1,
+        "rationale": "Deterioration of bone mineral content and microarchitecture increases bone porosity and elevates fracture risk particularly at the hip, spine, or wrist during a fall."
+      },
+      {
+        "id": 4,
+        "q": "What term describes the age-related loss of muscle mass and muscular strength?",
+        "opts": [
+          "Osteopenia",
+          "Sarcopenia",
+          "Cocontraction",
+          "Hyperplasia"
+        ],
+        "correct": 1,
+        "rationale": "Advancing age is associated with a loss of muscle mass and strength termed sarcopenia. Osteopenia refers to reduced bone mineral density, cocontraction is a neuromotor strategy, and hyperplasia is an increase in cell number."
+      },
+      {
+        "id": 5,
+        "q": "Which primary physiological mechanism, alongside physical inactivity, drives the muscle atrophy observed with aging?",
+        "opts": [
+          "Increased tendon compliance",
+          "Gradual and selective denervation of muscle fibers",
+          "Excessive osteoblast ossification",
+          "Elevated resting metabolic rate"
+        ],
+        "correct": 1,
+        "rationale": "Muscle atrophy with aging results from physical inactivity and a gradual and selective denervation of muscle fibers. Tendon compliance and resting metabolic rate decrease rather than increase with aging."
+      },
+      {
+        "id": 6,
+        "q": "In the cited report on older women unable to lift about 10 pounds (4.5 kg), what percentage of women aged 75 to 84 years could not lift that load?",
+        "opts": [
+          "25%",
+          "40%",
+          "45%",
+          "65%"
+        ],
+        "correct": 3,
+        "rationale": "In the cited report, 40% of women aged 55 to 64 years, 45% of women aged 65 to 74 years, and 65% of women aged 75 to 84 years were unable to lift about 10 pounds (4.5 kg)."
+      },
+      {
+        "id": 7,
+        "q": "How does the rate of decline in muscular power compare with the rate of decline in muscular strength with aging?",
+        "opts": [
+          "Muscular power recedes at a faster rate than muscular strength",
+          "Muscular strength recedes at a faster rate than muscular power",
+          "Both recede at identical rates after age 30",
+          "Muscular power remains unchanged until age 70"
+        ],
+        "correct": 0,
+        "rationale": "With aging, muscular power (the ability to exert force rapidly) recedes at a faster rate than muscular strength, adversely affecting everyday tasks like stair climbing and walking."
+      },
+      {
+        "id": 8,
+        "q": "According to Table 7.1, which single physical or physiological variable increases with aging and decreases with resistance training?",
+        "opts": [
+          "Resting metabolic rate",
+          "Bone mineral density",
+          "Body fat",
+          "Muscular metabolic capacity"
+        ],
+        "correct": 2,
+        "rationale": "In Table 7.1, body fat is the sole listed variable that increases with aging and decreases with resistance training; all other listed variables decrease with aging and increase with resistance training."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which structural and compositional changes in skeletal muscle are revealed by computed tomography after age 30? (Select all that apply)",
+        "opts": [
+          "Decrease in the cross-sectional areas of individual muscles",
+          "Decrease in muscle density",
+          "Reductions in tendon compliance",
+          "Increase in intramuscular fat",
+          "Increase in fast-twitch fiber number"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Computed tomography reveals that after age 30 there is a decrease in individual muscle cross-sectional areas, decreased muscle density, reduced tendon compliance, and increased intramuscular fat—not an increase in fast-twitch fiber number."
+      },
+      {
+        "id": 2,
+        "q": "Which factors are linked to the slow, progressive loss of bone with advancing age? (Select all that apply)",
+        "opts": [
+          "Physical inactivity",
+          "Hormonal factors",
+          "Nutritional factors",
+          "Mechanical and genetic factors",
+          "Increased preactivation stiffness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The progressive loss of bone with age is linked to physical inactivity and to hormonal, nutritional, mechanical, and genetic factors. Preactivation stiffness is a neuromotor landing strategy, not a cause of bone loss."
+      },
+      {
+        "id": 3,
+        "q": "Which factors contribute to the age-related decline in muscular strength and power? (Select all that apply)",
+        "opts": [
+          "Reductions in muscle mass",
+          "Nervous system and hormonal changes",
+          "Poor nutrition",
+          "Physical inactivity",
+          "Increased resting metabolic rate"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Age-related declines in strength and power are driven by reductions in muscle mass, nervous system changes, hormonal changes, poor nutrition, and physical inactivity. Resting metabolic rate decreases rather than increases with aging."
+      },
+      {
+        "id": 4,
+        "q": "According to Table 7.1, which variables decrease with aging and increase in response to resistance training? (Select all that apply)",
+        "opts": [
+          "Muscular strength and muscular power",
+          "Muscle mass and muscle fiber size",
+          "Resting metabolic rate",
+          "Bone mineral density",
+          "Body fat"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Table 7.1 shows that muscular strength, muscular power, muscle mass, muscle fiber size, resting metabolic rate, and bone mineral density all decrease with aging and increase with resistance training, whereas body fat moves in the opposite direction."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Even the most highly trained masters athletes experience some decline in performance after age 30.",
+        "ans": true,
+        "feedback": "True. While masters athletes exhibit exceptional endurance and strength, even the most highly trained competitors experience some performance decline after age 30, such as a 1% to 1.5% annual decline in competitive weightlifting ability until roughly age 70."
+      },
+      {
+        "id": 2,
+        "q": "Osteoporosis is defined by a bone mineral density between -1 and -2.5 standard deviations of the young adult mean.",
+        "ans": false,
+        "feedback": "False. A bone mineral density between -1 and -2.5 SD of the young adult mean defines osteopenia; osteoporosis is defined by a bone mineral density below -2.5 SD of the young adult mean."
+      },
+      {
+        "id": 3,
+        "q": "Age-related decreases in muscle cross-sectional area, muscle density, and tendon compliance appear to be most pronounced in women.",
+        "ans": true,
+        "feedback": "True. Computed tomography findings after age 30 show decreased muscle cross-sectional area and density, reduced tendon compliance, and increased intramuscular fat, and these changes appear to be most pronounced in women."
+      },
+      {
+        "id": 4,
+        "q": "Because everyday tasks like stair climbing and walking depend only on maximal isometric force, age-related power loss has minimal impact on daily function.",
+        "ans": false,
+        "feedback": "False. Everyday activities such as stair climbing and walking require rapid force production (muscular power), and because power recedes faster than strength with aging, power loss directly threatens functional independence."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Clinically, **osteopenia** is defined by a bone mineral density between -1 and -2.5 SD of the young adult mean, whereas **osteoporosis** is defined by a bone mineral density below -2.5 SD.",
+        "targets": [
+          "osteopenia",
+          "osteoporosis"
+        ],
+        "optionsBank": [
+          "osteopenia",
+          "osteoporosis",
+          "sarcopenia",
+          "cocontraction",
+          "denervation"
+        ],
+        "hint": "Distinguish the moderate bone mineral density reduction threshold from the more severe clinical threshold."
+      },
+      {
+        "id": 2,
+        "statement": "The age-related loss of muscle mass and strength is termed **sarcopenia**, which is driven largely by physical inactivity and gradual, selective **denervation** of muscle fibers.",
+        "targets": [
+          "sarcopenia",
+          "denervation"
+        ],
+        "optionsBank": [
+          "sarcopenia",
+          "denervation",
+          "osteopenia",
+          "preactivation",
+          "hyperplasia"
+        ],
+        "hint": "Recall the clinical term for age-related muscle loss and the neural mechanism behind fiber atrophy."
+      },
+      {
+        "id": 3,
+        "statement": "With advancing age, muscular **power** recedes at a faster rate than muscular **strength**, compromising everyday activities such as stair climbing and walking.",
+        "targets": [
+          "power",
+          "strength"
+        ],
+        "optionsBank": [
+          "power",
+          "strength",
+          "endurance",
+          "compliance",
+          "porosity"
+        ],
+        "hint": "Compare rapid force exertion with maximal force capacity during aging."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A 72-year-old postmenopausal woman with a bone mineral density T-score of -2.7 SD reports increasing difficulty climbing stairs and rising from a chair. Identify her bone condition, explain the structural bone and muscle changes occurring, and explain why stair climbing is especially affected.",
+        "model": "With a bone mineral density below -2.5 SD of the young adult mean, she has osteoporosis (more severe than osteopenia at -1 to -2.5 SD), characterized by reduced bone mineral content, increased bone porosity, and heightened fracture risk at the hip, spine, and wrist during a fall. Simultaneously, aging induces sarcopenia—decreased muscle cross-sectional area and density, reduced tendon compliance, increased intramuscular fat, and selective muscle fiber denervation. Stair climbing and rising from a chair are especially compromised because muscular power (rapid force exertion) declines at a faster rate than maximal strength with aging.",
+        "criteria": [
+          "Correctly classifies BMD below -2.5 SD as osteoporosis (distinguishing it from osteopenia at -1 to -2.5 SD) and notes hip, spine, and wrist fracture risk.",
+          "Explains sarcopenia and CT-observed changes (reduced CSA/density, reduced tendon compliance, increased intramuscular fat, selective denervation).",
+          "Explains that muscular power recedes faster than strength with aging, impairing rapid force tasks like stair climbing."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Using Table 7.1, contrast the directional effects of aging versus resistance training across musculoskeletal, metabolic, and body composition variables.",
+        "model": "According to Table 7.1, aging decreases muscular strength, muscular power, muscular endurance, muscle mass, muscle fiber size, muscular metabolic capacity, resting metabolic rate, bone mineral density, and physical function, while increasing body fat. Progressive resistance training reverses every single one of those trajectories: it increases muscular strength, power, endurance, muscle mass, fiber size, metabolic capacity, resting metabolic rate, bone mineral density, and physical function, while decreasing body fat.",
+        "criteria": [
+          "Accurately states that aging decreases strength, power, endurance, muscle mass, fiber size, metabolic capacity, RMR, BMD, and physical function.",
+          "Notes that aging increases body fat while resistance training decreases body fat.",
+          "Demonstrates that resistance training increases all nine performance, structural, and metabolic variables that decline with aging."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which intrinsic factors are identified as contributing to the increased risk of falls in older adults?",
+        "opts": [
+          "Decrements in muscle strength and power, reaction time, and impaired balance and postural stability",
+          "Increased tendon compliance and excessive preactivation",
+          "Elevated resting metabolic rate and muscle fiber hyperplasia",
+          "Increased bone mineral density and reduced cocontraction"
+        ],
+        "correct": 0,
+        "rationale": "Intrinsic fall-risk factors in seniors include decrements in muscle strength and power, slowed reaction time, and impaired balance and postural stability."
+      },
+      {
+        "id": 2,
+        "q": "What is the primary mechanical function of muscle preactivation before ground contact?",
+        "opts": [
+          "To relax agonist muscles and prevent stretch reflexes",
+          "To increase limb stiffness via fast stretch reflexes to prepare the limb for ground contact",
+          "To eliminate antagonist muscle tension during landing",
+          "To reduce bone mineral density in the lower extremity"
+        ],
+        "correct": 1,
+        "rationale": "Increased preactivation before ground contact helps increase limb stiffness using fast stretch reflexes to better prepare the limb for ground contact."
+      },
+      {
+        "id": 3,
+        "q": "How does compensatory muscle cocontraction affect joint mechanics in older adults?",
+        "opts": [
+          "It increases net joint moments and agonistic force output",
+          "It dynamically stabilizes the joint but reduces net joint moments and agonistic force output",
+          "It prevents antagonist activation during standing",
+          "It eliminates postural sway without affecting force output"
+        ],
+        "correct": 1,
+        "rationale": "Cocontraction simultaneously activates agonist and antagonist muscle groups crossing the same joint to dynamically stabilize the joint and minimize postural sway, but it reduces net joint moments and agonistic force outputs."
+      },
+      {
+        "id": 4,
+        "q": "Why do seniors rely on increased levels of muscle cocontraction?",
+        "opts": [
+          "To maximize peak explosive power during sprinting",
+          "As a compensatory mechanism to offset balance difficulties and minimize postural sway",
+          "To increase tendon compliance during maximal lifts",
+          "To replace the need for balance training"
+        ],
+        "correct": 1,
+        "rationale": "Research shows seniors rely on increased muscle cocontraction as a compensatory mechanism to offset increased balance difficulties and minimize postural sway."
+      },
+      {
+        "id": 5,
+        "q": "Which training methods are specifically recommended to offset natural reductions in preactivation in older adults?",
+        "opts": [
+          "Low-intensity plyometrics, balance and dynamic stabilization exercises, and proprioception training",
+          "Exclusive use of seated single-joint machines with 5-minute rest",
+          "Prolonged static stretching without resistance or balance work",
+          "High-load Valsalva-assisted maximal lifts only"
+        ],
+        "correct": 0,
+        "rationale": "To offset reductions in preactivation and improve ground-reaction responsiveness, older adults should use low-intensity plyometrics, balance and dynamic stabilization exercises, and proprioception training."
+      },
+      {
+        "id": 6,
+        "q": "What does research conclude about simply increasing general physical activity alone for fall prevention in seniors?",
+        "opts": [
+          "Simply increasing physical activity per se eliminates fall risk",
+          "Simply increasing physical activity per se will not prevent falls on its own",
+          "Walking alone is superior to multidimensional programs",
+          "Physical activity worsens postural sway in all seniors"
+        ],
+        "correct": 1,
+        "rationale": "Research shows that simply increasing physical activity per se will not prevent falls on its own; seniors must engage in multidimensional programs incorporating both resistance and balance training."
+      },
+      {
+        "id": 7,
+        "q": "What does the text state about resistance training as a stand-alone training method for preventing falls?",
+        "opts": [
+          "Stand-alone resistance training is the single complete solution for fall prevention",
+          "Resistance training as a stand-alone method does not seem to prevent the risk of falls",
+          "Stand-alone resistance training reduces fall risk more than combined balance and resistance training",
+          "Resistance training increases fall risk and should be avoided by seniors"
+        ],
+        "correct": 1,
+        "rationale": "Resistance training as a stand-alone method does not seem to prevent the risk of falls; balance and flexibility training must accompany resistance training to reduce fall risk."
+      },
+      {
+        "id": 8,
+        "q": "Beyond multidimensional content, what two programming principles do fall-prevention guidelines emphasize for seniors?",
+        "opts": [
+          "Progressive overload and frequent training to provide a sufficient training dosage",
+          "Constant low load and once-monthly sessions",
+          "Avoidance of overload and strictly passive recovery",
+          "Exclusive seated machine work and minimal weekly frequency"
+        ],
+        "correct": 0,
+        "rationale": "Guidelines suggest that senior programs should overload progressively to promote a challenging environment and be completed frequently enough to provide a sufficient training dosage."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which severe consequences can result from falls in older adults? (Select all that apply)",
+        "opts": [
+          "Pain syndromes, joint dislocations, and skeletal fractures",
+          "Limitations on daily functional activities",
+          "Reduction in self-confidence",
+          "Permanent disability, institutionalization, and fatalities",
+          "Accelerated bone mineral density gain"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Falls in seniors can cause pain syndromes, joint dislocations, skeletal fractures, functional limitations, reduced self-confidence, permanent disability, institutionalization, and fatalities—never increased bone mineral density."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately contrast preactivation and cocontraction? (Select all that apply)",
+        "opts": [
+          "Preactivation occurs before ground contact",
+          "Cocontraction occurs immediately following ground contact",
+          "Preactivation increases limb stiffness via fast stretch reflexes",
+          "Cocontraction simultaneously activates agonist and antagonist muscles, reducing net joint moments",
+          "Cocontraction increases agonistic force output above normal levels"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Preactivation occurs before ground contact to stiffen the limb via fast stretch reflexes, while cocontraction follows ground contact and simultaneously activates agonists and antagonists, stabilizing the joint while reducing net joint moments and agonistic force output."
+      },
+      {
+        "id": 3,
+        "q": "Which components must be combined in a multidimensional program to improve neuromotor function and reduce fall risk in seniors? (Select all that apply)",
+        "opts": [
+          "Progressive resistance training",
+          "Balance and dynamic stabilization training",
+          "Flexibility training",
+          "Low-intensity plyometrics and proprioception training",
+          "Breath-holding Valsalva drills"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Multidimensional fall-prevention programs combine resistance training, balance/dynamic stabilization, flexibility, and low-intensity plyometrics/proprioception—never Valsalva drills."
+      },
+      {
+        "id": 4,
+        "q": "Which specific benefits justify retaining resistance training alongside balance and flexibility work in senior fall-prevention programs? (Select all that apply)",
+        "opts": [
+          "Increasing muscular strength",
+          "Increasing muscular power",
+          "Increasing bone mineral density",
+          "Eliminating the need for balance training",
+          "Replacing proprioceptive training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Resistance training uniquely increases muscular strength, muscular power, and bone mineral density, though it must be paired with balance and flexibility training to reduce fall risk."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Muscle cocontraction increases net joint moments and agonistic force output by activating agonists and antagonists simultaneously.",
+        "ans": false,
+        "feedback": "False. Simultaneous activation of agonist and antagonist muscle groups crossing the same joint stabilizes the joint but reduces net joint moments and agonistic force outputs."
+      },
+      {
+        "id": 2,
+        "q": "Older adults rely on elevated muscle cocontraction as a compensatory strategy to offset balance difficulties and minimize postural sway.",
+        "ans": true,
+        "feedback": "True. Seniors use increased cocontraction to compensate for balance impairments and reduce postural sway."
+      },
+      {
+        "id": 3,
+        "q": "Resistance training performed as a stand-alone intervention is sufficient to prevent falls in older adults.",
+        "ans": false,
+        "feedback": "False. Stand-alone resistance training does not appear to prevent fall risk; balance and flexibility training must accompany resistance training."
+      },
+      {
+        "id": 4,
+        "q": "Low-intensity plyometrics, balance and dynamic stabilization exercises, and proprioception training help offset natural reductions in preactivation.",
+        "ans": true,
+        "feedback": "True. These training modes develop the older adult's ability to react efficiently with the ground and counteract reduced preactivation."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Muscle activity before ground contact, called **preactivation**, increases limb stiffness via fast **stretch reflexes** to prepare the limb for impact.",
+        "targets": [
+          "preactivation",
+          "stretch reflexes"
+        ],
+        "optionsBank": [
+          "preactivation",
+          "stretch reflexes",
+          "cocontraction",
+          "osteopenia",
+          "Valsalva"
+        ],
+        "hint": "Identify the pre-contact neuromuscular mechanism and the reflex pathway it engages."
+      },
+      {
+        "id": 2,
+        "statement": "Seniors rely on increased **cocontraction** to minimize **postural sway**, even though simultaneous agonist–antagonist activation reduces net joint moments.",
+        "targets": [
+          "cocontraction",
+          "postural sway"
+        ],
+        "optionsBank": [
+          "cocontraction",
+          "postural sway",
+          "preactivation",
+          "sarcopenia",
+          "hypertrophy"
+        ],
+        "hint": "Name the compensatory dual-activation strategy and the balance variable it minimizes."
+      },
+      {
+        "id": 3,
+        "statement": "To reduce fall risk, seniors need **multidimensional** programs that pair resistance training with **balance** and flexibility training.",
+        "targets": [
+          "multidimensional",
+          "balance"
+        ],
+        "optionsBank": [
+          "multidimensional",
+          "balance",
+          "stand-alone",
+          "isometric",
+          "hyperplasia"
+        ],
+        "hint": "Recall the program structure required beyond general physical activity or lifting alone."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why older adults exhibit increased muscle cocontraction during ground contact and postural tasks, and describe the biomechanical trade-off of this strategy.",
+        "model": "Older adults experience declines in strength, power, reaction time, balance, and preactivation. To compensate for balance difficulties and minimize postural sway, they increase muscle cocontraction—simultaneously activating both agonist and antagonist muscle groups crossing the same joint immediately after ground contact. While this dynamically stabilizes the joint, the biomechanical trade-off is a reduction in net joint moments and agonistic force output.",
+        "criteria": [
+          "Identifies increased cocontraction as a compensatory strategy for balance deficits and postural sway.",
+          "Defines cocontraction as simultaneous agonist and antagonist activation across the same joint.",
+          "States the trade-off: reduced net joint moments and reduced agonistic force output."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A fitness center offers a senior class consisting solely of seated resistance machines twice a week to prevent falls. Critique this approach and propose an evidence-based alternative.",
+        "model": "Stand-alone resistance training does not appear to prevent fall risk, even though it effectively builds muscular strength, power, and bone mineral density. To reduce fall risk, the program should be multidimensional—combining progressive resistance training with balance and dynamic stabilization exercises, flexibility training, proprioception drills, and low-intensity plyometrics—overloaded progressively and performed frequently enough to provide an adequate dosage for preactivation and ground-reaction control.",
+        "criteria": [
+          "Notes that stand-alone resistance training does not prevent fall risk despite improving strength, power, and BMD.",
+          "Recommends a multidimensional program adding balance, dynamic stabilization, flexibility, proprioception, and low-intensity plyometrics.",
+          "Includes progressive overload and sufficient training frequency/dosage."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In the cited 12-week resistance training study of previously sedentary older men, how did knee extensor and knee flexor strength change?",
+        "opts": [
+          "Strength remained unchanged until week 24",
+          "Knee extensor strength more than doubled and knee flexor strength tripled",
+          "Only knee flexor strength improved by 10%",
+          "Knee extensor strength increased by 15% with no flexor change"
+        ],
+        "correct": 1,
+        "rationale": "Previously sedentary older men more than doubled knee extensor strength and tripled knee flexor strength following a 12-week resistance training program, with similar observations in older women."
+      },
+      {
+        "id": 2,
+        "q": "In the study of very old men and women (aged 87 to 96 years), after how many weeks of resistance training were muscular strength improvements demonstrated?",
+        "opts": [
+          "8 weeks",
+          "20 weeks",
+          "24 weeks",
+          "52 weeks"
+        ],
+        "correct": 0,
+        "rationale": "Very old men and women aged 87 to 96 years demonstrated significant improvements in muscular strength following only 8 weeks of resistance training."
+      },
+      {
+        "id": 3,
+        "q": "What did Fielding et al. and Reid et al. find when comparing high-velocity resistance training with slower-velocity progressive resistance training over 16 weeks in older adults?",
+        "opts": [
+          "Slow-velocity training produced greater peak power gains",
+          "High-velocity training produced greater gains in peak power (and leg press peak power) with similar gains in maximum strength",
+          "High-velocity training reduced maximal strength",
+          "Neither group improved peak power"
+        ],
+        "correct": 1,
+        "rationale": "Fielding et al. and Reid et al. showed that high-velocity resistance training produced greater gains in peak power (including leg press peak power) and similar gains in maximal strength compared with slower-velocity training."
+      },
+      {
+        "id": 4,
+        "q": "What happens to bone mineral density gains in older adults during subsequent periods of inactivity?",
+        "opts": [
+          "Bone density continues increasing for 2 years",
+          "Bone density tends to revert to preexercise levels",
+          "Bone density remains permanently locked at peak levels",
+          "Bone density increases faster than during training"
+        ],
+        "correct": 1,
+        "rationale": "Bones retain the beneficial effects of exercise only as long as training is continued; during periods of inactivity, bone density tends to revert to preexercise levels."
+      },
+      {
+        "id": 5,
+        "q": "Why is the Valsalva maneuver generally discouraged during resistance training in older adults?",
+        "opts": [
+          "It causes a sudden drop in heart rate during warm-up",
+          "It causes a sudden rise in systolic and diastolic blood pressure",
+          "It prevents trunk stabilization",
+          "It accelerates muscle protein synthesis excessively"
+        ],
+        "correct": 1,
+        "rationale": "Although the Valsalva maneuver stabilizes the trunk and vertebral column, it causes a sudden rise in systolic and diastolic blood pressure, making it hazardous especially for seniors with cardiovascular or cerebral conditions."
+      },
+      {
+        "id": 6,
+        "q": "What initial volume, repetition range, and intensity are recommended for untrained seniors starting resistance training?",
+        "opts": [
+          "1 set of 8 to 12 repetitions at 40% to 50% 1RM",
+          "4 sets of 3 repetitions at 90% 1RM",
+          "5 sets of 20 repetitions at 80% 1RM",
+          "1 set of 2 repetitions at 95% 1RM"
+        ],
+        "correct": 0,
+        "rationale": "Untrained seniors should begin with 1 set of 8 to 12 repetitions at a relatively low intensity (40% to 50% 1RM) before gradually progressing to higher volumes and intensities (e.g., 3 sets at 60% to 80% 1RM)."
+      },
+      {
+        "id": 7,
+        "q": "What are the current recommendations for increasing muscular power in healthy older adults who have completed a general resistance training program?",
+        "opts": [
+          "1 to 3 sets per exercise at 40% to 60% 1RM for 6 to 10 repetitions with high repetition velocity",
+          "5 sets per exercise at 90% 1RM for 1 to 2 slow repetitions",
+          "1 set per exercise at 15% 1RM for 30 repetitions",
+          "4 sets per exercise at 85% 1RM with breath holding"
+        ],
+        "correct": 0,
+        "rationale": "Current recommendations for increasing power in healthy older adults include 1 to 3 sets per exercise with a light-to-moderate load (40% to 60% 1RM) for 6 to 10 repetitions with high repetition velocity."
+      },
+      {
+        "id": 8,
+        "q": "How many hours of recovery between exercise sessions are recommended in the safety guidelines for older adults?",
+        "opts": [
+          "12 to 18 hours",
+          "24 hours",
+          "48 to 72 hours",
+          "120 hours"
+        ],
+        "correct": 2,
+        "rationale": "Safety recommendations specify allowing older adults 48 to 72 hours of recovery between exercise sessions, corresponding to an initial frequency of about twice per week."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological and functional adaptations have been documented in older adults participating in resistance training? (Select all that apply)",
+        "opts": [
+          "Muscle hypertrophy verified by CT and muscle biopsy",
+          "Improved nitrogen retention and increased resting metabolic rate",
+          "Improved gait speed, stair climbing, balance, and spontaneous activity",
+          "Reduced mortality risk associated with muscular strength",
+          "Permanent retention of bone density after complete cessation of training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Resistance training in seniors produces hypertrophy, improved nitrogen retention, higher RMR, better gait/stair/balance function, and lower mortality risk; however, bone density reverts toward preexercise levels during inactivity."
+      },
+      {
+        "id": 2,
+        "q": "Which medical conditions or risk groups require careful medical screening and potentially physician clearance before initiating moderate or vigorous exercise in seniors? (Select all that apply)",
+        "opts": [
+          "Cardiac rehabilitation patients and cancer survivors",
+          "Heart disease (arrhythmias, angina) and hypertension",
+          "Arthritis and osteoporosis",
+          "Diabetes mellitus and cerebral conditions (stroke, dizziness)",
+          "Healthy young adults with no medical history"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Physician clearance or health professional consultation is required for cardiac rehab patients, cancer survivors, and seniors with heart disease, hypertension, arthritis, osteoporosis, diabetes mellitus, or cerebral conditions."
+      },
+      {
+        "id": 3,
+        "q": "Which practices are included in the eight safety recommendations for resistance training for older adults? (Select all that apply)",
+        "opts": [
+          "Prescreening participants and seeking medical advice when necessary",
+          "Warming up for 5 to 10 minutes with low-to-moderate aerobic activity and calisthenics",
+          "Performing static stretching before, after, or both before and after sessions",
+          "Avoiding the Valsalva maneuver and performing exercises in a pain-free range of motion",
+          "Training the same muscle groups every 12 hours at maximal loads"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The safety guidelines include prescreening, a 5- to 10-minute warm-up, static stretching, non-overtaxing loads, avoiding the Valsalva maneuver, 48 to 72 hours of recovery, pain-free ROM, and qualified instruction."
+      },
+      {
+        "id": 4,
+        "q": "Which nutritional considerations apply to older adults engaging in resistance training? (Select all that apply)",
+        "opts": [
+          "Dietary modifications combined with training promote greater hypertrophy than training alone in elderly men",
+          "Adequate protein intake is essential for muscle hypertrophy in older people",
+          "Inadequate macronutrient and micronutrient intakes can cause fatigue, compromised immunity, and delayed recovery",
+          "Protein restriction enhances hypertrophy in older adults"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Adequate protein, macronutrients, and micronutrients are essential for hypertrophy, energy, immune function, and recovery in older adults; protein restriction undermines these adaptations."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Aging reduces the capacity of skeletal muscle to adapt to resistance exercise, preventing hypertrophy after age 70.",
+        "ans": false,
+        "feedback": "False. Aging does not enhance or reduce the ability of the musculoskeletal system to adapt to resistance exercise; adults aged 87 to 96 have demonstrated strength gains in 8 weeks, and CT/biopsy confirm hypertrophy in older men."
+      },
+      {
+        "id": 2,
+        "q": "Higher-intensity resistance training is more effective for developing maximal muscle strength in older adults than moderate- or low-intensity training.",
+        "ans": true,
+        "feedback": "True. A dose-response relationship exists between training intensity and improvements in strength and power, with higher-intensity training more effective for maximal strength."
+      },
+      {
+        "id": 3,
+        "q": "Because free weights challenge postural stability, older adults should never transition away from seated resistance machines.",
+        "ans": false,
+        "feedback": "False. While machines may be used early on for balance or flexibility limitations, older adults should progress to free-weight, multijoint exercises when appropriate to provide a greater training stimulus and postural stability demand."
+      },
+      {
+        "id": 4,
+        "q": "Among aerobic, resistance, and balance exercise, only resistance training can increase muscular strength, muscular power, and muscle mass in older adults.",
+        "ans": true,
+        "feedback": "True. As emphasized in the Key Point, all three modalities are beneficial, but only resistance training increases muscular strength, muscular power, and muscle mass."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Because breath holding causes sudden spikes in systolic and diastolic blood pressure, the **Valsalva** maneuver is generally discouraged in older adults, especially those with **cardiovascular** or cerebral conditions.",
+        "targets": [
+          "Valsalva",
+          "cardiovascular"
+        ],
+        "optionsBank": [
+          "Valsalva",
+          "cardiovascular",
+          "osteoporotic",
+          "sarcopenic",
+          "plyometric"
+        ],
+        "hint": "Recall the breath-holding technique and the primary medical risk category affected by blood pressure spikes."
+      },
+      {
+        "id": 2,
+        "statement": "Untrained seniors should begin with 1 set of 8 to 12 repetitions at **40% to 50%** 1RM and gradually progress toward 3 sets at **60% to 80%** 1RM.",
+        "targets": [
+          "40% to 50%",
+          "60% to 80%"
+        ],
+        "optionsBank": [
+          "40% to 50%",
+          "60% to 80%",
+          "10% to 20%",
+          "85% to 95%",
+          "95% to 100%"
+        ],
+        "hint": "Recall the beginner intensity range and the progressed strength intensity range for seniors."
+      },
+      {
+        "id": 3,
+        "statement": "Healthy older adults seeking power gains after a general resistance base should perform 1 to 3 sets of 6 to 10 repetitions at **40% to 60%** 1RM with **high** repetition velocity.",
+        "targets": [
+          "40% to 60%",
+          "high"
+        ],
+        "optionsBank": [
+          "40% to 60%",
+          "high",
+          "85% to 95%",
+          "slow",
+          "isometric"
+        ],
+        "hint": "Specify the light-to-moderate load range and movement speed for senior power training."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Outline an evidence-based progression plan for an untrained 70-year-old client with mild balance limitations, from preparticipation screening through high-velocity power training.",
+        "model": "Begin with a medical history and risk factor questionnaire (obtaining physician clearance if cardiac, hypertensive, diabetic, arthritic, or osteoporotic issues exist), followed by a baseline strength test on training equipment. Start twice per week with 48 to 72 hours between sessions, a 5- to 10-minute aerobic/calisthenic warm-up, static stretching, strict avoidance of the Valsalva maneuver, and pain-free ROM. Begin on machines if needed at 1 set of 8 to 12 repetitions at 40% to 50% 1RM focused on technique, then progress to 3 sets at 60% to 80% 1RM incorporating standing free-weight multijoint lifts, medicine ball drills, and balance exercises (one-legged stands, circle turns). Once a general base is established, add high-velocity power work at 1 to 3 sets of 6 to 10 repetitions at 40% to 60% 1RM, supported by adequate protein and micronutrients.",
+        "criteria": [
+          "Includes medical screening, physician clearance if indicated, and baseline strength testing.",
+          "Specifies beginner parameters (2x/wk, 48-72 hr recovery, 1 set of 8-12 at 40-50% 1RM, Valsalva avoidance, 5-10 min warm-up).",
+          "Details progression to 3 sets at 60-80% 1RM, standing free weights/balance, and high-velocity power (1-3 sets of 6-10 at 40-60% 1RM) with adequate protein."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why a combination of high-velocity power training, adequate dietary protein, and continuous year-round training is essential for maximizing functional independence and bone health in older adults.",
+        "model": "High-velocity power training (e.g., 40% to 60% 1RM for 6 to 10 fast repetitions) produces greater gains in peak power than slow-velocity training while yielding similar maximal strength gains, directly countering the rapid age-related loss of power needed for stair climbing and gait speed. Adequate protein and total energy/micronutrients are required to support muscle hypertrophy, nitrogen retention, immune function, and recovery in older adults. Finally, because bone mineral density reverts toward preexercise levels during periods of inactivity, continuous year-round varied training is necessary to preserve skeletal and functional gains.",
+        "criteria": [
+          "Explains superior peak power gains from high-velocity training and its link to daily functional tasks.",
+          "Explains the necessity of adequate protein and nutrition for hypertrophy, immunity, and recovery.",
+          "Notes that bone density gains revert to preexercise levels during inactivity, requiring continuous training."
+        ]
+      }
+    ]
+  }
+}

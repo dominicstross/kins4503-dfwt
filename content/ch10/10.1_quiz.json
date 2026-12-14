@@ -1,0 +1,1060 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Approximately how much total glycogen can the human body store, and how much does that represent in an 80 kg man?",
+        "opts": [
+          "5 g/kg body weight (~400 kcal)",
+          "15 g/kg body weight (~1,200 kcal)",
+          "30 g/kg body weight (~2,400 kcal)",
+          "50 g/kg body weight (~4,000 kcal)"
+        ],
+        "correct": 1,
+        "rationale": "Small quantities of glycogen are stored in the liver and muscle totaling approximately 15 g per kilogram body weight, which equals roughly 1,200 calories in an 80 kg man."
+      },
+      {
+        "id": 2,
+        "q": "Which statement accurately describes the functional partitioning of stored glycogen in the body?",
+        "opts": [
+          "Liver glycogen is used exclusively by the liver, while muscle glycogen supplies the brain",
+          "Liver glycogen is used for the whole body, while muscle glycogen is used by muscle tissue",
+          "Both liver and muscle glycogen freely export glucose into the bloodstream during rest",
+          "Muscle glycogen is converted directly into fatty acids for systemic transport"
+        ],
+        "correct": 1,
+        "rationale": "Glycogen stored in the liver is used to support blood glucose for the whole body, whereas glycogen stored in skeletal muscle tissue is used locally by muscle."
+      },
+      {
+        "id": 3,
+        "q": "If an athlete consumes a high-glycemic carbohydrate such as glucose before exercise and experiences an initial insulin-mediated drop in blood sugar at exercise onset, what typically happens?",
+        "opts": [
+          "Performance is permanently impaired throughout the event",
+          "Blood sugar levels return to normal within ~20 minutes with no negative effect on performance",
+          "Muscle glycogenolysis halts completely for the first 60 minutes",
+          "The athlete must immediately ingest fat to stabilize blood glucose"
+        ],
+        "correct": 1,
+        "rationale": "Although rapidly absorbed carbohydrates can cause an initial dip in blood sugar at the start of exercise, blood glucose typically normalizes within approximately 20 minutes and has no negative effect on performance."
+      },
+      {
+        "id": 4,
+        "q": "In the crossover treadmill study at 70% VO2max after an overnight fast, how much did a high-carbohydrate meal 3 hours preexercise PLUS a carbohydrate-electrolyte sports drink during exercise improve running capacity compared with a preexercise placebo plus sports drink?",
+        "opts": [
+          "9%",
+          "15%",
+          "22%",
+          "37%"
+        ],
+        "correct": 2,
+        "rationale": "The high-carbohydrate meal alone improved running capacity by 9% over placebo + water, whereas the high-carbohydrate meal plus sports drink improved endurance capacity by 22% compared with preexercise placebo plus sports drink."
+      },
+      {
+        "id": 5,
+        "q": "In the cycle ergometer study (1 hour at 61% VO2max) comparing carbohydrate loading versus carbohydrate depletion, what rate of protein breakdown occurred in the carbohydrate-depleted state?",
+        "opts": [
+          "3.2 g/hour (2.5% of calories)",
+          "8.5 g/hour (6.0% of calories)",
+          "13.7 g/hour (10.7% of calories)",
+          "25.0 g/hour (18.5% of calories)"
+        ],
+        "correct": 2,
+        "rationale": "In the carbohydrate-depleted state, protein breakdown was calculated at 13.7 g per hour, representing 10.7% of the calories expended during the 1-hour ride."
+      },
+      {
+        "id": 6,
+        "q": "According to Table 10.1, what is the recommended carbohydrate and protein intake for an aerobic endurance athlete eating 4 hours or more before competition?",
+        "opts": [
+          "0.5 g/kg CHO and 0 g/kg PRO",
+          "1 g/kg CHO and 0.5 g/kg PRO",
+          "1–4 g/kg CHO and 0.15–0.25 g/kg PRO",
+          "8–10 g/kg CHO and 1.0–1.5 g/kg PRO"
+        ],
+        "correct": 2,
+        "rationale": "When eating 4 or more hours before competition, aerobic endurance athletes should consume 1–4 g/kg carbohydrate and 0.15–0.25 g/kg protein with minimal fat."
+      },
+      {
+        "id": 7,
+        "q": "Which pair of sugar alcohols is most likely to cause gastrointestinal distress (gas, bloating, cramping, laxative effect), with mannitol requiring a warning label at 20 g?",
+        "opts": [
+          "Sucrose and maltose",
+          "Sorbitol and mannitol",
+          "Amylose and amylopectin",
+          "Glucose and galactose"
+        ],
+        "correct": 1,
+        "rationale": "Sorbitol and mannitol are the two sugar alcohols most likely to cause gastrointestinal issues, and any product that could deliver 20 g of mannitol must carry a laxative warning label."
+      },
+      {
+        "id": 8,
+        "q": "Why did several earlier carbohydrate-loading studies fail to show glycogen supercompensation in female athletes?",
+        "opts": [
+          "Women lack muscle glycogen synthase enzymes",
+          "Lower habitual daily calorie intake (<2,400 kcal/day) prevented sufficient absolute carbohydrate intake (e.g., 6.4 vs. 7.9 g/kg)",
+          "Estrogen completely blocks glucose transport into skeletal muscle",
+          "Women require 15–20 g/kg/day of carbohydrate to store glycogen"
+        ],
+        "correct": 1,
+        "rationale": "Women who habitually consume <2,400 kcal/day often fail to reach the 8–10 g/kg/day carbohydrate threshold unless total energy intake is increased; enzymatic utilization and 4-hour postexercise storage do not differ by sex when matched per kg body weight."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which characteristics should a precompetition meal possess to minimize gastrointestinal distress? (Select all that apply)",
+        "opts": [
+          "Familiar to the athlete (tried in practice)",
+          "Low in fat and fiber for rapid gastric emptying",
+          "Moderate in protein for longer-lasting satiety",
+          "High in sorbitol and mannitol for sustained energy",
+          "Larger in volume when eaten 30 minutes before start"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Precompetition meals should be familiar, low in fat and fiber to empty rapidly, and moderate in protein; sugar alcohols and large volumes close to competition increase GI distress."
+      },
+      {
+        "id": 2,
+        "q": "Which findings are true regarding carbohydrate loading protocols in endurance and team-sport athletes? (Select all that apply)",
+        "opts": [
+          "A 3-day 8–10 g/kg/day diet with exercise taper and 1 day rest raises glycogen 20%–40%",
+          "Runners may use 10–12 g/kg/day in the 36–48 hours before a marathon",
+          "Four sets of 12 jump squats at 30% 1RM showed significant power gains after 6.5 vs. 4.4 g/kg CHO",
+          "Oligosaccharides in dry beans, peas, onions, and inulin can cause gas and bloating during loading"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Standard loading (8–10 g/kg/day) raises glycogen 20%–40%, marathoners may use 10–12 g/kg/day for 36–48 hours, and oligosaccharides can cause gas/bloating; however, 6.5 vs. 4.4 g/kg did not improve 4x12 jump-squat power."
+      },
+      {
+        "id": 3,
+        "q": "Which athletes are specifically advised to consider eating at least 4 hours before competition? (Select all that apply)",
+        "opts": [
+          "Athletes who get nauseated easily or experience diarrhea during competition",
+          "Athletes who experience precompetition anxiety or jitters",
+          "Athletes competing in high-intensity jarring sports or in hot environments",
+          "Athletes who prefer waking up 30 minutes before a 7 a.m. race"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Eating >=4 hours prior is recommended for athletes prone to nausea, diarrhea, anxiety, jarring high-intensity sports, or heat; early 7 a.m. starters may instead practice small 1–2 hour pre-race feedings."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect sex and menstrual-cycle considerations in glycogen storage? (Select all that apply)",
+        "opts": [
+          "Glycogen storage capacity in the 4 hours postexercise is equal between men and women when given 1 g/kg CHO immediately and 1 hour post",
+          "Glycogen storage capacity is greater during the luteal phase than the early follicular phase",
+          "Carbohydrate loading can compensate for lower early-follicular glycogen storage",
+          "Women have lower muscle enzyme activity for utilizing glycogen than men"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Postexercise glycogen storage (per kg) and enzymatic utilization do not differ by sex, and while luteal-phase storage exceeds early-follicular storage, carbohydrate loading overcomes this difference."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "High-glycemic-index carbohydrates are consistently superior to low-glycemic-index carbohydrates when consumed as a precompetition meal.",
+        "ans": false,
+        "feedback": "False. Research does not indicate that either high- or low-GI carbohydrates are more advantageous before competition, and any initial insulin-mediated glucose dip normalizes within ~20 minutes without hurting performance."
+      },
+      {
+        "id": 2,
+        "q": "Athletes should achieve a precompetition urine specific gravity (USG) reading below 1.020.",
+        "ans": true,
+        "feedback": "True. Athletes should prehydrate several hours before exercise to allow fluid absorption and urine output, targeting a USG reading <1.020."
+      },
+      {
+        "id": 3,
+        "q": "Starting aerobic endurance exercise in a glycogen-depleted state (without chronic low-CHO adaptation) can acutely suppress immune and central nervous system functioning.",
+        "ans": true,
+        "feedback": "True. Exercising with depleted glycogen without chronic low-carbohydrate adaptation increases muscle protein catabolism and may acutely suppress immune and CNS functioning."
+      },
+      {
+        "id": 4,
+        "q": "When eating 1 hour before competition, solid high-fiber foods are preferred over liquids, gels, or gummies because they empty faster from the stomach.",
+        "ans": false,
+        "feedback": "False. Liquid carbohydrate sources, gels, and gummies empty faster from the stomach and are preferable 1 hour before competition, whereas high-fiber foods slow digestion."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Glycogen is the primary fuel during high-intensity exercise above **70% VO2max**, and total body stores average approximately **15 g/kg** body weight.",
+        "targets": [
+          "70% VO2max",
+          "15 g/kg"
+        ],
+        "optionsBank": [
+          "70% VO2max",
+          "15 g/kg",
+          "50% VO2max",
+          "30 g/kg",
+          "1.5 g/kg"
+        ],
+        "hint": "Recall the intensity threshold for glycogen dominance and the per-kilogram total glycogen storage figure."
+      },
+      {
+        "id": 2,
+        "statement": "A standard carbohydrate loading regimen provides **8–10 g/kg/day** for **3 days** alongside an exercise taper to elevate muscle glycogen 20% to 40%.",
+        "targets": [
+          "8–10 g/kg/day",
+          "3 days"
+        ],
+        "optionsBank": [
+          "8–10 g/kg/day",
+          "3 days",
+          "4–5 g/kg/day",
+          "14 days",
+          "15–20 g/kg/day"
+        ],
+        "hint": "Check the standard daily carbohydrate dose and duration in Table 10.2."
+      },
+      {
+        "id": 3,
+        "statement": "Rapidly fermented **oligosaccharides** found in dry beans, peas, onions, and added **inulin** can trigger excessive intestinal gas and bloating during carbohydrate loading.",
+        "targets": [
+          "oligosaccharides",
+          "inulin"
+        ],
+        "optionsBank": [
+          "oligosaccharides",
+          "inulin",
+          "maltodextrins",
+          "amylopectin",
+          "casein"
+        ],
+        "hint": "Identify the fermentable carbohydrate class and bar/shake additive noted in Section 10.1."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A 68.2 kg (150 lb) distance runner has a 7:00 a.m. marathon start and cannot practically wake up at 3:00 a.m. to eat a large meal. Design a practical precompetition feeding and hydration plan grounded in Section 10.1 and Table 10.1.",
+        "model": "Because waking 4 hours prior at 3:00 a.m. sacrifices sleep, the runner should practice eating a small, familiar, low-fat, low-fiber meal 1 to 2 hours before the 7:00 a.m. start while relying on during-race carbohydrate intake. At >=1 hour prior, target 0.5 g/kg carbohydrate (~34 g CHO, e.g., 1 small banana plus 8 oz sports drink) or liquid/gel/gummy sources that empty rapidly, and sip 3–5 ml/kg fluid if not fully hydrated (aiming for USG <1.020). At 2 hours prior (5:00 a.m.), target ~1 g/kg CHO (~68 g CHO) with 5–7 ml/kg fluid, avoiding sugar alcohols (sorbitol, mannitol) and untested foods.",
+        "criteria": [
+          "Recognizes the sleep-versus-feeding trade-off for early 7 a.m. starts and recommends practicing a 1–2 hour pre-race feeding.",
+          "Applies Table 10.1 doses: 0.5 g/kg CHO (>=1 h) or 1 g/kg CHO (2 h) with appropriate fluid volumes (3–5 or 5–7 ml/kg) and USG <1.020.",
+          "Specifies familiar, low-fat, low-fiber, rapidly emptying sources (liquids/gels/gummies) and avoidance of sugar alcohols."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why a female endurance athlete habitually consuming 2,000 kcal/day might fail to supercompensate glycogen on a '75% carbohydrate' loading diet, and describe how to correct her protocol.",
+        "model": "Percentage-based carbohydrate targets can fail when total energy intake is too low (<2,400 kcal/day). At 2,000 kcal/day, 75% carbohydrate provides only 1,500 kcal or 375 g of carbohydrate—often ~6.4 g/kg or less, which falls below the 8–10 g/kg/day threshold needed for glycogen supercompensation. Research shows women have equal enzymatic capacity to store and use glycogen per kilogram as men when total calories and absolute carbohydrate reach >=8 g/kg/day (e.g., increasing total calories by ~34% or above 2,400 kcal/day to deliver 8–10 g/kg/day for 3 days alongside a taper).",
+        "criteria": [
+          "Identifies low habitual energy intake (<2,400 kcal/day) as the barrier that keeps absolute carbohydrate below 8–10 g/kg/day.",
+          "Cites research showing women fail to supercompensate at ~6.4 g/kg despite 75% CHO, but succeed when total calories and CHO reach ~8.14 g/kg.",
+          "Notes that enzymatic glycogen utilization and 4-hour postexercise storage per kg do not differ by sex."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "During competition, athletes should consume enough fluid to prevent water weight losses exceeding what percentage of body weight?",
+        "opts": [
+          "0.5%",
+          "1%",
+          "2%",
+          "5%"
+        ],
+        "correct": 2,
+        "rationale": "Athletes should consume enough fluid during exercise to prevent water weight losses exceeding 2% of body weight, helping prevent overheating, dehydration, and heat illness."
+      },
+      {
+        "id": 2,
+        "q": "Why is a 6% to 8% carbohydrate concentration often ideal in a sports drink even though the broader acceptable range is 5% to 10%?",
+        "opts": [
+          "Concentrations below 6% cannot be absorbed in the small intestine",
+          "Concentrations above 8% delay gastric emptying and can cause stomach discomfort",
+          "Concentrations above 8% eliminate all sodium absorption",
+          "Concentrations between 6% and 8% double fat oxidation"
+        ],
+        "correct": 1,
+        "rationale": "Sports drinks containing more than 8% carbohydrate delay gastric emptying from the stomach, which can cause stomach discomfort; therefore, 6% to 8% is often ideal."
+      },
+      {
+        "id": 3,
+        "q": "What is the maximum exogenous oxidation rate of a single carbohydrate such as glucose during prolonged aerobic endurance exercise?",
+        "opts": [
+          "0.3–0.5 g/min",
+          "1.0–1.1 g/min",
+          "1.8–2.0 g/min",
+          "3.0–3.5 g/min"
+        ],
+        "correct": 1,
+        "rationale": "Exogenous oxidation of a single carbohydrate like glucose does not exceed 1.0 to 1.1 g per minute due to intestinal glucose transporter saturation and bloodstream delivery limits."
+      },
+      {
+        "id": 4,
+        "q": "Which group of carbohydrates oxidizes 25% to 50% more slowly than glucose, sucrose, maltose, maltodextrins, and amylopectin?",
+        "opts": [
+          "Fructose, galactose, and amylose",
+          "Dextrose, sucrose, and maltodextrin",
+          "Amylopectin, maltose, and glucose",
+          "Glycogen, dextrose, and sucrose"
+        ],
+        "correct": 0,
+        "rationale": "Glucose, sucrose, maltose, maltodextrins, and amylopectin oxidize quickly, whereas fructose, galactose, and amylose oxidize 25% to 50% more slowly."
+      },
+      {
+        "id": 5,
+        "q": "For events lasting approximately 1 hour, what effect does simply rinsing a carbohydrate solution through the mouth without swallowing have on performance?",
+        "opts": [
+          "Reduces performance by 2% to 3% due to insulin spikes",
+          "Improves performance by 2% to 3%, presumably via central nervous system mechanisms",
+          "Has no effect unless at least 60 g is swallowed",
+          "Depletes liver glycogen faster"
+        ],
+        "correct": 1,
+        "rationale": "Simply rinsing carbohydrates through the mouth without ingesting them improves ~1-hour performance by 2% to 3%, presumably by stimulating the central nervous system."
+      },
+      {
+        "id": 6,
+        "q": "Because tennis players can lose >2.5 L of fluid per hour and cannot drink continuously, what fluid volume is recommended per changeover?",
+        "opts": [
+          "50–100 ml",
+          "200–400 ml (6.8–13.5 oz)",
+          "600–800 ml",
+          "1,000–1,200 ml"
+        ],
+        "correct": 1,
+        "rationale": "Tennis players are advised to consume 200 to 400 ml (6.8–13.5 oz) per changeover, with some coming from a carbohydrate-electrolyte sports drink."
+      },
+      {
+        "id": 7,
+        "q": "In the 90-minute intermittent shuttle test mimicking soccer, how did a 6.4% carbohydrate-electrolyte drink (52 g CHO/h) affect late-game skill performance compared with placebo?",
+        "opts": [
+          "Both groups declined by 15%",
+          "Skill declined by 3% in the CHO trial versus 15% in the placebo trial",
+          "Skill improved by 50% in the placebo trial",
+          "There was no difference in skill performance"
+        ],
+        "correct": 1,
+        "rationale": "In the carbohydrate-electrolyte trial, skill performance declined by only 3% in the final 15–30 minutes compared with a 15% decline in the placebo trial."
+      },
+      {
+        "id": 8,
+        "q": "In the four-quarter intermittent shuttle study mimicking soccer or basketball (with 6% CHO pre and 18% CHO at halftime), how much longer did the carbohydrate-supplemented subjects run to fatigue?",
+        "opts": [
+          "10% longer",
+          "22% longer",
+          "37% longer",
+          "65% longer"
+        ],
+        "correct": 2,
+        "rationale": "Subjects receiving the carbohydrate-electrolyte beverage ran 37% longer in the shuttle run to fatigue, sprinted faster in a 20 m fourth-quarter sprint, and performed better on whole-body motor skills."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which specifications match the optimal adult sports drink recommended by the Institute of Medicine for prolonged hot-weather activity? (Select all that apply)",
+        "opts": [
+          "20 to 30 mEq/L sodium (460–690 mg/L with chloride as the anion)",
+          "2 to 5 mEq/L potassium (78–195 mg/L)",
+          "5% to 10% carbohydrate concentration (6%–8% often ideal)",
+          "15% to 20% carbohydrate concentration for faster gastric emptying"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The IOM sports drink profile is 20–30 mEq/L Na, 2–5 mEq/L K, and 5%–10% CHO (6%–8% ideal); >8% CHO delays gastric emptying."
+      },
+      {
+        "id": 2,
+        "q": "Which statements match the American Academy of Pediatrics (AAP) fluid guidelines for children and adolescents? (Select all that apply)",
+        "opts": [
+          "40 kg (88 lb) children should drink 5 oz (148 ml) every 20 minutes during practice",
+          "60 kg (132 lb) adolescents should drink 9 oz (256 ml) every 20 minutes even without thirst",
+          "A 15–20 mmol/L NaCl flavored beverage increases voluntary hydration by 90% over unflavored water",
+          "9 oz boluses never cause stomach distress and should never be adjusted"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "AAP recommends 5 oz/20 min for 40 kg children, 9 oz/20 min for 60 kg adolescents, and 15–20 mmol/L NaCl (+90% voluntary intake), while noting 9 oz at once may require individual adjustment for stomach comfort."
+      },
+      {
+        "id": 3,
+        "q": "Why should endurance athletes ingest multiple types of carbohydrates (e.g., glucose + fructose) rather than a single sugar during prolonged exercise? (Select all that apply)",
+        "opts": [
+          "Each carbohydrate type uses a different intestinal transport system",
+          "Combining sugars overcomes single-transporter saturation above ~1.0–1.1 g/min",
+          "Dual sugars (e.g., 1.8 g/min glucose+fructose) improve exogenous oxidation and cycling time-trial performance",
+          "Fructose completely prevents all gastrointestinal symptoms in athletes with IBS"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Distinct intestinal transporters allow higher absorption and oxidation (e.g., 1.8 g/min), improving 100 km and post-120 min time trials; however, fructose can actually trigger GI symptoms in some athletes, especially those with IBS."
+      },
+      {
+        "id": 4,
+        "q": "Which statements are accurate regarding carbohydrate use in strength, power, and intermittent sports? (Select all that apply)",
+        "opts": [
+          "Single bouts of resistance training significantly deplete muscle glycogen",
+          "Low muscle glycogen impairs force production and isometric strength",
+          "Carbohydrate supplementation during prolonged tennis improves stroke velocity, precision, and error rate",
+          "Adding protein to carbohydrate gels consistently improves calorie-matched cycling time-trial performance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Resistance training depletes glycogen and low glycogen impairs force/isometric strength; CHO improves tennis stroke quality; however, calorie-matched cycling time-trial studies showed no difference between CHO and CHO+PRO."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During intense endurance training, athletes can burn 600 to 1,200 calories or more per hour, and consuming 30 to 90 g/h of multiple carbohydrates helps extend time to exhaustion.",
+        "ans": true,
+        "feedback": "True. Intense athletes burn 600–1,200+ kcal/h, and 28–144 g/h (typically 30–90 g/h of multiple carbohydrate types) spares glycogen and extends time to exhaustion."
+      },
+      {
+        "id": 2,
+        "q": "Because fructose is always completely absorbed in the small intestine, athletes with irritable bowel syndrome tolerate high-fructose sports drinks better than glucose-only drinks.",
+        "ans": false,
+        "feedback": "False. Fructose is incompletely absorbed by some individuals—especially those with irritable bowel syndrome—causing bloating, gas, and abdominal discomfort, so athletes should test fructose tolerance in practice."
+      },
+      {
+        "id": 3,
+        "q": "In the 6-set single-leg knee extension study at 70% 1RM, consuming 1.5 g/kg carbohydrate immediately and 1 hour postexercise restored muscle glycogen to 91% by 6 hours, compared with only 75% with water alone.",
+        "ans": true,
+        "feedback": "True. Knee extensions depleted glycogen to 71%; 1.5 g/kg CHO immediately and 1 hour post restored glycogen to 91% at 6 hours, versus 75% with water."
+      },
+      {
+        "id": 4,
+        "q": "In soccer players given 5 ml/kg of a 6.9% glucose-polymer drink 15 minutes pre-match and at halftime, tackling, heading, dribbling, and shooting all improved significantly.",
+        "ans": false,
+        "feedback": "False. That 6.9% glucose-polymer protocol showed no difference in tackling, heading, dribbling, or shooting, whereas other protocols with pre-match plus q15-minute dosing improved dribbling, precision, and late-game skill retention."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Exogenous oxidation of a single carbohydrate such as glucose plateaus at **1.0–1.1 g/min**, whereas combining glucose and fructose at **1.8 g/min** utilizes separate intestinal transporters.",
+        "targets": [
+          "1.0–1.1 g/min",
+          "1.8 g/min"
+        ],
+        "optionsBank": [
+          "1.0–1.1 g/min",
+          "1.8 g/min",
+          "0.3–0.5 g/min",
+          "3.0 g/min",
+          "5.0 g/min"
+        ],
+        "hint": "Recall the single-sugar oxidation ceiling and the dual-sugar cycling time-trial rate."
+      },
+      {
+        "id": 2,
+        "statement": "During prolonged hot-weather activity, the IOM recommends sports drinks with **20–30 mEq/L** sodium, **2–5 mEq/L** potassium, and 5%–10% carbohydrate.",
+        "targets": [
+          "20–30 mEq/L",
+          "2–5 mEq/L"
+        ],
+        "optionsBank": [
+          "20–30 mEq/L",
+          "2–5 mEq/L",
+          "5–10 mEq/L",
+          "50–70 mEq/L",
+          "10–15 mEq/L"
+        ],
+        "hint": "Check the IOM sodium and potassium milliequivalent ranges per liter."
+      },
+      {
+        "id": 3,
+        "statement": "For athletes competing in events lasting approximately 1 hour, simply **mouth rinsing** carbohydrates without ingesting them can improve performance by **2% to 3%** via central nervous system effects.",
+        "targets": [
+          "mouth rinsing",
+          "2% to 3%"
+        ],
+        "optionsBank": [
+          "mouth rinsing",
+          "2% to 3%",
+          "carbohydrate loading",
+          "10% to 15%",
+          "22%"
+        ],
+        "hint": "Identify the non-ingestive carbohydrate strategy and its typical performance gain."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the physiological rationale for using a multi-transportable carbohydrate sports drink (e.g., glucose + fructose) at 6%–8% concentration during a 3-hour cycling race, and note one GI precaution.",
+        "model": "At 6%–8% carbohydrate, the sports drink avoids the delayed gastric emptying and stomach discomfort associated with concentrations >8% while supplying 20–30 mEq/L sodium and 2–5 mEq/L potassium to prevent >2% dehydration. Because single-sugar intestinal transporters saturate at ~1.0–1.1 g/min of exogenous glucose oxidation, combining glucose (or maltodextrin) with fructose engages distinct intestinal transport pathways, increasing absorption and total exogenous oxidation (e.g., up to 1.8 g/min) to spare glycogen and improve late-race time-trial performance. As a precaution, because some athletes—particularly those with irritable bowel syndrome—incompletely absorb fructose, the athlete must test the drink in training first.",
+        "criteria": [
+          "Explains why 6%–8% avoids the delayed gastric emptying seen above 8% carbohydrate.",
+          "Explains intestinal transporter saturation (~1.0–1.1 g/min) and how dual transporters (glucose + fructose) raise exogenous oxidation.",
+          "Identifies incomplete fructose absorption / IBS GI risk and recommends testing in practice."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the AAP during-practice hydration guidelines for a 40 kg child and a 60 kg adolescent, including how beverage composition affects voluntary drinking and what practical adjustment may be needed.",
+        "model": "The American Academy of Pediatrics recommends scheduled drinking every 20 minutes even when athletes do not feel thirsty: 5 oz (148 ml) of cold water or a flavored salted beverage for a 40 kg (88 lb) child, and 9 oz (256 ml) every 20 minutes for a 60 kg (132 lb) adolescent. Adding 15–20 mmol/L sodium chloride (1 g per 2 pints) to a flavored beverage increases voluntary hydration by 90% compared with unflavored water. However, because 9 oz at one time is a large volume for an adolescent and may cause stomach distress, coaches should adjust bolus sizes individually.",
+        "criteria": [
+          "States exact AAP volumes: 5 oz (148 ml) for 40 kg child and 9 oz (256 ml) for 60 kg adolescent every 20 minutes regardless of thirst.",
+          "Cites 15–20 mmol/L NaCl increasing voluntary hydration by 90% over unflavored water.",
+          "Notes that 9 oz may cause GI distress in adolescents and requires individual adjustment."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which statement accurately describes the two phases of postexercise glycogen synthesis?",
+        "opts": [
+          "Phase 1 (30–60 min) is insulin-dependent and slow; Phase 2 is insulin-independent and rapid",
+          "Phase 1 (30–60 min) is insulin-independent and rapid; Phase 2 is slower and lasts several hours",
+          "Both phases require high insulin levels and complete rest for 48 hours",
+          "Phase 1 occurs only in the liver and Phase 2 occurs only in fat tissue"
+        ],
+        "correct": 1,
+        "rationale": "Glycogen synthesis occurs first via a rapid, insulin-independent phase lasting 30–60 minutes, followed by a slower phase lasting several hours."
+      },
+      {
+        "id": 2,
+        "q": "What postexercise carbohydrate intake rate maximizes rapid glycogen synthesis for up to 5 hours when consumed immediately after exercise and every 15–60 minutes?",
+        "opts": [
+          "0.2–0.5 g/kg/h",
+          "1.0–1.85 g/kg/h",
+          "3.0–4.0 g/kg/h",
+          "8.0–10.0 g/kg/h"
+        ],
+        "correct": 1,
+        "rationale": "Rapid glycogen synthesis is achieved with 1.0 to 1.85 g of carbohydrate per kilogram body weight per hour consumed immediately postexercise and every 15–60 minutes for up to 5 hours."
+      },
+      {
+        "id": 3,
+        "q": "When athletes have >24 hours to recover after a 2-hour glycogen-depleting cycling bout, how does waiting 2 hours to begin eating high-glycemic carbohydrate meals affect 8-hour and 24-hour glycogen resynthesis?",
+        "opts": [
+          "It reduces 24-hour glycogen by 50%",
+          "The rate of glycogen resynthesis is the same at 8 hours and 24 hours",
+          "It completely prevents glycogen resynthesis",
+          "It doubles muscle protein breakdown"
+        ],
+        "correct": 1,
+        "rationale": "Athletes receiving meals immediately or starting 2 hours postexercise achieved the same glycogen resynthesis at 8 and 24 hours, meaning >24 h recovery allows flexible timing if total CHO is adequate."
+      },
+      {
+        "id": 4,
+        "q": "Following a bout of concentric or eccentric resistance exercise, how long does muscle protein synthesis remain elevated above resting levels?",
+        "opts": [
+          "Up to 3 hours only",
+          "Up to 12 hours",
+          "Up to 48 hours (+112% at 3 h, +65% at 24 h, +34% at 48 h)",
+          "Up to 7 days"
+        ],
+        "correct": 2,
+        "rationale": "Mixed muscle protein synthesis increased +112% at 3 hours, +65% over 24 hours, and +34% over 48 hours, whereas muscle breakdown (+31% at 3 h, +18% at 24 h) returned to baseline by 48 hours."
+      },
+      {
+        "id": 5,
+        "q": "What dose of a fast, high-quality, leucine-rich protein maximally stimulates acute muscle protein synthesis after resistance training in younger adults versus older adults?",
+        "opts": [
+          "10 g in younger adults; 20 g in older adults",
+          "20–25 g (2–3 g leucine) in younger adults; >=40 g in older adults",
+          "50 g in younger adults; 15 g in older adults",
+          "5 g in younger adults; 10 g in older adults"
+        ],
+        "correct": 1,
+        "rationale": "Maximal acute stimulation occurs with 20–25 g of fast, high-quality protein (8.5–10 g EAA, 2–3 g leucine or 0.05 g/kg leucine) in younger adults, while >=40 g may be required in older adults."
+      },
+      {
+        "id": 6,
+        "q": "In the 16-week linear resistance training study where 23 young men consumed 30 g of milk protein (24 g casein, 6 g whey, 2.8 g leucine) daily, what did the authors find regarding acute 6-hour MPS and long-term hypertrophy?",
+        "opts": [
+          "Acute 6-hour MPS predicted 100% of individual hypertrophy",
+          "There was no relationship between the acute 6-hour MPS rise and muscle hypertrophy",
+          "Milk protein prevented all hypertrophy",
+          "Casein blocked whey absorption"
+        ],
+        "correct": 1,
+        "rationale": "The authors found no relationship between the acute 6-hour rise in MPS and 16-week hypertrophy, noting MPS changes were not uniform and acute MPS is not the sole predictor of muscle growth."
+      },
+      {
+        "id": 7,
+        "q": "Why do children NOT need to follow the same 20–30 g per-meal leucine-driven protein guidelines as adults?",
+        "opts": [
+          "Children cannot digest leucine",
+          "In children, the drive for protein synthesis is regulated by insulin and calorie intake rather than leucine",
+          "Children have zero muscle protein turnover",
+          "Children only synthesize protein during sleep"
+        ],
+        "correct": 1,
+        "rationale": "In children, protein synthesis is regulated by insulin and calorie intake rather than leucine, so they can consume smaller amounts of protein spread throughout the day."
+      },
+      {
+        "id": 8,
+        "q": "According to Table 10.3, what are the daily protein needs for weightlifting versus elite endurance athletes?",
+        "opts": [
+          "Weightlifting: 0.8 g/kg; Elite endurance: 0.8 g/kg",
+          "Weightlifting: 1.5–2.0 g/kg; Elite endurance: >1.6 g/kg",
+          "Weightlifting: 3.5–4.0 g/kg; Elite endurance: 0.5 g/kg",
+          "Weightlifting: 1.0–1.1 g/kg; Elite endurance: 2.5–3.0 g/kg"
+        ],
+        "correct": 1,
+        "rationale": "Table 10.3 specifies 1.5–2.0 g/kg/day for weightlifting and >1.6 g/kg/day for elite endurance athletes (with 1.0–1.1 g/kg/day for low-to-moderate endurance)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors influence or delay postexercise glycogen resynthesis? (Select all that apply)",
+        "opts": [
+          "Strenuous muscle-damaging events such as a marathon delay glycogen resynthesis",
+          "Adding protein accelerates glycogen storage when carbohydrate intake is <1.2 g/kg/h",
+          "In a 22-hour soccer recovery test, 10 g/kg CHO improved intermittent running capacity over fat/protein",
+          "Carbohydrate alone directly stimulates myofibrillar protein synthesis without amino acids"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Muscle damage (e.g., marathons) delays resynthesis, protein boosts glycogen storage when CHO <1.2 g/kg/h, and 10 g/kg CHO over 22 h improved 20 m shuttle capacity; however, carbohydrate attenuates MPB rather than stimulating MPS."
+      },
+      {
+        "id": 2,
+        "q": "Which statements are true regarding protein and leucine after endurance exercise? (Select all that apply)",
+        "opts": [
+          "After 100 min cycling, 23 g PRO / 5 g leucine raised FSR +33% and 70 g PRO / 15 g leucine raised FSR +51% over control",
+          "Delaying protein intake after endurance exercise by 3 hours blunts its anabolic effects",
+          "Adding protein to carbohydrate improves performance in a subsequent intermittent bout within 4 hours",
+          "In elite orienteers, 3.0 g/kg/day PRO improved 4 km run performance and lowered muscle breakdown vs. 1.8 g/kg/day CHO-only"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Both protein–leucine doses raised FSR, a 3-hour delay blunted anabolic effects, and orienteers improved 4 km performance; however, adding protein does not improve subsequent performance within a 4-hour recovery window."
+      },
+      {
+        "id": 3,
+        "q": "Which guidelines apply to post-resistance training protein and carbohydrate timing? (Select all that apply)",
+        "opts": [
+          "30–100 g of carbohydrate sufficiently reduces acute muscle protein breakdown",
+          "A protein dose providing 2–3 g leucine (0.05 g/kg) maximally stimulates MPS in younger adults",
+          "Rice protein matched for leucine content stimulates MPS comparably to whey",
+          "Adults should eat 20–30 g of protein every 3–4 hours because meal anabolism lasts 3–5 hours while muscle sensitivity lasts 24–48 hours"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements are directly supported by Section 10.1: 30–100 g CHO blunts MPB, 2–3 g leucine maximizes MPS, leucine-matched rice protein matches whey, and 20–30 g PRO every 3–4 h leverages the 24–48 h sensitivity window."
+      },
+      {
+        "id": 4,
+        "q": "Which nutrition strategies are recommended for athletes performing concurrent endurance and strength training to manage exercise interference? (Select all that apply)",
+        "opts": [
+          "Consume carbohydrate after endurance exercise and prelift to suppress skeletal muscle breakdown",
+          "Consume protein after endurance exercise and prelift or during prolonged (>2 h) lifting sessions",
+          "Avoid all carbohydrates on concurrent training days",
+          "Recognize that back-to-back endurance and strength sessions can blunt strength gains compared with strength training alone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Exercise interference blunts strength gains; consuming CHO post-endurance/prelift suppresses breakdown and protein post-endurance and pre-/intra-lift (>2 h) supports MPS."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "After prolonged endurance exercise, consuming protein increases the rate of glycogen storage even when carbohydrate intake is already >=1.2 g/kg/h.",
+        "ans": false,
+        "feedback": "False. Protein increases the rate of glycogen storage specifically when carbohydrate intake is inadequate (<1.2 g/kg/h)."
+      },
+      {
+        "id": 2,
+        "q": "Although muscle protein breakdown increases after resistance exercise, muscle protein synthesis plays a much bigger role in overall net protein balance.",
+        "ans": true,
+        "feedback": "True. While MPB contributes to protein balance (and 30–100 g CHO reduces it), MPS plays a much larger role in determining net protein balance."
+      },
+      {
+        "id": 3,
+        "q": "In Table 10.3, gymnastics and wrestling athletes who restrict calories may require approximately 2.0 g/kg/day of protein.",
+        "ans": true,
+        "feedback": "True. Although specific pre/post studies are lacking for wrestling and gymnastics, dietary calorie restriction increases protein needs to ~2.0 g/kg/day."
+      },
+      {
+        "id": 4,
+        "q": "A 30 g dose of milk protein provides approximately 24 g of whey protein, 6 g of casein, and 2.8 g of leucine.",
+        "ans": false,
+        "feedback": "False. Thirty grams of milk protein provides an estimated 24 g of casein, 6 g of whey protein, and 2.8 g of leucine."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Glycogen synthesis begins with a rapid **insulin-independent** phase lasting **30 to 60 minutes**, followed by a slower phase lasting several hours.",
+        "targets": [
+          "insulin-independent",
+          "30 to 60 minutes"
+        ],
+        "optionsBank": [
+          "insulin-independent",
+          "30 to 60 minutes",
+          "insulin-dependent",
+          "4 to 6 hours",
+          "10 to 15 minutes"
+        ],
+        "hint": "Recall the hormonal independence and duration of Phase 1 glycogen resynthesis."
+      },
+      {
+        "id": 2,
+        "statement": "Maximal acute muscle protein synthesis in younger adults requires **20–25 g** of fast, high-quality protein delivering **2–3 g** of leucine (0.05 g/kg).",
+        "targets": [
+          "20–25 g",
+          "2–3 g"
+        ],
+        "optionsBank": [
+          "20–25 g",
+          "2–3 g",
+          "40–50 g",
+          "10–15 g",
+          "0.5–1.0 g"
+        ],
+        "hint": "Check the young-adult protein and leucine thresholds."
+      },
+      {
+        "id": 3,
+        "statement": "Because a meal's anabolic effect lasts **3–5 hours** while resistance training elevates amino acid sensitivity for **24–48 hours**, adults should eat 20–30 g of protein every 3–4 hours.",
+        "targets": [
+          "3–5 hours",
+          "24–48 hours"
+        ],
+        "optionsBank": [
+          "3–5 hours",
+          "24–48 hours",
+          "30–60 minutes",
+          "72–96 hours",
+          "1–2 hours"
+        ],
+        "hint": "Compare the duration of a single meal's anabolic effect with post-lifting muscle sensitivity."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare postcompetition glycogen resynthesis strategies for an athlete with <24 hours before their next session (e.g., two-a-day training or tournament play) versus an athlete with >24 hours to recover.",
+        "model": "When an athlete has <24 hours to recover (such as two-a-day practices or tournament games), they should ingest 1.0–1.85 g/kg/h of higher-glycemic carbohydrate immediately postexercise and every 15–60 minutes for up to 5 hours to capitalize on the rapid 30–60 minute insulin-independent synthesis phase (e.g., 1.5 g/kg immediately and 1 h post restored 91% of glycogen by 6 h). Conversely, if >24 hours separate sessions, delaying carbohydrate intake by 2 hours yields identical 8-hour and 24-hour glycogen resynthesis as long as total 24-hour carbohydrate intake is sufficient—though muscle-damaging events like marathons can still delay resynthesis.",
+        "criteria": [
+          "Specifies 1.0–1.85 g/kg/h immediately and every 15–60 min (up to 5 h) for <24 h recovery, citing the 30–60 min insulin-independent phase.",
+          "Explains that with >24 h recovery, waiting 2 hours produces the same 8 h and 24 h glycogen levels when total daily CHO is adequate.",
+          "Notes that strenuous muscle-damaging events (e.g., marathon) delay glycogen resynthesis."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how carbohydrate and protein work together to optimize net protein balance after resistance exercise, including exact dosage targets for a younger adult versus an older adult.",
+        "model": "Net protein balance equals muscle protein synthesis (MPS) minus muscle protein breakdown (MPB). Although carbohydrate does not stimulate MPS, 30–100 g of carbohydrate attenuates acute post-resistance MPB. Meanwhile, MPS (the dominant driver of net protein balance) is maximally stimulated by 20–25 g of fast, high-quality protein (8.5–10 g EAA) containing 2–3 g leucine (0.05 g/kg) in younger adults, whereas older adults require >=40 g. Adults should continue eating 20–30 g of protein every 3–4 hours across the 24–48 hour post-training sensitivity window.",
+        "criteria": [
+          "Distinguishes roles: 30–100 g CHO reduces MPB, while high-leucine protein drives MPS (the larger determinant of net balance).",
+          "States exact protein/leucine thresholds: 20–25 g (2–3 g leucine) for younger adults vs. >=40 g for older adults.",
+          "Recommends 20–30 g protein every 3–4 hours across the 24–48 hour sensitivity window."
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "For aerobic endurance athletes training 90 minutes or more per day, what are the recommended daily carbohydrate and protein intakes?",
+        "opts": [
+          "5–6 g/kg/day CHO and 0.8 g/kg/day PRO",
+          "8–10 g/kg/day CHO and 1.0–1.6 g/kg/day PRO",
+          "3–4 g/kg/day CHO and 2.5–3.0 g/kg/day PRO",
+          "12–15 g/kg/day CHO and 0.5–0.8 g/kg/day PRO"
+        ],
+        "correct": 1,
+        "rationale": "Aerobic endurance athletes training >=90 min/day should consume 8–10 g/kg/day carbohydrate and 1.0–1.6 g/kg/day protein."
+      },
+      {
+        "id": 2,
+        "q": "As a general post-endurance guideline, at least how much protein should be consumed within what time window after endurance exercise?",
+        "opts": [
+          "At least 10 g within 3 hours (sooner may be better)",
+          "At least 60 g within 30 minutes",
+          "At least 5 g within 12 hours",
+          "Protein is unnecessary after endurance exercise"
+        ],
+        "correct": 0,
+        "rationale": "At least 10 g of protein should be consumed within 3 hours after endurance exercise (sooner may be better), alongside ~1.5 g/kg carbohydrate within 30 minutes."
+      },
+      {
+        "id": 3,
+        "q": "What are the general daily carbohydrate and protein recommendations for strength/speed athletes, even if their training includes an aerobic endurance component?",
+        "opts": [
+          "8–10 g/kg/day CHO and 1.0–1.2 g/kg/day PRO",
+          "5–6 g/kg/day CHO and 1.4–1.7 g/kg/day PRO",
+          "2–3 g/kg/day CHO and 2.5–3.0 g/kg/day PRO",
+          "10–12 g/kg/day CHO and 0.8–1.0 g/kg/day PRO"
+        ],
+        "correct": 1,
+        "rationale": "Strength and speed athletes should consume 5–6 g/kg/day carbohydrate and 1.4–1.7 g/kg/day protein."
+      },
+      {
+        "id": 4,
+        "q": "When a strength athlete trains in a fasted state (first thing in the morning or >3 hours after the last protein-rich meal), within how many minutes postexercise should they consume protein?",
+        "opts": [
+          "Within 30 minutes",
+          "Within 4 hours",
+          "Within 8 hours",
+          "Timing has no effect in a fasted state"
+        ],
+        "correct": 0,
+        "rationale": "If resistance exercise is performed in a fasted state (>3 hours after the last protein-rich meal), protein should be consumed within 30 minutes after the session; if fed preexercise, the window is considerably longer."
+      },
+      {
+        "id": 5,
+        "q": "How much carbohydrate after resistance training can reduce muscle protein breakdown, and what upper range is recommended after muscle-damaging exercise?",
+        "opts": [
+          "As little as 5 g; up to 15 g",
+          "As little as 30 g; 30–100 g of high-glycemic CHO after muscle-damaging exercise",
+          "At least 200 g; up to 500 g",
+          "0 g; carbohydrate increases protein breakdown"
+        ],
+        "correct": 1,
+        "rationale": "As little as 30 g of carbohydrate after training may reduce muscle breakdown, and 30–100 g of high-glycemic carbohydrate is recommended after muscle-damaging exercise."
+      },
+      {
+        "id": 6,
+        "q": "For hypertrophy, how frequently should adult athletes eat meals containing at least 20 to 30 g of a higher-leucine protein?",
+        "opts": [
+          "Once every 12 hours",
+          "Every 3 to 4 hours",
+          "Only immediately after training",
+          "Every 60 minutes around the clock"
+        ],
+        "correct": 1,
+        "rationale": "For hypertrophy, adult athletes should eat meals containing at least 20–30 g of higher-leucine protein every 3 to 4 hours."
+      },
+      {
+        "id": 7,
+        "q": "When should strength/power athletes consume higher-glycemic carbohydrates immediately following weightlifting or strength competitions?",
+        "opts": [
+          "Only when they have >72 hours before their next session",
+          "If they must compete or train again within the 24-hour period after the initial competition",
+          "Never, because high-GI carbohydrates impair strength",
+          "Only if they weigh over 100 kg"
+        ],
+        "correct": 1,
+        "rationale": "Because low glycogen impairs muscle force, strength/power athletes should consume higher-glycemic carbohydrates immediately post-competition if they must compete or train again within 24 hours."
+      },
+      {
+        "id": 8,
+        "q": "Which four nutrition pillars are highlighted for Muscular Endurance in the performance-goal guidelines?",
+        "opts": [
+          "Prevent >2% water weight loss, use CHO-electrolyte drinks during prolonged play (especially post-overnight fast), fully replace glycogen, and consume post-training protein",
+          "Fast for 12 hours pre-event, restrict fluids, avoid carbohydrate, and take 40 g fat post-event",
+          "Consume 15% CHO sports drinks, skip electrolytes, delay protein 6 hours, and avoid meals",
+          "Use only water during 3-hour events and eat high-fiber meals 30 minutes prior"
+        ],
+        "correct": 0,
+        "rationale": "Muscular endurance guidelines emphasize preventing >2% body weight water loss, using a CHO-electrolyte beverage during prolonged play (especially after an overnight fast), fully replacing glycogen, and consuming protein post-training/games."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which guidelines belong to Nutrition for Aerobic Endurance Performance and Recovery? (Select all that apply)",
+        "opts": [
+          "8–10 g/kg/day CHO and 1.0–1.6 g/kg/day PRO",
+          "28–144 g/h of multiple carbohydrate types during prolonged exercise",
+          "~1.5 g/kg CHO within 30 minutes postexercise and >=10 g PRO within 3 hours",
+          "5–6 g/kg/day CHO as the target for >=90 min/day endurance training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Endurance athletes training >=90 min/day need 8–10 g/kg/day CHO (not 5–6 g/kg/day), 1.0–1.6 g/kg/day PRO, 28–144 g/h multi-CHO during prolonged exercise, and ~1.5 g/kg CHO within 30 min + >=10 g PRO within 3 h postexercise."
+      },
+      {
+        "id": 2,
+        "q": "Which recommendations apply to Nutrition for Strength? (Select all that apply)",
+        "opts": [
+          "5–6 g/kg/day carbohydrate and 1.4–1.7 g/kg/day protein",
+          "Supplement CHO before and during competition to maintain strength and minimize breakdown",
+          "20–25 g fast high-leucine (2–3 g) protein (8.5–10 g EAA) for younger adults; >=40 g for older adults",
+          "Immediate postexercise protein is equally critical whether the session was fasted or fed"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Strength athletes target 5–6 g/kg/day CHO, 1.4–1.7 g/kg/day PRO, pre/during CHO, and 20–25 g (younger) or >=40 g (older) fast high-leucine protein; however, the 30-min window is critical if fasted (>3 h), whereas a fed preexercise state extends the window."
+      },
+      {
+        "id": 3,
+        "q": "Which recommendations apply to Nutrition for Hypertrophy? (Select all that apply)",
+        "opts": [
+          "30–100 g of high-glycemic carbohydrates after muscle-damaging exercise to reduce MPB",
+          ">=20–25 g fast high-leucine (2–3 g) protein (younger) or >=40 g (older) post-resistance training",
+          "Meals with at least 20–30 g of higher-leucine protein every 3 to 4 hours",
+          "Avoiding all postworkout carbohydrates to maximize MPS"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Hypertrophy combines 30–100 g high-GI CHO post-damaging exercise (to reduce MPB), >=20–25 g (younger) or >=40 g (older) fast high-leucine protein, and 20–30 g protein meals every 3–4 hours."
+      },
+      {
+        "id": 4,
+        "q": "Which factors determine whether an athlete needs immediate postexercise carbohydrate versus normal 24-hour dietary replenishment? (Select all that apply)",
+        "opts": [
+          "Whether the athlete must train or compete again in <24 hours",
+          "Whether the exercise was performed after an overnight fast",
+          "Total daily carbohydrate sufficiency across the 24-hour period",
+          "The athlete's hair color"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Immediate high-GI carbohydrate is critical when competing/training again in <24 hours or after fasted exercise; if >24 hours separate sessions, a sufficient 24-hour diet restores glycogen."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Strength and speed athletes whose sport includes an aerobic endurance component should reduce their daily protein below 1.4 g/kg/day.",
+        "ans": false,
+        "feedback": "False. Strength/speed athletes should consume 1.4 to 1.7 g/kg/day of protein, even if their sport or training includes an aerobic endurance component."
+      },
+      {
+        "id": 2,
+        "q": "If a strength athlete consumed a protein-rich meal or supplement shortly before lifting, the postexercise time window for protein intake is considerably longer than 30 minutes.",
+        "ans": true,
+        "feedback": "True. The 30-minute postexercise protein target applies to fasted sessions (>3 hours since the last protein-rich meal); a fed state extends the postexercise window."
+      },
+      {
+        "id": 3,
+        "q": "During prolonged training or competition for muscular endurance, a carbohydrate-electrolyte beverage is particularly beneficial if performing after an overnight fast.",
+        "ans": true,
+        "feedback": "True. A carbohydrate-electrolyte beverage delays fatigue and improves performance during prolonged muscular endurance efforts, especially after an overnight fast."
+      },
+      {
+        "id": 4,
+        "q": "Older adults require smaller post-resistance protein doses (10–15 g) than younger adults (20–25 g) to maximally stimulate muscle protein synthesis.",
+        "ans": false,
+        "feedback": "False. Older adults require larger doses (>=40 g) compared with younger adults (20–25 g) to maximally stimulate acute muscle protein synthesis."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Aerobic endurance athletes training >=90 min/day need **8–10 g/kg/day** carbohydrate and **1.0–1.6 g/kg/day** protein.",
+        "targets": [
+          "8–10 g/kg/day",
+          "1.0–1.6 g/kg/day"
+        ],
+        "optionsBank": [
+          "8–10 g/kg/day",
+          "1.0–1.6 g/kg/day",
+          "5–6 g/kg/day",
+          "0.8 g/kg/day",
+          "2.5–3.0 g/kg/day"
+        ],
+        "hint": "Recall the daily endurance macro targets."
+      },
+      {
+        "id": 2,
+        "statement": "Strength/speed athletes should consume **5–6 g/kg/day** carbohydrate and **1.4–1.7 g/kg/day** protein, plus 30–100 g high-GI CHO after muscle-damaging exercise.",
+        "targets": [
+          "5–6 g/kg/day",
+          "1.4–1.7 g/kg/day"
+        ],
+        "optionsBank": [
+          "5–6 g/kg/day",
+          "1.4–1.7 g/kg/day",
+          "8–10 g/kg/day",
+          "0.8–1.0 g/kg/day",
+          "2.0–2.5 g/kg/day"
+        ],
+        "hint": "Check the daily strength/speed carbohydrate and protein ranges."
+      },
+      {
+        "id": 3,
+        "statement": "When resistance exercise is performed in a **fasted state** (>3 h since the last protein meal), athletes should consume 20–25 g (or >=40 g if older) of fast, high-leucine protein within **30 minutes** postexercise.",
+        "targets": [
+          "fasted state",
+          "30 minutes"
+        ],
+        "optionsBank": [
+          "fasted state",
+          "30 minutes",
+          "fed state",
+          "4 hours",
+          "24 hours"
+        ],
+        "hint": "Identify the pre-workout nutritional status that narrows the post-lifting protein window."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Contrast the daily macronutrient and postexercise recovery protocols for an aerobic endurance athlete (>=90 min/day) versus a strength/hypertrophy athlete.",
+        "model": "An aerobic endurance athlete training >=90 min/day targets 8–10 g/kg/day carbohydrate and 1.0–1.6 g/kg/day protein, consumes 28–144 g/h of multi-transportable carbohydrates plus a 5%–10% CHO/electrolyte sports drink during prolonged sessions, and prioritizes ~1.5 g/kg CHO within 30 minutes plus >=10 g protein within 3 hours postexercise. In contrast, a strength/speed athlete targets 5–6 g/kg/day carbohydrate and 1.4–1.7 g/kg/day protein, uses 30–100 g high-GI CHO after muscle-damaging exercise to blunt MPB, and consumes >=20–25 g of fast, high-leucine (2–3 g) protein (or >=40 g for older adults) within 30 minutes if fasted—followed by 20–30 g protein meals every 3–4 hours for hypertrophy.",
+        "criteria": [
+          "Contrasts daily targets: 8–10 g/kg CHO & 1.0–1.6 g/kg PRO (endurance) vs. 5–6 g/kg CHO & 1.4–1.7 g/kg PRO (strength).",
+          "Contrasts postexercise CHO: ~1.5 g/kg within 30 min (endurance) vs. 30–100 g high-GI CHO to blunt MPB (strength/hypertrophy).",
+          "Contrasts postexercise PRO: >=10 g within 3 h (endurance) vs. 20–25 g (younger) / >=40 g (older) fast high-leucine PRO every 3–4 h (strength/hypertrophy)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A 65-year-old masters lifter and a 21-year-old collegiate lifter both complete morning fasted resistance training at 7:00 a.m. Prescribe their immediate postworkout nutrition based on Section 10.1.",
+        "model": "Because both athletes trained in a fasted state (>3 hours since their last protein-rich meal), both should consume protein within 30 minutes after finishing. The 21-year-old should ingest at least 20–25 g of a fast, high-quality, high-leucine protein (providing 8.5–10 g EAA and 2–3 g leucine), whereas the 65-year-old older adult should ingest 40 g or more to maximally stimulate acute muscle protein synthesis. Both should also include 30–100 g of high-glycemic carbohydrate to attenuate muscle protein breakdown (and restore glycogen if training again within 24 hours), then consume 20–30 g protein meals every 3–4 hours.",
+        "criteria": [
+          "Identifies fasted status (>3 h since last protein meal) requiring protein within 30 minutes postexercise.",
+          "Differentiates age-specific protein doses: >=20–25 g (2–3 g leucine) for the 21-year-old vs. >=40 g for the 65-year-old.",
+          "Includes 30–100 g high-GI carbohydrate to attenuate MPB and 20–30 g protein meals every 3–4 hours."
+        ]
+      }
+    ]
+  }
+}

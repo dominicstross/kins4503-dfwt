@@ -1,0 +1,1096 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why are 1-repetition maximum (1RM) tests the maximal strength tests of choice for most strength and conditioning professionals?",
+        "opts": [
+          "They require no expensive equipment and reflect the dynamic ability necessary in sport.",
+          "They isolate single-joint isometric torque at a fixed velocity.",
+          "They eliminate the need for warm-up sets or spotters.",
+          "They measure anaerobic glycolytic capacity over 30 to 90 seconds."
+        ],
+        "correct": 0,
+        "rationale": "Text 13.1 states that 1RM tests do not require expensive equipment and reflect the kind of dynamic ability necessary in sport, making them the preferred maximal strength test."
+      },
+      {
+        "id": 2,
+        "q": "During a standardized 1RM testing protocol, approximately what load is used for the first actual 1RM attempt following warm-up sets?",
+        "opts": [
+          "30% of estimated 1RM",
+          "50% of estimated 1RM",
+          "85% of estimated 1RM",
+          "95% of estimated 1RM"
+        ],
+        "correct": 1,
+        "rationale": "The first actual 1RM attempt is usually performed with approximately 50% of the athlete's estimated 1RM weight, with 1 to 5 minutes of rest between attempts."
+      },
+      {
+        "id": 3,
+        "q": "Within how many attempts after warm-up should a skilled strength and conditioning professional determine an athlete's 1RM load?",
+        "opts": [
+          "1 to 2 attempts",
+          "3 to 5 attempts",
+          "6 to 8 attempts",
+          "8 to 10 attempts"
+        ],
+        "correct": 1,
+        "rationale": "A skilled practitioner should find the athlete's 1RM load within 3 to 5 attempts following warm-up to within a few percentage points of the true value before fatigue detracts from the result."
+      },
+      {
+        "id": 4,
+        "q": "Which formula is used to calculate the Reactive Strength Index (RSI) from a drop jump test?",
+        "opts": [
+          "Jump height multiplied by contact time",
+          "Jump height divided by contact time",
+          "Contact time divided by flight time",
+          "Body weight in newtons multiplied by vertical rise"
+        ],
+        "correct": 1,
+        "rationale": "Text 13.8 specifies calculating the reactive strength index as jump height divided by ground contact time."
+      },
+      {
+        "id": 5,
+        "q": "What is the eccentric utilization ratio?",
+        "opts": [
+          "Peak power divided by minimum interval power in a Wingate test",
+          "Vertical jump height with countermovement divided by static squat jump height",
+          "1RM back squat divided by 1RM power clean",
+          "Standing long jump distance divided by athlete height"
+        ],
+        "correct": 1,
+        "rationale": "Text 13.7 defines the eccentric utilization ratio as the ratio of vertical jump height with countermovement to static vertical (squat) jump height."
+      },
+      {
+        "id": 6,
+        "q": "In the Margaria-Kalamen stair sprint test (13.9), how is power in watts calculated?",
+        "opts": [
+          "P = (w × h) / t",
+          "P = (w × t) / h",
+          "P = h / t",
+          "P = (m × v) × 5"
+        ],
+        "correct": 0,
+        "rationale": "Power in watts equals weight in newtons (lb × 4.45 or kg × 9.807) times vertical height from the 3rd to 9th step in meters divided by time in seconds: P = (w × h) / t."
+      },
+      {
+        "id": 7,
+        "q": "What is the duration and energy system basis of anaerobic capacity tests such as the 300-yard (274 m) shuttle?",
+        "opts": [
+          "1 to 4 seconds; phosphagen system only",
+          "30 to 90 seconds; combined phosphagen and anaerobic glycolytic systems",
+          "3 to 5 minutes; oxidative phosphorylation only",
+          "12 minutes; maximal aerobic speed"
+        ],
+        "correct": 1,
+        "rationale": "Anaerobic capacity reflects the maximal rate of energy production by the combined phosphagen and anaerobic glycolytic energy systems for moderate-duration activities of 30 to 90 seconds."
+      },
+      {
+        "id": 8,
+        "q": "In the YMCA bench press test (13.13), what resistance and metronome cadence are used?",
+        "opts": [
+          "80 lb (36 kg) for males and 35 lb (16 kg) for females at 60 bpm (30 reps/min)",
+          "135 lb (61 kg) for males and 65 lb (29 kg) for females at 40 bpm (20 reps/min)",
+          "50% of 1RM for both sexes at 50 bpm (25 reps/min)",
+          "Body weight for males and 50% body weight for females at 80 bpm (40 reps/min)"
+        ],
+        "correct": 0,
+        "rationale": "The YMCA bench press test uses 80 lb (36 kg) for males and 35 lb (16 kg) for females at a metronome cadence of 60 bpm (30 repetitions per minute: one beat up, one beat down)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the 1RM bench pull (13.2) protocol? (Select all that apply)",
+        "opts": [
+          "The athlete grasps the bar with a closed, pronated grip wider than shoulder-width.",
+          "The head must remain in contact with the bench throughout the test.",
+          "A valid repetition requires the bar to touch the underside of the bench.",
+          "The athlete plants both feet firmly on the floor during the pull.",
+          "The bar is lowered to the hang position with full elbow extension without touching the ground."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "In the 1RM bench pull, the athlete uses a closed pronated grip wider than shoulder-width, keeps the head on the bench, keeps feet off the ground, pulls until the bar touches the underside of the bench, and lowers to full elbow extension without touching the ground."
+      },
+      {
+        "id": 2,
+        "q": "Which parameters are typically calculated from a 30-second Wingate anaerobic cycle ergometer test? (Select all that apply)",
+        "opts": [
+          "Peak power",
+          "Average power",
+          "Fatigue index (ratio of maximum to minimum interval power)",
+          "Maximal oxygen uptake (VO2max)",
+          "Eccentric utilization ratio"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The Wingate test calculates power across 5-second intervals to determine peak power, average power, and a fatigue index (ratio of maximum to minimum interval power)."
+      },
+      {
+        "id": 3,
+        "q": "Which rules apply to the partial curl-up test (13.11)? (Select all that apply)",
+        "opts": [
+          "The athlete assumes a supine position with a 90° knee angle.",
+          "The second tape strip is placed 4.7 in. (12 cm) away for athletes younger than 45 and 3.1 in. (8 cm) for those 45 or older.",
+          "The metronome is set to 40 beats per minute (20 curl-ups per minute).",
+          "The maximum score is 75 continuous repetitions.",
+          "The athlete should flex the neck forcefully to touch the chin to the chest."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The partial curl-up uses a 90° knee angle, age-adjusted tape spacing (4.7 in. <45 yr; 3.1 in. ≥45 yr), 40 bpm cadence (20/min), and a 75-rep maximum while avoiding neck flexion."
+      },
+      {
+        "id": 4,
+        "q": "Which details accurately characterize the push-up test (13.12) standards? (Select all that apply)",
+        "opts": [
+          "For the Army standard, women assume the same starting position as men.",
+          "For the ACSM standard, women start with knees flexed at 90° and ankles crossed.",
+          "For the Army standard, the low position occurs when the upper arms are parallel to the ground.",
+          "For the ACSM standard, males lower until the chest contacts the recorder's vertical fist, while females are suggested to contact a 4-in. (10-cm) foam roller.",
+          "Both Army and ACSM standards are strictly limited to 60 seconds."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The Army standard uses a 2-minute timed test with identical starting positions and upper arms parallel to the ground; the ACSM standard runs continuously to failure with modified knee position and foam roller contact for females."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An athlete who gains body weight during resistance training and achieves the exact same vertical jump height has actually increased power output.",
+        "ans": true,
+        "feedback": "True. Jump height reflects takeoff velocity; propelling a heavier body mass at the same takeoff velocity requires greater mechanical power output."
+      },
+      {
+        "id": 2,
+        "q": "Explosive exercise power tests take approximately 1 second, whereas low-speed maximal strength tests generally require 2 to 4 seconds to complete.",
+        "ans": true,
+        "feedback": "True. Both rely primarily on intramuscular ATP and phosphocreatine, with explosive tests lasting ~1 s and low-speed maximal strength tests lasting 2 to 4 s."
+      },
+      {
+        "id": 3,
+        "q": "Because the power clean has low technical demands, two athletes with equal muscular power capacity will always achieve identical 1RM power clean scores.",
+        "ans": false,
+        "feedback": "False. Text 13.4 notes that because the power clean has high technical demands, two athletes with the same muscular power capacity can differ greatly in tested 1RM."
+      },
+      {
+        "id": 4,
+        "q": "In the 300-yard (274 m) shuttle (13.10), athletes complete six 50-yard round trips between lines 25 yards apart, rest 5 minutes, and record the average of two trials.",
+        "ans": true,
+        "feedback": "True. Six round trips of 50 yards equal 300 yards (274 m), and the average of two trials separated by a 5-minute rest is recorded to the nearest 0.1 second."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the static vertical jump (13.7), the athlete holds a **110°** knee angle for **2 to 3** seconds to remove the countermovement.",
+        "targets": [
+          "110°",
+          "2 to 3"
+        ],
+        "optionsBank": [
+          "110°",
+          "2 to 3",
+          "90°",
+          "5 to 6",
+          "140°"
+        ],
+        "hint": "Holding the squat eliminates elastic stretch-shortening contribution."
+      },
+      {
+        "id": 2,
+        "statement": "In the Reactive Strength Index test (13.8), drop boxes of 20, 30, or 40 cm are placed at least **0.2 m** behind the contact mat, and RSI equals jump height divided by **contact time**.",
+        "targets": [
+          "0.2 m",
+          "contact time"
+        ],
+        "optionsBank": [
+          "0.2 m",
+          "contact time",
+          "1.0 m",
+          "flight time",
+          "body mass"
+        ],
+        "hint": "Shorter ground contact with higher jump height produces a higher RSI."
+      },
+      {
+        "id": 3,
+        "statement": "During the Wingate anaerobic test, resistance proportional to body weight is applied once the athlete reaches **90 to 110** rpm, and power is calculated across **5-second** intervals.",
+        "targets": [
+          "90 to 110",
+          "5-second"
+        ],
+        "optionsBank": [
+          "90 to 110",
+          "5-second",
+          "50 to 60",
+          "15-second",
+          "10-second"
+        ],
+        "hint": "The total Wingate test lasts 30 seconds divided into six equal intervals."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why an athlete who gains 5 kg of lean body mass during a resistance training block yet maintains the same 60 cm vertical jump height has demonstrated an improvement in muscular power.",
+        "model": "Vertical jump height is a function of takeoff velocity. Maintaining the same 60 cm jump height means the athlete generated the same takeoff velocity despite carrying 5 kg of additional body mass. Because power reflects both force and velocity, propelling a heavier body at the same velocity requires greater force and therefore greater mechanical power output.",
+        "criteria": [
+          "Identifies jump height as a function of takeoff velocity.",
+          "Explains that propelling greater mass at the same velocity requires greater force.",
+          "Concludes that mechanical power output increased even though jump height remained constant."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the protocols for the vertical jump (13.6), static vertical jump (13.7), and Reactive Strength Index (13.8), including what additional metric can be derived from comparing the first two tests.",
+        "model": "The vertical jump (13.6) uses a rapid countermovement without a stutter step to measure maximal jump height (wall/chalk or Vertec, best of 3 trials). The static vertical jump (13.7) removes the countermovement by having the athlete hold a 110° knee-angle squat for 2 to 3 seconds before jumping. Dividing countermovement vertical jump height by static squat jump height yields the eccentric utilization ratio. The Reactive Strength Index (13.8) uses drop jumps from 20, 30, or 40 cm boxes onto a contact mat ≥0.2 m away, dividing jump height by ground contact time.",
+        "criteria": [
+          "Distinguishes countermovement vertical jump from the 110° 2–3 s pause in the static vertical jump.",
+          "Identifies the eccentric utilization ratio (countermovement jump / static jump).",
+          "Defines RSI as drop-jump height divided by contact time from 20/30/40 cm boxes."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In what units is aerobic capacity (aerobic power) typically expressed?",
+        "opts": [
+          "Watts per kilogram (W/kg)",
+          "Milliliters of oxygen per kilogram of body weight per minute (ml·kg^-1·min^-1)",
+          "Kilojoules per minute (kJ/min)",
+          "Meters per second squared (m/s^2)"
+        ],
+        "correct": 1,
+        "rationale": "Aerobic capacity is usually expressed as a volume of oxygen consumed per kilogram of body weight per minute (ml·kg^-1·min^-1)."
+      },
+      {
+        "id": 2,
+        "q": "In the Yo-Yo intermittent recovery test (13.16), what are the starting speeds and recovery intervals for IRT1 and IRT2?",
+        "opts": [
+          "IRT1 starts at 10 km/h and IRT2 at 13 km/h, both with a 10-second recovery period across a 5 m jog/turn.",
+          "IRT1 starts at 8 km/h and IRT2 at 10 km/h, both with a 30-second passive rest.",
+          "IRT1 starts at 12 km/h and IRT2 at 15 km/h, with no recovery period.",
+          "IRT1 starts at 10 km/h and IRT2 at 13 km/h, with a 60-second recovery period."
+        ],
+        "correct": 0,
+        "rationale": "Both IRT1 and IRT2 consist of 2 × 20 m shuttle runs interspersed with a 10-second recovery period (5 m behind the start line), with IRT1 starting at 10 km/h (recommended) and IRT2 at 13 km/h."
+      },
+      {
+        "id": 3,
+        "q": "How is VO2max estimated from the Maximal Aerobic Speed (MAS) test (13.17)?",
+        "opts": [
+          "VO2max = 2.0 × MAS",
+          "VO2max = 3.5 × MAS",
+          "VO2max = 5.0 × MAS",
+          "VO2max = MAS / 3.5"
+        ],
+        "correct": 1,
+        "rationale": "Text 13.17 states that VO2max of the athlete can be calculated by multiplying 3.5 × MAS (speed in km/h)."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following is the revised, modern definition of agility?",
+        "opts": [
+          "Maximum linear running velocity over 100 m",
+          "A rapid, whole-body, change of direction or speed in response to a sports-specific stimulus",
+          "Repeated submaximal contractions without rest",
+          "Maintaining the center of gravity over a fixed base of support"
+        ],
+        "correct": 1,
+        "rationale": "The revised definition of agility incorporates perceptual qualities as 'a rapid, whole-body, change of direction or speed in response to a sports-specific stimulus.'"
+      },
+      {
+        "id": 5,
+        "q": "In the Hexagon test (13.19), what are the dimensions of the hexagon and how many total jumps constitute a complete trial?",
+        "opts": [
+          "12-in. sides at 90° angles; 12 jumps",
+          "24-in. (61 cm) sides at 120° angles; 3 clockwise revolutions totaling 18 jumps",
+          "36-in. sides at 60° angles; 2 revolutions totaling 12 jumps",
+          "24-in. sides at 120° angles; 1 revolution totaling 6 jumps"
+        ],
+        "correct": 1,
+        "rationale": "The hexagon has 24-in. (61 cm) sides meeting at 120° angles; the athlete completes three clockwise revolutions (18 double-leg jumps) while facing the same direction."
+      },
+      {
+        "id": 6,
+        "q": "Why are speed tests generally NOT conducted over distances greater than 100 m (109.4 yards)?",
+        "opts": [
+          "Electronic timing gates cannot operate beyond 100 m.",
+          "Longer distances reflect anaerobic or aerobic capacity more than absolute maximal speed.",
+          "Athletes cannot accelerate beyond 10 m.",
+          "Stopwatches lose battery accuracy beyond 10 seconds."
+        ],
+        "correct": 1,
+        "rationale": "Longer distances (>100 m) reflect anaerobic or aerobic capacity rather than the absolute ability to move the body at maximal speed."
+      },
+      {
+        "id": 7,
+        "q": "By how much are handheld stopwatch sprint times typically faster than electronically measured times, even under ideal conditions?",
+        "opts": [
+          "Up to 0.02 seconds faster",
+          "Up to 0.24 seconds faster",
+          "Up to 1.24 seconds faster",
+          "Handheld stopwatches are slower than electronic timing."
+        ],
+        "correct": 1,
+        "rationale": "Stopwatch-measured sprint times are up to 0.24 seconds faster than electronic times due to reaction-time delay at the start and early anticipation at the finish."
+      },
+      {
+        "id": 8,
+        "q": "Which sprint test distance specifically reflects acceleration from a stationary start rather than maximum speed?",
+        "opts": [
+          "10 yards (9.3 m)",
+          "40 yards (37.1 m)",
+          "100 m (109.4 yards)",
+          "300 yards (274 m)"
+        ],
+        "correct": 0,
+        "rationale": "Sprinting from a stationary start over a short distance such as 10 yards (9.3 m) reflects acceleration, whereas 40 yards (37.1 m) measures maximum speed."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which actions result in disqualification of a trial during the T-test (13.18)? (Select all that apply)",
+        "opts": [
+          "Failing to touch the base of any cone",
+          "Crossing one foot in front of the other instead of shuffling",
+          "Failing to face forward for the entire test",
+          "Running backward from point B past point A",
+          "Touching point C with the left hand"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "A T-test trial is disqualified if the athlete fails to touch the base of any cone, crosses one foot in front of the other instead of shuffling, or fails to face forward throughout. Backpedaling past A and touching C with the left hand are required."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe the Pro Agility test (13.20) and 505 Agility test (13.21)? (Select all that apply)",
+        "opts": [
+          "The Pro Agility test is also called the 20-yard (18.3 m) shuttle and starts in a three-point stance straddling the center line.",
+          "In the Pro Agility test, the athlete sprints 5 yards left, 10 yards right, and 5 yards back to center, recorded to 0.01 s.",
+          "In the 505 Agility test, the athlete sprints 10 m to timing lights, 5 m to the turning line, and turns back through the lights.",
+          "In the 505 Agility test, the athlete may slow down immediately upon touching the turning line.",
+          "In the Pro Agility test, hand or foot contact must be made consistently with all indicated lines."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "In the 505 Agility test, the athlete may slow down only after passing through the timing lights for the second time. All other statements are exact protocol rules."
+      },
+      {
+        "id": 3,
+        "q": "Which procedures apply to the Maximal Aerobic Speed (MAS) test (13.17)? (Select all that apply)",
+        "opts": [
+          "Marker cones are placed at 25 m intervals around a track of at least 200 m.",
+          "Initial speed is typically 10 km/h (8–12 km/h range) and increases by 1 km/h every 2 minutes.",
+          "If using a whistle at 10 km/h across 25 m cones, whistles sound every 9 seconds.",
+          "The speed at the last completed stage is increased by 0.5 km/h if the athlete completes a half stage.",
+          "The test ends on the very first missed cone."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The MAS test terminates only after two consecutive occasions of failing to reach the next cone in the required time, not after a single miss."
+      },
+      {
+        "id": 4,
+        "q": "Which requirements apply to straight-line sprint tests (13.22)? (Select all that apply)",
+        "opts": [
+          "Proper footwear and a nonslip surface",
+          "At least 20 yards (18 m) beyond the finish line for deceleration",
+          "Three- or four-point starting stance",
+          "At least 2 minutes of active recovery or rest between trials",
+          "Eliminating practice runs before maximal trials"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Straight-line sprint tests allow at least two submaximal practice runs after dynamic warm-up, require ≥20 yards of deceleration space, ≥2 minutes rest, and proper footwear on a nonslip surface."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In the 12-minute run (13.15), an athlete who completes 5.25 laps on a 400 m track has covered 2,100 m.",
+        "ans": true,
+        "feedback": "True. Total distance is calculated as laps × 400 m: 5.25 × 400 m = 2,100 m."
+      },
+      {
+        "id": 2,
+        "q": "During the Yo-Yo intermittent recovery test (13.16), the test is terminated immediately the first time an athlete fails to reach the start or turning line on the beep.",
+        "ans": false,
+        "feedback": "False. A warning is given on the first missed line, and termination occurs upon inability to maintain the pace for two trials."
+      },
+      {
+        "id": 3,
+        "q": "Because the T-test requires backpedaling at the end, a spotter and gym mat should be positioned several feet behind point A for safety.",
+        "ans": true,
+        "feedback": "True. Positioning a spotter and gym mat behind point A protects athletes who may fall while running backward."
+      },
+      {
+        "id": 4,
+        "q": "The T-test, 505 agility test, and pro agility test primarily measure the cognitive anticipation component of agility rather than change-of-direction speed.",
+        "ans": false,
+        "feedback": "False. These three tests are preplanned physical change-of-direction speed tests rather than reactive perceptual-cognitive tests."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the Yo-Yo intermittent recovery test, **IRT1** starts at 10 km/h and **IRT2** starts at 13 km/h, both using 2 × 20 m shuttles with a **10-second** recovery.",
+        "targets": [
+          "IRT1",
+          "IRT2",
+          "10-second"
+        ],
+        "optionsBank": [
+          "IRT1",
+          "IRT2",
+          "10-second",
+          "30-second",
+          "MAS"
+        ],
+        "hint": "Strength and conditioning professionals are recommended to use IRT1."
+      },
+      {
+        "id": 2,
+        "statement": "Handheld stopwatch sprint times are up to **0.24** seconds faster than electronic timing due to start **reaction-time** delay and finish anticipation.",
+        "targets": [
+          "0.24",
+          "reaction-time"
+        ],
+        "optionsBank": [
+          "0.24",
+          "reaction-time",
+          "0.05",
+          "1.20",
+          "calibration"
+        ],
+        "hint": "Electronic timing gates eliminate this human timing bias."
+      },
+      {
+        "id": 3,
+        "statement": "In the **Hexagon** test, the athlete performs 18 double-leg hops across three **clockwise** revolutions while facing the **same** direction.",
+        "targets": [
+          "Hexagon",
+          "clockwise",
+          "same"
+        ],
+        "optionsBank": [
+          "Hexagon",
+          "clockwise",
+          "same",
+          "counterclockwise",
+          "505"
+        ],
+        "hint": "Changing facing direction or landing on a line restarts the trial after full recovery."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why a strength and conditioning coach should prefer electronic timing gates over handheld stopwatches when tracking 10-yard, 20-yard, and 40-yard sprint splits.",
+        "model": "Handheld stopwatch times are up to 0.24 seconds faster than electronic times because timers experience a reaction-time delay when pressing start at the gun but anticipate the finish line and press stop early. Electronic timing gates eliminate this systematic and random human error and allow accurate capture of 10-yard (acceleration), 20-yard, and 40-yard (maximum speed) split times.",
+        "criteria": [
+          "Quantifies stopwatch bias (up to 0.24 s faster).",
+          "Explains the dual mechanism (start reaction-time delay vs. finish anticipation).",
+          "Notes the diagnostic value of accurate 10/20/40-yard splits for acceleration vs. maximum speed."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how the Maximal Aerobic Speed (MAS) test (13.17) is administered and how VO2max is derived from the test result.",
+        "model": "Marker cones are placed every 25 m around a track of at least 200 m. Athletes typically start at 10 km/h (8–12 km/h range) and increase speed by 1 km/h every 2 minutes until failing to reach the next cone on time for two consecutive occasions. The last speed maintained for 2 minutes (plus 0.5 km/h if a half stage is completed) is the MAS, and VO2max is estimated as 3.5 × MAS (in km/h).",
+        "criteria": [
+          "Describes 25 m cone spacing and 1 km/h increments every 2 minutes.",
+          "States the two-consecutive-miss termination rule and 0.5 km/h half-stage credit.",
+          "Provides the formula VO2max = 3.5 × MAS."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which type of stretching is strictly prohibited during flexibility testing?",
+        "opts": [
+          "Static stretching",
+          "Dynamic warm-up walking",
+          "Ballistic stretching (bouncing)",
+          "Slow controlled exhalation during reach"
+        ],
+        "correct": 2,
+        "rationale": "Ballistic stretching, characterized by bouncing to increase range of motion, cannot be allowed during any flexibility testing."
+      },
+      {
+        "id": 2,
+        "q": "In the floor-taped sit-and-reach test (13.25), what does a score of less than 15 inches (38 cm) indicate?",
+        "opts": [
+          "Superior hamstring flexibility",
+          "The athlete could not reach the bottom of the feet.",
+          "The athlete used ballistic bouncing.",
+          "The feet were spaced wider than 12 inches."
+        ],
+        "correct": 1,
+        "rationale": "Because the heels are positioned at the 15-inch (38 cm) mark, a score below 15 inches indicates the athlete could not reach the bottom of the feet."
+      },
+      {
+        "id": 3,
+        "q": "How is the overhead squat (13.26) scored, and how many repetitions are performed?",
+        "opts": [
+          "1RM load in kilograms; 3 attempts",
+          "Qualitative pass/fail from a lateral view; minimum of 5 repetitions",
+          "Goniometer knee angle to 0.5°; 2 trials",
+          "Timed 60-second endurance count; 1 trial"
+        ],
+        "correct": 1,
+        "rationale": "The overhead squat is a qualitative pass/fail movement screen in which the assessor views at least 5 repetitions from the side."
+      },
+      {
+        "id": 4,
+        "q": "How many total stance-surface conditions are tested in the Balance Error Scoring System (BESS) (13.23)?",
+        "opts": [
+          "3 positions held for 10 seconds each",
+          "6 positions (3 stances × 2 surfaces) held for 20 seconds each with eyes closed",
+          "8 directions held for 15 seconds each with eyes open",
+          "4 positions held for 30 seconds each on a force plate"
+        ],
+        "correct": 1,
+        "rationale": "The BESS tests three stances (double-leg, single-leg nondominant, tandem) on both a firm surface and a soft foam pad for 20 seconds each with eyes closed and hands on hips."
+      },
+      {
+        "id": 5,
+        "q": "In the Star Excursion Balance Test (SEBT) (13.24), how many practice trials are required before testing, and which three reach directions are sufficient for most situations?",
+        "opts": [
+          "2 practice trials; anterior, posterior, lateral",
+          "Minimum of 4 practice trials; anteromedial, medial, and posteromedial",
+          "1 practice trial; all 8 directions mandatory",
+          "6 practice trials; anterolateral, lateral, posterolateral"
+        ],
+        "correct": 1,
+        "rationale": "Athletes should receive at least four practice trials before SEBT testing, and testing the anteromedial, medial, and posteromedial directions is sufficient for most situations."
+      },
+      {
+        "id": 6,
+        "q": "What is the minimum standard error of the estimate (SEE) for population-specific skinfold body composition equations?",
+        "opts": [
+          "±0.5% to ±1.0%",
+          "±3% to ±5%",
+          "±8% to ±10%",
+          "±12% to ±15%"
+        ],
+        "correct": 1,
+        "rationale": "The minimum SEE for population-specific skinfold equations is ±3% to ±5% (e.g., a 24% reading represents a 21%–27% range)."
+      },
+      {
+        "id": 7,
+        "q": "When obtaining a skinfold measurement (13.27), when should the caliper dial be read, and when is a third measurement required?",
+        "opts": [
+          "Read 1–2 seconds after releasing grip to the nearest 0.5 mm; retest if the first two trials differ by more than 10%.",
+          "Read 5–10 seconds after releasing grip to the nearest 2.0 mm; retest if trials differ by more than 2%.",
+          "Read immediately before releasing grip; never repeat a site.",
+          "Read after exercise on moist skin; retest if trials differ by more than 25%."
+        ],
+        "correct": 0,
+        "rationale": "Read the caliper to the nearest 0.5 mm between 1 and 2 seconds after releasing the grip on dry pre-exercise skin; take additional measurements if the first two differ by >10%."
+      },
+      {
+        "id": 8,
+        "q": "Which anthropometric procedure yields the most reliable body mass measurement?",
+        "opts": [
+          "Spring scale immediately after a heavy practice",
+          "Certified balance scale (or calibrated electronic scale) in the morning upon rising, after elimination, before food/fluids, in minimal dry clothing",
+          "Bathroom scale after a salty dinner",
+          "Hydrostatic scale while wearing wet practice gear"
+        ],
+        "correct": 1,
+        "rationale": "The most reliable body mass measurement uses a certified balance scale (or calibrated electronic scale) in the morning after elimination and before food/fluids, with minimal dry clothing and avoidance of salty food the prior day."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which actions count as errors during the Balance Error Scoring System (BESS) (13.23)? (Select all that apply)",
+        "opts": [
+          "Opening eyes or lifting hands from hips",
+          "Touchdown of the nonstance foot or stepping/hopping",
+          "Lifting the forefoot or heel",
+          "Moving the hip into more than 30° of hip flexion or abduction",
+          "Remaining out of position for more than 5 seconds"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five listed behaviors are explicit BESS scoring errors defined in Text 13.23."
+      },
+      {
+        "id": 2,
+        "q": "Which anatomical landmarks correctly describe textbook skinfold sites (13.27)? (Select all that apply)",
+        "opts": [
+          "Triceps: vertical fold on posterior midline halfway between acromion and olecranon processes",
+          "Abdomen: vertical fold 1 inch (2.5 cm) to the right of the umbilicus",
+          "Midaxilla: vertical fold on the midaxillary line at the level of the xiphoid process",
+          "Calf: vertical fold along the medial side at maximum calf circumference",
+          "Chest (men): horizontal fold directly over the clavicle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The male chest skinfold is a diagonal fold one-half the distance between the anterior axillary line and the nipple, not over the clavicle. The other four site descriptions are exact."
+      },
+      {
+        "id": 3,
+        "q": "Which specifications apply to the seven girth measurement sites (13.28) using a spring-loaded Gulick tape? (Select all that apply)",
+        "opts": [
+          "Waist (abdomen) is measured at the level of the umbilicus.",
+          "Hips (buttocks) are measured at maximal protrusion with heels together.",
+          "Right upper arm and right forearm are measured at maximal circumference with elbow extended, palm up, and arm abducted parallel to the floor.",
+          "Chest is measured at nipple level in males and at maximum circumference above the breasts in females.",
+          "Right calf is measured immediately above the patella."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Right calf girth is measured at the point of maximal circumference between the knee and ankle, not above the patella."
+      },
+      {
+        "id": 4,
+        "q": "Which criteria must be met for a passing overhead squat (13.26)? (Select all that apply)",
+        "opts": [
+          "Dowel or barbell held overhead with shoulders fully flexed, elbows locked, and grip twice shoulder-width",
+          "Heels remain in contact with the floor at all times",
+          "Lowering continues until the crease of the hips is below the top of the knee",
+          "Torso remains upright and parallel to the tibia",
+          "Feet positioned together with heels touching"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "In the overhead squat, feet are positioned approximately shoulder-width apart with toes pointing forward or slightly out, not together."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Balance is the ability to maintain static and dynamic equilibrium, whereas stability is the ability to return to a desired position after a disturbance.",
+        "ans": true,
+        "feedback": "True. Text 13.1 distinguishes balance (center of gravity over base of support) from stability (returning to a desired position after disturbance)."
+      },
+      {
+        "id": 2,
+        "q": "With a trained and competent tester, skinfold measurements achieve a validity and reliability correlation of r = 0.99 and are preferable to body circumference methods for assessing body fatness.",
+        "ans": true,
+        "feedback": "True. Skinfold testing by a trained tester has r = 0.99 and is preferable to circumference methods for body fatness, though waist circumference adds chronic disease risk data."
+      },
+      {
+        "id": 3,
+        "q": "An athlete who completes an initial sit-and-reach test using a floor-taped measuring stick may switch to a sit-and-reach box on the posttest without affecting comparability.",
+        "ans": false,
+        "feedback": "False. Text 13.25 explicitly warns that the same method (measuring stick vs. sit-and-reach box) must be maintained across all periodic tests."
+      },
+      {
+        "id": 4,
+        "q": "In the Star Excursion Balance Test (SEBT), a trial is discarded if the athlete lifts the stance foot from the center grid or fails to hold the start and return positions for 1 full second.",
+        "ans": true,
+        "feedback": "True. Lifting the stance foot, losing balance, failing to touch the line, or failing to hold start/return positions for 1 full second invalidates the trial."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the sit-and-reach test (13.25), the athlete sits shoeless with feet **12 inches** apart and heels at the **15-inch** mark, recording the best of three trials to **0.25 inches** (or 1 cm).",
+        "targets": [
+          "12 inches",
+          "15-inch",
+          "0.25 inches"
+        ],
+        "optionsBank": [
+          "12 inches",
+          "15-inch",
+          "0.25 inches",
+          "6 inches",
+          "24-inch"
+        ],
+        "hint": "A score below 15 inches means the athlete did not reach the bottom of the feet."
+      },
+      {
+        "id": 2,
+        "statement": "When measuring skinfolds, caliper prongs are placed **0.5 to 1 inch** from the fingers and read within **1 to 2** seconds to the nearest **0.5 mm**.",
+        "targets": [
+          "0.5 to 1 inch",
+          "1 to 2",
+          "0.5 mm"
+        ],
+        "optionsBank": [
+          "0.5 to 1 inch",
+          "1 to 2",
+          "0.5 mm",
+          "3 to 4 inches",
+          "5 to 6"
+        ],
+        "hint": "Waiting too long compresses tissue fluid and skews the reading."
+      },
+      {
+        "id": 3,
+        "statement": "While **DEXA** and **hydrostatic** weighing are considered body composition gold standards, trained testers typically use the **two-compartment** skinfold model.",
+        "targets": [
+          "DEXA",
+          "hydrostatic",
+          "two-compartment"
+        ],
+        "optionsBank": [
+          "DEXA",
+          "hydrostatic",
+          "two-compartment",
+          "bioelectrical",
+          "three-compartment"
+        ],
+        "hint": "The two-compartment model divides body mass into fat and lean tissue."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A 25-year-old male athlete's skinfold assessment yields an estimated body fat percentage of 24%. Explain how the strength and conditioning professional should interpret and report this number.",
+        "model": "Because population-specific skinfold equations have a minimum standard error of the estimate (SEE) of ±3% to ±5% and there are no universally accepted body composition norms, the practitioner should report the result as a range rather than a single exact figure—at minimum a 6-percentage-point range of 21% to 27%.",
+        "criteria": [
+          "Cites the minimum SEE of ±3% to ±5% for skinfold equations.",
+          "Converts the 24% point estimate into a range (21%–27%).",
+          "Notes the absence of universally accepted body composition norms."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the setup, execution, and error-scoring rules for the Balance Error Scoring System (BESS) (13.23).",
+        "model": "The BESS evaluates three stances—double-leg (feet together), single-leg (nondominant foot, contralateral leg ~90° flexed), and tandem (dominant foot in front)—on both a firm surface and a soft foam pad (6 total conditions). Each condition is held for 20 seconds with eyes closed and hands on hips. Errors include opening eyes, lifting hands off hips, nonstance touchdown, stepping/hopping, lifting forefoot or heel, >30° hip flexion or abduction, or remaining out of position >5 seconds; all errors are summed into a single score.",
+        "criteria": [
+          "Identifies all 3 stances and 2 surfaces (6 conditions × 20 s, eyes closed).",
+          "Lists at least four specific BESS error criteria.",
+          "States that errors are summed into a single total score."
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why must athletes abstain from supplements such as creatine monohydrate before standardized performance testing?",
+        "opts": [
+          "Creatine causes immediate dehydration during warm-up.",
+          "Creatine monohydrate can enhance performance on some tests and confound test-retest comparisons.",
+          "Creatine invalidates stadiometer height measurements.",
+          "Creatine lowers skinfold caliper spring tension."
+        ],
+        "correct": 1,
+        "rationale": "Standardization includes not taking supplements before testing because ergogenic aids like creatine monohydrate can enhance performance on some tests."
+      },
+      {
+        "id": 2,
+        "q": "When should athletes NOT be tested?",
+        "opts": [
+          "After a general dynamic warm-up",
+          "After fatiguing sport activities or workouts",
+          "At the same time of day as the pretest",
+          "After familiarization practice sessions"
+        ],
+        "correct": 1,
+        "rationale": "Athletes should never be tested after fatiguing sport activities or workouts because residual fatigue impairs performance and compromises test reliability."
+      },
+      {
+        "id": 3,
+        "q": "Which warm-up sequence should precede standardized performance testing?",
+        "opts": [
+          "Ballistic stretching followed by maximal 1RM attempts",
+          "A general dynamic warm-up (e.g., jogging, light calisthenics) followed by a specific submaximal warm-up mimicking test movements",
+          "Static stretching only, regardless of test type",
+          "No warm-up so baseline stiffness is measured"
+        ],
+        "correct": 1,
+        "rationale": "A standardized warm-up includes a general dynamic warm-up and a specific warm-up involving submaximal practice of test movements (with stretching for flexibility tests)."
+      },
+      {
+        "id": 4,
+        "q": "Why should pretests and posttests be administered at approximately the same time of day?",
+        "opts": [
+          "To ensure the same spotter is off duty",
+          "To minimize circadian fluctuations in physiological readiness and maximize test-retest reliability",
+          "Because electronic scales only calibrate in the morning",
+          "To allow athletes to eat salty foods beforehand"
+        ],
+        "correct": 1,
+        "rationale": "Performing tests and retests at approximately the same time of day controls for circadian variation and maximizes test-retest reliability."
+      },
+      {
+        "id": 5,
+        "q": "Which equipment standardization detail is explicitly highlighted for maximum strength tests in Section 13.1?",
+        "opts": [
+          "Using the same type of racks with safety supports set at the same height for a given athlete",
+          "Switching between Olympic bars and Smith machines across trials",
+          "Varying plate gradations between 5 lb and 25 lb",
+          "Testing on wet turf for outdoor strength lifts"
+        ],
+        "correct": 0,
+        "rationale": "Maximum strength tests should use the same type of racks with the supports set at the same height for a given athlete."
+      },
+      {
+        "id": 6,
+        "q": "Which statement best describes ground-surface standardization for field tests?",
+        "opts": [
+          "Switching from dry grass to wet turf is acceptable if footwear is changed.",
+          "The ground surface should always be the same and never wet for one test and dry for another.",
+          "Surface moisture only affects flexibility tests.",
+          "Wet surfaces improve Pro Agility reliability."
+        ],
+        "correct": 1,
+        "rationale": "For any test conducted on the ground, the surface should always be the same and should not be wet for one test and dry for another."
+      },
+      {
+        "id": 7,
+        "q": "Which pre-test athlete state is required before commencing a testing battery?",
+        "opts": [
+          "Mildly dehydrated from weight-cutting",
+          "Fasted for 24 hours without water",
+          "Normally hydrated with standard nutrition",
+          "Post-practice with maximal glycogen depletion"
+        ],
+        "correct": 2,
+        "rationale": "Athletes should arrive for testing normally hydrated and with standard nutrition before commencing testing."
+      },
+      {
+        "id": 8,
+        "q": "Why are familiarization and practice of tests considered critical aspects of testing conditions?",
+        "opts": [
+          "They replace the need for warm-up.",
+          "They reduce learning-effect variability and maximize test reliability across trials.",
+          "They guarantee a 10% improvement on the first trial.",
+          "They eliminate the need for standardized racks."
+        ],
+        "correct": 1,
+        "rationale": "Familiarization and submaximal practice reduce technique-related variability and enhance test reliability."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which conditions must be kept consistent from pretest to posttest to maximize reliability? (Select all that apply)",
+        "opts": [
+          "Environmental conditions and ground surface (never wet vs. dry)",
+          "Rack type, support height, and jumping/reach equipment",
+          "Time of day of testing",
+          "Normal hydration, standard nutrition, and abstention from pre-test supplements",
+          "Testing immediately after an intense sport practice"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Athletes must never be tested after fatiguing sport activities or workouts. All other listed controls are mandatory."
+      },
+      {
+        "id": 2,
+        "q": "Which components belong in a standardized pre-test warm-up? (Select all that apply)",
+        "opts": [
+          "General dynamic warm-up (e.g., jogging or light calisthenics)",
+          "Specific warm-up involving movements like those required by the test at submaximal intensity",
+          "Stretching prior to any test requiring flexibility",
+          "Maximal-effort ballistic bouncing before sit-and-reach",
+          "Familiarization and practice of the test movement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Ballistic bouncing is prohibited in flexibility testing. General dynamic warm-up, specific submaximal practice, familiarization, and nonballistic stretching (for flexibility tests) are required."
+      },
+      {
+        "id": 3,
+        "q": "Which pre-test behaviors would compromise the validity of a longitudinal retest? (Select all that apply)",
+        "opts": [
+          "Taking creatine monohydrate prior to the posttest when none was taken at pretest",
+          "Conducting the pretest at 8:00 a.m. and the posttest at 6:00 p.m.",
+          "Measuring vertical jump with chalk on a wall at pretest and a contact mat at posttest",
+          "Arriving normally hydrated with standard nutrition",
+          "Using identical squat rack pin heights"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Supplement changes, circadian shifts (different times of day), and changing jumping equipment all confound longitudinal comparisons."
+      },
+      {
+        "id": 4,
+        "q": "Which factors are directly addressed in the Testing Conditions standardization guidelines? (Select all that apply)",
+        "opts": [
+          "Consistent ground surface and environmental conditions",
+          "Avoiding testing after fatiguing workouts",
+          "Normal hydration and standard pre-test nutrition",
+          "Standardized general and specific warm-ups",
+          "Prescribing 10 g/kg/day carbohydrate loading before all 1RM tests"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Carbohydrate loading is not part of Section 13.1 testing condition guidelines; the other four controls are explicitly specified."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Tests and retests should be conducted at approximately the same time of day to maximize reliability.",
+        "ans": true,
+        "feedback": "True. Scheduling tests and retests at the same time of day controls for circadian fluctuations."
+      },
+      {
+        "id": 2,
+        "q": "It is acceptable to test an athlete's 1RM back squat immediately after a 90-minute soccer scrimmage if the athlete feels warmed up.",
+        "ans": false,
+        "feedback": "False. Athletes should never be tested after fatiguing sport activities or workouts."
+      },
+      {
+        "id": 3,
+        "q": "For jumping tests, the type of measurement equipment used (e.g., Vertec vs. contact mat) should remain consistent across all test sessions.",
+        "ans": true,
+        "feedback": "True. Equipment consistency across pretest and posttest is essential for reliable comparisons."
+      },
+      {
+        "id": 4,
+        "q": "Stretching is appropriate before any test requiring flexibility, provided ballistic bouncing is avoided.",
+        "ans": true,
+        "feedback": "True. Nonballistic warm-up and static stretching improve the reliability of flexibility measurements."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Athletes should never be tested after **fatiguing** workouts and should arrive normally **hydrated** with standard nutrition and without pre-test **supplements**.",
+        "targets": [
+          "fatiguing",
+          "hydrated",
+          "supplements"
+        ],
+        "optionsBank": [
+          "fatiguing",
+          "hydrated",
+          "supplements",
+          "fasted",
+          "ballistic"
+        ],
+        "hint": "Creatine monohydrate is given as an example of a supplement that can alter test scores."
+      },
+      {
+        "id": 2,
+        "statement": "A standardized warm-up includes a **general** dynamic warm-up such as jogging and a **specific** warm-up practicing test movements at **submaximal** intensity.",
+        "targets": [
+          "general",
+          "specific",
+          "submaximal"
+        ],
+        "optionsBank": [
+          "general",
+          "specific",
+          "submaximal",
+          "maximal",
+          "ballistic"
+        ],
+        "hint": "Two-stage warm-ups prepare the athlete without inducing fatigue."
+      },
+      {
+        "id": 3,
+        "statement": "Maximum strength tests should use the same **racks** with supports set at the same **height**, and ground tests must never mix **wet** and dry surfaces.",
+        "targets": [
+          "racks",
+          "height",
+          "wet"
+        ],
+        "optionsBank": [
+          "racks",
+          "height",
+          "wet",
+          "indoors",
+          "electronic"
+        ],
+        "hint": "Equipment and surface consistency prevent systematic measurement error."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate soccer team was tested in the 40-yard dash on dry artificial turf at 9:00 a.m. in August, and retested on wet grass at 4:00 p.m. after a scrimmage in November. Identify four standardization violations and explain how each compromises reliability.",
+        "model": "1. Surface change (dry turf vs. wet grass) alters traction and ground reaction forces. 2. Time-of-day shift (9:00 a.m. vs. 4:00 p.m.) introduces circadian variability. 3. Post-scrimmage testing violates the rule against testing after fatiguing sport activities, depressing sprint speed. 4. Seasonal weather/environmental shift between August and November alters temperature and air/muscle readiness.",
+        "criteria": [
+          "Identifies surface inconsistency (dry turf vs. wet grass).",
+          "Identifies circadian time-of-day mismatch (9:00 a.m. vs. 4:00 p.m.).",
+          "Identifies fatigue from testing after a scrimmage and environmental differences."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline the complete athlete-preparation and warm-up checklist a strength and conditioning professional should enforce before administering a 1RM and vertical jump battery.",
+        "model": "Ensure athletes are rested (no prior fatiguing workouts), normally hydrated, on standard nutrition, and free of pre-test ergogenic supplements (e.g., creatine monohydrate). Schedule testing at the same time of day as baseline, verify identical rack pin heights and jump equipment, conduct a general dynamic warm-up (jogging/calisthenics) followed by a specific submaximal warm-up and familiarization trials replicating the test movements.",
+        "criteria": [
+          "Covers rest, normal hydration, standard nutrition, and supplement abstention.",
+          "Includes time-of-day and equipment/pin-height standardization.",
+          "Specifies general dynamic warm-up, specific submaximal warm-up, and familiarization."
+        ]
+      }
+    ]
+  }
+}

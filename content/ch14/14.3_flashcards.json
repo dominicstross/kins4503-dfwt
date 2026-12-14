@@ -1,0 +1,90 @@
+{
+  "chapterId": "14.3",
+  "title": "Types of Stretching",
+  "cards": [
+    {
+      "id": "14.3-01",
+      "tag": "Stretching Mechanics",
+      "reference": "Section 14.3",
+      "front": "How do **active** and **passive** stretches differ in force application?",
+      "back": "<ul><li><b>Active stretch:</b> The person stretching supplies the force via voluntary muscle contraction (e.g., contracting abdominals and hip flexors during a sitting toe touch).</li><li><b>Passive stretch:</b> An external force such as a partner or stretching machine causes or enhances the stretch.</li></ul>"
+    },
+    {
+      "id": "14.3-02",
+      "tag": "Static Stretch",
+      "reference": "Section 14.3",
+      "front": "What are the defining tempo, hold duration, and neural advantage of a **static stretch**?",
+      "back": "A static stretch is <b>slow and constant</b>, held at mild discomfort for <b>15 to 30 seconds</b> without movement. Because it is slow, it <b>does not elicit the stretch reflex</b>, allowing muscle relaxation and elongation with lower injury risk than ballistic stretching."
+    },
+    {
+      "id": "14.3-03",
+      "tag": "Ballistic Stretch",
+      "reference": "Section 14.3",
+      "front": "What defines a **ballistic stretch**, and why does it carry higher injury risk?",
+      "back": "A ballistic stretch uses active muscular effort and <b>bouncing-type movements</b> in which the end position is <b>not held</b>. It usually triggers the <b>stretch reflex</b>, preventing muscle relaxation, limiting ROM, and risking muscle or connective tissue injury—especially with prior injury."
+    },
+    {
+      "id": "14.3-04",
+      "tag": "Ballistic vs. Static",
+      "reference": "Section 14.3",
+      "front": "How effective is **ballistic stretching** compared to **static stretching** for enhancing ROM?",
+      "back": "Ballistic stretching is <b>just as effective as static stretching</b> in enhancing ROM, provided the athlete is acutely and chronically prepared and the movement is appropriately controlled and sequenced."
+    },
+    {
+      "id": "14.3-05",
+      "tag": "Dynamic Stretch",
+      "reference": "Section 14.3",
+      "front": "What is a **dynamic stretch** (mobility drill), and how does it differ from ballistic stretching?",
+      "back": "Dynamic stretching uses sport-generic and sport-specific movements to actively move a joint through sport-relevant ROM. Unlike ballistic stretching, it <b>avoids bouncing</b> and uses controlled movement, producing a smaller but controlled ROM with active end-position control."
+    },
+    {
+      "id": "14.3-06",
+      "tag": "Warm-Up Selection",
+      "reference": "Section 14.3",
+      "front": "Why is **dynamic stretching** preferred for warm-ups, and when are **static** or **PNF** methods still preferred?",
+      "back": "Dynamic stretching keeps the muscle <b>active through the ROM</b>, replicates sport movement patterns, and promotes dynamic flexibility in <b>10 to 15 minutes</b>. However, static or PNF stretching is preferred when an <b>increased static ROM</b> is needed."
+    },
+    {
+      "id": "14.3-07",
+      "tag": "Dynamic Programming",
+      "reference": "Section 14.3",
+      "front": "How should a **dynamic stretching program** be designed and progressed (e.g., sprinter's knee lift)?",
+      "back": "Begin by analyzing major sport movement patterns and required ROM. Perform drills in place (e.g., 10 lunges) or over distance (e.g., 15 m), starting slowly and gradually increasing <b>ROM, speed, or both</b> (e.g., walk to skip) while reinforcing mechanics like <b>ankle dorsiflexion</b> of the lifted foot."
+    },
+    {
+      "id": "14.3-08",
+      "tag": "PNF Terminology",
+      "reference": "Section 14.3",
+      "front": "What are the four PNF action terms (**hold**, **contract**, **agonist contraction**, **relax**) and their inhibitory effects?",
+      "back": "<ul><li><b>Hold:</b> Isometric antagonist action before passive stretch (autogenic inhibition).</li><li><b>Contract:</b> Concentric antagonist action before passive stretch (autogenic inhibition).</li><li><b>Agonist contraction:</b> Concentric agonist action during passive stretch (reciprocal inhibition).</li><li><b>Relax:</b> Passive static stretch.</li></ul>"
+    },
+    {
+      "id": "14.3-09",
+      "tag": "Hold-Relax PNF",
+      "reference": "Section 14.3",
+      "front": "What are the three phases and durations of the **hold-relax** PNF hamstring stretch?",
+      "back": "<ol><li><b>10-second</b> passive prestretch at mild discomfort.</li><li><b>6-second</b> isometric hamstring hold resisting partner hip flexion ('Hold and don't let me move the leg').</li><li><b>30-second</b> passive stretch facilitated by <b>autogenic inhibition</b>.</li></ol>"
+    },
+    {
+      "id": "14.3-10",
+      "tag": "Contract-Relax PNF",
+      "reference": "Section 14.3",
+      "front": "How does **contract-relax** differ from hold-relax in Phase 2, and why must movement occur?",
+      "back": "After a 10-second passive prestretch, the athlete performs a <b>full-ROM concentric hip extension</b> against partner resistance before a 30-second passive stretch (autogenic inhibition). If the partner blocks movement, it becomes isometric and replicates hold-relax."
+    },
+    {
+      "id": "14.3-11",
+      "tag": "Most Effective PNF",
+      "reference": "Section 14.3",
+      "front": "Which PNF technique is the **most effective**, and what dual mechanisms explain its superiority?",
+      "back": "<b>Hold-relax with agonist contraction</b> (10 s prestretch, 6 s isometric hold, 30 s passive stretch + concentric hip flexor/quadriceps contraction). It facilitates greater ROM primarily via <b>reciprocal inhibition</b> and secondarily via <b>autogenic inhibition</b>."
+    },
+    {
+      "id": "14.3-12",
+      "tag": "Partner PNF Sites",
+      "reference": "Section 14.3",
+      "front": "What are the **six common body regions** targeted with partner PNF stretches in Section 14.3, and what limits PNF use?",
+      "back": "<b>Regions:</b> calves and ankles, chest, groin, hamstrings and hip extensors, quadriceps and hip flexors, and shoulders. <b>Limitation:</b> PNF is often impractical because most stretches require a <b>partner and some expertise</b>."
+    }
+  ]
+}

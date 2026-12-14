@@ -1,0 +1,90 @@
+{
+  "chapterId": "12.5",
+  "title": "Test Administration",
+  "cards": [
+    {
+      "id": "12.5-01",
+      "tag": "Health and Safety",
+      "reference": "Section 12.5",
+      "front": "Why must strength and conditioning professionals monitor athletes <strong>before, during, and after</strong> maximal tests even after medical clearance?",
+      "back": "Strenuous exercise (e.g., maximal runs or 1RM tests) can uncover or worsen hidden heart problems (impaired myocardial blood flow, irregular heartbeats) that standard medical screening cannot always detect, as well as heat injury and musculoskeletal issues; symptoms can also appear long after exercise ends."
+    },
+    {
+      "id": "12.5-02",
+      "tag": "Medical Referral",
+      "reference": "Section 12.5",
+      "front": "Which symptoms warrant <strong>medical referral</strong> during or after testing, and when is immediate medical attention required after a single occurrence?",
+      "back": "Persistent chest pressure/pain/discomfort, listlessness, light-headedness, dizziness, confusion, headache, deeply reddened or cold/clammy skin, irregular pulse, bone/joint pain, blurred vision, nausea, or disproportionate/unresponsive shortness of breath, rapid pulse, or weakness warrant referral. Any severe single event (such as <strong>loss of consciousness</strong>) requires immediate medical attention."
+    },
+    {
+      "id": "12.5-03",
+      "tag": "Heat Testing Guidelines",
+      "reference": "Section 12.5",
+      "front": "What <strong>temperature safety margin</strong> and <strong>acclimatization period</strong> are recommended for aerobic endurance testing in the heat?",
+      "back": "Use temperature limits at least <strong>5 °F (3 °C) below</strong> Figure 12.1 limits (especially on sunny days), or move indoors/to morning or early evening; acclimatize athletes (especially from cool climates) for at least <strong>1 week</strong>, progressing from short to longer workouts."
+    },
+    {
+      "id": "12.5-04",
+      "tag": "Heat vs. Hyponatremia",
+      "reference": "Section 12.5",
+      "front": "How do symptoms of <strong>hyponatremia (water intoxication)</strong> differ from heatstroke, and what is the critical treatment rule?",
+      "back": "Hyponatremia presents with <strong>extremely dilute urine</strong>, bloated skin, altered or lost consciousness, and <strong>no increase in body temperature</strong> due to excess water diluting blood sodium. A hyponatremia victim must <strong>never be given fluid</strong> and must be treated by a physician."
+    },
+    {
+      "id": "12.5-05",
+      "tag": "Tester Selection & Training",
+      "reference": "Section 12.5",
+      "front": "How should <strong>novice testers</strong> be prepared and assigned during a testing session?",
+      "back": "Novice testers must practice until their scores correlate closely with experienced personnel, follow checklists and written protocols, and deliver uniform instructions and equal verbal encouragement. Assign simple, well-defined tests (e.g., push-ups) to different testers and reserve schooled-judgment tests (e.g., squat form) for the most skilled personnel."
+    },
+    {
+      "id": "12.5-06",
+      "tag": "Recording Forms",
+      "reference": "Section 12.5",
+      "front": "What details should be included on pre-developed <strong>recording forms</strong>?",
+      "back": "Space for all test results and comments, <strong>environmental conditions</strong>, and specific setup details (such as the barbell <strong>pin height</strong> used in a 1RM squat) to improve time efficiency and reduce recording errors."
+    },
+    {
+      "id": "12.5-07",
+      "tag": "Test Format & Efficiency",
+      "reference": "Section 12.5",
+      "front": "How can a single tester or small staff efficiently test large groups without compromising <strong>interrater reliability</strong>?",
+      "back": "Have the <strong>same person</strong> administer a given test whenever possible; use <strong>duplicate test setups</strong> (e.g., two 300-yard shuttle courses); allow one tester to alternate between two stations while focusing on only one test at a time; or administer up to two <strong>nonfatiguing tests</strong> sequentially (e.g., vertical jump then static jump)."
+    },
+    {
+      "id": "12.5-08",
+      "tag": "Rest Intervals",
+      "reference": "Section 12.5",
+      "front": "What are the minimum rest intervals for <strong>non-near-maximal trials</strong>, <strong>near-maximal trials</strong>, and <strong>between tests in a battery</strong>?",
+      "back": "<ul><li>Non-near-maximal trials: at least <strong>2 minutes</strong></li><li>Near-maximal trials: at least <strong>3 minutes</strong></li><li>Between tests in a battery (e.g., pull-ups and push-ups): at least <strong>5 minutes</strong></li></ul>"
+    },
+    {
+      "id": "12.5-09",
+      "tag": "Bioenergetic Recovery",
+      "reference": "Section 12.5",
+      "front": "How do <strong>phosphagen</strong> and <strong>anaerobic glycolytic</strong> recovery times dictate test sequencing?",
+      "back": "A test maximally taxing the <strong>phosphagen</strong> system requires <strong>3 to 5 minutes</strong> for complete recovery, whereas a maximal <strong>anaerobic glycolytic</strong> test requires at least <strong>1 hour</strong>. High-skill and power tests must therefore precede fatiguing anaerobic and aerobic tests."
+    },
+    {
+      "id": "12.5-10",
+      "tag": "Sequence of Tests",
+      "reference": "Section 12.5",
+      "front": "What is the textbook's <strong>seven-step sequence</strong> for administering a test battery?",
+      "back": "<ol><li>Nonfatiguing tests (height, weight, flexibility, skinfolds/girths, vertical jump)</li><li>Agility tests (T-test, pro agility)</li><li>Maximum power and strength tests (1RM power clean, 1RM squat)</li><li>Sprint tests (40 m with 10 m &amp; 20 m splits)</li><li>Local muscular endurance tests (push-up test)</li><li>Fatiguing anaerobic capacity tests (300-yard [275 m] shuttle)</li><li>Aerobic capacity tests (1.5-mile [2.4 km] run, Yo-Yo intermittent recovery)</li></ol>"
+    },
+    {
+      "id": "12.5-11",
+      "tag": "Environmental & Circadian Control",
+      "reference": "Section 12.5",
+      "front": "Why should repeat test sessions be conducted at the <strong>same time of day</strong> and <strong>indoors</strong> when possible?",
+      "back": "Testing at the same time of day avoids fluctuations in physiological responses from differences in <strong>circadian rhythm</strong>, and testing <strong>indoors</strong> keeps climate and testing surfaces consistent."
+    },
+    {
+      "id": "12.5-12",
+      "tag": "Athlete Preparation & Cool-Down",
+      "reference": "Section 12.5",
+      "front": "What pretest preparation, warm-up, and posttest cool-down practices maximize <strong>reliability</strong> and recovery?",
+      "back": "Announce date/time/purpose in advance; hold a submaximal <strong>1- to 3-day pretest familiarization</strong> (repeated at future sessions); provide clear instructions, demonstration, Q&amp;A, equal motivation, and immediate trial scores; conduct a general + specific warm-up (2–3 activity-specific trials); and finish high-heart-rate tests (e.g., 300-yard shuttle) with a supervised <strong>active cool-down</strong> (low-intensity movement and light stretching, never sitting or lying down)."
+    }
+  ]
+}

@@ -1,0 +1,798 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which grip orientation is characterized by palms facing down and knuckles facing up?",
+        "opts": [
+          "Pronated grip",
+          "Supinated grip",
+          "Neutral grip",
+          "Alternated grip"
+        ],
+        "correct": 0,
+        "rationale": "In a pronated (overhand) grip, the palms face down and the knuckles face up. Supinated has palms up, neutral has knuckles pointing laterally, and alternated uses one pronated and one supinated hand."
+      },
+      {
+        "id": 2,
+        "q": "In which grip do the knuckles point laterally, similar to a handshake?",
+        "opts": [
+          "Alternated grip",
+          "Neutral grip",
+          "Hook grip",
+          "Supinated grip"
+        ],
+        "correct": 1,
+        "rationale": "A neutral grip is a variation of either the pronated or supinated grip in which the knuckles point laterally, as in a handshake."
+      },
+      {
+        "id": 3,
+        "q": "How is the thumb positioned during a hook grip?",
+        "opts": [
+          "Resting on top of the index finger without wrapping around the bar",
+          "Pointing straight laterally along the bar",
+          "Tucked underneath the index and middle fingers",
+          "Wrapped over the outside of the index and middle fingers"
+        ],
+        "correct": 2,
+        "rationale": "The hook grip is similar to the pronated grip except that the thumb is positioned under the index and middle fingers to provide a stronger grip for power exercises such as the snatch."
+      },
+      {
+        "id": 4,
+        "q": "What distinguishes a closed grip from an open (false) grip?",
+        "opts": [
+          "Whether the palms face up or down",
+          "Whether the hands are wider or narrower than shoulder width",
+          "Whether the thumb wraps around the bar",
+          "Whether one hand is supinated and the other is pronated"
+        ],
+        "correct": 2,
+        "rationale": "When the thumb is wrapped around the bar, it is called a closed grip; when the thumb does not wrap around the bar, it is called an open or false grip."
+      },
+      {
+        "id": 5,
+        "q": "What are the three general grip widths used in resistance training exercises?",
+        "opts": [
+          "Narrow, medium, and Olympic",
+          "Common, wide, and narrow",
+          "Close, standard, and maximal",
+          "Shoulder, clean, and snatch"
+        ],
+        "correct": 1,
+        "rationale": "The three general grip widths are common (approximately shoulder-width apart for most exercises), wide, and narrow."
+      },
+      {
+        "id": 6,
+        "q": "Where are the hands positioned in a clean grip?",
+        "opts": [
+          "Narrower than shoulder-width, inside the knees",
+          "Slightly wider than shoulder-width apart, outside of the knees",
+          "At the extreme ends of the bar using the scarecrow method",
+          "In an alternated closed-hand position directly over the thighs"
+        ],
+        "correct": 1,
+        "rationale": "The clean grip is a pronated closed-hand position placed slightly wider than shoulder-width apart, outside of the knees."
+      },
+      {
+        "id": 7,
+        "q": "Which two measurement methods are used to determine the snatch grip width?",
+        "opts": [
+          "Shoulder-width and hip-width methods",
+          "Fist-to-opposite-shoulder and elbow-to-elbow (scarecrow) methods",
+          "Thumb-to-knuckle and wrist-to-sternum methods",
+          "Arm-span and knee-to-hip methods"
+        ],
+        "correct": 1,
+        "rationale": "The snatch grip is a wide pronated closed-hand grip determined using either the fist-to-opposite-shoulder method or the elbow-to-elbow (scarecrow) method."
+      },
+      {
+        "id": 8,
+        "q": "Why must an athlete place both hands at the correct distance from the center of the bar?",
+        "opts": [
+          "To eliminate the need for a closed grip",
+          "To convert a pronated grip into a neutral grip",
+          "To maintain balance and achieve an even bar",
+          "To shorten the exercise range of motion"
+        ],
+        "correct": 2,
+        "rationale": "Placing the hands at the correct distance from each other and from the center of the bar maintains balance so that hand positioning results in a balanced, even bar."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are true statements regarding the hook grip? (Select all that apply)",
+        "opts": [
+          "It is similar to the pronated grip",
+          "The thumb is positioned under the index and middle fingers",
+          "It is typically used for power exercises such as the snatch",
+          "It is classified as an open or false grip"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The hook grip resembles the pronated grip with the thumb tucked under the index and middle fingers and is typically used for power exercises like the snatch and clean. Because the thumb wraps around the bar, it is a closed grip, not an open grip."
+      },
+      {
+        "id": 2,
+        "q": "Which characteristics apply to both the clean grip and the snatch grip? (Select all that apply)",
+        "opts": [
+          "Both are pronated hand positions",
+          "Both are closed-hand positions",
+          "Both are often used with a hook grip for a stronger hold",
+          "Both use an alternated grip orientation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Both the clean grip and snatch grip are pronated, closed-hand positions that are often paired with a hook grip to give the athlete a stronger grip."
+      },
+      {
+        "id": 3,
+        "q": "Which terms are synonyms for the pronated and supinated grips? (Select all that apply)",
+        "opts": [
+          "Overhand grip for pronated grip",
+          "Underhand grip for supinated grip",
+          "False grip for neutral grip",
+          "Handshake grip for alternated grip"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "The pronated grip is also called the overhand grip, and the supinated grip is also known as the underhand grip."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following are recognized grip types in resistance training? (Select all that apply)",
+        "opts": [
+          "Pronated grip",
+          "Supinated grip",
+          "Alternated grip",
+          "Neutral grip"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four—pronated, supinated, alternated, and neutral (a handshake-like variation of pronated or supinated)—are standard resistance training grips."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In an alternated grip, both hands are placed in a supinated position.",
+        "ans": false,
+        "feedback": "In an alternated grip, one hand is in a pronated grip and the other hand is in a supinated grip."
+      },
+      {
+        "id": 2,
+        "q": "An open grip is also known as a false grip because the thumb does not wrap around the bar.",
+        "ans": true,
+        "feedback": "When the thumb does not wrap around the bar, the positioning is called an open or false grip."
+      },
+      {
+        "id": 3,
+        "q": "The elbow-to-elbow method for measuring the snatch grip is also known as the scarecrow method.",
+        "ans": true,
+        "feedback": "The snatch grip can be measured using either the fist-to-opposite-shoulder method or the elbow-to-elbow method, also known as the scarecrow method."
+      },
+      {
+        "id": 4,
+        "q": "For most resistance exercises using a common grip width, the hands are placed approximately shoulder-width apart.",
+        "ans": true,
+        "feedback": "The common grip width places the hands approximately shoulder-width apart and equidistant from the center of the bar."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "A **pronated** grip has palms down and knuckles up, whereas a **supinated** grip has palms up and knuckles down.",
+        "targets": [
+          "pronated",
+          "supinated"
+        ],
+        "optionsBank": [
+          "pronated",
+          "supinated",
+          "neutral",
+          "alternated",
+          "hook"
+        ],
+        "hint": "Think of the overhand versus underhand bar orientations."
+      },
+      {
+        "id": 2,
+        "statement": "When the thumb wraps around the bar it is a **closed** grip, whereas when the thumb does not wrap around the bar it is an **open** grip.",
+        "targets": [
+          "closed",
+          "open"
+        ],
+        "optionsBank": [
+          "closed",
+          "open",
+          "hook",
+          "common",
+          "wide"
+        ],
+        "hint": "Contrast thumb-wrapped security with the false grip."
+      },
+      {
+        "id": 3,
+        "statement": "In weightlifting, the **clean** grip is slightly wider than shoulder-width outside the knees, while the **snatch** grip is a wide grip.",
+        "targets": [
+          "clean",
+          "snatch"
+        ],
+        "optionsBank": [
+          "clean",
+          "snatch",
+          "alternated",
+          "neutral",
+          "narrow"
+        ],
+        "hint": "Identify the two classic Olympic weightlifting grips."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete is preparing to perform the snatch for the first time. Explain which grip type, thumb positioning, and grip width measurement methods should be coached.",
+        "model": "The athlete should use a wide, pronated, closed-hand snatch grip, ideally paired with a hook grip (thumb tucked underneath the index and middle fingers) to provide a stronger hold during the explosive lift. Snatch grip width can be determined using either the fist-to-opposite-shoulder method or the elbow-to-elbow (scarecrow) method, ensuring hands are equidistant from the bar center for balance.",
+        "criteria": [
+          "Identifies pronated, closed-hand snatch grip paired with a hook grip",
+          "Explains thumb placement under the index and middle fingers",
+          "Names both fist-to-opposite-shoulder and elbow-to-elbow (scarecrow) width methods"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the pronated, supinated, neutral, and alternated grips in terms of hand orientation and bar positioning.",
+        "model": "A pronated (overhand) grip places the palms down and knuckles up, while a supinated (underhand) grip places the palms up and knuckles down. A neutral grip is a variation where the knuckles point laterally like a handshake. An alternated grip combines both orientations by placing one hand in a pronated grip and the other in a supinated grip.",
+        "criteria": [
+          "Accurately defines pronated (palms down, knuckles up) and supinated (palms up, knuckles down)",
+          "Defines neutral grip as knuckles pointing laterally like a handshake",
+          "Defines alternated grip as one hand pronated and one hand supinated"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the recommended foot stance for most standing resistance training exercises?",
+        "opts": [
+          "Feet together with heels slightly lifted",
+          "Slightly wider than hip-width with heels and balls of the feet on the floor",
+          "Twice shoulder-width with toes pointed 45 degrees outward",
+          "Staggered stance with the trailing heel raised"
+        ],
+        "correct": 1,
+        "rationale": "Exercises performed during standing typically require the feet to be positioned slightly wider than hip-width with both the heels and balls of the feet in contact with the floor."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is NOT one of the points in the five-point body contact position for seated or supine bench exercises?",
+        "opts": [
+          "Head placed firmly on the bench or back pad",
+          "Shoulders and upper back placed firmly and evenly on the bench or back pad",
+          "Lower back pressed flat into the bench pad",
+          "Right and left feet flat on the floor"
+        ],
+        "correct": 2,
+        "rationale": "The five-point body contact position includes: (1) head, (2) shoulders and upper back, (3) buttocks, (4) right foot flat on the floor, and (5) left foot flat on the floor. Lower back flattening is not one of the five points."
+      },
+      {
+        "id": 3,
+        "q": "On cam-, pulley-, or lever-based machines, how should the athlete's primary joint be positioned?",
+        "opts": [
+          "Positioned several inches ahead of the machine's axis of rotation",
+          "Aligned directly with the axis of rotation of the machine",
+          "Kept fixed while the seat belt remains loose",
+          "Adjusted to maximize intervertebral flexion"
+        ],
+        "correct": 1,
+        "rationale": "For safety and optimal execution on machines with an axis of rotation, the primary joint involved in the exercise must align with the axis of the machine by adjusting the seat or roller/support pads."
+      },
+      {
+        "id": 4,
+        "q": "Before performing a leg (knee) extension on a machine, which adjustments align the knee joint with the machine axis?",
+        "opts": [
+          "Moving the chest pad and thigh pad",
+          "Moving the ankle roller pad (up or down) and back pad (forward or backward)",
+          "Widening the foot stance on the platform",
+          "Fastening the lap belt loosely and raising the arm roller pad"
+        ],
+        "correct": 1,
+        "rationale": "Before performing the leg (knee) extension exercise, the athlete adjusts the ankle roller pad (up or down) and the back pad (forward or backward) to line up the knee joint with the machine axis."
+      },
+      {
+        "id": 5,
+        "q": "Which statement best describes an anatomical or safety exception to mimicking full joint range of motion?",
+        "opts": [
+          "Full ROM should never be used during biceps curls",
+          "Using the intervertebral joints during a squat is not recommended",
+          "Power cleans must always be performed slowly to reach full ROM",
+          "Trailing-leg knee flexion during a lunge should be forced to maximal end range"
+        ],
+        "correct": 1,
+        "rationale": "Although full ROM generally maximizes exercise value and flexibility, full joint ROM is sometimes not possible (trailing leg knee joint during a lunge) or not recommended (using intervertebral joints during a squat)."
+      },
+      {
+        "id": 6,
+        "q": "How does movement speed affect range of motion in standard resistance training exercises?",
+        "opts": [
+          "Ballistic bouncing is required to reach full ROM",
+          "Slow, controlled repetitions increase the likelihood that full ROM is reached",
+          "Maximal bar acceleration is required on all isolation exercises",
+          "Speed has no effect on joint range of motion"
+        ],
+        "correct": 1,
+        "rationale": "Repetitions performed in a slow, controlled manner increase the likelihood that full range of motion can be reached."
+      },
+      {
+        "id": 7,
+        "q": "Which movement speed instruction applies to power or quick-lift exercises such as the power clean, push jerk, and snatch?",
+        "opts": [
+          "Perform every phase as slowly as possible",
+          "Pause for 3 seconds at the sticking point",
+          "Accelerate the bar to maximal speed while maintaining control and proper form",
+          "Use an open grip to increase bar velocity"
+        ],
+        "correct": 2,
+        "rationale": "When power or quick-lift exercises (e.g., power clean, push jerk, snatch) are performed, the athlete should accelerate the bar to a maximal speed while still maintaining control and proper form throughout."
+      },
+      {
+        "id": 8,
+        "q": "Why is establishing a stable body position critical in both free-weight and machine exercises?",
+        "opts": [
+          "It allows the athlete to use an open grip safely",
+          "It maintains proper body alignment and places appropriate stress on muscles and joints",
+          "It eliminates the need for warm-up sets",
+          "It prevents the need to adjust machine pads"
+        ],
+        "correct": 1,
+        "rationale": "A stable position enables the athlete to maintain proper body alignment during an exercise, which in turn places appropriate stress on muscles and joints."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are components of the five-point body contact position? (Select all that apply)",
+        "opts": [
+          "Head placed firmly on the bench or back pad",
+          "Shoulders and upper back placed firmly and evenly on the bench or back pad",
+          "Buttocks placed evenly on the bench or seat",
+          "Both feet flat on the floor"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All five points—head, shoulders/upper back, buttocks, right foot flat on the floor, and left foot flat on the floor—comprise the five-point body contact position for maximal stability and spinal support."
+      },
+      {
+        "id": 2,
+        "q": "Which machine adjustments may be needed to establish stability and align the primary joint with the machine's axis of rotation? (Select all that apply)",
+        "opts": [
+          "Adjusting the seat or resistance arm",
+          "Fastening belts snugly",
+          "Moving the ankle or arm roller pad",
+          "Moving the thigh, chest, or back pad"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Establishing stability and aligning the primary joint with a cam, pulley, or lever axis of rotation can involve adjusting the seat, resistance arm, belts, ankle/arm roller pads, or thigh/chest/back pads."
+      },
+      {
+        "id": 3,
+        "q": "Which benefits occur when the full range of motion (ROM) is covered during an exercise? (Select all that apply)",
+        "opts": [
+          "The value of the exercise is maximized",
+          "Flexibility is maintained or improved",
+          "The sticking point is completely eliminated",
+          "Greater joint improvements occur when mimicking the involved joint's full ROM"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Covering the entire ROM maximizes exercise value, maintains or improves flexibility, and yields the greatest improvements when mimicking the involved joint's full ROM."
+      },
+      {
+        "id": 4,
+        "q": "Which exercises are classified as power or quick-lift exercises where maximal bar acceleration with control is desired? (Select all that apply)",
+        "opts": [
+          "Power clean",
+          "Push jerk",
+          "Snatch",
+          "Leg extension"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Power clean, push jerk, and snatch are explicitly identified as power or quick-lift exercises requiring maximal bar acceleration while maintaining control and proper form."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During standing exercises, only the balls of the feet need to remain in contact with the floor.",
+        "ans": false,
+        "feedback": "Standing exercises typically require the feet to be slightly wider than hip-width with both the heels and the balls of the feet in contact with the floor."
+      },
+      {
+        "id": 2,
+        "q": "Maintaining the five-point body contact position throughout a bench exercise promotes maximal stability and spinal support.",
+        "ans": true,
+        "feedback": "Establishing and maintaining the five-point body contact position from start to finish promotes maximal stability and spinal support."
+      },
+      {
+        "id": 3,
+        "q": "During a lunge, the trailing leg knee joint is an example where mimicking the joint's full ROM is not possible.",
+        "ans": true,
+        "feedback": "The trailing leg knee joint during a lunge is cited as a case where full joint ROM is not possible, whereas intervertebral joint motion during a squat is not recommended."
+      },
+      {
+        "id": 4,
+        "q": "Power exercises such as the snatch should be performed slowly so the athlete can feel the sticking point.",
+        "ans": false,
+        "feedback": "In power or quick-lift exercises (power clean, push jerk, snatch), the athlete should accelerate the bar to maximal speed while maintaining control and proper form."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Seated or supine bench exercises require the **five-point** body contact position to promote maximal **stability** and spinal support.",
+        "targets": [
+          "five-point",
+          "stability"
+        ],
+        "optionsBank": [
+          "five-point",
+          "stability",
+          "three-point",
+          "flexibility",
+          "acceleration"
+        ],
+        "hint": "Count the contact points on the bench and floor."
+      },
+      {
+        "id": 2,
+        "statement": "On cam-, pulley-, or lever-based machines, the **primary joint** must align with the machine's **axis of rotation**.",
+        "targets": [
+          "primary joint",
+          "axis of rotation"
+        ],
+        "optionsBank": [
+          "primary joint",
+          "axis of rotation",
+          "sticking point",
+          "lumbar spine",
+          "center knurling"
+        ],
+        "hint": "Think about matching anatomical pivot points to mechanical pivots."
+      },
+      {
+        "id": 3,
+        "statement": "Slow, **controlled** repetitions help achieve full **range of motion**, whereas power lifts require maximal bar acceleration with proper form.",
+        "targets": [
+          "controlled",
+          "range of motion"
+        ],
+        "optionsBank": [
+          "controlled",
+          "range of motion",
+          "ballistic",
+          "intra-abdominal pressure",
+          "grip width"
+        ],
+        "hint": "Contrast standard rep tempo with quick-lift velocity."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe how an athlete should set up on a supine flat bench press versus a seated leg extension machine to ensure stability and safe joint alignment.",
+        "model": "On a supine flat bench press, the athlete establishes the five-point body contact position: head flat on the bench, shoulders and upper back firmly and evenly on the bench, buttocks evenly on the bench, and both the right and left feet flat on the floor throughout the lift. On a seated leg extension machine, the athlete adjusts the ankle roller pad (up or down) and back pad (forward or backward) so the knee joint aligns directly with the machine's axis of rotation, and fastens any belts snugly.",
+        "criteria": [
+          "Lists all five points of the five-point body contact position for the bench",
+          "Explains aligning the knee joint with the machine's axis of rotation",
+          "Identifies adjusting the ankle roller pad and back pad (and fastening belts if present)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain when repetitions should be performed slowly versus at maximal acceleration, and identify two exceptions to achieving full anatomical joint ROM.",
+        "model": "Standard resistance exercises should be performed in a slow, controlled manner to maximize the likelihood of reaching full ROM and maintaining or improving flexibility. In contrast, power or quick-lift exercises (power clean, push jerk, snatch) require accelerating the bar to maximal speed while maintaining control and proper form. Exceptions to full joint ROM include the trailing leg knee joint during a lunge (not possible) and using intervertebral joints during a squat (not recommended).",
+        "criteria": [
+          "Contrasts slow, controlled standard reps with maximal-speed controlled power lifts",
+          "Identifies the trailing leg knee joint in a lunge as not possible for full ROM",
+          "Identifies intervertebral joints in a squat as not recommended for full ROM"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When does the sticking point typically occur during a resistance training repetition?",
+        "opts": [
+          "At the very beginning of the eccentric lowering phase",
+          "Soon after the transition from the eccentric phase to the concentric phase",
+          "At full joint lockout after the concentric phase ends",
+          "During the pause between sets"
+        ],
+        "correct": 1,
+        "rationale": "The sticking point is the most strenuous movement of a repetition, typically occurring soon after the transition from the eccentric phase to the concentric phase."
+      },
+      {
+        "id": 2,
+        "q": "What is the standard breathing instruction for most resistance training exercises, such as the biceps curl?",
+        "opts": [
+          "Inhale through the sticking point and exhale during the eccentric phase",
+          "Hold the breath for the entire set",
+          "Exhale through the sticking point and inhale during the less stressful phase",
+          "Perform a 5-second Valsalva maneuver on every repetition"
+        ],
+        "correct": 2,
+        "rationale": "Athletes should typically exhale through the sticking point (e.g., upward concentric elbow flexion in a biceps curl) and inhale during the less stressful eccentric lowering phase."
+      },
+      {
+        "id": 3,
+        "q": "How does the Valsalva maneuver create the 'fluid ball' effect to support the spine?",
+        "opts": [
+          "By hyperventilating rapidly before unracking the bar",
+          "By expiring against a closed glottis while contracting the abdomen and rib cage muscles",
+          "By inhaling sharply during the sticking point with a relaxed core",
+          "By flexing the lumbar spine into kyphosis under load"
+        ],
+        "correct": 1,
+        "rationale": "Expiring against a closed glottis combined with contracting the abdomen and rib cage muscles creates rigid compartments of fluid in the lower torso and air in the upper torso ('fluid ball')."
+      },
+      {
+        "id": 4,
+        "q": "What is the maximum recommended duration for the breath-holding phase of the Valsalva maneuver?",
+        "opts": [
+          "1 to 2 seconds at most",
+          "5 to 6 seconds",
+          "8 to 10 seconds",
+          "For the entire duration of a 5-repetition set"
+        ],
+        "correct": 0,
+        "rationale": "Because intra-abdominal pressure can cause dizziness, disorientation, excessively high blood pressure (up to triple resting levels), and blackouts, the breath-holding phase should be transient—only about 1 to 2 seconds at most."
+      },
+      {
+        "id": 5,
+        "q": "To what level can blood pressure quickly rise if the breath-holding phase of the Valsalva maneuver is extended?",
+        "opts": [
+          "1.2 times resting levels",
+          "1.5 times resting levels",
+          "Double resting levels",
+          "Triple resting levels"
+        ],
+        "correct": 3,
+        "rationale": "Even in a very well-trained individual, extending the breath-holding phase can cause blood pressure to quickly rise to triple resting levels."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is a structural exercise where experienced athletes may use the Valsalva maneuver under high loads?",
+        "opts": [
+          "Biceps curl",
+          "Lat pulldown",
+          "Back squat or deadlift",
+          "Seated calf raise"
+        ],
+        "correct": 2,
+        "rationale": "Structural exercises load and stress the vertebral column—examples listed in the text include the squat, deadlift, hip sled, leg press, shoulder press, and power clean."
+      },
+      {
+        "id": 7,
+        "q": "When is wearing a weight belt recommended?",
+        "opts": [
+          "During all warm-up sets regardless of load",
+          "For exercises that stress the lower back during sets using near-maximal or maximal loads",
+          "For upper-body isolation exercises such as biceps curls and lat pulldowns",
+          "During light-load back squats to replace core activation"
+        ],
+        "correct": 1,
+        "rationale": "A weight belt is recommended for exercises that place stress on the lower back and during sets that use near-maximal or maximal loads."
+      },
+      {
+        "id": 8,
+        "q": "What is a primary drawback of wearing a weight belt too often?",
+        "opts": [
+          "It permanently weakens the intervertebral disks",
+          "It reduces opportunities for the abdominal muscles to be trained",
+          "It prevents the athlete from using a closed grip",
+          "It eliminates the sticking point in structural lifts"
+        ],
+        "correct": 1,
+        "rationale": "A drawback to weight belt use is that wearing a belt too often reduces opportunities for the abdominal muscles to be trained."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological and biomechanical advantages are provided by the Valsalva maneuver during heavy structural lifts? (Select all that apply)",
+        "opts": [
+          "Increases rigidity of the entire torso to support the vertebral column",
+          "Reduces associated compressive forces on the intervertebral disks",
+          "Helps establish and maintain a normal lordotic lumbar spine (neutral spine)",
+          "Helps maintain an erect upper torso position"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The Valsalva maneuver increases torso rigidity, reduces compressive forces on the disks, and helps maintain a normal lordotic lumbar spine (neutral spine) and erect upper torso position."
+      },
+      {
+        "id": 2,
+        "q": "Which potential detrimental side effects are associated with the increased intra-abdominal pressure of the Valsalva maneuver? (Select all that apply)",
+        "opts": [
+          "Dizziness",
+          "Disorientation",
+          "Excessively high blood pressure",
+          "Blackouts"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Increased intra-abdominal pressure from the Valsalva maneuver can cause dizziness, disorientation, excessively high blood pressure (up to triple resting levels), and blackouts."
+      },
+      {
+        "id": 3,
+        "q": "In which scenarios is a weight belt NOT needed? (Select all that apply)",
+        "opts": [
+          "Biceps curls",
+          "Lat pulldowns",
+          "Light-load back squats or deadlifts",
+          "Near-maximal 1RM back squats"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "No weight belt is needed for exercises that do not stress the lower back (biceps curl, lat pulldown) or for lower-back-stressing exercises (back squat, deadlift) performed with light loads."
+      },
+      {
+        "id": 4,
+        "q": "Which exercises are cited as examples of structural exercises in 1RM testing where athletes may use the Valsalva maneuver? (Select all that apply)",
+        "opts": [
+          "Squat and deadlift",
+          "Hip sled and leg press",
+          "Shoulder press and power clean",
+          "Wrist curl and triceps pushdown"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The text specifically lists the squat, deadlift, hip sled, leg press, shoulder press, and power clean as examples for 1RM testing where the Valsalva maneuver may be coached."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During the biceps curl, the athlete should inhale during upward concentric elbow flexion and exhale while lowering the bar.",
+        "ans": false,
+        "feedback": "Because the sticking point of the biceps curl occurs midway through upward concentric elbow flexion, the athlete should exhale during that upward phase and inhale as the bar is lowered."
+      },
+      {
+        "id": 2,
+        "q": "Even very well-trained athletes should limit the breath-holding phase of the Valsalva maneuver to about 1 to 2 seconds at most.",
+        "ans": true,
+        "feedback": "Even in very well-trained individuals, extending the breath-holding phase can quickly raise blood pressure to triple resting levels, so it should remain transient (1 to 2 seconds at most)."
+      },
+      {
+        "id": 3,
+        "q": "A weight belt helps maintain intra-abdominal pressure during heavy structural lifting.",
+        "ans": true,
+        "feedback": "Wearing a weight belt helps maintain intra-abdominal pressure and may reduce lower back injury risk during near-maximal or maximal lower-back-stressing sets."
+      },
+      {
+        "id": 4,
+        "q": "Novice lifters performing light-load back squats should wear a weight belt on every set.",
+        "ans": false,
+        "feedback": "No weight belt is needed for exercises that stress the lower back when light loads are used, and wearing a belt too often reduces abdominal muscle training opportunities."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "For most exercises, athletes should **exhale** through the **sticking point** and inhale during the less stressful eccentric phase.",
+        "targets": [
+          "exhale",
+          "sticking point"
+        ],
+        "optionsBank": [
+          "exhale",
+          "sticking point",
+          "inhale",
+          "closed glottis",
+          "axis of rotation"
+        ],
+        "hint": "Pair the breathing phase with the most strenuous moment of the repetition."
+      },
+      {
+        "id": 2,
+        "statement": "The **Valsalva maneuver** involves expiring against a **closed glottis** while contracting the abdomen and rib cage muscles.",
+        "targets": [
+          "Valsalva maneuver",
+          "closed glottis"
+        ],
+        "optionsBank": [
+          "Valsalva maneuver",
+          "closed glottis",
+          "hook grip",
+          "lordotic curve",
+          "sticking point"
+        ],
+        "hint": "Recall the mechanics that create the 'fluid ball' torso rigidity."
+      },
+      {
+        "id": 3,
+        "statement": "A weight belt helps maintain **intra-abdominal pressure** during **near-maximal** or maximal sets that stress the lower back.",
+        "targets": [
+          "intra-abdominal pressure",
+          "near-maximal"
+        ],
+        "optionsBank": [
+          "intra-abdominal pressure",
+          "near-maximal",
+          "blood pressure",
+          "light-load",
+          "flexibility"
+        ],
+        "hint": "Specify the internal pressure and relative load threshold for belt use."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the mechanics, benefits, and safety limits of the Valsalva maneuver during a heavy 1RM back squat.",
+        "model": "The Valsalva maneuver involves expiring against a closed glottis while contracting the abdominal and rib cage muscles, creating rigid compartments of fluid in the lower torso and air in the upper torso ('fluid ball'). This increases torso rigidity, reduces compressive forces on the intervertebral disks, and helps maintain a normal lordotic lumbar spine and erect upper torso. Because intra-abdominal pressure can cause dizziness, disorientation, triple-resting blood pressure, and blackouts, the breath hold must be limited to 1 to 2 seconds at most.",
+        "criteria": [
+          "Describes expiring against a closed glottis and contracting abdomen/rib cage ('fluid ball')",
+          "Lists benefits: torso rigidity, reduced disk compression, neutral/lordotic spine",
+          "States side effects (dizziness, disorientation, triple BP, blackouts) and 1–2 second limit"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline clear guidelines for when an athlete should and should not wear a weight belt during a training session.",
+        "model": "An athlete should wear a weight belt for exercises that stress the lower back (e.g., back squat, deadlift) during sets using near-maximal or maximal loads to help maintain intra-abdominal pressure and reduce lower back injury risk. A belt is not needed for exercises that do not stress the lower back (e.g., biceps curl, lat pulldown) or for lower-back exercises performed with light loads, because wearing a belt too often reduces opportunities to train the abdominal muscles.",
+        "criteria": [
+          "Specifies lower-back-stressing exercises at near-maximal/maximal loads",
+          "Excludes non-lower-back exercises and light-load structural sets",
+          "Notes the drawback of reduced abdominal muscle training opportunities"
+        ]
+      }
+    ]
+  }
+}

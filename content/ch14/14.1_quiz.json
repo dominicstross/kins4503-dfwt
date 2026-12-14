@@ -1,0 +1,804 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which of the following is classified as a temperature-related effect of a well-designed warm-up?",
+        "opts": [
+          "Disruption of transient connective tissue bonds",
+          "Postactivation potentiation",
+          "Elevation of baseline oxygen consumption",
+          "Increased blood flow to active muscles"
+        ],
+        "correct": 0,
+        "rationale": "Temperature-related effects include increased muscle and core temperature, enhanced neural function, and disruption of transient connective tissue bonds. Postactivation potentiation, elevated baseline oxygen consumption, and increased blood flow are classified as non-temperature-related effects."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is classified as a non-temperature-related effect of a warm-up?",
+        "opts": [
+          "Enhanced neural function",
+          "Postactivation potentiation",
+          "Increased core temperature",
+          "Disruption of transient connective tissue bonds"
+        ],
+        "correct": 1,
+        "rationale": "Non-temperature-related effects include increased blood flow to muscles, an elevation of baseline oxygen consumption, and postactivation potentiation. Enhanced neural function, core temperature elevation, and disruption of transient connective tissue bonds are temperature-related effects."
+      },
+      {
+        "id": 3,
+        "q": "How are the physiological effects of a warm-up best elicited according to the textbook?",
+        "opts": [
+          "Via passive heating pads applied to major muscle groups",
+          "Via an active type of warm-up",
+          "Via prolonged static stretching prior to movement",
+          "Via hot-water immersion before competition"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that warm-up effects are best elicited via an active type of warm-up rather than via passive warming techniques."
+      },
+      {
+        "id": 4,
+        "q": "By what mechanism does an active warm-up improve oxygen delivery to working skeletal muscles?",
+        "opts": [
+          "The Bohr effect, where higher temperatures facilitate oxygen release from hemoglobin and myoglobin",
+          "Decreased blood flow through vasoconstriction of inactive beds",
+          "Increased viscous resistance within capillary walls",
+          "Suppression of baseline oxygen consumption prior to exercise"
+        ],
+        "correct": 0,
+        "rationale": "Higher muscle and core temperatures improve oxygen delivery via the Bohr effect, facilitating oxygen release from hemoglobin and myoglobin alongside increased blood flow to active muscles."
+      },
+      {
+        "id": 5,
+        "q": "Which neuromuscular change occurs during a properly structured warm-up?",
+        "opts": [
+          "Slower relaxation of antagonist muscles",
+          "Faster muscle contraction and relaxation of both agonist and antagonist muscles",
+          "Increased viscous resistance in muscles and joints",
+          "Reduced rate of force development and slower reaction time"
+        ],
+        "correct": 1,
+        "rationale": "Positive warm-up effects include faster muscle contraction and relaxation of both agonist and antagonist muscles, lowered viscous resistance, and improvements in rate of force development and reaction time."
+      },
+      {
+        "id": 6,
+        "q": "What are the two major factors that govern the potential performance improvements from a warm-up?",
+        "opts": [
+          "Passive heating duration and ambient humidity",
+          "The structure of the warm-up and its specificity to the task(s) to be performed",
+          "Total static stretching hold time and athlete body mass",
+          "Presence of a cool-down and postexercise nutrition"
+        ],
+        "correct": 1,
+        "rationale": "The textbook notes that the major factors influencing potential warm-up improvements are the structure of the warm-up and the specificity of the warm-up to the task(s) to be performed."
+      },
+      {
+        "id": 7,
+        "q": "Which statement accurately summarizes the research on warm-ups and injury prevention?",
+        "opts": [
+          "Warm-ups have been proven to eliminate all soft-tissue injuries",
+          "While the influence on injury prevention is unclear, evidence suggests positive effects such as increased resistance to muscle tear from higher muscle temperature",
+          "Warm-ups consistently increase the risk of muscle tear due to connective tissue bond disruption",
+          "Passive warming is superior to active warming for preventing muscle tears"
+        ],
+        "correct": 1,
+        "rationale": "While the influence of a warm-up on injury prevention is unclear, evidence suggests positive effects may exist—for example, increased muscle temperature can increase resistance to muscle tear."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following performance domains has been shown to improve following an appropriately structured warm-up?",
+        "opts": [
+          "Only aerobic endurance, with no effect on anaerobic tasks",
+          "Only maximal strength, with no effect on jumping",
+          "Aerobic and anaerobic endurance, physical tasks such as jumping, and actual sporting performance",
+          "Only psychological preparedness, without measurable physical gains"
+        ],
+        "correct": 2,
+        "rationale": "Studies generally show a positive impact on subsequent performance, including aerobic and anaerobic endurance, physical tasks such as jumping, and actual sporting performance."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are temperature-related effects of a warm-up? (Select all that apply)",
+        "opts": [
+          "Increase in muscle temperature",
+          "Increase in core temperature",
+          "Enhanced neural function",
+          "Disruption of transient connective tissue bonds",
+          "Postactivation potentiation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Temperature-related effects include increased muscle temperature, increased core temperature, enhanced neural function, and disruption of transient connective tissue bonds. Postactivation potentiation is a non-temperature-related effect."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are non-temperature-related effects of a warm-up? (Select all that apply)",
+        "opts": [
+          "Increased blood flow to muscles",
+          "Elevation of baseline oxygen consumption",
+          "Postactivation potentiation",
+          "Lowered viscous resistance via connective tissue bond disruption"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Non-temperature-related effects include increased blood flow to muscles, elevation of baseline oxygen consumption, and postactivation potentiation. Disruption of connective tissue bonds is a temperature-related effect."
+      },
+      {
+        "id": 3,
+        "q": "Which positive performance outcomes are associated with an effective warm-up? (Select all that apply)",
+        "opts": [
+          "Improvements in rate of force development and reaction time",
+          "Improvements in muscle strength and power",
+          "Lowered viscous resistance in muscles and joints",
+          "Enhanced metabolic reactions and psychological preparedness",
+          "Suppression of oxygen release from hemoglobin and myoglobin"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Warm-ups improve RFD, reaction time, strength, power, viscous resistance, metabolic reactions, and psychological preparedness, while facilitating—not suppressing—oxygen release via the Bohr effect."
+      },
+      {
+        "id": 4,
+        "q": "To optimize performance, a warm-up should be structured to address which specific requirements of the sport and athlete? (Select all that apply)",
+        "opts": [
+          "Physiological requirements",
+          "Biomechanical requirements",
+          "Psychological requirements",
+          "Passive thermal insulation requirements"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook specifies that warm-ups must be structured to address the specific physiological, biomechanical, and psychological requirements of the sport and of the athlete."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Warm-up effects are best elicited via passive warming techniques rather than an active warm-up.",
+        "ans": false,
+        "feedback": "False. Warm-up effects are best elicited via an active type of warm-up rather than via passive warming techniques."
+      },
+      {
+        "id": 2,
+        "q": "Higher muscle temperatures during a warm-up facilitate oxygen release from hemoglobin and myoglobin through the Bohr effect.",
+        "ans": true,
+        "feedback": "True. Improved oxygen delivery occurs due to the Bohr effect, whereby higher temperatures facilitate oxygen release from hemoglobin and myoglobin."
+      },
+      {
+        "id": 3,
+        "q": "The number of high-quality studies investigating the impact of warm-up on performance is overwhelmingly large.",
+        "ans": false,
+        "feedback": "False. The textbook notes that the number of quality studies investigating the impact of warm-up on performance is surprisingly low, though existing studies generally show a positive impact."
+      },
+      {
+        "id": 4,
+        "q": "Increased muscle temperature from a warm-up can increase resistance to muscle tear.",
+        "ans": true,
+        "feedback": "True. Although the overall influence of warm-up on injury prevention is unclear, evidence suggests positive effects such as increased muscle temperature increasing resistance to muscle tear."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Higher temperatures during a warm-up facilitate oxygen release from hemoglobin and myoglobin via the **Bohr effect**, while also lowering **viscous resistance** in muscles and joints.",
+        "targets": [
+          "Bohr effect",
+          "viscous resistance"
+        ],
+        "optionsBank": [
+          "Bohr effect",
+          "viscous resistance",
+          "passive warming",
+          "postactivation potentiation",
+          "vasoconstriction"
+        ],
+        "hint": "Recall the oxygen-unloading mechanism and the mechanical friction reduction in muscles and joints."
+      },
+      {
+        "id": 2,
+        "statement": "Non-temperature-related warm-up effects include increased blood flow to muscles, an elevation of **baseline oxygen consumption**, and **postactivation potentiation**.",
+        "targets": [
+          "baseline oxygen consumption",
+          "postactivation potentiation"
+        ],
+        "optionsBank": [
+          "baseline oxygen consumption",
+          "postactivation potentiation",
+          "core temperature",
+          "connective tissue bonds",
+          "muscle tear"
+        ],
+        "hint": "Identify the two non-temperature physiological responses paired with increased muscle blood flow."
+      },
+      {
+        "id": 3,
+        "statement": "The two major factors influencing potential warm-up improvements are the **structure** of the warm-up and its **specificity** to the task to be performed.",
+        "targets": [
+          "structure",
+          "specificity"
+        ],
+        "optionsBank": [
+          "structure",
+          "specificity",
+          "passive heat",
+          "static duration",
+          "cool-down"
+        ],
+        "hint": "Think about how the warm-up is organized and how closely it matches the upcoming sport."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Distinguish between temperature-related and non-temperature-related physiological effects of an active warm-up, and list four resulting performance benefits.",
+        "model": "Temperature-related effects include elevations in muscle and core temperature, enhanced neural function, and disruption of transient connective tissue bonds. Non-temperature-related effects include increased blood flow to muscles, elevated baseline oxygen consumption, and postactivation potentiation. Resulting performance benefits include faster agonist and antagonist muscle contraction and relaxation, improved rate of force development and reaction time, improved muscle strength and power, lowered viscous resistance in muscles and joints, improved oxygen delivery via the Bohr effect, enhanced metabolic reactions, and increased psychological preparedness.",
+        "criteria": [
+          "Correctly lists temperature-related effects (muscle/core temp, neural function, transient connective tissue bonds).",
+          "Correctly lists non-temperature-related effects (blood flow, baseline VO2, postactivation potentiation).",
+          "Identifies at least four accurate performance benefits including the Bohr effect or lowered viscous resistance."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does the textbook emphasize an active warm-up over passive warming techniques, and what does current evidence suggest regarding warm-ups and injury prevention?",
+        "model": "An active warm-up is required because it best elicits both temperature-related and non-temperature-related physiological responses tailored to the physiological, biomechanical, and psychological demands of the sport. Regarding injury prevention, although the exact influence of a warm-up remains unclear, evidence suggests positive protective effects—specifically, increased muscle temperature can increase resistance to muscle tear.",
+        "criteria": [
+          "Explains that active warm-ups best elicit combined physiological, biomechanical, and psychological readiness compared to passive warming.",
+          "Notes that the overall evidence on injury prevention is unclear.",
+          "Identifies that increased muscle temperature may increase resistance to muscle tear."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In a traditional warm-up, what is the recommended sequence of components?",
+        "opts": [
+          "Stretching, followed by aerobic exercise, ending with passive rest",
+          "Aerobic exercise, followed by stretching, ending with activity similar to the upcoming activity",
+          "Maximal strength lifts, followed by jogging, ending with static stretching",
+          "Sport-specific skill rehearsal, followed by cycling, ending with flexibility testing"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that a warm-up is generally advised to consist of a period of aerobic exercise, followed by stretching, and ending with a period of activity similar to the upcoming activity."
+      },
+      {
+        "id": 2,
+        "q": "Approximately how long does the slow aerobic activity in a traditional general warm-up phase last?",
+        "opts": [
+          "1 minute",
+          "5 minutes",
+          "25 minutes",
+          "30 to 45 minutes"
+        ],
+        "correct": 1,
+        "rationale": "The general warm-up period may consist of 5 minutes of slow aerobic activity such as jogging, skipping, or cycling."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following is a primary physiological goal of the general warm-up phase?",
+        "opts": [
+          "Increasing the viscosity of joint fluids",
+          "Decreasing respiration rate and heart rate",
+          "Decreasing the viscosity of joint fluids while increasing HR, blood flow, and deep muscle temperature",
+          "Depleting muscle glycogen stores before competition"
+        ],
+        "correct": 2,
+        "rationale": "The general warm-up aims to increase heart rate, blood flow, deep muscle temperature, respiration rate, and perspiration while decreasing the viscosity of joint fluids."
+      },
+      {
+        "id": 4,
+        "q": "What is the primary focus of the specific warm-up phase in a traditional warm-up?",
+        "opts": [
+          "Slow cycling to elevate perspiration",
+          "Incorporating movements similar to the athlete's sport and rehearsing specific skills",
+          "Holding static stretches for over 60 seconds",
+          "Performing maximal-fatigue conditioning intervals"
+        ],
+        "correct": 1,
+        "rationale": "The specific warm-up period follows the general warm-up, incorporates movements similar to the movements of the athlete's sport, and includes rehearsal of the skill(s) to be performed."
+      },
+      {
+        "id": 5,
+        "q": "What is the typical total duration of a warm-up?",
+        "opts": [
+          "2 to 5 minutes",
+          "10 to 20 minutes",
+          "30 to 45 minutes",
+          "45 to 60 minutes"
+        ],
+        "correct": 1,
+        "rationale": "Typically, a warm-up should last between 10 and 20 minutes, with shorter time periods more common in the majority of training sessions."
+      },
+      {
+        "id": 6,
+        "q": "No more than how many minutes before the start of the subsequent activity should the warm-up end?",
+        "opts": [
+          "5 minutes",
+          "15 minutes",
+          "30 minutes",
+          "45 minutes"
+        ],
+        "correct": 1,
+        "rationale": "The warm-up should end no more than 15 minutes before the start of the subsequent activity, because after this time the positive effects of the warm-up start to dissipate."
+      },
+      {
+        "id": 7,
+        "q": "Which condition warrants a longer warm-up duration beyond the shorter training-session norm?",
+        "opts": [
+          "When the athlete is already fatigued from prior conditioning",
+          "When aspects of the warm-up are an integral part of the main session or during specific competition warm-ups",
+          "When the athlete prefers passive heating over active movement",
+          "When more than 30 minutes separates warm-up completion from competition"
+        ],
+        "correct": 1,
+        "rationale": "Longer warm-up time periods are more common when aspects of the warm-up are an integral part of the main session or when specific competition warm-ups are being carried out."
+      },
+      {
+        "id": 8,
+        "q": "What intensity error must be avoided when progressing through a warm-up?",
+        "opts": [
+          "Elevating deep muscle temperature",
+          "Causing fatigue or reducing energy stores",
+          "Replicating ranges of motion required for the upcoming activity",
+          "Increasing respiration rate and perspiration"
+        ],
+        "correct": 1,
+        "rationale": "The whole warm-up should progress gradually and provide sufficient intensity to increase muscle and core temperatures without causing fatigue or reducing energy stores."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological changes are targeted during the general warm-up phase? (Select all that apply)",
+        "opts": [
+          "Increased heart rate and blood flow",
+          "Increased deep muscle temperature",
+          "Increased respiration rate and perspiration",
+          "Decreased viscosity of joint fluids",
+          "Depletion of muscle glycogen stores"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The general warm-up aims to increase heart rate, blood flow, deep muscle temperature, respiration rate, and perspiration while decreasing joint fluid viscosity, without depleting energy stores."
+      },
+      {
+        "id": 2,
+        "q": "Which examples of slow aerobic activity are cited in the textbook for the general warm-up phase? (Select all that apply)",
+        "opts": [
+          "Jogging",
+          "Skipping",
+          "Cycling",
+          "Maximal 100 m sprints"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook lists 5 minutes of slow aerobic activity such as jogging, skipping, or cycling for the general warm-up phase."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe the specific warm-up phase? (Select all that apply)",
+        "opts": [
+          "It follows the general warm-up phase",
+          "It incorporates movements similar to the movements of the athlete's sport",
+          "It includes rehearsal of the skill(s) to be performed",
+          "It must end at least 30 minutes before competition starts"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The specific warm-up follows the general warm-up, incorporates sport-similar movements, and includes skill rehearsal. It must end no more than 15 minutes before the activity."
+      },
+      {
+        "id": 4,
+        "q": "Which guidelines govern warm-up timing and progression? (Select all that apply)",
+        "opts": [
+          "Progress gradually without causing fatigue or reducing energy stores",
+          "Typically last between 10 and 20 minutes",
+          "End no more than 15 minutes before the start of the subsequent activity",
+          "Use shorter durations most commonly in standard training sessions"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements accurately reflect the textbook's warm-up progression, 10–20 min duration, and <=15 min pre-activity cutoff."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "General stretching in the traditional warm-up aims to replicate the ranges of motion required for the upcoming activity.",
+        "ans": true,
+        "feedback": "True. After the 5-minute slow aerobic bout, general stretching aims to replicate the ranges of motion required for the upcoming activity."
+      },
+      {
+        "id": 2,
+        "q": "The positive physiological effects of a warm-up remain fully intact for up to 45 minutes after the warm-up ends.",
+        "ans": false,
+        "feedback": "False. The warm-up should end no more than 15 minutes before the start of the subsequent activity, because after 15 minutes the positive effects start to dissipate."
+      },
+      {
+        "id": 3,
+        "q": "Shorter warm-up durations within the 10-to-20-minute window are more common in the majority of training sessions.",
+        "ans": true,
+        "feedback": "True. Shorter time periods are far more common in most training sessions, whereas longer durations occur when the warm-up is integral to the main session or before competition."
+      },
+      {
+        "id": 4,
+        "q": "An effective warm-up should be intense enough to substantially reduce energy stores before competition begins.",
+        "ans": false,
+        "feedback": "False. A warm-up should increase muscle and core temperatures without causing fatigue or reducing energy stores."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The **general warm-up** typically consists of **5 minutes** of slow aerobic activity such as jogging, skipping, or cycling to raise heart rate and lower joint fluid viscosity.",
+        "targets": [
+          "general warm-up",
+          "5 minutes"
+        ],
+        "optionsBank": [
+          "general warm-up",
+          "5 minutes",
+          "specific warm-up",
+          "20 minutes",
+          "potentiation"
+        ],
+        "hint": "Recall the first traditional phase and its slow aerobic duration."
+      },
+      {
+        "id": 2,
+        "statement": "Typically, a warm-up lasts between **10 and 20 minutes** and should end no more than **15 minutes** before the start of the subsequent activity.",
+        "targets": [
+          "10 and 20 minutes",
+          "15 minutes"
+        ],
+        "optionsBank": [
+          "10 and 20 minutes",
+          "15 minutes",
+          "5 minutes",
+          "45 minutes",
+          "60 seconds"
+        ],
+        "hint": "Consider the total duration window and the maximum pre-activity gap before effects dissipate."
+      },
+      {
+        "id": 3,
+        "statement": "Following the general warm-up, the **specific warm-up** incorporates sport-similar movements and includes **rehearsal** of the skills to be performed.",
+        "targets": [
+          "specific warm-up",
+          "rehearsal"
+        ],
+        "optionsBank": [
+          "specific warm-up",
+          "rehearsal",
+          "passive heating",
+          "static holding",
+          "cool-down"
+        ],
+        "hint": "Identify the second traditional phase and how it prepares sport-specific motor skills."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the general warm-up and specific warm-up phases in a traditional warm-up structure, including their activities and physiological or skill objectives.",
+        "model": "The general warm-up consists of roughly 5 minutes of slow aerobic activity (such as jogging, skipping, or cycling) followed by general stretching replicating upcoming ranges of motion; it aims to increase heart rate, blood flow, deep muscle temperature, respiration rate, and perspiration while decreasing joint fluid viscosity. The specific warm-up follows and incorporates movements similar to the athlete's sport along with rehearsal of the specific skills to be performed.",
+        "criteria": [
+          "Describes the general warm-up (~5 min slow aerobic activity + general stretching) and its physiological aims.",
+          "Describes the specific warm-up (sport-similar movements and skill rehearsal).",
+          "Notes gradual progression without causing fatigue or reducing energy stores."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A track sprinter finishes a 15-minute warm-up 25 minutes before her heat is called to the blocks. Explain the physiological problem and the recommended adjustment.",
+        "model": "Warm-up benefits begin to dissipate if more than 15 minutes elapses between the end of the warm-up and the start of activity. Ending 25 minutes early allows temperature-related and neural benefits to fade, so the athlete should schedule the warm-up to finish within 15 minutes of the race start or perform a brief active re-warm-up to restore muscle temperature and readiness without inducing fatigue.",
+        "criteria": [
+          "Identifies the 15-minute maximum window before warm-up effects dissipate.",
+          "Explains that 25 minutes exceeds this threshold and degrades readiness.",
+          "Recommends adjusting timing or adding a brief non-fatiguing active re-warm-up."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What does the acronym RAMP stand for in targeted warm-up programming?",
+        "opts": [
+          "Run, Accelerate, Mobilize, Perform",
+          "Raise, Activate and Mobilize, and Potentiate",
+          "Recover, Activate, Measure, and Progress",
+          "Resistance, Aerobic, Mobility, and Power"
+        ],
+        "correct": 1,
+        "rationale": "RAMP stands for Raise, Activate and Mobilize, and Potentiate—a three-phase protocol targeting short-, medium-, and long-term athletic performance."
+      },
+      {
+        "id": 2,
+        "q": "How does the Raise phase of the RAMP protocol differ from a traditional general warm-up?",
+        "opts": [
+          "It uses passive heating instead of low-intensity movement",
+          "It omits heart rate and blood flow elevation",
+          "It simulates or develops the movement and skill patterns of the upcoming sport rather than using generic aerobic exercise",
+          "It consists exclusively of maximal-intensity sprints"
+        ],
+        "correct": 2,
+        "rationale": "While analogous to the general warm-up in raising temperature, HR, respiration, blood flow, and joint fluid viscosity, the Raise phase uses low-intensity activities that simulate or develop sport-specific movement and skill patterns."
+      },
+      {
+        "id": 3,
+        "q": "Which three qualities are combined during the Activate and Mobilize phase when actively moving through a range of motion?",
+        "opts": [
+          "Maximal strength, anaerobic capacity, and aerobic power",
+          "Motor control, stability, and flexibility",
+          "Passive relaxation, static holding, and hypertrophy",
+          "Blood flow, perspiration, and glycogen depletion"
+        ],
+        "correct": 1,
+        "rationale": "The focus on mobility—actively moving through a range of motion (such as squat and lunge patterns)—requires a combination of motor control, stability, and flexibility."
+      },
+      {
+        "id": 4,
+        "q": "Why did Simic and colleagues (2013) challenge Kay and Blazevich's (2012) conclusion regarding static stretching?",
+        "opts": [
+          "Simic et al. argued that static stretching >60 seconds improves maximal power",
+          "Simic et al. contended Kay and Blazevich used inappropriate statistical measures and found that even shorter bouts (<45 seconds) still cause performance decrements",
+          "Simic et al. found that static stretching prevents all muscle soreness and injury",
+          "Simic et al. demonstrated that dynamic stretching impairs running speed more than static stretching"
+        ],
+        "correct": 1,
+        "rationale": "Kay and Blazevich concluded no decrement occurs unless static stretches exceed 60 seconds, whereas Simic and colleagues questioned their statistical methods and reported that even shorter (<45 s) static stretching produces smaller decrements that may affect competitive performance."
+      },
+      {
+        "id": 5,
+        "q": "Why are dynamic stretching and mobility exercises preferred over static stretching for most sports during warm-up?",
+        "opts": [
+          "They eliminate the need for a Raise phase",
+          "They maintain temperature-related benefits, integrate multiple joints in time-efficient multiplanar movements, and improve running performance",
+          "They consistently prevent all sports injuries and delayed muscle soreness",
+          "They lower muscle temperature to prevent overheating"
+        ],
+        "correct": 1,
+        "rationale": "Dynamic stretching maintains temperature benefits from the Raise phase, integrates multiple joints in time-efficient multiplanar sport-like movements, and has been shown to improve subsequent running performance."
+      },
+      {
+        "id": 6,
+        "q": "Which RAMP phase focuses on progressing sport-specific activities up to the intensity required for competition or the main training session?",
+        "opts": [
+          "Raise",
+          "Activate and Mobilize",
+          "Potentiate",
+          "General Aerobic Conditioning"
+        ],
+        "correct": 2,
+        "rationale": "The Potentiate phase is analogous to the specific warm-up and focuses on intensity, progressing sport-specific activities until the athlete reaches competition or session intensity."
+      },
+      {
+        "id": 7,
+        "q": "For which type of sport or activity is the Potentiate phase especially critical, yet often omitted in traditional warm-ups?",
+        "opts": [
+          "Low-intensity flexibility-only routines",
+          "Activities requiring high levels of speed, strength, and power",
+          "Passive recovery sessions",
+          "Submaximal steady-state walking"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that the Potentiate phase is especially important in activities requiring high levels of speed, strength, and power (the more power necessary, the more important potentiation becomes), yet it is often omitted from traditional warm-ups."
+      },
+      {
+        "id": 8,
+        "q": "How can effective planning of the Potentiate phase benefit an athlete's overall training schedule?",
+        "opts": [
+          "By eliminating the need for any main training session",
+          "By allowing speed and agility training to be delivered seamlessly without increasing overall training duration",
+          "By replacing all strength training with static stretching",
+          "By extending the pre-activity rest gap beyond 15 minutes"
+        ],
+        "correct": 1,
+        "rationale": "Effective planning of the Potentiate phase lets coaches work on speed and agility without increasing overall training duration, progressing seamlessly into the main session."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which performance parameters have shown negative effects following static stretching in research studies? (Select all that apply)",
+        "opts": [
+          "Force production",
+          "Power performance",
+          "Running speed",
+          "Reaction/movement time and strength endurance",
+          "Joint fluid viscosity reduction"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Studies have demonstrated negative effects of static stretching on force production, power performance, running speed, reaction/movement time, and strength endurance."
+      },
+      {
+        "id": 2,
+        "q": "Which planning horizons should strength and conditioning professionals consider when designing training warm-ups? (Select all that apply)",
+        "opts": [
+          "Short-term considerations",
+          "Medium-term considerations",
+          "Long-term considerations",
+          "Single-session passive heating only"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Because warm-ups accumulate 10–20 minutes per session across a cycle, professionals should incorporate short-, medium-, and long-term considerations for overall athlete development."
+      },
+      {
+        "id": 3,
+        "q": "Which advantages support using dynamic stretching and mobility exercises in the Activate and Mobilize phase? (Select all that apply)",
+        "opts": [
+          "Maintains the temperature-related benefits of the Raise phase",
+          "Integrates multiple joints into time-efficient, multiplanar sport-like movements",
+          "Improves subsequent running performance",
+          "Addresses individual movement issues while developing motor control and mobility"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements are explicitly supported by the textbook as advantages of dynamic stretching and mobility exercises in the Activate and Mobilize phase."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe the RAMP Potentiate phase? (Select all that apply)",
+        "opts": [
+          "It is analogous to the specific warm-up but focuses on intensity",
+          "It progresses sport-specific activities to competition or session intensity",
+          "It ultimately determines the optimal length of the warm-up",
+          "It relies exclusively on static stretches held for more than 60 seconds"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Potentiation focuses on progressing sport-specific intensity, becomes more important as power demands rise, and ultimately governs warm-up length when delivering speed or agility elements."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Research has established a consistent link between warm-up stretching and both injury prevention and reduced subsequent muscle soreness.",
+        "ans": false,
+        "feedback": "False. The textbook states that no consistent link has been shown between stretching and injury prevention or subsequent muscle soreness, which is why the focus shifts to performance."
+      },
+      {
+        "id": 2,
+        "q": "Athletes in sports requiring greater ranges of motion may need to spend more time in the Activate and Mobilize phase than athletes in low-ROM sports.",
+        "ans": true,
+        "feedback": "True. Range-of-motion demands are a key factor: sports requiring greater ROM may warrant more time in the Activate and Mobilize phase than low-ROM sports."
+      },
+      {
+        "id": 3,
+        "q": "The more power required for a sport or activity, the more important the Potentiate phase of the warm-up becomes.",
+        "ans": true,
+        "feedback": "True. The textbook notes that the more power necessary for the sport or activity, the more important the potentiation phase is for facilitating subsequent performance."
+      },
+      {
+        "id": 4,
+        "q": "A competition warm-up and a training warm-up share identical long-term developmental goals.",
+        "ans": false,
+        "feedback": "False. A competition warm-up aims to maximize acute performance in competition, whereas a training warm-up optimizes acute readiness while also contributing to medium- and long-term athlete development."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The **RAMP** protocol organizes targeted warm-ups into three phases: **Raise**, Activate and Mobilize, and Potentiate.",
+        "targets": [
+          "RAMP",
+          "Raise"
+        ],
+        "optionsBank": [
+          "RAMP",
+          "Raise",
+          "Passive",
+          "Static",
+          "Recovery"
+        ],
+        "hint": "Recall the three-phase acronym and its opening temperature-elevating phase."
+      },
+      {
+        "id": 2,
+        "statement": "In the Activate and Mobilize phase, active mobility integrates **motor control**, stability, and **flexibility** through key patterns like squats and lunges.",
+        "targets": [
+          "motor control",
+          "flexibility"
+        ],
+        "optionsBank": [
+          "motor control",
+          "flexibility",
+          "glycogenolysis",
+          "passive heating",
+          "muscle soreness"
+        ],
+        "hint": "Identify the neuromuscular and tissue-extensibility components paired with stability."
+      },
+      {
+        "id": 3,
+        "statement": "Kay and Blazevich concluded static stretching impairs performance when held **>60 seconds**, whereas Simic et al. found decrements even at **<45 seconds**.",
+        "targets": [
+          ">60 seconds",
+          "<45 seconds"
+        ],
+        "optionsBank": [
+          ">60 seconds",
+          "<45 seconds",
+          "15 minutes",
+          "5 minutes",
+          "10 to 20 minutes"
+        ],
+        "hint": "Recall the two static stretching hold-duration thresholds debated in the literature."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the three phases of the RAMP protocol and how each builds upon the traditional general and specific warm-up framework.",
+        "model": "The Raise phase corresponds to the general warm-up by elevating body temperature, heart rate, respiration, blood flow, and joint fluid viscosity, but uses low-intensity activities that simulate sport-specific movement and skill patterns rather than generic jogging. The Activate and Mobilize phase corresponds to stretching by using dynamic, multiplanar mobility patterns (like squats and lunges) that integrate motor control, stability, and flexibility while maintaining temperature benefits. The Potentiate phase corresponds to the specific warm-up by progressing sport-specific activities in intensity up to competition or training demands, especially supporting speed, strength, and power.",
+        "criteria": [
+          "Defines Raise and explains its sport-specific movement upgrade over generic aerobic work.",
+          "Defines Activate and Mobilize (motor control, stability, flexibility via dynamic mobility).",
+          "Defines Potentiate (intensity progression to match sport/session demands, especially speed/power)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "How should a strength and conditioning professional decide whether to include static stretching in a warm-up, based on the conflicting reviews by Kay and Blazevich and Simic et al.?",
+        "model": "Because Kay and Blazevich reported no performance decrement unless static stretches exceed 60 seconds while Simic et al. found smaller decrements even under 45 seconds—and because stretching has no consistent link to injury prevention or reduced soreness—the coach should perform a benefit-risk analysis. Dynamic stretching and mobility drills are preferred for most sports because they maintain muscle temperature and improve running performance, while static stretching time should be weighed against the specific range-of-motion demands of the sport.",
+        "criteria": [
+          "Contrasts Kay and Blazevich (>60 s threshold) with Simic et al. (<45 s decrements).",
+          "Notes the lack of consistent evidence linking stretching to injury or soreness prevention.",
+          "Recommends a benefit-risk analysis considering sport-specific ROM demands and prioritizing dynamic mobility."
+        ]
+      }
+    ]
+  }
+}

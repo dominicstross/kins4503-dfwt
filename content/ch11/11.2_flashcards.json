@@ -1,0 +1,97 @@
+{
+  "chapterId": "11.2",
+  "title": "11.2 Hormones",
+  "cards": [
+    {
+      "id": "11.2-01",
+      "tag": "Anabolic-Androgenic Steroids",
+      "reference": "Section 11.2",
+      "front": "Why are synthetic testosterone derivatives more accurately called <b>anabolic-androgenic steroids</b>, and why is native testosterone a poor ergogenic aid?",
+      "back": "They stimulate protein synthesis (<b>anabolic</b>) and govern male primary and secondary sex characteristics (<b>androgenic</b>). Native testosterone undergoes rapid degradation orally or by injection, requiring chemical modification (1940–1960) to retard degradation and sustain blood levels."
+    },
+    {
+      "id": "11.2-02",
+      "tag": "Steroid Dosing & Pharmacokinetics",
+      "reference": "Section 11.2",
+      "front": "Define <b>stacking</b>, <b>cycling</b>, and <b>pyramiding</b> in athletic steroid regimens, and state Forbes's dose–response relationship.",
+      "back": "<ul><li><b>Stacking:</b> Administering multiple drugs simultaneously for a presumed additive effect (avg. 3.1 agents).</li><li><b>Cycling:</b> Alternating 5–10 weeks of use with discontinued periods.</li><li><b>Pyramiding:</b> Stepping doses up (5–29x replacement) then down at cycle end.</li><li><b>Forbes Curve:</b> Logarithmic relationship between total dose and lean body mass gains.</li></ul>"
+    },
+    {
+      "id": "11.2-03",
+      "tag": "Steroid Pharmacokinetics",
+      "reference": "Section 11.2",
+      "front": "Why are <b>injectable steroids</b> generally more potent than <b>oral steroids</b>, and how do half-lives vary among testosterone esters?",
+      "back": "Injectable steroids are delivered intramuscularly (deep gluteal) and do not require modification to survive immediate liver metabolism. Half-lives vary widely: <b>testosterone propionate</b> lasts ~1.5 days, whereas <b>testosterone buciclate</b> lasts 3 months after a single injection."
+    },
+    {
+      "id": "11.2-04",
+      "tag": "Populations & Muscle Dysmorphia",
+      "reference": "Section 11.2",
+      "front": "What is <b>muscle dysmorphia</b>, and what proportion of male U.S. high school seniors reported steroid use?",
+      "back": "Described by Pope and colleagues as <i>\"reverse anorexia nervosa\"</i>, <b>muscle dysmorphia</b> is an altered self-image in which large, muscular bodybuilders believe they look small and weak, driving extreme dosing. National surveys of male U.S. high school seniors found ~<b>7%</b> use, with >1/4 citing appearance."
+    },
+    {
+      "id": "11.2-05",
+      "tag": "Steroid Efficacy & Testing",
+      "reference": "Section 11.2",
+      "front": "What did the 8-week <b>nandrolone decanoate</b> (200 mg/week) trial show regarding fat-free mass, body water, and post-cessation persistence?",
+      "back": "Bodybuilders gained <b>2.2 kg</b> body mass and <b>2.6 kg</b> fat-free mass without altering fat-free mass hydration or extracellular/intracellular water ratios. At <b>6 weeks post-cessation</b>, body mass remained 1.6 kg above baseline—demonstrating why unannounced year-round drug testing is required."
+    },
+    {
+      "id": "11.2-06",
+      "tag": "Adverse Effects",
+      "reference": "Section 11.2",
+      "front": "List the major systemic adverse effects of anabolic steroid abuse across cardiovascular, endocrine/genitourinary, hepatic, and musculoskeletal systems (Table 11.2).",
+      "back": "<ul><li><b>Cardiovascular:</b> Altered lipids (lower HDL), elevated BP, decreased myocardial function.</li><li><b>Endocrine/Genitourinary:</b> Gynecomastia, testicular atrophy, low sperm count, impotence; in females: menstrual irregularities, clitoromegaly, voice deepening, masculinization.</li><li><b>Hepatic/MSK:</b> Liver tumors/damage, premature epiphyseal plate closure, tendon tears, IM abscess.</li></ul>"
+    },
+    {
+      "id": "11.2-07",
+      "tag": "Prohormones",
+      "reference": "Section 11.2",
+      "front": "How potent are <b>androstenedione</b> and <b>DHEA</b> compared with testosterone, and what did Broeder et al.'s <b>Andro Project</b> find?",
+      "back": "Androstenedione and DHEA have only <b>1/5th</b> and <b>1/10th</b> the biological activity of testosterone, respectively (controlled under the 2004 Anabolic Steroid Control Act). The Andro Project showed no training gains in men aged 35–65, alongside higher estrogens, downregulated testosterone synthesis, lower HDL, and elevated CHD risk."
+    },
+    {
+      "id": "11.2-08",
+      "tag": "HCG",
+      "reference": "Section 11.2",
+      "front": "How does <b>human chorionic gonadotropin (HCG)</b> act in male steroid users versus overweight women on low-calorie diets?",
+      "back": "HCG mimics <b>luteinizing hormone (LH)</b> to stimulate testicular Leydig cells, nearly doubling male testosterone within 4 days—used post-cycle to restore suppressed endogenous testosterone. In overweight women, HCG is <b>ineffective</b> for weight loss; accompanying caloric restriction drives the loss."
+    },
+    {
+      "id": "11.2-09",
+      "tag": "Insulin",
+      "reference": "Section 11.2",
+      "front": "Contrast <b>endogenous postworkout insulin</b> with <b>exogenous insulin injection</b> in athletes.",
+      "back": "Endogenous pancreatic insulin (stimulated by postworkout carbohydrate or leucine) safely suppresses muscle protein breakdown (anticatabolic) and drives glucose/amino acid uptake. Exogenous insulin injection risks <b>immediate death</b>, <b>coma</b>, and <b>insulin-dependent diabetes</b>."
+    },
+    {
+      "id": "11.2-10",
+      "tag": "Human Growth Hormone (HGH)",
+      "reference": "Section 11.2",
+      "front": "How is <b>human growth hormone (HGH)</b> mediated, why must it be injected, and what distinguishes <b>gigantism</b> from <b>acromegaly</b>?",
+      "back": "Secreted by the anterior pituitary and mediated largely via liver <b>IGF-I</b>, HGH is a protein that would be digested orally and requires injection. Excess HGH in childhood causes <b>gigantism</b> (abnormal height), whereas post-pubertal excess causes <b>acromegaly</b> (bone widening, arthritis, organ enlargement, metabolic abnormalities)."
+    },
+    {
+      "id": "11.2-11",
+      "tag": "Erythropoietin (EPO) & Blood Doping",
+      "reference": "Section 11.2",
+      "front": "Compare <b>autologous</b> vs. <b>homologous</b> blood doping, and summarize the ergogenic and lethal cardiovascular effects of <b>erythropoietin (EPO)</b>.",
+      "back": "<b>Autologous</b> reinfuses one's own stored blood; <b>homologous</b> uses type-matched donor blood. Six weeks of kidney-hormone <b>EPO</b> raised hematocrit from 44.5% to 50%, hemoglobin +10%, VO<sub>2</sub>max +6–8%, and time to exhaustion +17%, but uncontrolled hyperviscosity—compounded by dehydration—causes clotting, hypertension, stroke, embolism, and death."
+    },
+    {
+      "id": "11.2-12",
+      "tag": "Beta-Adrenergic Agonists",
+      "reference": "Section 11.2",
+      "front": "Why is <b>clenbuterol</b> called a <b>partitioning agent</b>, and why do athletes cycle it?",
+      "back": "Related to epinephrine, clenbuterol stimulates <b>lipolysis</b> and <b>thermogenesis</b> and is used to increase lean mass while decreasing fat. Athletes ingest capsules (2x clinical dose) in 3-week on/off cycles (2 days on, 2 days off) to avoid <b>&beta;-receptor downregulation</b>; human athletic efficacy data remain scarce."
+    },
+    {
+      "id": "11.2-13",
+      "tag": "Beta-Blockers",
+      "reference": "Section 11.2",
+      "front": "Contrast the <b>ergogenic</b> use of <b>&beta;-blockers</b> in precision sports with their <b>ergolytic</b> and clinical risks in endurance athletes.",
+      "back": "By blocking epinephrine and norepinephrine at &beta;-receptors, &beta;-blockers reduce anxiety and tremors, improving shooting accuracy (80 mg &gt; 40 mg oxprenolol). In endurance athletes, they are <b>ergolytic</b>—lowering max HR, O<sub>2</sub> consumption, and 10 km performance while raising RPE—and risk bronchospasm, bradycardia, heart block, hypoglycemia, and claudication."
+    }
+  ]
+}

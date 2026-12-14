@@ -1,0 +1,90 @@
+{
+  "chapterId": "10.2",
+  "title": "Nutrition Strategies for Altering Body Composition",
+  "cards": [
+    {
+      "id": "10.2-01",
+      "tag": "Energy Expenditure",
+      "reference": "Section 10.2",
+      "front": "How do <b>basal metabolic rate (BMR)</b> and <b>resting metabolic rate (RMR)</b> differ in measurement and magnitude?",
+      "back": "<ul><li><b>BMR (~65%–70% of daily expenditure):</b> Measured after a 12- to 14-hour overnight fast, resting supine, motionless, and awake.</li><li><b>RMR:</b> Does not require an overnight fast and runs <b>10% to 20% higher</b> than BMR due to recent food intake or earlier physical activity.</li><li><b>Fat-free mass</b> explains ~70%–80% of inter-individual RMR differences.</li></ul>"
+    },
+    {
+      "id": "10.2-02",
+      "tag": "Energy Expenditure",
+      "reference": "Section 10.2",
+      "front": "What are the typical daily energy expenditure shares of <b>physical activity</b> and the <b>thermic effect of food</b>?",
+      "back": "<ul><li><b>Physical activity:</b> Most variable component (~<b>20%–30%</b> typical; considerably higher in athletes). Highest in large aerobic athletes; lowest in small skill/power athletes.</li><li><b>Thermic effect of food (diet-induced thermogenesis):</b> ~<b>10%–15%</b> of daily calories burned for digestion, absorption, metabolism, and storage.</li></ul>"
+    },
+    {
+      "id": "10.2-03",
+      "tag": "Calorie Estimation",
+      "reference": "Section 10.2",
+      "front": "Why is the <b>Cunningham equation</b> preferred over the Harris-Benedict equation for athletes, and what is its formula?",
+      "back": "<b>Harris-Benedict</b> uses sex, weight, height, and age (× 1.2–1.9 activity factor) but ignores muscle mass. The <b>Cunningham equation</b> includes lean body mass (LBM):<br><b>RMR = 550 + 22(LBM)</b>"
+    },
+    {
+      "id": "10.2-04",
+      "tag": "Calorie Estimation",
+      "reference": "Section 10.2",
+      "front": "What are the <b>Table 10.4</b> estimated daily calorie needs (kcal/kg) for male and female athletes across Light, Moderate, and Heavy activity?",
+      "back": "<ul><li><b>Light:</b> Male 38 kcal/kg (17 kcal/lb) | Female 35 kcal/kg (16 kcal/lb)</li><li><b>Moderate:</b> Male 41 kcal/kg (19 kcal/lb) | Female 37 kcal/kg (17 kcal/lb)</li><li><b>Heavy:</b> Male 50 kcal/kg (23 kcal/lb) | Female 44 kcal/kg (20 kcal/lb)</li></ul>"
+    },
+    {
+      "id": "10.2-05",
+      "tag": "Weight Gain",
+      "reference": "Section 10.2",
+      "front": "What are the core <b>calorie, protein, timing, and supplement</b> guidelines for lean weight gain?",
+      "back": "<ul><li><b>Timing:</b> Off-season (free from competition pressures).</li><li><b>Surplus:</b> ~<b>500 additional kcal/day</b> via larger portions, higher meal frequency, and calorie-dense foods.</li><li><b>Protein:</b> <b>1.5 to 2.0 g/kg/day</b> to maximize LBM.</li><li><b>Supplement &amp; Support:</b> <b>Creatine monohydrate</b> plus regular sports dietitian counseling.</li></ul>"
+    },
+    {
+      "id": "10.2-06",
+      "tag": "Weight Gain",
+      "reference": "Section 10.2",
+      "front": "What did the 8-week metabolic ward overfeeding study show about <b>dietary protein percentage</b> and excess calorie storage?",
+      "back": "Subjects overfed <b>normal (15%) or high (25%) protein</b> diets stored ~<b>45% of excess calories as lean body mass</b>, whereas those on a <b>low-protein (5%)</b> diet stored <b>95% of excess calories as body fat</b>."
+    },
+    {
+      "id": "10.2-07",
+      "tag": "Weight (Fat) Loss",
+      "reference": "Section 10.2",
+      "front": "What are the two strongest predictors of weight-loss success, and what <b>protein and deficit</b> targets preserve muscle in dieting athletes?",
+      "back": "<ul><li><b>Predictors:</b> <b>Total calorie intake</b> and <b>dietary adherence</b> (low-carb and low-fat diets yield equal loss at matched deficits).</li><li><b>Athletic Targets:</b> Moderate ~<b>500 kcal/day deficit</b> paired with <b>1.8 to 2.7 g/kg/day</b> protein (~2.3–3.1 g/kg FFM/day).</li></ul>"
+    },
+    {
+      "id": "10.2-08",
+      "tag": "Low-Carbohydrate Diets",
+      "reference": "Section 10.2",
+      "front": "Why do <b>low-carbohydrate diets</b> cause rapid initial weight loss, and when are they effective vs. detrimental?",
+      "back": "<ul><li><b>Mechanism:</b> Rapid glycogen depletion (stored with <b>3 to 4 parts water</b>) drops water weight; long-term success comes from fewer calories and higher protein (dose-dependent satiety, thermic effect, LBM sparing).</li><li><b>Effective for:</b> Insulin resistance, type 2 diabetes, and overweight/obesity.</li><li><b>Detrimental for:</b> Competitive athletes in precompetition/competition phases.</li></ul>"
+    },
+    {
+      "id": "10.2-09",
+      "tag": "Overweight & Obesity",
+      "reference": "Section 10.2",
+      "front": "What <b>BMI thresholds</b> define overweight and obesity, what is U.S. prevalence, and what is the initial weight-loss target?",
+      "back": "<ul><li><b>Overweight:</b> BMI 25.0–29.9 kg/m<sup>2</sup> | <b>Obesity:</b> BMI &ge;30.0 kg/m<sup>2</sup>.</li><li><b>U.S. Prevalence:</b> 34.9% of adults and 17% of children.</li><li><b>Initial Goal:</b> <b>10% weight loss within 6 months</b> via diet, physical activity, behavior therapy, pharmacotherapy, or surgery.</li></ul>"
+    },
+    {
+      "id": "10.2-10",
+      "tag": "Body Composition Screening",
+      "reference": "Section 10.2",
+      "front": "What are the limitations of <b>BMI</b> in athletes and older adults, and what <b>waist circumference</b> cutoffs indicate elevated disease risk?",
+      "back": "<ul><li><b>BMI Limitation:</b> Measures excess weight, not excess fat; overestimates fat in muscular athletes (use <b>skinfolds or DEXA</b>) and underestimates fat in older or muscle-depleted adults.</li><li><b>Waist Cutoffs:</b> Men <b>&gt;40 in. (&gt;102 cm)</b>; Women <b>&gt;35 in. (&gt;88 cm)</b>.</li></ul>"
+    },
+    {
+      "id": "10.2-11",
+      "tag": "Rapid Weight Loss",
+      "reference": "Section 10.2",
+      "front": "What dangerous techniques characterize <b>rapid weight loss</b>, and what severe physiological risks do they pose?",
+      "back": "<ul><li><b>Techniques:</b> Fasting, fad diets, voluntary dehydration (diuretics, saunas, water/salt manipulation, layered clothing), excessive spitting, self-induced vomiting, laxative abuse, and excessive thermogenic aids.</li><li><b>Risks:</b> LBM loss, dehydration, hyperthermia/heat illness, cramps, suppressed immunity, hormone imbalances, reduced plasma volume/BP, electrolyte imbalances, <b>kidney failure</b> (diuretics), fainting, and death.</li></ul>"
+    },
+    {
+      "id": "10.2-12",
+      "tag": "Professional Responsibility",
+      "reference": "Section 10.2",
+      "front": "What steps must an S&amp;C professional take when an athlete exhibits signs of <b>rapid weight loss</b>?",
+      "back": "<ul><li>Recognize symptoms and <b>refer to an MD or RD</b>.</li><li>Communicate concerns to the coaching staff.</li><li><b>Document all steps taken</b> for record keeping and liability protection.</li><li>Collaborate with MD/RD on safe weight goals (or reconsider the athlete's weight class).</li></ul>"
+    }
+  ]
+}

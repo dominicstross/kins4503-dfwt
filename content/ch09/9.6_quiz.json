@@ -1,0 +1,837 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Water accounts for approximately what percentage of a person's total body weight?",
+        "opts": [
+          "20% to 35%",
+          "45% to 75%",
+          "80% to 90%",
+          "10% to 25%"
+        ],
+        "correct": 1,
+        "rationale": "Water is the largest component of the body, representing 45% to 75% of a person's body weight. The other percentage ranges understate or overstate normal human total body water."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological change occurs as the body acclimatizes to repeated exercise in hot environments?",
+        "opts": [
+          "Lower sweat volume and higher sweat electrolyte concentration",
+          "Greater sweat volume, lower sweat electrolyte concentration, and a lower temperature threshold for sweating onset",
+          "Delayed onset of sweating and higher resting core temperature",
+          "Complete cessation of electrolyte losses in sweat"
+        ],
+        "correct": 1,
+        "rationale": "Repeated exercise in hot environments induces heat acclimatization characterized by greater sweat volume, lower electrolyte concentration of sweat, and a lower temperature for the onset of sweating."
+      },
+      {
+        "id": 3,
+        "q": "Why do children have a greater risk of dehydration during exercise in the heat than adults?",
+        "opts": [
+          "Lower surface area-to-body mass ratio and excessive sweat output",
+          "Higher environmental heat gain from a greater surface area-to-body mass ratio, higher exercise heat production, lower sweat heat dissipation, and decreased thirst sensation",
+          "Higher resting plasma volume and elevated antidiuretic hormone levels",
+          "Inability to absorb fluids from the gastrointestinal tract"
+        ],
+        "correct": 1,
+        "rationale": "Children face elevated dehydration risk due to increased heat gain from a greater surface area-to-body mass ratio, increased heat production during exercise, decreased ability to dissipate heat through sweat, and a decreased sensation of thirst compared with adults."
+      },
+      {
+        "id": 4,
+        "q": "What is the Adequate Intake (AI) for total water per day for adult men and adult women, respectively?",
+        "opts": [
+          "2.7 L for men and 3.7 L for women",
+          "3.7 L for men and 2.7 L for women",
+          "3.0 L for men and 3.8 L for women",
+          "4.5 L for men and 3.2 L for women"
+        ],
+        "correct": 1,
+        "rationale": "The AI for total water is 3.7 L (125.1 fl oz; 15.6 cups) per day for men and 2.7 L (91.3 fl oz; 11.4 cups) per day for women, whereas 3.0 L and 3.8 L apply to pregnant and lactating women, respectively."
+      },
+      {
+        "id": 5,
+        "q": "In the NFL two-a-day practice study (4.5 hours total), what were the calculated total sweat losses for linemen versus backs and receivers?",
+        "opts": [
+          "2.2 L for linemen and 1.4 L for backs and receivers",
+          "10.1 ± 3.1 L for linemen and 6.4 ± 2.0 L for backs and receivers",
+          "4.6 L for linemen and 2.2 L for backs and receivers",
+          "15.6 L for linemen and 11.4 L for backs and receivers"
+        ],
+        "correct": 1,
+        "rationale": "Across 4.5 hours of two-a-day practice, NFL linemen (2.25 ± 0.68 L/h) lost 10.1 ± 3.1 L (42.7 ± 13.1 cups), whereas backs and receivers (1.4 ± 0.45 L/h) lost 6.4 ± 2.0 L (27 ± 8 cups)."
+      },
+      {
+        "id": 6,
+        "q": "Even mild dehydration of what magnitude can increase core body temperature and impair motivation, neuromuscular control, accuracy, power, strength, and muscular endurance?",
+        "opts": [
+          "0.5% body weight loss",
+          "2% to 3% body weight loss",
+          "7% to 8% body weight loss",
+          "10% to 12% body weight loss"
+        ],
+        "correct": 1,
+        "rationale": "Even mild dehydration representing 2% to 3% body weight loss elevates core body temperature and significantly impairs fatigue, motivation, neuromuscular control, accuracy, power, strength, and muscular endurance."
+      },
+      {
+        "id": 7,
+        "q": "What was the mean sweat loss reported for NBA players during a 40-minute game (average 21 ± 8 minutes played)?",
+        "opts": [
+          "0.3 L (range 0.1 to 0.5 L)",
+          "2.2 ± 0.8 L (range 1.0 to 4.6 L)",
+          "6.4 ± 2.0 L (range 4.0 to 8.0 L)",
+          "10.1 ± 3.1 L (range 7.0 to 13.0 L)"
+        ],
+        "correct": 1,
+        "rationale": "NBA players lost between 1.0 and 4.6 L (mean 2.2 ± 0.8 L, or 9.3 ± 3.4 cups) of sweat over a 40-minute game with 21 ± 8 minutes of playing time, illustrating wide interindividual variability."
+      },
+      {
+        "id": 8,
+        "q": "When people are sedentary, combined respiration and sweat account for approximately how much water loss per hour?",
+        "opts": [
+          "0.05 L/h",
+          "0.3 L/h (20.2 fl oz; 2.5 cups)",
+          "1.4 L/h",
+          "2.25 L/h"
+        ],
+        "correct": 1,
+        "rationale": "Sedentary respiration and sweat combined contribute to water losses of approximately 0.3 L (20.2 fl oz; 2.5 cups) per hour, far lower than intense sport sweat rates."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are physiological roles of water in the human body? (Select all that apply)",
+        "opts": [
+          "Lubricant and shock absorber",
+          "Building material and solvent",
+          "Body temperature regulation via sweat evaporation",
+          "Primary direct high-energy phosphate donor for myosin ATPase",
+          "Nutrient transport, waste removal, and blood pressure maintenance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Water acts as a lubricant, shock absorber, building material, solvent, thermoregulator via sweat, nutrient/waste transporter, and maintainer of fluid balance and blood pressure; ATP, not water, is the direct phosphate donor."
+      },
+      {
+        "id": 2,
+        "q": "Which cardiovascular and clinical consequences can result from progressive dehydration? (Select all that apply)",
+        "opts": [
+          "Reduced stroke volume and cardiac output",
+          "Decreased blood pressure and reduced blood flow to muscles",
+          "Exacerbation of symptomatic exertional rhabdomyolysis",
+          "Increased risk of heatstroke and death",
+          "Increased blood plasma volume and lower heart rate"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Dehydration lowers blood plasma volume, increases heart rate, reduces stroke volume, cardiac output, blood pressure, and muscle blood flow, exacerbates symptomatic exertional rhabdomyolysis, and raises heatstroke and mortality risk."
+      },
+      {
+        "id": 3,
+        "q": "Which populations or clinical conditions carry an elevated risk of dehydration? (Select all that apply)",
+        "opts": [
+          "Older adults with altered water conservation and reduced fluid intake",
+          "Children with high surface area-to-body mass ratio and blunted thirst",
+          "Individuals with sickle cell trait or cystic fibrosis",
+          "Heat-acclimatized elite runners resting in a cool room",
+          "Athletes who are less trained or early in the competitive season"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Older adults, children, individuals with sickle cell trait or cystic fibrosis, and unacclimatized or less-trained athletes early in the season all face increased dehydration and heat stress risk."
+      },
+      {
+        "id": 4,
+        "q": "Which factors contribute to elevated sweat losses or dehydration risk in sport settings? (Select all that apply)",
+        "opts": [
+          "Hot, humid environments and altitude",
+          "Multiple layers of clothing and protective equipment (e.g., football, hockey)",
+          "Larger body size (e.g., football linemen)",
+          "Unsafe weight-loss practices such as diuretic or laxative overuse in wrestlers",
+          "Consuming coffee, tea, or food moisture toward daily AI"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Heat, humidity, altitude, heavy protective equipment, larger body size, and diuretic/laxative overuse or intentional dehydration elevate risk, whereas coffee, tea, and food moisture all contribute positively to daily water AI."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "All fluid sources—including coffee, tea, juice, soda, and the moisture in foods—contribute toward meeting a person's daily water Adequate Intake (AI).",
+        "ans": true,
+        "feedback": "True. Section 9.6 explicitly states that all sources of fluid, including beverages such as coffee, tea, juice, and soda, as well as the fluid in foods, contribute to meeting daily water needs."
+      },
+      {
+        "id": 2,
+        "q": "The Adequate Intake (AI) for water is lower for lactating women (2.7 L/day) than for nonpregnant adult women (3.8 L/day).",
+        "ans": false,
+        "feedback": "False. The AI is 2.7 L/day for nonpregnant adult women, 3.0 L/day for pregnant women, and 3.8 L/day (128.49 fl oz; 16.1 cups) for lactating women."
+      },
+      {
+        "id": 3,
+        "q": "When sweat losses exceed fluid intake, sweat output can continue to keep pace with rising core body temperature indefinitely without fluid replacement.",
+        "ans": false,
+        "feedback": "False. In a hypohydrated state, plasma volume drops, heart rate and perceived exertion rise, and sweat output cannot keep up with increases in core body temperature unless fluids are given."
+      },
+      {
+        "id": 4,
+        "q": "Under optimal temperature conditions, the human body can survive for several weeks without water.",
+        "ans": false,
+        "feedback": "False. Even under optimal temperature conditions, the human body can survive only a few days without water."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Sweat losses exceeding fluid intake produce a **hypohydrated** state, lowering blood **plasma volume** and increasing **core body temperature**.",
+        "targets": [
+          "hypohydrated",
+          "plasma volume",
+          "core body temperature"
+        ],
+        "optionsBank": [
+          "hypohydrated",
+          "plasma volume",
+          "core body temperature",
+          "stroke volume",
+          "euhydrated",
+          "vagal tone"
+        ],
+        "hint": "Think about the fluid compartment that shrinks first when sweat losses exceed intake and its effect on thermoregulation."
+      },
+      {
+        "id": 2,
+        "statement": "The daily Adequate Intake (AI) for water is **3.7 L** for adult men, **2.7 L** for adult women, and **3.8 L** for lactating women.",
+        "targets": [
+          "3.7 L",
+          "2.7 L",
+          "3.8 L"
+        ],
+        "optionsBank": [
+          "3.7 L",
+          "2.7 L",
+          "3.8 L",
+          "3.0 L",
+          "1.5 L",
+          "0.3 L"
+        ],
+        "hint": "Recall the DRI water AI benchmarks across men, nonpregnant women, and lactating women (pregnant is 3.0 L)."
+      },
+      {
+        "id": 3,
+        "statement": "Even mild dehydration of **2% to 3%** body weight loss impairs **neuromuscular control**, power, strength, and **muscular endurance**.",
+        "targets": [
+          "2% to 3%",
+          "neuromuscular control",
+          "muscular endurance"
+        ],
+        "optionsBank": [
+          "2% to 3%",
+          "neuromuscular control",
+          "muscular endurance",
+          "10% to 12%",
+          "glycogenolysis",
+          "insulin sensitivity"
+        ],
+        "hint": "Identify the mild weight-loss threshold and the physical performance qualities degraded by dehydration."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why early-season football linemen and child athletes each require heightened hydration vigilance compared with heat-acclimatized adult backs or receivers.",
+        "model": "Early-season athletes have not yet developed heat acclimatization (greater sweat volume, lower sweat electrolyte concentration, and earlier sweating onset), and football linemen have larger body mass (~135.6 kg) plus heavy protective equipment that drive sweat losses up to ~2.25 L/h (10.1 L across 4.5 hours of two-a-day practice vs. 1.4 L/h and 6.4 L in backs/receivers). Children face distinct physiological risks: greater environmental heat gain from a higher surface area-to-body mass ratio, higher exercise heat production, lower sweat-mediated heat dissipation, and a blunted thirst sensation.",
+        "criteria": [
+          "Explains heat acclimatization adaptations lacking early in the season (sweat volume, electrolyte concentration, sweating onset threshold).",
+          "Cites football linemen's larger body mass, equipment, and sweat loss rates (~2.25 L/h vs. ~1.4 L/h in backs/receivers).",
+          "Identifies children's higher surface area-to-body mass ratio, higher heat production, lower sweat dissipation, and blunted thirst."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the cardiovascular and thermoregulatory cascade that occurs when an athlete loses 2% to 3% or more of body weight through unreplaced sweat.",
+        "model": "When sweat losses exceed fluid intake, blood plasma volume decreases while core body temperature, heart rate, and perceived exertion rise, and sweat output can no longer keep pace with rising core temperature. At 2% to 3% body weight loss, motivation, neuromuscular control, accuracy, power, strength, and muscular endurance decline. Further dehydration reduces stroke volume, cardiac output, blood pressure, and blood flow to working muscles, exacerbates symptomatic exertional rhabdomyolysis, and elevates the risk of heatstroke and death.",
+        "criteria": [
+          "Connects plasma volume loss to rising core temperature, heart rate, and perceived exertion.",
+          "Lists performance impairments at 2% to 3% body weight loss (neuromuscular control, accuracy, power, strength, muscular endurance).",
+          "Notes reduced stroke volume, cardiac output, blood pressure, muscle blood flow, rhabdomyolysis, and heatstroke risk."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "To prevent performance-impairing dehydration, athletes should avoid water weight losses exceeding what percentage of body weight during exercise?",
+        "opts": [
+          "0.5%",
+          "2%",
+          "5%",
+          "8%"
+        ],
+        "correct": 1,
+        "rationale": "Athletes should try to prevent water weight losses exceeding 2% of body weight while also restoring electrolytes lost through sweat."
+      },
+      {
+        "id": 2,
+        "q": "In pre- to postworkout weigh-ins, each pound (0.45 kg) of body weight lost during practice represents how much fluid deficit?",
+        "opts": [
+          "8 oz (0.25 L)",
+          "16 oz (0.5 L)",
+          "24 oz (0.7 L)",
+          "32 oz (1.0 L)"
+        ],
+        "correct": 1,
+        "rationale": "Each pound (0.45 kg) lost during practice represents 16 ounces (0.5 L) of fluid. (Note: 24 oz/lb is the aggressive postexercise replacement target to account for urine losses, not the 1:1 deficit equivalent.)"
+      },
+      {
+        "id": 3,
+        "q": "According to Table 9.10, which urine specific gravity (USG) value serves as the euhydrated (EUH) cutoff?",
+        "opts": [
+          "<1.005 g/ml",
+          "<1.020 g/ml",
+          "<1.035 g/ml",
+          "<1.290 g/ml"
+        ],
+        "correct": 1,
+        "rationale": "Table 9.10 lists the euhydrated (EUH) cutoff for urine specific gravity (USG) as <1.020 g/ml, with high practicality and high validity for chronic hydration changes."
+      },
+      {
+        "id": 4,
+        "q": "Which formula accurately calculates an athlete's sweat rate over an intense 1-hour practice session?",
+        "opts": [
+          "Postexercise Body Weight - Preexercise Body Weight + Fluid Intake + Urine Produced",
+          "Preexercise Body Weight - Postexercise Body Weight + Fluid Intake During Exercise - Urine Produced",
+          "Preexercise Body Weight + Postexercise Body Weight - Fluid Intake + Urine Produced",
+          "(Fluid Intake - Urine Produced) / Postexercise Body Weight"
+        ],
+        "correct": 1,
+        "rationale": "Sweat rate equals preexercise body weight minus postexercise body weight plus fluid intake during exercise minus urine produced."
+      },
+      {
+        "id": 5,
+        "q": "Why can USG and urine volume be misleading during the immediate rehydration period following dehydration?",
+        "opts": [
+          "The kidneys shut down completely for 24 hours after exercise",
+          "Consuming large quantities of hypotonic fluid triggers copious urine output long before the body is adequately rehydrated",
+          "Sweat evaporates directly from the bladder",
+          "Plasma osmolality drops below 100 mOsmol within 2 minutes"
+        ],
+        "correct": 1,
+        "rationale": "When athletes consume large quantities of hypotonic fluid immediately after dehydration, they produce copious amounts of urine long before becoming adequately hydrated, making USG and urine volume misleading."
+      },
+      {
+        "id": 6,
+        "q": "According to Table 9.10, which two hydration biomarkers have high practicality and high validity specifically for chronic (rather than acute) hydration status?",
+        "opts": [
+          "Total body water and plasma osmolality",
+          "Urine specific gravity and urine osmolality",
+          "Body weight and total body water",
+          "Plasma osmolality and urine color"
+        ],
+        "correct": 1,
+        "rationale": "Table 9.10 classifies both urine specific gravity (<1.020 g/ml) and urine osmolality (<700 mOsmol) as high practicality and valid for chronic hydration changes, whereas body weight (<1% EUH cutoff) is valid for both acute and chronic changes."
+      },
+      {
+        "id": 7,
+        "q": "Which dietary compounds or supplements can turn urine dark yellow, bright yellow, or orange, confounding urine color checks?",
+        "opts": [
+          "Beets and blackberries",
+          "B vitamins and carotenoids (such as beta carotene)",
+          "Artificial blue food dyes in sport drinks",
+          "Sodium chloride tablets"
+        ],
+        "correct": 1,
+        "rationale": "B vitamins, carotenoids (like beta carotene), and some medications turn urine dark yellow, bright yellow, or orange; beets/blackberries turn it pink, red, or light brown; and artificial dyes can turn it blue or green."
+      },
+      {
+        "id": 8,
+        "q": "What is the euhydrated (EUH) cutoff for plasma osmolality in Table 9.10?",
+        "opts": [
+          "<120 mOsmol",
+          "<290 mOsmol",
+          "<700 mOsmol",
+          "<1.020 mOsmol"
+        ],
+        "correct": 1,
+        "rationale": "Table 9.10 lists plasma osmolality as having medium practicality, validity for both acute and chronic changes, and a euhydrated cutoff of <290 mOsmol."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which procedures are required for an accurate pre- to postworkout body weight hydration check? (Select all that apply)",
+        "opts": [
+          "Weigh immediately before and after the workout",
+          "Wear minimal, lightweight clothing and remove sweaty clothes postworkout",
+          "Dry off and urinate before stepping on the scale",
+          "Drink 1.5 L of water immediately before the postworkout weigh-in",
+          "Compare weight changes across multiple days to spot chronic dehydration"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Athletes should weigh immediately pre- and postworkout in minimal, lightweight clothing after drying off and urinating, with sweaty clothes removed; multi-day tracking also detects chronic dehydration."
+      },
+      {
+        "id": 2,
+        "q": "Which biomarkers in Table 9.10 are valid for assessing BOTH acute and chronic hydration changes? (Select all that apply)",
+        "opts": [
+          "Total body water (<2% EUH cutoff, low practicality)",
+          "Plasma osmolality (<290 mOsmol EUH cutoff, medium practicality)",
+          "Urine specific gravity (<1.020 g/ml EUH cutoff)",
+          "Urine osmolality (<700 mOsmol EUH cutoff)",
+          "Body weight (<1% EUH cutoff, high practicality)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          4
+        ],
+        "rationale": "Per Table 9.10, total body water, plasma osmolality, and body weight are valid for both acute and chronic changes, whereas USG and urine osmolality are valid for chronic changes."
+      },
+      {
+        "id": 3,
+        "q": "Why is urine color considered an unreliable standalone indicator of hydration status? (Select all that apply)",
+        "opts": [
+          "The relationship between urine color and hydration status is very subjective",
+          "Beets, blackberries, and certain medications can turn urine pink, red, or light brown",
+          "B vitamins and carotenoids can turn urine dark yellow, bright yellow, or orange",
+          "Artificial food colors in some sport drinks can turn urine blue or green",
+          "Urine color cannot be observed without laboratory plasma osmolality equipment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Urine color is subjective and confounded by beets/blackberries/medications (pink/red/light brown), B vitamins/carotenoids (yellow/orange), and artificial dyes (blue/green)."
+      },
+      {
+        "id": 4,
+        "q": "Which measurements are needed to calculate an athlete's 1-hour sweat rate? (Select all that apply)",
+        "opts": [
+          "Preexercise body weight",
+          "Postexercise body weight",
+          "Fluid intake during exercise",
+          "Urine volume produced",
+          "Resting heart rate"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Sweat rate = Preexercise Body Weight - Postexercise Body Weight + Fluid Intake During Exercise - Urine Produced."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Urine specific gravity (USG) is highly sensitive to acute, minute-by-minute changes in hydration status during a single workout.",
+        "ans": false,
+        "feedback": "False. USG is inexpensive, portable, and easy to use, but it is not a sensitive indicator of acute changes in hydration; it is better used as a measure of chronic hydration status."
+      },
+      {
+        "id": 2,
+        "q": "According to Table 9.10, body weight has high practicality and high validity for both acute and chronic hydration changes with an EUH cutoff of <1%.",
+        "ans": true,
+        "feedback": "True. Table 9.10 lists body weight as having high practicality, high validity for acute and chronic changes, and an EUH cutoff of <1%."
+      },
+      {
+        "id": 3,
+        "q": "A body weight loss of 2% or more during practice indicates the athlete is not adequately replacing fluid lost through sweat.",
+        "ans": true,
+        "feedback": "True. Athletes should prevent losses exceeding 2% of body weight, and a >=2% loss indicates inadequate fluid replacement during exercise."
+      },
+      {
+        "id": 4,
+        "q": "Eating beets or taking B-vitamin supplements has no effect on urine color.",
+        "ans": false,
+        "feedback": "False. Beets and blackberries can turn urine pink, red, or light brown, while B vitamins and carotenoids can turn urine dark yellow, bright yellow, or orange."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Each pound (0.45 kg) of body weight lost during practice equals **16 ounces** (0.5 L) of fluid, and a loss of **2%** or more indicates inadequate replacement.",
+        "targets": [
+          "16 ounces",
+          "2%"
+        ],
+        "optionsBank": [
+          "16 ounces",
+          "2%",
+          "24 ounces",
+          "50 ounces",
+          "10%",
+          "1.020"
+        ],
+        "hint": "Distinguish the 1:1 deficit per pound lost from the aggressive postexercise rehydration volume."
+      },
+      {
+        "id": 2,
+        "statement": "In Table 9.10, **urine specific gravity** has a euhydrated cutoff of **<1.020 g/ml**, whereas **plasma osmolality** has a cutoff of **<290 mOsmol**.",
+        "targets": [
+          "urine specific gravity",
+          "<1.020 g/ml",
+          "plasma osmolality",
+          "<290 mOsmol"
+        ],
+        "optionsBank": [
+          "urine specific gravity",
+          "<1.020 g/ml",
+          "plasma osmolality",
+          "<290 mOsmol",
+          "<700 mOsmol",
+          "total body water"
+        ],
+        "hint": "Match each biomarker in Table 9.10 to its exact euhydrated (EUH) threshold."
+      },
+      {
+        "id": 3,
+        "statement": "Drinking large volumes of **hypotonic** fluid after dehydration produces copious **urine** long before the athlete is adequately **rehydrated**.",
+        "targets": [
+          "hypotonic",
+          "urine",
+          "rehydrated"
+        ],
+        "optionsBank": [
+          "hypotonic",
+          "urine",
+          "rehydrated",
+          "hypertonic",
+          "sweat",
+          "acclimatized"
+        ],
+        "hint": "Recall why USG and urine volume can be misleading immediately after dehydration."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete weighs 180 lb prepractice, weighs 177 lb postpractice in dry minimal clothing after urinating 0.5 lb (8 oz), and drank 24 oz (1.5 lb) of fluid during the 1-hour session. Calculate the sweat rate and explain whether the athlete exceeded the 2% dehydration threshold.",
+        "model": "Using Sweat Rate = Preexercise Weight (180 lb) - Postexercise Weight (177 lb) + Fluid Intake (1.5 lb) - Urine Produced (0.5 lb) = 4.0 lb/h (64 oz/h or ~2.0 L/h). The athlete's net body weight loss was 3 lb out of 180 lb, which equals 1.67%—just below the 2% threshold (3.6 lb), though 16 oz/lb means the remaining 3 lb deficit equals 48 oz (1.5 L) of fluid lost.",
+        "criteria": [
+          "Applies the exact sweat rate formula: Pre - Post + Fluid Intake - Urine Produced.",
+          "Computes 4.0 lb/h (64 oz/h) sweat rate and 1.67% net weight loss.",
+          "Evaluates against the 2% threshold and converts remaining pound loss at 16 oz/lb."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the strengths and limitations of urine specific gravity (USG), body weight tracking, and urine color when monitoring an athletic team.",
+        "model": "Body weight tracking has high practicality and high validity for both acute and chronic hydration changes (<1% EUH cutoff; >=2% signals inadequate replacement) when standardized (minimal dry clothing, post-voiding). USG (<1.020 g/ml) is inexpensive, portable, and valid for chronic status, but insensitive to acute shifts and misleading immediately after consuming large volumes of hypotonic fluid. Urine color is very subjective and easily altered by foods (beets, blackberries), vitamins (B vitamins, carotenoids), artificial drink dyes, and medications.",
+        "criteria": [
+          "Contrasts acute + chronic validity of body weight (<1% EUH) with chronic-only validity of USG (<1.020 g/ml).",
+          "Explains the hypotonic diuresis limitation of immediate postexercise USG/urine volume.",
+          "Notes urine color subjectivity and dietary/supplement/medication confounders."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which list orders the major electrolytes lost in sweat from greatest to least?",
+        "opts": [
+          "Potassium, sodium chloride, calcium, magnesium",
+          "Sodium chloride, potassium, magnesium, calcium",
+          "Magnesium, calcium, sodium chloride, potassium",
+          "Calcium, potassium, sodium chloride, magnesium"
+        ],
+        "correct": 1,
+        "rationale": "The major electrolytes lost in sweat are sodium chloride, followed in order by potassium, magnesium, and calcium."
+      },
+      {
+        "id": 2,
+        "q": "What range of sweat sodium concentrations has been reported across athletes?",
+        "opts": [
+          "0.01 to 0.1 g/L",
+          "0.2 to greater than 12.5 g/L (10 to over 544 mEq/L)",
+          "20 to 30 g/L",
+          "78 to 195 g/L"
+        ],
+        "correct": 1,
+        "rationale": "Sweat sodium losses vary tremendously among athletes, ranging from 0.2 to greater than 12.5 g/L (10 to over 544 mEq/L)."
+      },
+      {
+        "id": 3,
+        "q": "At what blood sodium concentration does hyponatremia markedly increase the risk of cerebral edema, seizures, coma, brain stem herniation, respiratory arrest, and death?",
+        "opts": [
+          "Below 140 mmol/L",
+          "Below 135 mmol/L",
+          "Below 130 mmol/L",
+          "Below 120 mmol/L"
+        ],
+        "correct": 3,
+        "rationale": "Hyponatremia begins below 130 mmol/L (intracellular swelling), causes headaches/nausea/cramps/disorientation below 125 mmol/L, and elevates risk of cerebral edema, seizures, coma, brain stem herniation, respiratory arrest, and death below 120 mmol/L."
+      },
+      {
+        "id": 4,
+        "q": "According to IOM guidelines for prolonged activity in hot weather, what should an adult sport drink contain per liter?",
+        "opts": [
+          "5 to 10 mEq sodium, 20 to 30 mEq potassium, and 15% to 20% carbohydrate",
+          "20 to 30 mEq sodium (460-690 mg, chloride anion), 2 to 5 mEq potassium (78-195 mg), and 5% to 10% carbohydrate",
+          "50 to 70 mEq sodium, 10 to 15 mEq potassium, and 0% carbohydrate",
+          "100 mEq sodium and 25% fructose"
+        ],
+        "correct": 1,
+        "rationale": "The IOM recommends 20 to 30 mEq/L sodium (460-690 mg with chloride as the anion), 2 to 5 mEq/L potassium (78-195 mg), and 5% to 10% carbohydrate."
+      },
+      {
+        "id": 5,
+        "q": "At what temperature should beverages be provided to athletes during training and competition?",
+        "opts": [
+          "0 to 4 °C (freezing)",
+          "10 to 15 °C (50 to 59 °F)",
+          "25 to 30 °C (77 to 86 °F)",
+          "37 °C (body temperature)"
+        ],
+        "correct": 1,
+        "rationale": "Strength coaches should ensure access to cool—not cold—fluids at 10 to 15 °C (50 to 59 °F)."
+      },
+      {
+        "id": 6,
+        "q": "Under American Academy of Pediatrics guidelines, how much cold water or flavored salted beverage should an 88-lb (40 kg) child versus a 132-lb (60 kg) adolescent drink every 20 minutes during training?",
+        "opts": [
+          "2 oz for children and 5 oz for adolescents",
+          "5 oz (148-150 ml) for children and 9 oz (250-266 ml) for adolescents",
+          "12 oz for children and 20 oz for adolescents",
+          "Drink only when thirsty"
+        ],
+        "correct": 1,
+        "rationale": "AAP guidelines recommend 5 oz (148-150 ml) every 20 minutes for an 88-lb (40 kg) child and 9 oz (250-266 ml) every 20 minutes for a 132-lb (60 kg) adolescent, even if they do not feel thirsty."
+      },
+      {
+        "id": 7,
+        "q": "When dehydration is significant or an athlete has less than 12 hours before the next exercise bout, how much electrolyte-containing fluid should be consumed postexercise?",
+        "opts": [
+          "0.5 L (16 oz) per kilogram of body weight lost",
+          "1.5 L (50 oz) per kilogram of body weight lost (0.7 L or 24 oz per pound lost)",
+          "3.7 L total regardless of weight lost",
+          "1.0 L per hour for 2 hours"
+        ],
+        "correct": 1,
+        "rationale": "Aggressive postexercise rehydration (<12 hours or significant dehydration) requires approximately 1.5 L (50 oz) of fluid with sufficient electrolytes per kilogram of body weight lost (0.7 L or 24 oz per pound lost) to compensate for increased urine production."
+      },
+      {
+        "id": 8,
+        "q": "What percentage of U.S. adults meet dietary recommendations for potassium, making potassium-rich whole foods essential alongside sport drinks?",
+        "opts": [
+          "Fewer than 2%",
+          "Approximately 25%",
+          "Approximately 50%",
+          "Over 75%"
+        ],
+        "correct": 0,
+        "rationale": "Research shows that <2% of adults in the United States meet dietary recommendations for potassium, and sport drinks provide only small amounts, so athletes should emphasize potassium-rich foods (tomatoes, citrus fruits, melons, potatoes, bananas, milk)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe hyponatremia and its prevention? (Select all that apply)",
+        "opts": [
+          "Caused by excessive hydration with plain water or no-/low-sodium beverages during intense or prolonged exercise",
+          "Defined by blood sodium falling below 130 mmol/L, causing intracellular swelling",
+          "Below 125 mmol/L causes headache, nausea, vomiting, muscle cramps, swollen hands/feet, restlessness, and disorientation",
+          "Prevented by ensuring fluid intake does not exceed sweat losses (not weighing more postexercise) and consuming sodium",
+          "Treated by drinking an additional 2 L of plain distilled water immediately after exercise"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Hyponatremia (<130 mmol/L; <125 mmol/L symptomatic; <120 mmol/L life-threatening) results from overhydrating with low-/no-sodium fluids and is prevented by not exceeding sweat losses and including sodium."
+      },
+      {
+        "id": 2,
+        "q": "Why should athletes choose a sport drink containing multiple types of carbohydrates (glucose, fructose, maltodextrin) during high-rate ingestion? (Select all that apply)",
+        "opts": [
+          "Uses different intestinal transport mechanisms",
+          "Leads to greater gastric emptying",
+          "Increases carbohydrate absorption and oxidation",
+          "May improve athletic performance compared with a single carbohydrate",
+          "Eliminates the need for any sodium in the beverage"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Multiple-transportable carbohydrates (glucose, fructose, maltodextrin) utilize distinct intestinal transporters, increasing gastric emptying, absorption, oxidation, and potentially performance; sodium is still essential."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following are potassium-rich whole foods recommended for athletes? (Select all that apply)",
+        "opts": [
+          "Tomatoes and potatoes",
+          "Citrus fruits and melons",
+          "Bananas",
+          "Milk",
+          "Refined table sugar"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 9.6 specifically recommends tomatoes, citrus fruits, melons, potatoes, bananas, and milk to help athletes meet potassium needs."
+      },
+      {
+        "id": 4,
+        "q": "Which strategies apply to pediatric and adolescent hydration during training? (Select all that apply)",
+        "opts": [
+          "Enforce periodic drinking every 20 minutes even when athletes do not feel thirsty",
+          "Provide 5 oz (148-150 ml) for 88-lb (40 kg) children and 9 oz (250-266 ml) for 132-lb (60 kg) adolescents",
+          "Use a sodium chloride concentration of 15 to 20 mmol/L (1 g per 2 pints) to boost voluntary hydration by 90%",
+          "Wait until the child requests water after practice ends",
+          "Provide cool fluids at 10-15 °C (50-59 °F)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "AAP guidelines enforce scheduled 20-minute drinking (5 oz for 40 kg; 9 oz for 60 kg) with cool, flavored salted fluids (15-20 mmol/L NaCl increases voluntary hydration by 90%)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "To avoid hyponatremia, athletes should not weigh more after finishing exercise than they did at the start of their training session.",
+        "ans": true,
+        "feedback": "True. Gaining weight during exercise indicates fluid intake exceeded sweat losses, which dilutes blood sodium and increases hyponatremia risk."
+      },
+      {
+        "id": 2,
+        "q": "Sport drinks are a major, primary contributor to an athlete's total daily potassium intake.",
+        "ans": false,
+        "feedback": "False. Sport drinks provide only small amounts of potassium (2 to 5 mEq/L, or 78-195 mg/L) and are not a significant contributor to total potassium intake."
+      },
+      {
+        "id": 3,
+        "q": "Adding 15 to 20 mmol/L of sodium chloride (1 g per 2 pints) to a flavored beverage has been shown to increase voluntary hydration by 90% compared with unflavored water.",
+        "ans": true,
+        "feedback": "True. Flavored salted beverages with 15 to 20 mmol/L NaCl increase voluntary hydration by 90% compared with unflavored water."
+      },
+      {
+        "id": 4,
+        "q": "When an athlete has less than 12 hours before the next exercise bout, replacing exactly 16 ounces per pound of body weight lost is sufficient for complete rehydration.",
+        "ans": false,
+        "feedback": "False. Rapidly drinking large fluid volumes increases urine production, so aggressive rehydration (<12 hours) requires ~1.5 L (50 oz) per kg lost, or 0.7 L (24 oz) per pound lost."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Blood sodium below **130 mmol/L** defines **hyponatremia**, while levels below **120 mmol/L** raise the risk of **cerebral edema**, seizures, coma, and death.",
+        "targets": [
+          "130 mmol/L",
+          "hyponatremia",
+          "120 mmol/L",
+          "cerebral edema"
+        ],
+        "optionsBank": [
+          "130 mmol/L",
+          "hyponatremia",
+          "120 mmol/L",
+          "cerebral edema",
+          "160 mmol/L",
+          "rhabdomyolysis",
+          "hypohydration"
+        ],
+        "hint": "Recall the diagnostic cutoff for hyponatremia and the severe neurological threshold."
+      },
+      {
+        "id": 2,
+        "statement": "During prolonged hot-weather exercise, adult sport drinks should provide **20 to 30 mEq** sodium, **2 to 5 mEq** potassium, and **5% to 10%** carbohydrate per liter.",
+        "targets": [
+          "20 to 30 mEq",
+          "2 to 5 mEq",
+          "5% to 10%"
+        ],
+        "optionsBank": [
+          "20 to 30 mEq",
+          "2 to 5 mEq",
+          "5% to 10%",
+          "15 to 20 mmol",
+          "1% to 2%",
+          "40 to 50 mEq"
+        ],
+        "hint": "Match the IOM sport drink composition guidelines per liter."
+      },
+      {
+        "id": 3,
+        "statement": "With less than **12 hours** before the next bout, athletes should drink **1.5 L** (50 oz) per kilogram lost, or **24 ounces** (0.7 L) per pound lost.",
+        "targets": [
+          "12 hours",
+          "1.5 L",
+          "24 ounces"
+        ],
+        "optionsBank": [
+          "12 hours",
+          "1.5 L",
+          "24 ounces",
+          "16 ounces",
+          "48 hours",
+          "3.7 L"
+        ],
+        "hint": "Recall the aggressive postexercise rehydration window and volume per kg and lb."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A marathon runner finishes a hot race weighing 2 kg less than pre-race, while a slower runner finishes weighing 1.5 kg more than pre-race after drinking only plain water at every aid station. Explain the distinct hydration emergencies facing each runner and how to manage/prevent them.",
+        "model": "The first runner (2 kg deficit) is dehydrated and needs electrolyte-containing fluids—if competing again within <12 hours, ~3.0 L (1.5 L/kg, or 100 oz) with sodium to overcome obligatory urine losses, or salted meals/snacks plus water if recovery time permits. The second runner (+1.5 kg weight gain on plain water) overhydrated beyond sweat losses without sodium, placing them at high risk for hyponatremia (<130 mmol/L causing intracellular swelling; <125 mmol/L causing nausea, cramps, disorientation; <120 mmol/L risking cerebral edema, seizures, coma, and death). Prevention requires matching fluid intake so postexercise weight does not exceed preexercise weight and using sodium-containing sport drinks (20-30 mEq/L Na).",
+        "criteria": [
+          "Prescribes postexercise rehydration for the -2 kg runner (1.5 L/kg = ~3.0 L with sodium if <12 h).",
+          "Identifies overhydration + plain water weight gain as hyponatremia risk (<130, <125, <120 mmol/L symptoms).",
+          "States prevention rules: never weigh more postexercise than preexercise and include sodium."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Design a before-, during-, and after-training hydration protocol for a 60 kg (132 lb) adolescent soccer player practicing in warm weather.",
+        "model": "Before: Confirm USG <1.020 g/ml and prehydrate several hours prior to allow fluid absorption and urine output. During: Enforce periodic drinking every 20 minutes—9 oz (250-266 ml) of cool (10-15 °C / 50-59 °F) water or a flavored, salted beverage (15-20 mmol/L NaCl boosts voluntary intake by 90%) even without thirst; for prolonged intense sessions, use a sport drink with 20-30 mEq/L Na, 2-5 mEq/L K, and 5%-10% multiple-transportable carbohydrates (glucose, fructose, maltodextrin). After: Weigh in dry minimal clothing to limit losses <2% body weight; restore with normal salted meals/water or 1.5 L/kg (24 oz/lb) with electrolytes if <12 hours to the next bout.",
+        "criteria": [
+          "Specifies prehydration several hours prior with USG <1.020 g/ml.",
+          "Applies the 132-lb (60 kg) adolescent AAP rule (9 oz every 20 min, cool 10-15 °C, flavored/salted option).",
+          "Includes postexercise weigh-in (<2% loss limit) and 1.5 L/kg (24 oz/lb) rule if <12 hours."
+        ]
+      }
+    ]
+  }
+}

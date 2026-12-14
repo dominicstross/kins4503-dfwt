@@ -1,0 +1,90 @@
+{
+  "chapterId": "4.2",
+  "title": "Muscle as the Target for Hormone Interactions",
+  "cards": [
+    {
+      "id": "4.2-01",
+      "tag": "Muscle Remodeling",
+      "reference": "Section 4.2",
+      "front": "What is the role of <b>hormonal mechanisms</b> in skeletal muscle following resistance exercise and training?",
+      "back": "They function as part of an <b>integrated signaling system</b> that mediates changes in the metabolic and cellular processes of muscle."
+    },
+    {
+      "id": "4.2-02",
+      "tag": "Muscle Remodeling",
+      "reference": "Section 4.2",
+      "front": "List the five sequential events of <b>muscle remodeling</b> described in Section 4.2.",
+      "back": "<ol><li><b>Disruption and damage</b> of muscle fibers</li><li>An <b>inflammatory response</b></li><li><b>Degradation</b> of damaged proteins</li><li><b>Hormonal and other signal</b> (e.g., growth factors, cytokines) interactions</li><li><b>Synthesis of new proteins</b> and their orderly incorporation into existing or new <b>sarcomeres</b></li></ol>"
+    },
+    {
+      "id": "4.2-03",
+      "tag": "Neuroendocrine Immunology",
+      "reference": "Section 4.2",
+      "front": "Which specific <b>immune cells</b> are cited in the inflammatory process of muscle remodeling, and what regulates them?",
+      "back": "Various immune cells—specifically <b>T and B cells</b>—participate in the inflammatory process and are influenced by the <b>endocrine system</b>."
+    },
+    {
+      "id": "4.2-04",
+      "tag": "Neuroendocrine Immunology",
+      "reference": "Section 4.2",
+      "front": "Define <b>neuroendocrine immunology</b> and state what it demonstrates about muscle remodeling.",
+      "back": "The study of the connection between the <b>neural, endocrine, and immune systems</b>. It demonstrates the <i>interdependence</i> of these systems and the integrative nature of muscle remodeling—showing we cannot limit biological thinking to one system."
+    },
+    {
+      "id": "4.2-05",
+      "tag": "Sarcomere Proteins",
+      "reference": "Section 4.2",
+      "front": "Which <b>contractile proteins</b> and <b>structural proteins</b> are produced and incorporated into the sarcomere at the molecular level?",
+      "back": "<ul><li><b>Contractile proteins:</b> actin and myosin</li><li><b>Structural proteins:</b> e.g., desmin and titin</li></ul>All are incorporated into the <b>sarcomere</b> to complete muscle remodeling."
+    },
+    {
+      "id": "4.2-06",
+      "tag": "Anabolic Hormones",
+      "reference": "Section 4.2",
+      "front": "Define <b>anabolic hormones</b> and name the four examples listed in Section 4.2.",
+      "back": "<b>Anabolic hormones</b> are hormones that promote tissue building. The four listed examples are:<ul><li><b>Insulin</b></li><li><b>Insulin-like growth factors (IGFs)</b></li><li><b>Testosterone</b></li><li><b>Growth hormone</b></li></ul>"
+    },
+    {
+      "id": "4.2-07",
+      "tag": "Permissive Hormones",
+      "reference": "Section 4.2",
+      "front": "What are <b>permissive hormones</b>, and which hormone group serves this role in Section 4.2?",
+      "back": "<b>Thyroid hormones</b> act as important <b>permissive hormones</b> that allow the actions of other hormones to take place."
+    },
+    {
+      "id": "4.2-08",
+      "tag": "Catabolic Hormones",
+      "reference": "Section 4.2",
+      "front": "Name the two <b>catabolic hormones</b> identified in Section 4.2 and their direct effect on cell proteins.",
+      "back": "<b>Cortisol</b> and <b>progesterone</b> are catabolic hormones that can <b>degrade cell proteins</b>."
+    },
+    {
+      "id": "4.2-09",
+      "tag": "Hormone Antagonism",
+      "reference": "Section 4.2",
+      "front": "How do <b>anabolic hormones</b> counteract catabolic hormones during tissue building?",
+      "back": "In addition to promoting protein synthesis, anabolic hormones <b>block the negative effects on protein metabolism</b> of catabolic hormones such as cortisol and progesterone."
+    },
+    {
+      "id": "4.2-10",
+      "tag": "Cortisol Signaling",
+      "reference": "Section 4.2",
+      "front": "Beyond degrading cell proteins, what two specific negative effects does <b>cortisol</b> exert on skeletal muscle?",
+      "back": "<ul><li><b>Inactivates immune cells</b></li><li><b>Blocks signaling pathways</b> such as the <b>Akt/mechanistic target of rapamycin (mTOR)</b> pathway involved in <b>mRNA translation initiation</b></li></ul>"
+    },
+    {
+      "id": "4.2-11",
+      "tag": "Molecular Signaling",
+      "reference": "Section 4.2",
+      "front": "What is the specific cellular role of the <b>Akt/mTOR pathway</b> mentioned in Section 4.2?",
+      "back": "The <b>Akt/mechanistic target of rapamycin (mTOR) pathway</b> is involved in <b>mRNA translation initiation</b> for protein synthesis."
+    },
+    {
+      "id": "4.2-12",
+      "tag": "Hypertrophy Mechanisms",
+      "reference": "Section 4.2",
+      "front": "Are hormones the <i>sole</i> mechanism driving skeletal muscle adaptation to resistance training?",
+      "back": "<b>No.</b> While the interrelatedness of hormones, muscle fibers, and functional changes provides the basis for hormonal influence in hypertrophy, hormones represent <b>only one of the possible mechanisms</b> for skeletal muscle adaptation to resistance training."
+    }
+  ]
+}

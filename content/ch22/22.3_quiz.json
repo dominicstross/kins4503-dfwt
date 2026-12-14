@@ -1,0 +1,804 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which sequence accurately orders the three general phases of tissue healing following musculoskeletal injury?",
+        "opts": [
+          "Fibroblastic repair phase -> Inflammatory response phase -> Maturation-remodeling phase",
+          "Inflammatory response phase -> Fibroblastic repair phase -> Maturation-remodeling phase",
+          "Maturation-remodeling phase -> Inflammatory response phase -> Fibroblastic repair phase",
+          "Inflammatory response phase -> Maturation-remodeling phase -> Fibroblastic repair phase"
+        ],
+        "correct": 1,
+        "rationale": "According to Table 22.1 and Section 22.3, all musculoskeletal tissues follow the same basic three-phase healing pattern: first the inflammatory response phase, second the fibroblastic repair phase, and third the maturation-remodeling phase."
+      },
+      {
+        "id": 2,
+        "q": "Which pair of chemical mediators is released following local tissue hypoxia and cell death to increase local blood flow and capillary permeability?",
+        "opts": [
+          "Type I collagen and Type III collagen",
+          "Histamine and bradykinin",
+          "Macrophages and fibroblasts",
+          "Testosterone and cortisol"
+        ],
+        "correct": 1,
+        "rationale": "After tissues are damaged, a locally hypoxic environment leads to some tissue death, triggering the release of chemical mediators including histamine and bradykinin, which further increase local blood flow and capillary permeability."
+      },
+      {
+        "id": 3,
+        "q": "How does edema produced during the inflammatory response phase directly affect skeletal muscle?",
+        "opts": [
+          "It accelerates Type I collagen cross-linking",
+          "It inhibits contractile tissues and can significantly limit function",
+          "It converts transverse fibers into longitudinal fibers",
+          "It eliminates pain fiber stimulation"
+        ],
+        "correct": 1,
+        "rationale": "Increased capillary permeability allows fluid to escape into surrounding tissues (edema). Edema inhibits contractile tissues and can significantly limit function, alongside pain fiber stimulation."
+      },
+      {
+        "id": 4,
+        "q": "Which cellular process removes tissue debris and pathogens from the injured area by releasing macrophages?",
+        "opts": [
+          "Catabolism",
+          "Phagocytosis",
+          "Neovascularization",
+          "Hypertrophy"
+        ],
+        "correct": 1,
+        "rationale": "Tissue debris and pathogens are removed from the injured area by increased blood flow and phagocytosis, which releases macrophages to search for and remove cellular debris that may slow healing."
+      },
+      {
+        "id": 5,
+        "q": "Following an acute musculoskeletal injury, how long does the inflammatory response phase typically last?",
+        "opts": [
+          "2 to 3 hours",
+          "2 to 3 days (typically less than 1 week)",
+          "2 to 4 weeks",
+          "Up to 2 months"
+        ],
+        "correct": 1,
+        "rationale": "The inflammatory response phase typically lasts 2 to 3 days following an acute injury (and typically less than 1 week), though it may last longer with compromised blood supply and more severe structural damage."
+      },
+      {
+        "id": 6,
+        "q": "What happens if the inflammatory response phase fails to end within a reasonable amount of time?",
+        "opts": [
+          "Type I collagen is deposited prematurely",
+          "Subsequent healing phases may not occur, delaying rehabilitation",
+          "Macrophages convert directly into scar tissue",
+          "Muscle contractile function immediately returns to normal"
+        ],
+        "correct": 1,
+        "rationale": "Although the inflammatory phase is critical to tissue healing, if it does not end within a reasonable amount of time, the phases that follow may not occur, thereby delaying the rehabilitation process."
+      },
+      {
+        "id": 7,
+        "q": "According to Table 22.1, what happens to collagen synthesis during the inflammatory response phase?",
+        "opts": [
+          "Collagen synthesis is increased",
+          "Collagen synthesis is decreased",
+          "Type I collagen reaches peak alignment",
+          "Collagen fibers hypertrophy maximally"
+        ],
+        "correct": 1,
+        "rationale": "Table 22.1 explicitly lists pain, swelling, and redness, decreased collagen synthesis, and an increased number of inflammatory cells as the hallmarks of the inflammatory response phase."
+      },
+      {
+        "id": 8,
+        "q": "Which factor is listed in Section 22.3 as influencing the timing of events within each phase of tissue healing?",
+        "opts": [
+          "Age, lifestyle, degree of injury, and the damaged structure",
+          "Only the athlete's chronological age",
+          "Only the athlete's pre-injury 1RM",
+          "The athlete's resting heart rate alone"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.3 states that the timing of events within each phase differs for each tissue type and is affected by systemic and local factors including age, lifestyle, degree of injury, and the structure that has been damaged."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are hallmark characteristics of the inflammatory response phase listed in Table 22.1? (Select all that apply)",
+        "opts": [
+          "Pain, swelling, and redness",
+          "Decreased collagen synthesis",
+          "Increased number of inflammatory cells",
+          "Proper longitudinal collagen fiber alignment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Table 22.1 identifies pain, swelling, and redness, decreased collagen synthesis, and an increased number of inflammatory cells as characteristic of the inflammatory response phase. Proper collagen fiber alignment occurs in the maturation-remodeling phase."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following factors can cause the inflammatory response phase to last longer than the typical 2 to 3 days? (Select all that apply)",
+        "opts": [
+          "Compromised blood supply",
+          "More severe structural damage",
+          "Immediate shift to Type I collagen",
+          "Complete absence of macrophages"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "The text states that the inflammatory phase typically lasts 2 to 3 days following an acute injury, but may last longer with a compromised blood supply and more severe structural damage."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe the return-to-competition process following injury? (Select all that apply)",
+        "opts": [
+          "It involves healing of the injured tissues",
+          "It involves preparing tissues for the return to function",
+          "It requires using proper techniques to maximize rehabilitation and reconditioning",
+          "It bypasses the inflammatory phase in well-trained athletes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The Key Point in Section 22.3 states that returning to competition involves healing of the injured tissues, preparation of these tissues for return to function, and use of proper techniques to maximize rehabilitation and reconditioning. All tissues go through inflammation, repair, and remodeling."
+      },
+      {
+        "id": 4,
+        "q": "Which physiological events contribute to the initial decrease in function during the inflammatory response phase? (Select all that apply)",
+        "opts": [
+          "Edema inhibiting contractile tissues",
+          "Inflammatory substances stimulating pain fibers",
+          "Hypertrophy of Type I collagen fibers",
+          "Local swelling from increased capillary permeability"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "During the inflammatory phase, increased capillary permeability causes edema that inhibits contractile tissues, and inflammatory substances stimulate pain fibers—both contributing to decreased function."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Inflammation is unnecessary for normal tissue healing and should always be completely prevented.",
+        "ans": false,
+        "feedback": "False. Inflammation is the initial reaction to injury and is necessary in order for normal tissue healing to occur."
+      },
+      {
+        "id": 2,
+        "q": "Both local and systemic inflammation occur during the inflammatory response phase.",
+        "ans": true,
+        "feedback": "True. Section 22.3 notes that both local and systemic inflammation occur during the inflammatory response phase, allowing eventual healing and replacement of damaged tissue."
+      },
+      {
+        "id": 3,
+        "q": "The timing of events within each phase of tissue healing is identical across all tissue types.",
+        "ans": false,
+        "feedback": "False. Although all tissues follow the same basic three-phase pattern, the timing of events differs for each tissue type and is affected by age, lifestyle, degree of injury, and the damaged structure."
+      },
+      {
+        "id": 4,
+        "q": "Macrophages are released during phagocytosis to search for and remove cellular debris that may slow healing.",
+        "ans": true,
+        "feedback": "True. Increased blood flow and phagocytosis remove tissue debris and pathogens, releasing macrophages to clear cellular debris."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Following tissue damage, a locally hypoxic environment leads to tissue death and the release of **histamine** and **bradykinin**, which increase blood flow and capillary permeability.",
+        "targets": [
+          "histamine",
+          "bradykinin"
+        ],
+        "optionsBank": [
+          "histamine",
+          "bradykinin",
+          "collagen",
+          "macrophages",
+          "hemoglobin",
+          "myosin"
+        ],
+        "hint": "Histamine and bradykinin are the chemical mediators released during local hypoxia and tissue death that increase local blood flow and capillary permeability."
+      },
+      {
+        "id": 2,
+        "statement": "Increased capillary permeability allows fluid to escape into surrounding tissues, producing **edema**, which inhibits **contractile** tissues and limits function.",
+        "targets": [
+          "edema",
+          "contractile"
+        ],
+        "optionsBank": [
+          "edema",
+          "contractile",
+          "phagocytosis",
+          "catabolism",
+          "fibroblastic",
+          "transverse"
+        ],
+        "hint": "Edema is the escape of fluid into surrounding tissues; it inhibits contractile tissues and significantly limits function."
+      },
+      {
+        "id": 3,
+        "statement": "Tissue debris and pathogens are cleared by increased blood flow and **phagocytosis**, which releases **macrophages** to remove cellular debris.",
+        "targets": [
+          "phagocytosis",
+          "macrophages"
+        ],
+        "optionsBank": [
+          "phagocytosis",
+          "macrophages",
+          "catabolism",
+          "hypertrophy",
+          "fibroblasts",
+          "bradykinin"
+        ],
+        "hint": "Phagocytosis is the debris-clearing process that releases macrophages to search for and remove cellular debris."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why an athlete experiences an initial decrease in muscular function during the inflammatory response phase following an acute musculoskeletal injury.",
+        "model": "During the inflammatory response phase, local hypoxia and cell death trigger the release of chemical mediators such as histamine and bradykinin, which increase blood flow and capillary permeability. Fluid escapes into the surrounding tissues (edema), directly inhibiting contractile tissues and limiting function. Additionally, inflammatory substances stimulate pain fibers, causing pain that further restricts muscular output and protects the healing tissue.",
+        "criteria": [
+          "Identifies histamine and bradykinin increasing blood flow and capillary permeability",
+          "Explains that edema inhibits contractile tissues",
+          "Notes that inflammatory substances stimulate pain fibers, causing pain and further reducing function"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the dual nature of the inflammatory response phase: why is it essential for healing, yet problematic if prolonged?",
+        "model": "Inflammation is necessary for normal tissue healing because it initiates both local and systemic responses, increases blood flow, and drives phagocytosis so macrophages can clear cellular debris and pathogens. However, if the inflammatory phase does not end within a reasonable time (typically 2 to 3 days, usually less than 1 week), the subsequent fibroblastic repair and maturation-remodeling phases may not occur, delaying rehabilitation.",
+        "criteria": [
+          "Explains necessity: removes debris/pathogens via increased blood flow and macrophage phagocytosis",
+          "States typical acute duration (2 to 3 days, usually less than 1 week)",
+          "Explains consequence of prolongation: subsequent healing phases may not occur, delaying rehabilitation"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When does the fibroblastic repair phase begin, and how long may it last?",
+        "opts": [
+          "Begins at 4 weeks and lasts up to 2 years",
+          "Begins as early as 2 days after injury and may last up to 2 months",
+          "Begins immediately at injury and lasts less than 1 week",
+          "Begins at 6 months and lasts indefinitely"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.3 specifies that the fibroblastic repair phase begins as early as 2 days after injury and may last up to 2 months."
+      },
+      {
+        "id": 2,
+        "q": "Which type of collagen is randomly deposited along the injured structure during the fibroblastic repair phase?",
+        "opts": [
+          "Type I collagen",
+          "Type II collagen",
+          "Type III collagen",
+          "Type IV collagen"
+        ],
+        "correct": 2,
+        "rationale": "During the fibroblastic repair phase, Type III collagen is randomly deposited along the injured structure and serves as the framework for tissue regeneration."
+      },
+      {
+        "id": 3,
+        "q": "Why is newly formed scar tissue during the fibroblastic repair phase less efficient at transmitting force than original tissue?",
+        "opts": [
+          "It contains no capillaries",
+          "Many new collagen fibers are positioned transversely rather than longitudinally",
+          "It is composed exclusively of Type I collagen",
+          "Macrophages continue to destroy all collagen fibers"
+        ],
+        "correct": 1,
+        "rationale": "Collagen fibers are strongest when they lie longitudinally to the primary line of stress, yet in the fibroblastic repair phase many new fibers are positioned transversely, limiting their ability to efficiently transmit force."
+      },
+      {
+        "id": 4,
+        "q": "Which term describes the breakdown of nonviable tissue that characterizes the fibroblastic repair phase?",
+        "opts": [
+          "Anabolism",
+          "Catabolism",
+          "Phagocytosis",
+          "Hypertrophy"
+        ],
+        "correct": 1,
+        "rationale": "The fibroblastic repair phase is characterized by catabolism (tissue breakdown) and replacement of tissues that are no longer viable following injury."
+      },
+      {
+        "id": 5,
+        "q": "According to Table 22.1, which combination of changes occurs during the fibroblastic repair phase?",
+        "opts": [
+          "Decreased collagen synthesis and increased inflammatory cells",
+          "Collagen fiber production, decreased collagen fiber organization, and decreased inflammatory cells",
+          "Proper collagen fiber alignment and increased tissue strength",
+          "Pain, swelling, redness, and elevated histamine release"
+        ],
+        "correct": 1,
+        "rationale": "Table 22.1 lists collagen fiber production, decreased collagen fiber organization, and a decreased number of inflammatory cells as the defining features of the fibroblastic repair phase."
+      },
+      {
+        "id": 6,
+        "q": "What two primary structures form in the injured area during the fibroblastic repair phase to improve tissue integrity?",
+        "opts": [
+          "New capillaries and connective tissue (scar tissue)",
+          "New motor neurons and bone marrow",
+          "Hypertrophied Type I fibers and synovial fluid",
+          "Histamine granules and pain receptors"
+        ],
+        "correct": 0,
+        "rationale": "In an attempt to improve tissue integrity during the fibroblastic repair phase, new capillaries and connective tissue (scar tissue) form in the area."
+      },
+      {
+        "id": 7,
+        "q": "In what orientation are collagen fibers biomechanically strongest?",
+        "opts": [
+          "Randomly dispersed in all planes",
+          "Transversely to the primary line of stress",
+          "Longitudinally to the primary line of stress",
+          "Perpendicular to the capillary bed"
+        ],
+        "correct": 2,
+        "rationale": "Section 22.3 states that collagen fibers are strongest when they lie longitudinally to the primary line of stress."
+      },
+      {
+        "id": 8,
+        "q": "How does the strength of newly formed scar tissue in the fibroblastic repair phase compare to the original tissue?",
+        "opts": [
+          "It is stronger than the original tissue",
+          "It is equal in strength to the original tissue",
+          "It is weaker than the original tissue; optimal strength is not yet achieved",
+          "It has zero tensile strength until year 2"
+        ],
+        "correct": 2,
+        "rationale": "This newly formed tissue is weaker than the original tissue; thus optimal strength of the new tissue is not yet achieved during the fibroblastic repair phase."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following occur during the fibroblastic repair phase? (Select all that apply)",
+        "opts": [
+          "Catabolism and replacement of nonviable tissues",
+          "Formation of new capillaries and scar tissue",
+          "Random deposition of Type III collagen",
+          "Decreased number of inflammatory cells"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four events occur during the fibroblastic repair phase: catabolism and replacement of nonviable tissue, formation of new capillaries and scar tissue, random Type III collagen deposition, and a decreased number of inflammatory cells."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe collagen during the fibroblastic repair phase? (Select all that apply)",
+        "opts": [
+          "Type III collagen serves as the framework for tissue regeneration",
+          "Collagen fiber organization is decreased",
+          "Many new fibers are positioned transversely",
+          "Type I collagen is the sole collagen deposited"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "During the fibroblastic repair phase, Type III collagen is randomly deposited as a regeneration framework, collagen fiber organization is decreased (Table 22.1), and many fibers are positioned transversely. Type I collagen dominates later in the maturation-remodeling phase."
+      },
+      {
+        "id": 3,
+        "q": "Which timing statements apply to the fibroblastic repair phase? (Select all that apply)",
+        "opts": [
+          "It begins once the inflammatory phase has ended",
+          "It can begin as early as 2 days after injury",
+          "It may last up to 2 months",
+          "It always lasts several years"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The fibroblastic repair phase begins once the inflammatory phase has ended, can start as early as 2 days post-injury, and may last up to 2 months. Multi-year remodeling belongs to the maturation-remodeling phase."
+      },
+      {
+        "id": 4,
+        "q": "Why does the fibroblastic repair phase fail to achieve optimal tissue strength? (Select all that apply)",
+        "opts": [
+          "Type III collagen is deposited randomly",
+          "Many fibers lie transversely rather than longitudinally to the line of stress",
+          "Scar tissue is weaker than the original uninjured tissue",
+          "Blood flow is completely absent from the area"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Random Type III collagen deposition and transverse fiber orientation limit force transmission, leaving the new scar tissue weaker than original tissue. New capillaries actually form during this phase."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During the fibroblastic repair phase, collagen fiber organization increases to its maximal level.",
+        "ans": false,
+        "feedback": "False. Table 22.1 and Section 22.3 show that collagen fiber organization is decreased during the fibroblastic repair phase because Type III collagen is deposited randomly."
+      },
+      {
+        "id": 2,
+        "q": "Collagen fibers are strongest when they lie longitudinally to the primary line of stress.",
+        "ans": true,
+        "feedback": "True. Longitudinal alignment along the primary line of stress maximizes collagen's ability to transmit tensile force."
+      },
+      {
+        "id": 3,
+        "q": "The fibroblastic repair phase can begin as early as 2 days after injury and last up to 2 months.",
+        "ans": true,
+        "feedback": "True. Section 22.3 explicitly states this 2-day to 2-month window."
+      },
+      {
+        "id": 4,
+        "q": "Optimal tissue strength is achieved by the end of the fibroblastic repair phase.",
+        "ans": false,
+        "feedback": "False. Newly formed scar tissue is weaker than original tissue, and optimal strength is not yet achieved during the fibroblastic repair phase."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The fibroblastic repair phase begins after inflammation ends and is characterized by **catabolism** and replacement of nonviable tissues, forming new **capillaries** and scar tissue.",
+        "targets": [
+          "catabolism",
+          "capillaries"
+        ],
+        "optionsBank": [
+          "catabolism",
+          "capillaries",
+          "phagocytosis",
+          "hypertrophy",
+          "macrophages",
+          "edema"
+        ],
+        "hint": "Catabolism (tissue breakdown) removes nonviable tissue while new capillaries and connective (scar) tissue form to improve tissue integrity."
+      },
+      {
+        "id": 2,
+        "statement": "During the repair phase, **Type III collagen** is randomly deposited as a regeneration framework, with many fibers positioned **transversely**.",
+        "targets": [
+          "Type III collagen",
+          "transversely"
+        ],
+        "optionsBank": [
+          "Type III collagen",
+          "transversely",
+          "Type I collagen",
+          "longitudinally",
+          "histamine",
+          "bradykinin"
+        ],
+        "hint": "Type III collagen is randomly deposited with many fibers positioned transversely, limiting force transmission compared to longitudinally aligned fibers."
+      },
+      {
+        "id": 3,
+        "statement": "The fibroblastic repair phase can begin as early as **2 days** after injury and may last up to **2 months**.",
+        "targets": [
+          "2 days",
+          "2 months"
+        ],
+        "optionsBank": [
+          "2 days",
+          "2 months",
+          "1 week",
+          "2 years",
+          "6 hours",
+          "12 months"
+        ],
+        "hint": "Section 22.3 specifies that the fibroblastic repair phase begins as early as 2 days post-injury and may last up to 2 months."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the biomechanical reason why scar tissue formed during the fibroblastic repair phase cannot efficiently transmit force.",
+        "model": "During the fibroblastic repair phase, Type III collagen is deposited randomly as a framework for regeneration, resulting in decreased collagen fiber organization. Biomechanically, collagen fibers are strongest when oriented longitudinally along the primary line of stress. Because many newly deposited fibers in this phase are positioned transversely, they cannot efficiently transmit tensile force, leaving the tissue weaker than the original structure.",
+        "criteria": [
+          "Identifies random deposition of Type III collagen",
+          "States that collagen fibers are strongest when aligned longitudinally to the line of stress",
+          "Explains that transverse fiber orientation limits force transmission and leaves tissue weaker"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Summarize the three major cellular and structural transitions that mark the shift from the inflammatory response phase into the fibroblastic repair phase.",
+        "model": "First, the number of inflammatory cells decreases as the inflammatory phase ends. Second, catabolism breaks down nonviable tissue while new capillaries and connective (scar) tissue form to restore tissue integrity. Third, collagen synthesis increases via random deposition of Type III collagen, reversing the decreased collagen synthesis seen during inflammation.",
+        "criteria": [
+          "Notes decreased number of inflammatory cells",
+          "Describes catabolism of nonviable tissue and formation of new capillaries and scar tissue",
+          "Contrasts increased Type III collagen production against decreased synthesis during inflammation"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which type of collagen predominates during the maturation-remodeling phase?",
+        "opts": [
+          "Type III collagen",
+          "Type I collagen",
+          "Type II collagen",
+          "Type IV collagen"
+        ],
+        "correct": 1,
+        "rationale": "During the maturation-remodeling phase, production shifts from Type III collagen to stronger Type I collagen, improving tissue structure, strength, and function."
+      },
+      {
+        "id": 2,
+        "q": "What stimulates the collagen fibers of newly formed scar tissue to hypertrophy and align along the lines of stress?",
+        "opts": [
+          "Complete immobilization",
+          "Increased mechanical loading",
+          "Histamine release",
+          "Prolonged edema"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.3 states that with increased loading, the collagen fibers of the newly formed scar tissue begin to hypertrophy and align themselves along the lines of stress."
+      },
+      {
+        "id": 3,
+        "q": "How long can tissue remodeling in the maturation-remodeling phase continue after an injury?",
+        "opts": [
+          "2 to 3 days",
+          "Less than 1 week",
+          "Up to 2 months",
+          "Months to years"
+        ],
+        "correct": 3,
+        "rationale": "Tissue remodeling in the maturation-remodeling phase can last months to years after injury."
+      },
+      {
+        "id": 4,
+        "q": "Even after extensive remodeling in the maturation-remodeling phase, how does the strength of healed tissue compare to the original tissue it replaced?",
+        "opts": [
+          "It is always stronger than the original tissue",
+          "It is identical in strength to the original tissue",
+          "It is not as strong as the original tissue it has replaced",
+          "It remains weaker than Type III scar tissue"
+        ],
+        "correct": 2,
+        "rationale": "Section 22.3 explicitly cautions that although the strength of the collagen fibers and healing tissue improves, this tissue is not as strong as the tissue it has replaced."
+      },
+      {
+        "id": 5,
+        "q": "According to Table 22.1, what are the two primary defining outcomes of the maturation-remodeling phase?",
+        "opts": [
+          "Decreased collagen synthesis and increased inflammatory cells",
+          "Proper collagen fiber alignment and increased tissue strength",
+          "Catabolism of nonviable tissue and capillary formation",
+          "Pain, swelling, and redness"
+        ],
+        "correct": 1,
+        "rationale": "Table 22.1 lists proper collagen fiber alignment and increased tissue strength as the defining characteristics of the maturation-remodeling phase."
+      },
+      {
+        "id": 6,
+        "q": "Why does the shift from Type III to Type I collagen matter functionally for an athlete returning to sport?",
+        "opts": [
+          "Type I collagen is stronger and supports improved tissue structure, strength, and function",
+          "Type I collagen increases edema to protect the joint",
+          "Type I collagen prevents fibers from aligning along stress lines",
+          "Type I collagen halts all further remodeling"
+        ],
+        "correct": 0,
+        "rationale": "The shift to stronger Type I collagen allows the newly formed tissue to improve its structure, strength, and function, supporting a return to sport."
+      },
+      {
+        "id": 7,
+        "q": "What structural change occurs to individual collagen fibers alongside their alignment along lines of stress during remodeling?",
+        "opts": [
+          "They undergo atrophy",
+          "They begin to hypertrophy (thicken)",
+          "They convert back to Type III collagen",
+          "They dissolve via phagocytosis"
+        ],
+        "correct": 1,
+        "rationale": "With increased loading, the collagen fibers of the newly formed scar tissue begin to hypertrophy (become thicker) and align along the lines of stress."
+      },
+      {
+        "id": 8,
+        "q": "Which statement best synthesizes the role of the strength and conditioning professional across the three healing phases?",
+        "opts": [
+          "Apply maximal loads during inflammation to speed up Type I collagen",
+          "Respect tissue healing timelines and use proper techniques to prepare tissues for return to function",
+          "Avoid any loading during the maturation-remodeling phase",
+          "Ignore systemic and local factors such as age and degree of injury"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.3 emphasizes understanding the three phases and their timing so proper techniques can be used to heal tissues, prepare them for return to function, and maximize rehabilitation and reconditioning."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following occur during the maturation-remodeling phase? (Select all that apply)",
+        "opts": [
+          "Production shifts to stronger Type I collagen",
+          "Collagen fibers hypertrophy with increased loading",
+          "Collagen fibers align themselves along the lines of stress",
+          "Healed tissue becomes stronger than the original uninjured tissue"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "During maturation-remodeling, Type I collagen predominates and fibers hypertrophy and align along lines of stress with increased loading. However, the healed tissue is NOT as strong as the original tissue it replaced."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately compare the maturation-remodeling phase to the fibroblastic repair phase? (Select all that apply)",
+        "opts": [
+          "Maturation-remodeling uses Type I collagen instead of Type III collagen",
+          "Maturation-remodeling achieves proper fiber alignment rather than random transverse deposition",
+          "Maturation-remodeling lasts months to years rather than up to 2 months",
+          "Maturation-remodeling has higher inflammatory cell counts than the inflammatory phase"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Maturation-remodeling shifts from Type III to Type I collagen, aligns fibers longitudinally along stress lines rather than randomly/transversely, and lasts months to years."
+      },
+      {
+        "id": 3,
+        "q": "Which factors from Section 22.3 affect the timing of events across all three tissue healing phases? (Select all that apply)",
+        "opts": [
+          "Age",
+          "Lifestyle",
+          "Degree of injury",
+          "The structure that has been damaged"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 22.3 explicitly lists age, lifestyle, degree of injury, and the structure that has been damaged as systemic and local factors affecting healing-phase timing."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about healed tissue at the end of the maturation-remodeling phase are true? (Select all that apply)",
+        "opts": [
+          "Thicker, better-aligned fibers allow a return to function",
+          "Tissue strength improves compared to the fibroblastic repair phase",
+          "The healed tissue is not as strong as the original tissue it replaced",
+          "Remodeling stops permanently at 2 months"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Thicker, better-aligned Type I fibers improve strength and allow return to function, though healed tissue is still not as strong as the original tissue and remodeling can last months to years."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During the maturation-remodeling phase, collagen production shifts from Type I collagen to Type III collagen.",
+        "ans": false,
+        "feedback": "False. Production shifts from weaker Type III collagen (repair phase) to stronger Type I collagen during the maturation-remodeling phase."
+      },
+      {
+        "id": 2,
+        "q": "With increased loading, collagen fibers in scar tissue hypertrophy and align along the lines of stress.",
+        "ans": true,
+        "feedback": "True. Progressive mechanical loading stimulates collagen hypertrophy and longitudinal alignment along lines of stress."
+      },
+      {
+        "id": 3,
+        "q": "Fully remodeled scar tissue is stronger than the original tissue it replaced.",
+        "ans": false,
+        "feedback": "False. Although strength improves substantially, healed tissue is not as strong as the original tissue it has replaced."
+      },
+      {
+        "id": 4,
+        "q": "Tissue remodeling in the maturation-remodeling phase can last months to years after injury.",
+        "ans": true,
+        "feedback": "True. Section 22.3 notes that tissue remodeling can continue for months to years post-injury."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During the maturation-remodeling phase, collagen production shifts to stronger **Type I collagen**, improving tissue **strength** and function.",
+        "targets": [
+          "Type I collagen",
+          "strength"
+        ],
+        "optionsBank": [
+          "Type I collagen",
+          "strength",
+          "Type III collagen",
+          "edema",
+          "catabolism",
+          "histamine"
+        ],
+        "hint": "Type I collagen replaces Type III collagen during maturation-remodeling to improve structure, strength, and function."
+      },
+      {
+        "id": 2,
+        "statement": "With increased loading, scar tissue collagen fibers begin to **hypertrophy** and align themselves along the **lines of stress**.",
+        "targets": [
+          "hypertrophy",
+          "lines of stress"
+        ],
+        "optionsBank": [
+          "hypertrophy",
+          "lines of stress",
+          "atrophy",
+          "transverse plane",
+          "phagocytosis",
+          "hypoxia"
+        ],
+        "hint": "Mechanical loading drives collagen fiber hypertrophy (thickening) and alignment along the lines of stress."
+      },
+      {
+        "id": 3,
+        "statement": "Tissue remodeling can last **months to years** after injury, yet the healed tissue is still **not as strong** as the original tissue it replaced.",
+        "targets": [
+          "months to years",
+          "not as strong"
+        ],
+        "optionsBank": [
+          "months to years",
+          "not as strong",
+          "2 to 3 days",
+          "stronger",
+          "up to 2 months",
+          "identical"
+        ],
+        "hint": "Remodeling spans months to years, and even fully remodeled tissue is not as strong as the original uninjured tissue."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe how progressive mechanical loading transforms weak scar tissue during the maturation-remodeling phase.",
+        "model": "During the maturation-remodeling phase, collagen synthesis shifts from weaker Type III collagen to stronger Type I collagen. As controlled mechanical loading is progressively increased, the newly formed collagen fibers hypertrophy (thicken) and align longitudinally along the primary lines of stress. This thicker, properly aligned architecture substantially increases tensile strength and allows the athlete to return to function.",
+        "criteria": [
+          "Notes the shift from Type III to stronger Type I collagen",
+          "Explains that increased loading causes collagen fibers to hypertrophy",
+          "Explains that fibers align along the lines of stress to increase strength and restore function"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why must strength and conditioning professionals remain mindful of injury history even after an athlete completes the maturation-remodeling phase and returns to competition?",
+        "model": "First, tissue remodeling in the maturation-remodeling phase can continue for months to years after the initial injury, meaning biological adaptation is still ongoing after return to play. Second, even after strength improves, healed scar tissue is never as strong as the original uninjured tissue it replaced, requiring continued technique optimization, load management, and monitoring.",
+        "criteria": [
+          "States that remodeling lasts months to years post-injury",
+          "Emphasizes that healed tissue is not as strong as the original tissue it replaced",
+          "Connects these facts to ongoing load management and reconditioning awareness"
+        ]
+      }
+    ]
+  }
+}

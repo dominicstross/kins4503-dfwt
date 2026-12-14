@@ -1,0 +1,808 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When is the orientation meeting for athletes and sport coaches typically held?",
+        "opts": [
+          "At the end of the competitive season after exit testing",
+          "At the beginning of the school year or sport season before their first use of the facility",
+          "Mid-semester after maximal strength testing is completed",
+          "Only after an athlete sustains an injury in the weight room"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.5 states that an orientation meeting is typically held at the beginning of the school year or sport season for athletes and sport coaches before their first use of the strength and conditioning facility."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is explained by the director during the facility orientation meeting?",
+        "opts": [
+          "Only the team's in-season travel itinerary and meal per diem",
+          "Personal workout routines for the strength and conditioning staff",
+          "Facility and staff phone numbers, staff services, hours of operation, facility rules, and emergency procedures",
+          "Detailed surgical rehabilitation protocols for injured athletes"
+        ],
+        "correct": 2,
+        "rationale": "At the orientation meeting, the director provides facility and staff phone numbers and explains staff services (goals, objectives, mission), hours of operation including team training schedule, facility rules and regulations (including disciplinary actions), and emergency procedures."
+      },
+      {
+        "id": 3,
+        "q": "What should a strength training orientation specifically cover regarding exercise execution and spotting?",
+        "opts": [
+          "Proper equipment use including spotting techniques, correct exercise execution, and common risks of incorrect or inattentive technique or spotting",
+          "How to load maximal 1RM weights without spotters to save time",
+          "Methods for bypassing preparticipation eligibility requirements",
+          "Guidelines for designing personal off-site workouts without coach approval"
+        ],
+        "correct": 0,
+        "rationale": "A strength training orientation should cover proper equipment use including spotting techniques when appropriate, correct exercise execution, and common risks associated with incorrect or inattentive exercise technique or spotting."
+      },
+      {
+        "id": 4,
+        "q": "Why is establishing a chain of command important in cases of emergency or injury incidents?",
+        "opts": [
+          "To assign blame to the injured athlete's teammates",
+          "To organize risk management communication among coaches, the strength and conditioning director, sports medicine personnel, and the athletics director",
+          "To eliminate the need for completing incident–injury report forms",
+          "To allow staff to release medical records to the media without authorization"
+        ],
+        "correct": 1,
+        "rationale": "In cases of emergency or incidents of injury, establishing a chain of command for risk management—which may include coaches, the director of strength and conditioning, sports medicine personnel, and the athletics director—ensures coordinated response and accountability."
+      },
+      {
+        "id": 5,
+        "q": "Under the Health Insurance Portability and Accountability Act (HIPAA), when may a participant's health care information (such as sports medicine injury reports) be released?",
+        "opts": [
+          "Whenever a teammate requests an update on the athlete's status",
+          "Automatically to local media outlets after a game",
+          "Only with written authorization from the participant",
+          "At the discretion of any intern working in the facility"
+        ],
+        "correct": 2,
+        "rationale": "In compliance with federal regulatory laws such as HIPAA, a participant's health care information—including injury reports provided by the sports medicine staff—may not be released without written authorization."
+      },
+      {
+        "id": 6,
+        "q": "Which document must be completed and kept on file whenever an injury occurs in the strength and conditioning facility?",
+        "opts": [
+          "A manufacturer's warranty card",
+          "An incident–injury report form",
+          "A personal workout log",
+          "A social media conduct waiver"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.5 specifies that an incident–injury report form should be completed and kept on file whenever an injury has occurred."
+      },
+      {
+        "id": 7,
+        "q": "When should participants complete and sign protective legal documents such as informed consent, waiver of claim, and personal contracts?",
+        "opts": [
+          "At the annual orientation meeting",
+          "After their first month of resistance training",
+          "Only if they request to lift outside scheduled team hours",
+          "At the conclusion of the sport season"
+        ],
+        "correct": 0,
+        "rationale": "Participants should complete and sign protective legal documents (informed consent, waiver of claim, personal contract) at the annual orientation meeting."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following is included among the crucial equipment records maintained for facility operations?",
+        "opts": [
+          "Athlete academic transcripts",
+          "Equipment user manuals provided by the manufacturer (warranties, operating guidelines, installation, setup)",
+          "Coach recruiting travel receipts",
+          "Opponent scouting reports"
+        ],
+        "correct": 1,
+        "rationale": "Crucial operational records include manufacturer-provided equipment user manuals (warranties, operating guidelines, installation, setup) as well as equipment and facility maintenance records."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which topics should be covered during the facility orientation meeting? (Select all that apply)",
+        "opts": [
+          "Facility and staff phone numbers and hours of operation",
+          "Program goals, objectives, and mission",
+          "Facility rules, disciplinary actions, and emergency procedures",
+          "Preparticipation and eligibility requirements",
+          "Confidential sports medicine diagnoses of other athletes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Orientation covers staff/facility phone numbers, staff services (goals, objectives, mission), hours/team schedules, rules and disciplinary actions, emergency procedures, and preparticipation/eligibility requirements. Confidential health care information of others cannot be shared."
+      },
+      {
+        "id": 2,
+        "q": "Who may be included in the risk management chain of command for emergencies or injury incidents? (Select all that apply)",
+        "opts": [
+          "Coaches",
+          "Director of strength and conditioning",
+          "Sports medicine personnel",
+          "Athletics director",
+          "Equipment delivery drivers"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 24.5 notes that the risk management chain of command may include coaches, the director of strength and conditioning, sports medicine personnel, and the athletics director."
+      },
+      {
+        "id": 3,
+        "q": "Which records are identified as crucial to develop and maintain for strength and conditioning operations? (Select all that apply)",
+        "opts": [
+          "Personnel credentials and professional standards and guidelines",
+          "Policies and procedures for operation and safety (written emergency plan)",
+          "Preparticipation medical clearance and return-to-participation clearance",
+          "Training logs, evaluation entries, and instruction notes",
+          "Unofficial social media posts by student-athletes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four listed operational, medical, credential, and training record categories are explicitly required in Section 24.5; social media posts are not operational records."
+      },
+      {
+        "id": 4,
+        "q": "Which protective legal documents should participants complete and sign at the annual orientation meeting? (Select all that apply)",
+        "opts": [
+          "Informed consent",
+          "Waiver of claim",
+          "Personal contract",
+          "Manufacturer equipment warranty"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Participants should complete and sign protective legal documents such as informed consent, waiver of claim, and personal contract at the annual orientation meeting. Manufacturer warranties are facility equipment records."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The staff policies and activities described in Section 24.5 apply identically to every strength and conditioning facility without modification.",
+        "ans": false,
+        "feedback": "Section 24.5 states that the information is provided for reference only because each facility is unique and may have characteristics that dictate specific application of these policies and activities."
+      },
+      {
+        "id": 2,
+        "q": "Under HIPAA, injury reports provided by sports medicine staff may be released without written authorization if requested by a sport coach.",
+        "ans": false,
+        "feedback": "Under HIPAA, a participant's health care information—including injury reports provided by sports medicine staff—may not be released without written authorization."
+      },
+      {
+        "id": 3,
+        "q": "A strength training orientation should address common risks associated with incorrect or inattentive exercise technique or spotting.",
+        "ans": true,
+        "feedback": "Section 24.5 explicitly states that strength training orientation should cover proper equipment use, spotting techniques, correct exercise execution, and common risks of incorrect or inattentive technique or spotting."
+      },
+      {
+        "id": 4,
+        "q": "Training logs, evaluation entries, and instruction notes are among the records that should be developed and maintained for facility operation.",
+        "ans": true,
+        "feedback": "Training logs, evaluation entries, and instruction notes are explicitly listed among the crucial operational records to develop and maintain."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In compliance with the **Health Insurance Portability and Accountability Act (HIPAA)**, a participant's health care information may not be released without **written authorization**.",
+        "targets": [
+          "Health Insurance Portability and Accountability Act (HIPAA)",
+          "written authorization"
+        ],
+        "optionsBank": [
+          "Health Insurance Portability and Accountability Act (HIPAA)",
+          "written authorization",
+          "verbal consent",
+          "OSHA",
+          "athletics director approval"
+        ],
+        "hint": "Federal privacy law governing release of medical and injury reports."
+      },
+      {
+        "id": 2,
+        "statement": "When an injury occurs in the facility, staff must follow the established **chain of command** and complete an **incident–injury report form** to keep on file.",
+        "targets": [
+          "chain of command",
+          "incident–injury report form"
+        ],
+        "optionsBank": [
+          "chain of command",
+          "incident–injury report form",
+          "personal contract",
+          "equipment manual",
+          "training log"
+        ],
+        "hint": "Risk management authority structure and mandatory post-injury record."
+      },
+      {
+        "id": 3,
+        "statement": "Participants should complete and sign protective legal documents—including **informed consent**, **waiver of claim**, and a personal contract—at the annual orientation meeting.",
+        "targets": [
+          "informed consent",
+          "waiver of claim"
+        ],
+        "optionsBank": [
+          "informed consent",
+          "waiver of claim",
+          "budget proposal",
+          "cleaning log",
+          "coaching evaluation"
+        ],
+        "hint": "Legal documents signed by participants before training begins."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate athletics department is onboarding freshmen athletes before fall camp. Outline the key operational, legal, and technical topics the strength and conditioning director must cover during the annual orientation meeting.",
+        "model": "At the beginning of the school year or sport season prior to first facility use, the director should provide facility and staff phone numbers and explain staff services (program mission, goals, and objectives), hours of operation and team training schedules, facility rules and disciplinary actions, emergency procedures, and preparticipation/eligibility requirements. The strength training portion must cover proper equipment use, spotting techniques, correct exercise execution, and common risks of incorrect or inattentive technique or spotting. Finally, participants should complete and sign protective legal documents (informed consent, waiver of claim, personal contract) at the meeting.",
+        "criteria": [
+          "Includes operational details (phone numbers, mission/goals/objectives, hours/schedules, rules/discipline, emergency procedures).",
+          "Addresses preparticipation and eligibility requirements.",
+          "Covers technical strength training orientation (equipment use, spotting, execution, risks of inattentive technique/spotting).",
+          "Specifies completion and signing of protective legal documents (informed consent, waiver of claim, personal contract)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An athlete sustains an acute shoulder injury during a barbell press, and a local reporter asks the strength coach for the athlete's injury report. Explain the required documentation and privacy compliance steps.",
+        "model": "Staff must immediately activate the established risk management chain of command (which may include coaches, the director of strength and conditioning, sports medicine personnel, and the athletics director) and complete an incident–injury report form to be kept on file. In compliance with the Health Insurance Portability and Accountability Act (HIPAA), the athlete's health care information—including sports medicine injury reports—cannot be released to the reporter or any unauthorized party without the participant's written authorization.",
+        "criteria": [
+          "Identifies activating the risk management chain of command.",
+          "Requires completing and filing an incident–injury report form.",
+          "Cites HIPAA and prohibits releasing health care or injury report information without written authorization."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary focus of a professional code of ethics in strength and conditioning?",
+        "opts": [
+          "Maximizing facility merchandise sales",
+          "Athlete welfare, professionalism, high ethical standards, and protecting individual rights and dignity",
+          "Eliminating all written facility rules",
+          "Replacing institutional policies with informal verbal agreements"
+        ],
+        "correct": 1,
+        "rationale": "Codes of ethics establish professionalism and high standards of ethical behavior while protecting the rights and dignity of individuals, with athlete welfare generally serving as the primary focus."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is emphasized in instruction to help reduce injury incidence and liability exposure?",
+        "opts": [
+          "Prioritizing maximal weight lifted over movement quality",
+          "Allowing athletes to self-teach complex barbell lifts",
+          "Emphasizing safety and proper technique rather than the amount of weight lifted",
+          "Using unverified social media trends as progressions"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.5 states that emphasizing safety and proper technique for resistance training rather than the amount of weight lifted helps reduce injury incidence and liability exposure."
+      },
+      {
+        "id": 3,
+        "q": "According to Guideline 3.1 in Strength and Conditioning Professional Standards and Guidelines, what is the recommended professional-to-participant ratio for high school athletes during peak usage times?",
+        "opts": [
+          "1:10",
+          "1:15",
+          "1:20",
+          "1:25"
+        ],
+        "correct": 1,
+        "rationale": "Guideline 3.1 specifies professional-to-participant ratios of 1:10 for junior high school, 1:15 for high school, and 1:20 for college."
+      },
+      {
+        "id": 4,
+        "q": "What is the minimum average floor space allowed per participant during peak usage times under Guideline 3.1?",
+        "opts": [
+          "49 ft^2",
+          "75 ft^2",
+          "100 ft^2",
+          "150 ft^2"
+        ],
+        "correct": 2,
+        "rationale": "Guideline 3.1 specifies a recommended minimum average floor space of $100\\text{ ft}^2$ per participant."
+      },
+      {
+        "id": 5,
+        "q": "In what estimated percentage of court cases involving athletic injuries was supervision cited?",
+        "opts": [
+          "25%",
+          "50%",
+          "80%",
+          "95%"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.5 notes that supervision was cited in an estimated $80\\%$ of court cases in which athletic injuries occurred, with inadequate instruction or supervision often serving as a main cause."
+      },
+      {
+        "id": 6,
+        "q": "Which group of athletes requires MORE supervision compared to experienced lifters or machine circuit groups?",
+        "opts": [
+          "Experienced lifters performing machine circuit training",
+          "Athletes with a low training age and athletes lifting free weights",
+          "Retired alumni performing light stretching",
+          "Athletes who have completed five years of collegiate lifting"
+        ],
+        "correct": 1,
+        "rationale": "Suggested ratios vary by training type and experience: athletes lifting free weights need more supervision than machine circuit groups, and athletes with a low training age need more supervision than experienced lifters."
+      },
+      {
+        "id": 7,
+        "q": "What does research indicate regarding the effect of supervision ratios on athletic performance?",
+        "opts": [
+          "Supervision ratios have no measurable effect on strength gains",
+          "Strength gains are greater in subjects training under lower supervision ratios",
+          "Higher athlete-to-coach ratios produce faster hypertrophy",
+          "Unsupervised athletes gain more strength due to autonomy"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.5 states that strength gains are greater in subjects training under lower supervision ratios."
+      },
+      {
+        "id": 8,
+        "q": "When should strength and conditioning professionals attend team practices, competitions, and team travel?",
+        "opts": [
+          "Only during postseason championship tournaments",
+          "Never, because they must remain inside the weight room at all times",
+          "Whenever encouraged, provided doing so does not adversely affect the facility's coach-to-athlete ratio",
+          "Only if the sport coach assumes all facility supervision duties"
+        ],
+        "correct": 2,
+        "rationale": "Strength and conditioning professionals should be encouraged to attend team practices, competitions, and travel as long as doing so does not adversely affect the facility's coach-to-athlete ratio."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which workplace and behavioral areas may be addressed by a facility's code of ethics and professionalism policies? (Select all that apply)",
+        "opts": [
+          "Bullying, hazing, and social media guidelines",
+          "Appearance or dress code and telephone use",
+          "Personal workouts and personal use of company equipment",
+          "Coach–athlete, coach–intern, and coach–sport coach relationships",
+          "Mandatory public disclosure of athlete medical records"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 24.5 lists bullying, hazing, social media guidelines, dress code, telephone use, personal workouts, personal use of company equipment, athlete conduct, and coach–athlete/intern/sport coach relationship standards."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are listed among the nine principles of supervision? (Select all that apply)",
+        "opts": [
+          "Always be there; be active and hands on",
+          "Be prudent, careful, prepared, qualified, and vigilant",
+          "Inform participants of safety/emergency procedures and know their health status",
+          "Monitor and enforce rules/regulations and scrutinize the environment",
+          "Remain in a closed back office during heavy free-weight lifts"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All nine principles emphasize active physical presence, preparedness, vigilance, knowing health status, informing participants of procedures, enforcing rules, and scrutinizing the environment—never retreating to a closed office."
+      },
+      {
+        "id": 3,
+        "q": "Which recommended professional-to-participant ratios are specified in Guideline 3.1? (Select all that apply)",
+        "opts": [
+          "1:10 for junior high school",
+          "1:15 for high school",
+          "1:20 for college",
+          "1:30 for professional teams"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Guideline 3.1 specifies 1:10 (junior high school), 1:15 (high school), and 1:20 (college) during peak usage times."
+      },
+      {
+        "id": 4,
+        "q": "When is spotting, in conjunction with appropriate safety equipment, especially critical? (Select all that apply)",
+        "opts": [
+          "When free weights are sustained on the trunk",
+          "When free weights are moved over the face and head",
+          "When athletes are performing seated stationary bike warm-ups",
+          "When staff communicate effectively with the athlete during free-weight lifts"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Staff must communicate effectively to ensure safe, proper spotting with appropriate safety equipment whenever free weights are sustained on the trunk or moved over the face and head."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The risk of injury in a strength and conditioning facility can be totally eliminated through proper supervision.",
+        "ans": false,
+        "feedback": "The Key Point in Section 24.5 states that the risk of injury cannot be totally eliminated, but it can be effectively managed by the strength and conditioning professional."
+      },
+      {
+        "id": 2,
+        "q": "Direct supervision requires the physical presence of a qualified strength and conditioning professional who can clearly view the facility and athletes.",
+        "ans": true,
+        "feedback": "Constant supervision requires the physical presence of a qualified professional overseeing all activities from supervisor stations positioned for a clear view of the facility and athletes."
+      },
+      {
+        "id": 3,
+        "q": "Groups performing machine circuit training generally require more intensive supervision than athletes lifting free weights.",
+        "ans": false,
+        "feedback": "Groups performing machine circuit training do not need as much supervision as athletes lifting with free weights."
+      },
+      {
+        "id": 4,
+        "q": "Athletes with a low training age require more supervision than athletes who are experienced in the weight room.",
+        "ans": true,
+        "feedback": "Section 24.5 explicitly notes that athletes with a low training age need more supervision than experienced lifters."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Under Guideline 3.1, peak professional-to-participant ratios are **1:10** for junior high school, **1:15** for high school, and 1:20 for college.",
+        "targets": [
+          "1:10",
+          "1:15"
+        ],
+        "optionsBank": [
+          "1:10",
+          "1:15",
+          "1:5",
+          "1:25",
+          "1:30"
+        ],
+        "hint": "Standard Guideline 3.1 supervision ratios for younger age groups."
+      },
+      {
+        "id": 2,
+        "statement": "Supervision was cited in an estimated **80%** of court cases in which athletic injuries occurred, often due to **inadequate instruction** or supervision.",
+        "targets": [
+          "80%",
+          "inadequate instruction"
+        ],
+        "optionsBank": [
+          "80%",
+          "inadequate instruction",
+          "20%",
+          "50%",
+          "excessive equipment"
+        ],
+        "hint": "Litigation statistic highlighting the importance of active supervision."
+      },
+      {
+        "id": 3,
+        "statement": "Although the risk of injury cannot be **totally eliminated**, it can be effectively **managed** by the strength and conditioning professional.",
+        "targets": [
+          "totally eliminated",
+          "managed"
+        ],
+        "optionsBank": [
+          "totally eliminated",
+          "managed",
+          "ignored",
+          "doubled",
+          "outsourced"
+        ],
+        "hint": "Core Key Point of Section 24.5."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A high school strength coach is asked to travel with the varsity basketball team on Friday afternoon, leaving 30 junior high athletes in the weight room with a single assistant coach. Evaluate this scenario using Guideline 3.1 and Section 24.5 supervision rules.",
+        "model": "This arrangement violates Guideline 3.1 and Section 24.5 travel policies. Guideline 3.1 sets a 1:10 professional-to-participant ratio for junior high school athletes, meaning 30 junior high athletes require 3 qualified staff members—not 1 (which creates a 1:30 ratio). Furthermore, junior high athletes typically have a low training age and require heightened supervision. While S&C professionals are encouraged to attend competitions and travel, they may do so only if it does not adversely affect the facility's coach-to-athlete ratio.",
+        "criteria": [
+          "Cites Guideline 3.1 ratio of 1:10 for junior high school (requiring 3 staff for 30 athletes).",
+          "Notes that low training age increases supervision needs.",
+          "Applies the rule that team travel is permissible only if it does not adversely affect the facility's coach-to-athlete ratio."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why direct supervision and lower supervision ratios are essential from both a legal risk-management perspective and a physiological performance perspective.",
+        "model": "Legally, supervision was cited in an estimated 80% of court cases involving athletic injuries, with inadequate instruction or supervision frequently identified as a main cause. Direct supervision—requiring physical presence, clear sightlines, active hands-on coaching, proper spotting, and emphasis on technique over load—reduces injury incidence and liability exposure. Physiologically, research shows that strength gains are greater in subjects training under lower supervision ratios, so maintaining optimal ratios simultaneously enhances safety and performance outcomes.",
+        "criteria": [
+          "Cites the ~80% court case statistic involving supervision.",
+          "Describes elements of direct supervision (physical presence, clear view, technique emphasis, spotting).",
+          "Notes that lower supervision ratios produce greater strength gains."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What should an effective strength and conditioning program be based on?",
+        "opts": [
+          "Random daily exercise selection to maximize fatigue",
+          "Scientific principles to enhance performance and increase injury resistance with sport-specific intended outcomes",
+          "Only bodybuilding split routines regardless of sport",
+          "Informal athlete preferences chosen upon arrival"
+        ],
+        "correct": 1,
+        "rationale": "An effective strength and conditioning program should be based on scientific principles to enhance performance and increase injury resistance with intended outcomes specific to the sport, within NSCA standards and guidelines."
+      },
+      {
+        "id": 2,
+        "q": "What must happen to a copy of all training programs designed by staff before a team begins its program?",
+        "opts": [
+          "It must be posted publicly on social media",
+          "It must be reviewed and kept on file in the director's office",
+          "It must be discarded after the first week of training",
+          "It must be approved only by the team captains"
+        ],
+        "correct": 1,
+        "rationale": "A copy of all programs designed by staff (i.e., the list of exercises to be performed) should be reviewed and on file in the director's office before a team begins its program."
+      },
+      {
+        "id": 3,
+        "q": "Why must additional workouts beyond the prearranged workout sheet be approved by the overseeing strength and conditioning coach?",
+        "opts": [
+          "To ensure proper intensity and volume-load monitoring",
+          "To increase facility electrical usage",
+          "To bypass the need for warm-ups",
+          "To allow athletes to train unsupervised"
+        ],
+        "correct": 0,
+        "rationale": "Additional workouts should be approved by the overseeing strength and conditioning coach to ensure proper intensity and volume-load monitoring."
+      },
+      {
+        "id": 4,
+        "q": "Under what condition may a staff member advise an athlete to perform an exercise that is NOT listed on the athlete's workout sheet?",
+        "opts": [
+          "Whenever the athlete feels bored with the current lift",
+          "Only if suggested by the director or the sports medicine staff, and committed to writing as soon as possible after the session",
+          "Whenever an intern wants to test a new drill",
+          "Only if the athlete signs a new waiver mid-set"
+        ],
+        "correct": 1,
+        "rationale": "Staff members should not advise an athlete to perform exercises not listed on the workout sheet unless suggested by the director or sports medicine staff, which must be committed to writing as soon as possible after the session."
+      },
+      {
+        "id": 5,
+        "q": "What responsibility does the director have for every exercise included on sport teams' workout sheets (including plyometric, agility, and speed drills)?",
+        "opts": [
+          "Leaving technique interpretation entirely to individual interns",
+          "Informing staff on how exercise technique should be taught and providing demonstrations and instruction",
+          "Eliminating plyometric and agility drills from all workout cards",
+          "Delegating all technical instruction to sport team captains"
+        ],
+        "correct": 1,
+        "rationale": "For each exercise on sport teams' workout sheets—including plyometric, agility, and speed development drills—the director needs to inform staff regarding how exercise technique should be taught and provide demonstrations and instruction."
+      },
+      {
+        "id": 6,
+        "q": "What optional supervision practice may practitioners use on athletes' foundational exercises?",
+        "opts": [
+          "Requiring the last set of foundational exercises to be seen by a staff member and checked off for proper execution",
+          "Allowing athletes to skip the final set to save time",
+          "Eliminating spotting on the final set",
+          "Doubling the prescribed load on the final set without approval"
+        ],
+        "correct": 0,
+        "rationale": "For additional supervision, practitioners may consider requiring the athletes' last set of foundational exercises to be seen by a staff member and checked off for proper execution."
+      },
+      {
+        "id": 7,
+        "q": "Why is establishing consistent verbiage across performance training programs recommended?",
+        "opts": [
+          "To ensure unified, clear coaching cues across all staff and programs",
+          "To prevent athletes from asking questions",
+          "To replace written workout sheets with verbal-only instructions",
+          "To shorten orientation meetings by omitting rules"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.5 recommends establishing consistent verbiage across performance training programs so instruction and cueing remain standardized."
+      },
+      {
+        "id": 8,
+        "q": "Who should oversee and monitor all performance training programs, including reconditioning?",
+        "opts": [
+          "The equipment manufacturer",
+          "The director of strength and conditioning",
+          "Student interns working their first semester",
+          "The facility custodian"
+        ],
+        "correct": 1,
+        "rationale": "The director of strength and conditioning should oversee and monitor all performance training programs, including reconditioning."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which requirements apply to program design and oversight in Section 24.5? (Select all that apply)",
+        "opts": [
+          "Programs must be based on scientific principles with sport-specific outcomes",
+          "Program intensities should be within NSCA standards and guidelines",
+          "The director oversees and monitors all performance training programs, including reconditioning",
+          "A copy of all staff-designed programs must be reviewed and filed in the director's office before a team begins",
+          "Programs should be kept secret from the director until the season ends"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Programs must be scientifically based, within NSCA intensity standards, overseen by the director (including reconditioning), and reviewed/filed in the director's office before a team begins."
+      },
+      {
+        "id": 2,
+        "q": "Which rules govern the use of workout sheets (workout cards)? (Select all that apply)",
+        "opts": [
+          "Activities should be prearranged and athletes must have an approved workout sheet",
+          "Additional workouts must be approved by the overseeing coach for intensity and volume-load monitoring",
+          "Staff must be familiar with every exercise on each athlete's workout sheet",
+          "Athletes may freely substitute any unlisted exercise without documentation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Activities must be prearranged with an approved workout sheet, extra workouts require coach approval for intensity/volume-load monitoring, and staff must know every listed exercise. Unlisted exercises are prohibited unless suggested by the director or sports medicine staff and documented in writing."
+      },
+      {
+        "id": 3,
+        "q": "Which drills should be included in the director's staff demonstrations and technique-teaching instructions? (Select all that apply)",
+        "opts": [
+          "Resistance exercises on the workout sheet",
+          "Plyometric drills",
+          "Agility drills",
+          "Speed development drills"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 24.5 specifies that for each exercise on sport teams' workout sheets—including plyometric, agility, and speed development drills—the director must inform staff on how technique should be taught and provide demonstrations and instruction."
+      },
+      {
+        "id": 4,
+        "q": "Which practices enhance execution quality and coaching consistency across a facility's staff? (Select all that apply)",
+        "opts": [
+          "Requiring the last set of foundational exercises to be seen and checked off by a staff member",
+          "Establishing consistent verbiage across performance training programs",
+          "Documenting director- or sports-medicine-suggested modifications in writing promptly after the session",
+          "Using different technical cues for the same lift depending on which coach is on duty"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Last-set check-offs, consistent verbiage, and prompt written documentation of approved modifications all enhance supervision and consistency."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A copy of all staff-designed programs should be reviewed and on file in the director's office before a team begins its program.",
+        "ans": true,
+        "feedback": "Section 24.5 explicitly states that a copy of all programs designed by staff (the list of exercises to be performed) should be reviewed and on file in the director's office prior to program start."
+      },
+      {
+        "id": 2,
+        "q": "Strength and conditioning staff may advise an athlete to perform unlisted exercises whenever they feel it would add variety to the session, without any documentation.",
+        "ans": false,
+        "feedback": "Staff should not advise unlisted exercises unless suggested by the director or sports medicine staff, and any such change must be committed to writing as soon as possible after the session."
+      },
+      {
+        "id": 3,
+        "q": "The director of strength and conditioning should oversee and monitor reconditioning programs in addition to standard performance training programs.",
+        "ans": true,
+        "feedback": "Section 24.5 states that the director should oversee and monitor all performance training programs, including reconditioning."
+      },
+      {
+        "id": 4,
+        "q": "The process of generating a workout sheet is identical across every strength and conditioning program.",
+        "ans": false,
+        "feedback": "Section 24.5 notes that the process of generating a workout sheet is different for each strength and conditioning program, though all activities must be prearranged and approved."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Additional workouts must be approved by the overseeing strength and conditioning coach to ensure proper **intensity** and **volume-load** monitoring.",
+        "targets": [
+          "intensity",
+          "volume-load"
+        ],
+        "optionsBank": [
+          "intensity",
+          "volume-load",
+          "facility revenue",
+          "dress code",
+          "locker assignment"
+        ],
+        "hint": "Two training variables regulated by approving extra workouts."
+      },
+      {
+        "id": 2,
+        "statement": "Staff must not advise unlisted exercises unless suggested by the **director** or **sports medicine staff**, and the change must be committed to writing promptly after the session.",
+        "targets": [
+          "director",
+          "sports medicine staff"
+        ],
+        "optionsBank": [
+          "director",
+          "sports medicine staff",
+          "equipment vendor",
+          "team captain",
+          "custodial staff"
+        ],
+        "hint": "The two authorities permitted to suggest deviations from the workout sheet."
+      },
+      {
+        "id": 3,
+        "statement": "Practitioners may require athletes' **last set** of foundational exercises to be checked off for proper execution, and should establish **consistent verbiage** across programs.",
+        "targets": [
+          "last set",
+          "consistent verbiage"
+        ],
+        "optionsBank": [
+          "last set",
+          "consistent verbiage",
+          "first warm-up",
+          "unwritten cues",
+          "1RM test"
+        ],
+        "hint": "Supervision check-off method and standardized coaching language."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "During a team lift, an athlete reports mild patellar soreness and an assistant coach wants to swap out back squats for an unlisted single-leg exercise. Describe the proper protocol under Section 24.5.",
+        "model": "An assistant staff member must not advise an athlete to perform exercises not listed on the approved workout sheet unless the change is suggested by the director of strength and conditioning or the sports medicine staff. If the director or sports medicine staff recommends the modification, it must be committed to writing as soon as possible after the session to maintain accurate intensity, volume-load, and risk-management records.",
+        "criteria": [
+          "States that staff cannot advise unlisted exercises independently.",
+          "Identifies the director or sports medicine staff as the required authority for the modification.",
+          "Requires committing the modification to writing as soon as possible after the session."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how the director of strength and conditioning ensures technical consistency and oversight across all sport teams' workout sheets.",
+        "model": "First, the director oversees and monitors all performance training programs (including reconditioning) and ensures a copy of every staff-designed program is reviewed and on file in the director's office before a team begins. Second, for every exercise on the workout sheets—including plyometric, agility, and speed development drills—the director instructs staff on how technique should be taught, provides demonstrations, and establishes consistent verbiage across all programs. Finally, staff must be familiar with every listed exercise, and practitioners may require last-set check-offs on foundational exercises.",
+        "criteria": [
+          "Mentions reviewing and filing all team programs in the director's office prior to start.",
+          "Describes director demonstrations and teaching instruction for all exercises (including plyometrics, agility, speed).",
+          "Includes establishing consistent verbiage and optional last-set check-offs on foundational exercises."
+        ]
+      }
+    ]
+  }
+}

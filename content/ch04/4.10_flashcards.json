@@ -1,0 +1,90 @@
+{
+  "chapterId": "4.10",
+  "title": "Adrenal Hormones",
+  "cards": [
+    {
+      "id": "4.10-01",
+      "tag": "Adrenal Architecture",
+      "reference": "Section 4.10",
+      "front": "How do the <b>adrenal medulla</b> and <b>adrenal cortex</b> differ in anatomical location, stimulation, and primary hormones?",
+      "back": "<ul><li><b>Adrenal medulla (center):</b> Stimulated directly by the <i>nervous system</i> for a fast, almost immediate response; secretes <b>catecholamines</b> (epinephrine, norepinephrine, dopamine) and <b>enkephalin-containing polypeptides</b> (e.g., <b>peptide F</b>).</li><li><b>Adrenal cortex (outer shell):</b> Stimulated by <b>ACTH</b> from the anterior pituitary; secretes <b>cortisol</b> (a glucocorticoid).</li></ul>"
+    },
+    {
+      "id": "4.10-02",
+      "tag": "Immune Recovery",
+      "reference": "Section 4.10",
+      "front": "What is <b>peptide F</b>, and how does the adrenal medulla contribute to both immediate stress and recovery?",
+      "back": "<b>Peptide F</b> is a proenkephalin fragment (enkephalin-containing polypeptide) secreted by the <b>adrenal medulla</b> that enhances <b>immune cell functions</b>. Thus, the adrenal medulla secretes hormones for both the immediate fight-or-flight reaction and subsequent recovery."
+    },
+    {
+      "id": "4.10-03",
+      "tag": "Cortisol Metabolism",
+      "reference": "Section 4.10",
+      "front": "Beyond being viewed as catabolic, what is cortisol's primary metabolic role, and what is its circadian pattern?",
+      "back": "<b>Cortisol</b> is a primary signal hormone for <b>carbohydrate metabolism</b> tied to muscle glycogen stores—when glycogen is low, proteins are catabolized to maintain blood glucose. Its <b>circadian pattern</b> peaks in the <i>early morning</i> and drops throughout the day."
+    },
+    {
+      "id": "4.10-04",
+      "tag": "Cortisol Mechanisms",
+      "reference": "Section 4.10",
+      "front": "What are the four major mechanisms by which <b>cortisol</b> exerts its catabolic effects?",
+      "back": "<ul><li>Stimulates conversion of <b>amino acids to carbohydrates</b></li><li>Increases <b>proteolytic enzymes</b> (which break down proteins)</li><li>Inhibits <b>protein synthesis</b></li><li>Suppresses glucose-dependent processes such as <b>glycogenesis</b> and <b>immune cell function</b></li></ul>"
+    },
+    {
+      "id": "4.10-05",
+      "tag": "Fiber-Type Differences",
+      "reference": "Section 4.10",
+      "front": "Why does <b>cortisol</b> have greater catabolic effects on <b>Type II fibers</b>, and how do Type I vs. Type II hypertrophy strategies differ?",
+      "back": "Cortisol has greater catabolic effects on <b>Type II fibers</b> at least in part because they contain <i>more protein</i> than Type I fibers. <b>Type I fibers</b> rely more on <i>reducing degradation</i> for hypertrophy, whereas <b>Type II fibers</b> rely on <i>dramatic increases in synthesis</i>."
+    },
+    {
+      "id": "4.10-06",
+      "tag": "Anabolic–Catabolic Competition",
+      "reference": "Section 4.10",
+      "front": "How do <b>testosterone</b> and <b>insulin</b> counter cortisol's nitrogen-wasting catabolic effects in skeletal muscle?",
+      "back": "When more receptors bind <b>testosterone</b> and that complex blocks the DNA genetic element targeted by the <b>cortisol–receptor complex</b>, protein is conserved or enhanced. Conversely, when cortisol–receptor complexes dominate (as in disease, immobilization, or injury), nitrogen wasting and protein loss occur."
+    },
+    {
+      "id": "4.10-07",
+      "tag": "Protocol Responses",
+      "reference": "Section 4.10",
+      "front": "Which resistance exercise variables produce the greatest acute increases in <b>cortisol</b>, and why do adapted men tolerate them?",
+      "back": "Protocols using <b>high volume</b>, <b>large muscle groups</b>, and <b>short rest periods</b> (strong anaerobic metabolic stress) maximize both cortisol and 22 kDa GH. In adapted men, training <i>disinhibits cortisol at the level of the testis</i>, preserving testosterone's nuclear influence, while acute cortisol aids damaged-protein removal."
+    },
+    {
+      "id": "4.10-08",
+      "tag": "Monitoring Limits",
+      "reference": "Section 4.10",
+      "front": "What cortisol concentration may indicate potential <b>overtraining</b>, and how reliable are cortisol and the <b>T:C ratio</b>?",
+      "back": "Cortisol may need to exceed <b>800 nmol/L</b> to indicate potential overtraining. However, both serum cortisol and the <b>testosterone-to-cortisol (T:C) ratio</b> have met with only <i>limited success</i> in predicting or monitoring changes in strength and power capabilities."
+    },
+    {
+      "id": "4.10-09",
+      "tag": "Sex & Immune Receptors",
+      "reference": "Section 4.10",
+      "front": "How do <b>muscle</b> and <b>B-lymphocyte</b> glucocorticoid receptor responses differ between men and women after heavy resistance exercise?",
+      "back": "<ul><li><b>Muscle (70 min post):</b> Trained men have lower glucocorticoid receptors and show continual androgen binding downregulation; women have higher pre-workout glucocorticoid receptors and rapidly upregulate androgen binding.</li><li><b>B lymphocytes:</b> Both sexes show anticipatory, intra-, and 1-hr post receptor upregulation (reducing B-cell activity in recovery, attenuated in women), even though women did not elevate blood cortisol on a 5RM protocol.</li></ul>"
+    },
+    {
+      "id": "4.10-10",
+      "tag": "Catecholamine Functions",
+      "reference": "Section 4.10",
+      "front": "What are the six physiological functions of <b>epinephrine</b> and <b>norepinephrine</b> in muscle?",
+      "back": "<ul><li>Increase <b>force production</b> (central mechanisms + metabolic enzyme activity)</li><li>Increase <b>muscle contraction rate</b></li><li>Increase <b>blood pressure</b></li><li>Increase <b>energy availability</b></li><li>Increase <b>muscle blood flow</b> (via vasodilation)</li><li>Augment secretion of other hormones (e.g., <b>testosterone</b>)</li></ul>"
+    },
+    {
+      "id": "4.10-11",
+      "tag": "Acute Catecholamine Stress",
+      "reference": "Section 4.10",
+      "front": "How do catecholamines respond to a <b>10RM bodybuilding protocol</b> (10 exercises, 3 sets, 10–60 s rest), and when does adrenal recovery begin?",
+      "back": "Plasma <b>norepinephrine, epinephrine, and dopamine</b> remain elevated for <b>5 minutes into recovery</b>, with epinephrine correlating to blood lactate. Adrenal recovery responses (including immune-supporting <b>proenkephalins</b>) do <i>not</i> engage until the exercise stress is removed."
+    },
+    {
+      "id": "4.10-12",
+      "tag": "Training & Adrenal Exhaustion",
+      "reference": "Section 4.10",
+      "front": "How does training alter <b>epinephrine</b> secretion, and what happens if training protocols are never varied?",
+      "back": "Heavy resistance training <i>increases</i> maximal exercise epinephrine secretion capacity while <i>reducing</i> epinephrine responses to a single bench press workout. Without protocol variation, continued stress delays recovery via secondary cortisol suppression of immune cells and proteins and can lead to <b>adrenal exhaustion</b> (diminished catecholamine release)."
+    }
+  ]
+}

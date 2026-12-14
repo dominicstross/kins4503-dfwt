@@ -1,0 +1,546 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which organization created MyPlate, and which dietary guidelines serve as its foundation?",
+        "opts": [
+          "Academy of Nutrition and Dietetics; 2015 Dietary Guidelines",
+          "U.S. Department of Agriculture (USDA); 2010 Dietary Guidelines for Americans",
+          "Food and Nutrition Board; Dietary Reference Intakes",
+          "International Society of Sports Nutrition; Athletic Nutrition Guidelines"
+        ],
+        "correct": 1,
+        "rationale": "MyPlate is a food guidance system created by the U.S. Department of Agriculture (USDA) and based on the 2010 Dietary Guidelines for Americans."
+      },
+      {
+        "id": 2,
+        "q": "MyPlate calorie guidelines and food group portion recommendations (Tables 9.1 and 9.2) are specifically calibrated for individuals who perform how much physical activity?",
+        "opts": [
+          "At least 60 minutes of vigorous exercise daily",
+          "30 to 45 minutes of resistance training daily",
+          "Less than 30 minutes of moderate physical activity most days",
+          "90 minutes of aerobic endurance training most days"
+        ],
+        "correct": 2,
+        "rationale": "MyPlate calorie and portion recommendations are designed for individuals who get less than 30 minutes of moderate physical activity most days; more physically active individuals must adjust these guidelines to meet their specific dietary needs."
+      },
+      {
+        "id": 3,
+        "q": "Although oils are not classified as a MyPlate food group, why does MyPlate include a daily oil allowance?",
+        "opts": [
+          "Oils are the primary dietary source of glycogen and dietary fiber",
+          "Oils supply essential fatty acids and vitamin E",
+          "Oils replace the dairy group for calcium and vitamin D",
+          "Oils provide complete proteins and vitamin B"
+        ],
+        "correct": 1,
+        "rationale": "Oils are not a food group, but they contain essential nutrients such as essential fatty acids and vitamin E, which is why a daily allowance is provided."
+      },
+      {
+        "id": 4,
+        "q": "According to Table 9.1, what is the estimated daily calorie recommendation for a male aged 19–30 who gets less than 30 minutes of moderate physical activity most days?",
+        "opts": [
+          "2,000 kcal",
+          "2,200 kcal",
+          "2,400 kcal",
+          "2,800 kcal"
+        ],
+        "correct": 2,
+        "rationale": "Table 9.1 lists 2,400 estimated daily calories for males aged 19–30 (compared with 2,200 kcal for males 31–50 and 2,000 kcal for males 51+)."
+      },
+      {
+        "id": 5,
+        "q": "An athlete who completely excludes dairy from their diet is most at risk of falling short on which set of nutrients?",
+        "opts": [
+          "Vitamin E, iron, and folate",
+          "Calcium, potassium, and vitamin D",
+          "Essential fatty acids and vitamin C",
+          "Fiber, magnesium, and carbohydrate"
+        ],
+        "correct": 1,
+        "rationale": "Excluding dairy makes it difficult to meet requirements for calcium, potassium, and vitamin D (present in fortified milk and fortified yogurts)."
+      },
+      {
+        "id": 6,
+        "q": "Which statement best describes calcium-fortified nondairy replacement foods for an athlete who excludes dairy?",
+        "opts": [
+          "They are nutritionally identical to dairy milk in every micronutrient",
+          "They may help meet calcium needs, but they are not a nutritionally equivalent substitute for dairy and may lack other nutrients",
+          "They provide higher levels of vitamin B and potassium than dairy",
+          "They eliminate the need to consult a sports dietitian"
+        ],
+        "correct": 1,
+        "rationale": "While calcium-fortified nondairy replacement foods may help meet calcium needs, they are not a nutritionally equivalent substitute for dairy and may therefore be lacking in other nutrients."
+      },
+      {
+        "id": 7,
+        "q": "An athlete who excludes all animal foods and fish is at particular risk of inadequate intake of which vitamin?",
+        "opts": [
+          "Vitamin E",
+          "Vitamin D only",
+          "Vitamin B",
+          "Vitamin C"
+        ],
+        "correct": 2,
+        "rationale": "Individuals who exclude all animal foods and fish might not meet their vitamin B needs, as vitamin B is found in meat, poultry, fish, eggs, and dairy foods (though some cereals, nondairy milks, meat substitutes, and nutritional yeast are fortified)."
+      },
+      {
+        "id": 8,
+        "q": "Why does MyPlate encourage eating an orange, an apple, and a pear rather than three apples?",
+        "opts": [
+          "Because three apples exceed the daily Tolerable Upper Intake Level for fruit",
+          "Because consuming a variety of foods within each group provides a broader array of essential nutrients",
+          "Because apples belong to the starchy vegetable subgroup",
+          "Because pears and oranges are classified under the oils allowance"
+        ],
+        "correct": 1,
+        "rationale": "Although foods within a group share similar nutrient compositions and are interchangeable, consuming a variety of foods within each group provides a broader array of essential nutrients."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are among the five food groups represented on the MyPlate icon? (Select all that apply)",
+        "opts": [
+          "Fruits",
+          "Vegetables",
+          "Oils",
+          "Grains",
+          "Dairy"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "rationale": "The five MyPlate food groups are fruit, vegetables, grains, protein foods, and dairy. Oils are given a daily allowance but are explicitly not a food group."
+      },
+      {
+        "id": 2,
+        "q": "Which features are available through the SuperTracker section of the MyPlate website? (Select all that apply)",
+        "opts": [
+          "Sample food plans based on calorie needs",
+          "Information on empty calories and food labels",
+          "Tools to track foods, physical activities, and weight",
+          "Individualized medical nutrition therapy prescriptions for diabetes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "SuperTracker provides sample food plans based on calorie needs, information on empty calories and food labels, and tools to calculate intake and track foods, physical activities, and weight. Medical nutrition therapy requires a sports dietitian."
+      },
+      {
+        "id": 3,
+        "q": "Which fortified plant-based or non-meat items can supply vitamin B for individuals who exclude animal foods and fish? (Select all that apply)",
+        "opts": [
+          "Fortified breakfast cereals",
+          "Fortified nondairy milk alternatives",
+          "Fortified meat substitutes",
+          "Fortified nutritional yeast",
+          "Unfortified olive oil"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Some breakfast cereals, nondairy milk alternatives, meat substitutes, and nutritional yeast are fortified with vitamin B; oils supply essential fatty acids and vitamin E."
+      },
+      {
+        "id": 4,
+        "q": "Which vegetable subgroups are included in Table 9.2 (MyPlate Vegetable Subgroup Recommendations)? (Select all that apply)",
+        "opts": [
+          "Dark green vegetables",
+          "Red and orange vegetables",
+          "Beans and peas",
+          "Starchy vegetables",
+          "Other vegetables"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "Table 9.2 organizes weekly vegetable recommendations across all five subgroups: dark green vegetables, red and orange vegetables, beans and peas, starchy vegetables, and other vegetables."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Oils are classified as one of the five official food groups on the MyPlate place-setting icon.",
+        "ans": false,
+        "feedback": "False. MyPlate represents five food groups (fruit, vegetables, grains, protein foods, and dairy). Although oils are not a food group, a daily allowance is provided because they supply essential fatty acids and vitamin E."
+      },
+      {
+        "id": 2,
+        "q": "Physically active athletes should adjust MyPlate's baseline calorie and portion guidelines upward to meet their specific dietary needs.",
+        "ans": true,
+        "feedback": "True. MyPlate's Table 9.1 and 9.2 recommendations are based on individuals getting less than 30 minutes of moderate physical activity most days, so more active individuals must adjust them."
+      },
+      {
+        "id": 3,
+        "q": "Individuals who exclude an entire food group from their diet are advised to work with a sports dietitian to identify suitable replacements.",
+        "ans": true,
+        "feedback": "True. Because excluding a food group can leave specific nutrient gaps (e.g., calcium, potassium, vitamin D, or vitamin B), working with a sports dietitian helps ensure health and performance requirements are met."
+      },
+      {
+        "id": 4,
+        "q": "According to Table 9.1, females aged 19–30 and males aged 19–30 have the exact same recommended daily dairy intake of 3 cups.",
+        "ans": true,
+        "feedback": "True. In Table 9.1, both females and males aged 19–30 (as well as 31–50 and 51+) have a recommended dairy intake of 3 cups per day."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "MyPlate is a food guidance system created by the **USDA** based on the **2010 Dietary Guidelines for Americans**, displaying **five** food groups on a mealtime place setting.",
+        "targets": [
+          "USDA",
+          "2010 Dietary Guidelines for Americans",
+          "five"
+        ],
+        "optionsBank": [
+          "USDA",
+          "2010 Dietary Guidelines for Americans",
+          "five",
+          "six",
+          "Institute of Medicine",
+          "four"
+        ],
+        "hint": "Identify the federal agency, foundational guideline year, and number of food groups."
+      },
+      {
+        "id": 2,
+        "statement": "Although oils are not a food group, MyPlate provides a daily oil allowance because oils contain **essential fatty acids** and **vitamin E**.",
+        "targets": [
+          "essential fatty acids",
+          "vitamin E"
+        ],
+        "optionsBank": [
+          "essential fatty acids",
+          "vitamin E",
+          "calcium",
+          "vitamin B",
+          "dietary fiber"
+        ],
+        "hint": "Recall the two specific nutrients highlighted in the oils allowance explanation."
+      },
+      {
+        "id": 3,
+        "statement": "An athlete who excludes dairy from the diet risks inadequate intake of **calcium**, **potassium**, and **vitamin D**.",
+        "targets": [
+          "calcium",
+          "potassium",
+          "vitamin D"
+        ],
+        "optionsBank": [
+          "calcium",
+          "potassium",
+          "vitamin D",
+          "iron",
+          "folate",
+          "vitamin E"
+        ],
+        "hint": "These three nutrients are prominently supplied by fortified milk and fortified yogurts."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate soccer player asks whether she can follow the exact calorie and portion numbers in MyPlate Table 9.1 without modification. How should a strength and conditioning professional advise her?",
+        "model": "The strength and conditioning professional should explain that MyPlate is an appropriate starting point for evaluating diet quality, but Table 9.1 and Table 9.2 calorie and portion guidelines are calibrated for individuals who get less than 30 minutes of moderate physical activity most days. Because a collegiate soccer player is substantially more physically active, she must adjust those baseline calorie and portion recommendations upward to meet her specific energy and dietary needs, ideally in consultation with a sports dietitian.",
+        "criteria": [
+          "Identifies MyPlate as a general starting point for diet evaluation",
+          "States that Table 9.1/9.2 values assume <30 minutes of moderate physical activity most days",
+          "Recommends adjusting guidelines upward for higher physical activity demands"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A vegan distance runner excludes all dairy, meat, poultry, fish, and eggs. Which specific nutrient shortfalls should be flagged, and why are fortified nondairy replacements not automatically equivalent to dairy?",
+        "model": "Excluding dairy places the runner at risk for inadequate calcium, potassium, and vitamin D (typically obtained from fortified milk and fortified yogurts). Excluding all animal foods and fish also threatens vitamin B intake, which normally comes from meat, poultry, fish, eggs, and dairy. While calcium-fortified nondairy replacements can help meet calcium targets, they are not nutritionally equivalent substitutes for dairy and may lack other nutrients. The runner should work with a sports dietitian to combine suitable replacements—such as fortified breakfast cereals, fortified nondairy milks, fortified meat substitutes, and fortified nutritional yeast—to meet all health and performance requirements.",
+        "criteria": [
+          "Identifies calcium, potassium, and vitamin D gaps from excluding dairy",
+          "Identifies vitamin B risk from excluding animal foods and fish",
+          "Notes that calcium-fortified nondairy foods are not nutritionally equivalent to dairy and recommends referral to a sports dietitian"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which body created the Dietary Reference Intakes (DRIs)?",
+        "opts": [
+          "U.S. Department of Agriculture (USDA)",
+          "Food and Nutrition Board, Institute of Medicine, National Academies",
+          "International Olympic Committee",
+          "American Council on Exercise"
+        ],
+        "correct": 1,
+        "rationale": "The DRIs were created by the Food and Nutrition Board, Institute of Medicine, National Academies to evaluate and plan diets for healthy individuals."
+      },
+      {
+        "id": 2,
+        "q": "What primary scientific shift distinguishes the DRIs from older nutrient standards?",
+        "opts": [
+          "DRIs focus exclusively on athletic ergogenic supplementation",
+          "DRIs are based on reducing chronic disease rather than simply preventing dietary deficiencies",
+          "DRIs evaluate only single-day food intake rather than usual intake",
+          "DRIs exclude electrolytes and water"
+        ],
+        "correct": 1,
+        "rationale": "The DRIs are based on the literature regarding nutrient intake and the reduction of chronic disease, as opposed to simply preventing dietary deficiencies."
+      },
+      {
+        "id": 3,
+        "q": "Why does a sports dietitian typically evaluate several days of food records when assessing an athlete's nutrient intake against the DRIs?",
+        "opts": [
+          "Because DRIs apply to a person's usual intake, and daily intake of many nutrients varies considerably",
+          "Because protein intake fluctuates wildly from day to day while micronutrients do not",
+          "Because the EAR requires a 30-day average for every nutrient",
+          "Because single-day records are illegal under HIPAA"
+        ],
+        "correct": 0,
+        "rationale": "DRIs apply to usual intake, and nutrient intake can vary considerably from day to day—especially for nutrients found in few foods or small amounts. Fewer days are needed to estimate average protein intake because it varies less day to day."
+      },
+      {
+        "id": 4,
+        "q": "Which DRI value represents the average daily nutrient intake level sufficient to meet the needs of half of the healthy population within each life stage and sex?",
+        "opts": [
+          "Recommended Dietary Allowance (RDA)",
+          "Adequate Intake (AI)",
+          "Tolerable Upper Intake Level (UL)",
+          "Estimated Average Requirement (EAR)"
+        ],
+        "correct": 3,
+        "rationale": "The Estimated Average Requirement (EAR) meets the needs of half (50%) of the healthy population within each life stage and sex, whereas the RDA meets the needs of most healthy people."
+      },
+      {
+        "id": 5,
+        "q": "When is an Adequate Intake (AI) used in place of a Recommended Dietary Allowance (RDA)?",
+        "opts": [
+          "When intake exceeds the Tolerable Upper Intake Level",
+          "When an RDA cannot be established",
+          "When assessing only protein intake",
+          "When screening older adults for hydrochloric acid deficiency"
+        ],
+        "correct": 1,
+        "rationale": "Adequate Intake (AI) is the average daily nutrient intake level recommended when an RDA cannot be established."
+      },
+      {
+        "id": 6,
+        "q": "Which two nutrients show a high prevalence of inadequacy across ALL age and sex subgroups?",
+        "opts": [
+          "Iron and folate",
+          "Vitamin E and magnesium",
+          "Sodium and chloride",
+          "Protein and carbohydrate"
+        ],
+        "correct": 1,
+        "rationale": "All subgroups (males and females in all age groups) have a high prevalence of inadequacy of vitamin E and magnesium."
+      },
+      {
+        "id": 7,
+        "q": "Which four nutrients are explicitly listed as nutrients of concern by the Scientific Report of the 2015 Dietary Guidelines Advisory Committee?",
+        "opts": [
+          "Vitamin E, magnesium, iron, and folate",
+          "Fiber, potassium, calcium, and vitamin D",
+          "Protein, essential fatty acids, sodium, and zinc",
+          "Vitamin B, vitamin C, niacin, and riboflavin"
+        ],
+        "correct": 1,
+        "rationale": "The Scientific Report of the 2015 Dietary Guidelines Advisory Committee lists fiber, potassium, calcium, and vitamin D as nutrients of concern."
+      },
+      {
+        "id": 8,
+        "q": "Why are adults over age 50 encouraged to consume foods fortified with synthetic vitamin B or take dietary supplements?",
+        "opts": [
+          "Because older adults cannot digest protein from beef, lamb, veal, or fish",
+          "Because 10–30% of older adults have insufficient stomach hydrochloric acid, which impairs natural vitamin B absorption",
+          "Because synthetic vitamin B lowers the Tolerable Upper Intake Level",
+          "Because adults over 50 are advised to eliminate all animal foods"
+        ],
+        "correct": 1,
+        "rationale": "Insufficient hydrochloric acid in the stomach—found in about 10–30% of older adults—impairs vitamin B absorption, whereas their bodies can typically absorb synthetic vitamin B from fortified foods or supplements."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which categories are included within the Dietary Reference Intakes (DRIs)? (Select all that apply)",
+        "opts": [
+          "Recommended Dietary Allowance (RDA)",
+          "Adequate Intake (AI)",
+          "Tolerable Upper Intake Level (UL)",
+          "Estimated Average Requirement (EAR)",
+          "MyPlate Oils Allowance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The DRIs consist of the RDA, AI, UL, and EAR. The oils allowance is part of the USDA MyPlate guidance system."
+      },
+      {
+        "id": 2,
+        "q": "Which food sources are highlighted in the textbook as excellent sources of magnesium? (Select all that apply)",
+        "opts": [
+          "Pumpkin seeds",
+          "Almonds",
+          "Cashews",
+          "Mung beans and lima beans",
+          "Fortified orange juice"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "A few of the best sources of magnesium are nuts and seeds (particularly pumpkin seeds, almonds, and cashews) and beans, including mung beans and lima beans. Fortified orange juice is cited for calcium and vitamin D."
+      },
+      {
+        "id": 3,
+        "q": "Which nutrients are of particular concern for women and adolescent females capable of becoming pregnant? (Select all that apply)",
+        "opts": [
+          "Iron",
+          "Dietary folate",
+          "Vitamin E",
+          "Essential fatty acids"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Many women and adolescent females capable of becoming pregnant are deficient in iron and are not meeting their dietary folate needs."
+      },
+      {
+        "id": 4,
+        "q": "Which sources are included when evaluating whether an individual's intake exceeds the Tolerable Upper Intake Level (UL)? (Select all that apply)",
+        "opts": [
+          "Food",
+          "Water",
+          "Dietary supplements",
+          "Endogenous synthesis only"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The UL represents total intake from all sources including food, water, and supplements."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Fewer days of food records are needed to estimate average protein intake than to estimate nutrients found in few foods or small amounts.",
+        "ans": true,
+        "feedback": "True. Protein intake does not vary much from day to day, so fewer days' worth of food records are needed for a good estimation of average protein intake."
+      },
+      {
+        "id": 2,
+        "q": "For all individuals over the age of 2, mean usual intakes of fiber and potassium are below the DRI.",
+        "ans": true,
+        "feedback": "True. For all individuals over the age of 2, mean usual intakes of both fiber and potassium fall below the DRI."
+      },
+      {
+        "id": 3,
+        "q": "Intakes above the Tolerable Upper Intake Level (UL) guarantee immediate acute toxicity in all athletes.",
+        "ans": false,
+        "feedback": "False. The UL is the maximum average daily nutrient level not associated with adverse health effects; intakes above the UL increase the potential risk of adverse effects."
+      },
+      {
+        "id": 4,
+        "q": "Canned sardines, dairy foods, and fortified soy beverages or orange juice are cited as excellent sources of calcium.",
+        "ans": true,
+        "feedback": "True. Dairy foods, fortified beverages (such as soy beverages and orange juice), and canned sardines are listed as excellent sources of calcium."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The **Recommended Dietary Allowance (RDA)** meets the needs of most healthy people, whereas the **Estimated Average Requirement (EAR)** meets the needs of half of the healthy population.",
+        "targets": [
+          "Recommended Dietary Allowance (RDA)",
+          "Estimated Average Requirement (EAR)"
+        ],
+        "optionsBank": [
+          "Recommended Dietary Allowance (RDA)",
+          "Estimated Average Requirement (EAR)",
+          "Adequate Intake (AI)",
+          "Tolerable Upper Intake Level (UL)"
+        ],
+        "hint": "Contrast the 'most healthy people' benchmark with the '50% / half of the population' benchmark."
+      },
+      {
+        "id": 2,
+        "statement": "All age and sex subgroups show a high prevalence of inadequacy for **vitamin E** and **magnesium**, while individuals over age 2 have mean usual intakes of **fiber** and **potassium** below the DRI.",
+        "targets": [
+          "vitamin E",
+          "magnesium",
+          "fiber",
+          "potassium"
+        ],
+        "optionsBank": [
+          "vitamin E",
+          "magnesium",
+          "fiber",
+          "potassium",
+          "iron",
+          "folate"
+        ],
+        "hint": "Distinguish universal subgroup inadequacies from over-age-2 usual intake shortfalls."
+      },
+      {
+        "id": 3,
+        "statement": "Many women and adolescent females capable of becoming pregnant are deficient in **iron** and do not meet their **dietary folate** needs.",
+        "targets": [
+          "iron",
+          "dietary folate"
+        ],
+        "optionsBank": [
+          "iron",
+          "dietary folate",
+          "calcium",
+          "vitamin D",
+          "vitamin E"
+        ],
+        "hint": "Identify the two nutrients highlighted for women of childbearing potential."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Distinguish among the four Dietary Reference Intake (DRI) benchmarks (EAR, RDA, AI, and UL) and explain why multi-day food records are needed when evaluating an athlete's usual intake.",
+        "model": "The EAR is the average daily nutrient intake sufficient to meet the needs of half of the healthy population within each life stage and sex. The RDA is the average daily requirement adequate for most healthy people, while an AI is recommended when an RDA cannot be established. The UL is the maximum average daily intake (from food, water, and supplements combined) not associated with adverse health effects; exceeding it increases potential risk. Because DRIs apply to usual intake and daily intake of micronutrients found in small amounts or few foods fluctuates widely, sports dietitians evaluate multiple days of food records to determine average daily intake (whereas protein requires fewer days because it varies less day to day).",
+        "criteria": [
+          "Accurately defines EAR (half/50%), RDA (most healthy people), AI (when RDA cannot be established), and UL (maximum safe level from food, water, and supplements)",
+          "Explains that DRIs apply to usual intake rather than a single day",
+          "Notes that multi-day records capture day-to-day micronutrient variability while protein varies less"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Identify the key food sources recommended in Section 9.2 for addressing iron, folate, calcium, and vitamin D shortfalls, and explain the special vitamin B consideration for adults over age 50.",
+        "model": "Excellent food sources include red meat, iron-fortified cereals, and beans for iron; beans, peas, peanuts, and sunflower seeds for dietary folate; dairy foods, fortified beverages (soy beverage, orange juice), and canned sardines for calcium; and fatty fish, fortified beverages (milk, orange juice, soy beverages), and fortified yogurt for vitamin D. For adults over age 50, about 10–30% have insufficient stomach hydrochloric acid, which impairs absorption of natural vitamin B; therefore, they are encouraged to consume foods fortified with synthetic vitamin B or take dietary supplements, which their bodies can typically absorb.",
+        "criteria": [
+          "Lists accurate food sources for iron, folate, calcium, and vitamin D from the textbook",
+          "Identifies insufficient stomach hydrochloric acid in 10–30% of older adults",
+          "Recommends synthetic vitamin B-fortified foods or supplements for adults over age 50"
+        ]
+      }
+    ]
+  }
+}

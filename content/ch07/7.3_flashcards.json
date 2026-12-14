@@ -1,0 +1,104 @@
+{
+  "chapterId": "7.3",
+  "title": "7.3 Older Adults",
+  "cards": [
+    {
+      "id": "7.3-01",
+      "tag": "Performance Aging",
+      "reference": "Section 7.3",
+      "front": "At what rate does competitive weightlifting ability decline after age 30?",
+      "back": "Approximately <b>1% to 1.5% per year</b> until roughly <b>age 70</b>, after which a more dramatic decrease occurs."
+    },
+    {
+      "id": "7.3-02",
+      "tag": "Bone Health",
+      "reference": "Section 7.3",
+      "front": "How do the clinical bone mineral density definitions of <b>osteopenia</b> and <b>osteoporosis</b> differ?",
+      "back": "<ul><li><b>Osteopenia:</b> Bone mineral density between <b>-1 and -2.5 SD</b> of the young adult mean.</li><li><b>Osteoporosis:</b> Bone mineral density <b>below -2.5 SD</b> of the young adult mean, with increased bone porosity and fracture risk (especially hip, spine, and wrist).</li></ul>"
+    },
+    {
+      "id": "7.3-03",
+      "tag": "Sarcopenia",
+      "reference": "Section 7.3",
+      "front": "What is <b>sarcopenia</b>, and what CT-measured changes occur in skeletal muscle after age 30?",
+      "back": "<b>Sarcopenia</b> is the age-related loss of muscle mass and strength, driven largely by physical inactivity and selective fiber denervation. CT reveals:<ul><li>Decreased individual muscle cross-sectional areas</li><li>Decreased muscle density</li><li>Reduced tendon compliance</li><li>Increased intramuscular fat (most pronounced in women)</li></ul>"
+    },
+    {
+      "id": "7.3-04",
+      "tag": "Muscular Power",
+      "reference": "Section 7.3",
+      "front": "How does the aging trajectory of <b>muscular power</b> compare with <b>muscular strength</b>, and why does it matter?",
+      "back": "<b>Muscular power</b> (exerting force rapidly) recedes at a <b>faster rate</b> than muscular strength with aging. Because tasks like stair climbing and walking require rapid force production, power loss directly threatens functional independence."
+    },
+    {
+      "id": "7.3-05",
+      "tag": "Table 7.1 Adaptations",
+      "reference": "Section 7.3",
+      "front": "According to <b>Table 7.1</b>, which single variable increases with aging and decreases with resistance training?",
+      "back": "<b>Body fat</b> increases with aging and decreases with resistance training. All nine other listed variables (strength, power, endurance, muscle mass, fiber size, metabolic capacity, resting metabolic rate, bone mineral density, and physical function) decrease with aging and increase with resistance training."
+    },
+    {
+      "id": "7.3-06",
+      "tag": "Neuromotor Function",
+      "reference": "Section 7.3",
+      "front": "Contrast <b>preactivation</b> and <b>cocontraction</b> in older adults.",
+      "back": "<ul><li><b>Preactivation (before ground contact):</b> Increases limb stiffness via fast stretch reflexes to prepare for impact; declines with age.</li><li><b>Cocontraction (after ground contact):</b> Simultaneous agonist–antagonist activation used compensatorily by seniors to stabilize joints and minimize postural sway, but it reduces net joint moments and agonistic force output.</li></ul>"
+    },
+    {
+      "id": "7.3-07",
+      "tag": "Fall Prevention",
+      "reference": "Section 7.3",
+      "front": "Can stand-alone resistance training or general physical activity alone prevent falls in seniors?",
+      "back": "<b>No.</b> Neither general physical activity alone nor stand-alone resistance training prevents fall risk. Seniors need <b>multidimensional programs</b> combining progressive resistance training with <b>balance, dynamic stabilization, proprioception, low-intensity plyometrics, and flexibility</b> performed frequently."
+    },
+    {
+      "id": "7.3-08",
+      "tag": "Older Adult Trainability",
+      "reference": "Section 7.3",
+      "front": "What strength gains have been documented in previously sedentary older adults and very old adults (87–96 years)?",
+      "back": "<ul><li><b>12 weeks:</b> Previously sedentary older men more than doubled knee extensor strength and tripled knee flexor strength (with similar gains in older women).</li><li><b>8 weeks:</b> Very old men and women (<b>87 to 96 years</b>) significantly improved muscular strength, alongside gains in gait speed, stair climbing, balance, and spontaneous activity.</li></ul>"
+    },
+    {
+      "id": "7.3-09",
+      "tag": "Power Training",
+      "reference": "Section 7.3",
+      "front": "What did Fielding et al. and Reid et al. show regarding <b>high-velocity power training</b> vs. slow-velocity training in older adults?",
+      "back": "Over 16 weeks, <b>high-velocity resistance training</b> produced <b>greater gains in peak power</b> (and leg press peak power) with <b>similar gains in maximum strength</b> compared with slower-velocity progressive resistance training."
+    },
+    {
+      "id": "7.3-10",
+      "tag": "Bone & Anabolic Effects",
+      "reference": "Section 7.3",
+      "front": "What happens to resistance-training-induced <b>bone mineral density</b> gains if an older adult stops training?",
+      "back": "Bones retain exercise benefits only while training continues; during periods of <b>inactivity</b>, bone mineral density tends to <b>revert to preexercise levels</b>."
+    },
+    {
+      "id": "7.3-11",
+      "tag": "Cardiovascular Safety",
+      "reference": "Section 7.3",
+      "front": "Why is the <b>Valsalva maneuver</b> generally discouraged in older adults?",
+      "back": "Although breath holding stabilizes the trunk, it causes a <b>sudden rise in systolic and diastolic blood pressure</b>, posing serious risks especially for seniors with cardiovascular disease (arrhythmias, angina) or cerebral conditions (stroke, dizziness)."
+    },
+    {
+      "id": "7.3-12",
+      "tag": "Program Progression",
+      "reference": "Section 7.3",
+      "front": "What are the recommended loading and repetition parameters for <b>untrained seniors</b>, <b>progressed strength</b>, and <b>senior power training</b>?",
+      "back": "<ul><li><b>Initial strength:</b> 1 set of 8–12 reps at <b>40% to 50% 1RM</b> (2 days/week).</li><li><b>Progressive strength:</b> Up to 3 sets at <b>60% to 80% 1RM</b>.</li><li><b>High-velocity power (after general base):</b> 1–3 sets of 6–10 reps at <b>40% to 60% 1RM</b> with high repetition velocity.</li></ul>"
+    },
+    {
+      "id": "7.3-13",
+      "tag": "Safety Guidelines",
+      "reference": "Section 7.3",
+      "front": "What warm-up duration, recovery window, and ROM rules apply to older adults?",
+      "back": "<ul><li><b>Warm-up:</b> 5 to 10 minutes of low-to-moderate aerobic activity and calisthenics (plus static stretching before, after, or both).</li><li><b>Recovery:</b> <b>48 to 72 hours</b> between exercise sessions.</li><li><b>ROM:</b> Perform all exercises within a <b>pain-free range of motion</b> under qualified instruction.</li></ul>"
+    },
+    {
+      "id": "7.3-14",
+      "tag": "Nutrition",
+      "reference": "Section 7.3",
+      "front": "Why is adequate <b>protein</b> and overall nutrition critical for older adults who resistance train?",
+      "back": "Adequate <b>protein</b> is essential for <b>muscle hypertrophy</b> in older people (dietary modification + training yields greater hypertrophy than training alone in elderly men), while inadequate macronutrients and micronutrients cause fatigue, compromised immunity, and delayed recovery."
+    }
+  ]
+}

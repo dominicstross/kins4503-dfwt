@@ -1,0 +1,821 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When an emergency occurs in a strength and conditioning facility, what is always the first priority?",
+        "opts": [
+          "Life safety",
+          "Equipment preservation",
+          "Media management",
+          "Workout completion"
+        ],
+        "correct": 0,
+        "rationale": "Text 24.7 explicitly states that life safety is always the first priority when an emergency occurs, ahead of all other operational or administrative concerns."
+      },
+      {
+        "id": 2,
+        "q": "Who shares responsibility for providing a standard of care in emergency planning and response?",
+        "opts": [
+          "Only the head strength and conditioning coach",
+          "Only the team physician and certified athletic trainer",
+          "Medical personnel, sport coaches, S&C professionals, administrators, and the institution",
+          "Only student-athletes and facility custodians"
+        ],
+        "correct": 2,
+        "rationale": "Providing a standard of care is a shared responsibility that includes medical personnel, sport coaches, strength and conditioning professionals, administrators, and the institution."
+      },
+      {
+        "id": 3,
+        "q": "How is an emergency action plan (EAP) defined in Section 24.7?",
+        "opts": [
+          "A verbal agreement among coaches regarding practice cancellations",
+          "A written document that details the proper procedures for caring for injuries",
+          "An equipment manufacturer's warranty and maintenance log",
+          "A list of banned nutritional supplements for student-athletes"
+        ],
+        "correct": 1,
+        "rationale": "An emergency action plan is defined as a written document that details the proper procedures for caring for injuries and responding to environmental, life-threatening, and non–life-threatening situations."
+      },
+      {
+        "id": 4,
+        "q": "How often must strength and conditioning professionals practice the emergency action plan?",
+        "opts": [
+          "Once every two years",
+          "At least annually",
+          "At least quarterly",
+          "Only after an injury occurs"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.7 specifies that it is critical for all strength and conditioning professionals to maintain current first aid and CPR certification and practice the emergency action plan at least quarterly."
+      },
+      {
+        "id": 5,
+        "q": "Which of the following is included in an emergency action plan specifically to help emergency medical services locate the facility?",
+        "opts": [
+          "Specific address of the strength and conditioning facility",
+          "Annual equipment depreciation schedule",
+          "Team seasonal competition standings",
+          "List of approved workout sheet exercises"
+        ],
+        "correct": 0,
+        "rationale": "An emergency plan includes the specific address of the strength and conditioning facility so that staff can give clear directions to EMS."
+      },
+      {
+        "id": 6,
+        "q": "Which individuals' names and telephone numbers should be listed in the emergency action plan contact directory?",
+        "opts": [
+          "Only the facility's primary supervisor",
+          "Primary, secondary, and tertiary individuals to contact",
+          "Only the local police department and media liaison",
+          "Only athletes' teammates and captains"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.7 lists the names and telephone numbers of primary, secondary, and tertiary individuals to contact as a core component of an emergency plan."
+      },
+      {
+        "id": 7,
+        "q": "Where should the emergency care plan be placed within the strength and conditioning facility?",
+        "opts": [
+          "Locked inside the director's desk drawer",
+          "Stored off-site at the athletic director's home",
+          "Posted in a clearly visible location",
+          "Kept exclusively on a password-protected personal phone"
+        ],
+        "correct": 2,
+        "rationale": "In addition to maintaining certifications and practicing quarterly, the emergency care plan must be posted in a clearly visible location so all personnel can reference it immediately."
+      },
+      {
+        "id": 8,
+        "q": "Which types of situations should a written emergency response plan address?",
+        "opts": [
+          "Only life-threatening cardiac events",
+          "Only weather-related environmental situations",
+          "Environmental situations, life-threatening situations, and non–life-threatening situations",
+          "Only equipment repair delays"
+        ],
+        "correct": 2,
+        "rationale": "Having a written response plan for environmental situations as well as life-threatening and non–life-threatening situations provides a guideline for proper procedures to follow and practice."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are listed as typical components of an emergency action plan in Section 24.7? (Select all that apply)",
+        "opts": [
+          "EMS (emergency medical services) activation procedures",
+          "Locations of nearest exits and ambulance access",
+          "Location of emergency supplies and first aid kit",
+          "Athlete one-repetition maximum (1RM) test records",
+          "Designated personnel qualified to care for injuries (sports medicine staff)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "EMS activation procedures, nearest exits, ambulance access, emergency supplies/first aid kit locations, and designated qualified care personnel (sports medicine staff) are all core EAP components; 1RM records are not part of the EAP."
+      },
+      {
+        "id": 2,
+        "q": "Which all-hazards events are explicitly cited in Section 24.7 as requiring a plan of action within the emergency plan? (Select all that apply)",
+        "opts": [
+          "Fire",
+          "Tornado",
+          "Life-threatening injury",
+          "Crime and terrorism",
+          "Routine barbell plate misplacement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 24.7 states that the emergency plan should include a plan of action in case of fire, tornado, life-threatening injury, crime, terrorism, and similar events."
+      },
+      {
+        "id": 3,
+        "q": "Which certifications and preparedness actions are explicitly required for strength and conditioning professionals in the EAP overview? (Select all that apply)",
+        "opts": [
+          "Maintaining current first aid certification",
+          "Maintaining current CPR certification",
+          "Practicing the emergency action plan at least quarterly",
+          "Posting the emergency care plan in a clearly visible location",
+          "Performing surgical triage on musculoskeletal fractures"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "S&C professionals must maintain current first aid and CPR certification, practice the EAP at least quarterly, and post the emergency care plan in a clearly visible location; surgical triage is outside their scope."
+      },
+      {
+        "id": 4,
+        "q": "Which stakeholders share responsibility for providing a standard of care in emergency planning? (Select all that apply)",
+        "opts": [
+          "Medical personnel",
+          "Sport coaches",
+          "Strength and conditioning professionals",
+          "Administrators and the institution",
+          "External equipment sales representatives"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Text 24.7 identifies medical personnel, sport coaches, strength and conditioning professionals, administrators, and the institution as sharing responsibility for providing a standard of care."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "All personnel in the strength and conditioning facility must know the emergency action plan and the proper procedures for dealing with emergencies.",
+        "ans": true,
+        "feedback": "True. Section 24.7 mandates that all personnel in the strength and conditioning facility must know the EAP and proper emergency procedures."
+      },
+      {
+        "id": 2,
+        "q": "An emergency action plan only needs to be practiced once every two years if no injuries have occurred in the facility.",
+        "ans": false,
+        "feedback": "False. All strength and conditioning professionals should practice the emergency action plan at least quarterly (every three months), regardless of prior injury history."
+      },
+      {
+        "id": 3,
+        "q": "Locations of telephones and ambulance access are standard items described in a facility's emergency action plan.",
+        "ans": true,
+        "feedback": "True. Both telephone locations and ambulance access routes are explicitly listed among the nine typical components of an emergency plan."
+      },
+      {
+        "id": 4,
+        "q": "Because emergencies rarely occur during routine training, a written response plan is only necessary for competitive games and not weight room sessions.",
+        "ans": false,
+        "feedback": "False. Emergencies, including athletic injuries, can occur anytime and anywhere during activity, requiring a written response plan for the strength and conditioning facility."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Providing a **standard of care** is a shared responsibility, and **life safety** is always the first priority when an emergency occurs.",
+        "targets": [
+          "standard of care",
+          "life safety"
+        ],
+        "optionsBank": [
+          "standard of care",
+          "life safety",
+          "budget surplus",
+          "equipment warranty",
+          "media clearance"
+        ],
+        "hint": "Think about the overarching legal duty shared by institutional staff and the top priority during any emergency."
+      },
+      {
+        "id": 2,
+        "statement": "An **emergency action plan** is a written document detailing proper procedures for caring for injuries and should be practiced at least **quarterly**.",
+        "targets": [
+          "emergency action plan",
+          "quarterly"
+        ],
+        "optionsBank": [
+          "emergency action plan",
+          "quarterly",
+          "biennially",
+          "workout sheet",
+          "waiver form"
+        ],
+        "hint": "Recall the written emergency document and its minimum rehearsal frequency."
+      },
+      {
+        "id": 3,
+        "statement": "The emergency plan must list names and phone numbers of primary, secondary, and **tertiary** contacts as well as the specific **address** of the facility to give directions to EMS.",
+        "targets": [
+          "tertiary",
+          "address"
+        ],
+        "optionsBank": [
+          "tertiary",
+          "address",
+          "budget",
+          "schedule",
+          "inventory"
+        ],
+        "hint": "Consider the third-tier backup contact level and the geographic information EMS dispatchers need."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A new strength and conditioning director is creating an emergency action plan (EAP) for a collegiate weight room. List at least six essential components that must be included in the written plan and explain how the plan should be maintained and rehearsed.",
+        "model": "The written EAP should include: (1) EMS activation procedures, (2) names and telephone numbers of primary, secondary, and tertiary contacts, (3) the specific address of the strength and conditioning facility to direct EMS, (4) locations of telephones, (5) locations of nearest exits, (6) designated personnel qualified to care for injuries (sports medicine staff), (7) ambulance access routes, (8) locations of emergency supplies and the first aid kit, and (9) a plan of action for fire, tornado, life-threatening injury, crime, terrorism, and other hazards. To maintain readiness, the plan must be posted in a clearly visible location, all personnel must know the EAP, S&C professionals must maintain current first aid and CPR certifications, and the EAP must be practiced at least quarterly.",
+        "criteria": [
+          "Identifies at least six of the nine textbook EAP components accurately (EMS activation, tiered contacts, specific address, phone locations, exits, qualified care staff, ambulance access, supplies/first aid kit, all-hazards plan).",
+          "States that the EAP must be posted in a clearly visible location and known by all facility personnel.",
+          "Specifies maintaining current first aid and CPR certifications and practicing the EAP at least quarterly."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why providing a standard of care is described as a shared responsibility and identify the types of situations a written emergency response plan must cover.",
+        "model": "Providing a standard of care is a shared responsibility involving medical personnel, sport coaches, strength and conditioning professionals, administrators, and the institution because emergencies and athletic injuries can occur anytime and anywhere during activity, and life safety is always the first priority. To ensure coordinated action, the written emergency response plan must cover environmental situations (such as fire or tornado) as well as both life-threatening and non–life-threatening situations.",
+        "criteria": [
+          "Names the shared stakeholders: medical personnel, sport coaches, S&C professionals, administrators, and the institution.",
+          "Identifies life safety as the first priority and notes that emergencies can occur anytime and anywhere.",
+          "Specifies that the written plan covers environmental, life-threatening, and non–life-threatening situations."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which exercises must be performed inside a squat or power rack according to Section 24.7 facility rules?",
+        "opts": [
+          "All dumbbell bicep curls",
+          "All squats—no one should squat outside the squat or power rack",
+          "All power cleans and snatches",
+          "All seated machine presses"
+        ],
+        "correct": 1,
+        "rationale": "Facility rules explicitly state that no one should squat outside the squat or power rack."
+      },
+      {
+        "id": 2,
+        "q": "What type of plates are required on lifting platforms for all power exercises?",
+        "opts": [
+          "Cast-iron plates",
+          "Fractional micro-plates only",
+          "Bumper plates",
+          "Plastic water-filled plates"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.7 mandates that bumper plates are required on the platforms for all power exercises."
+      },
+      {
+        "id": 3,
+        "q": "Which statement accurately describes the facility spotting rules in Section 24.7?",
+        "opts": [
+          "Power exercises must always be spotted by two spotters",
+          "Spotters are only needed for dumbbell curls",
+          "Spotters are used for bars on the back/front shoulders or bars/dumbbells moving over the face or head, while power exercises are not spotted",
+          "Spotting is optional for all barbell exercises"
+        ],
+        "correct": 2,
+        "rationale": "Athletes should use spotters for exercises that place the bar on the back or front shoulders and exercises that involve a bar or dumbbells moving over the face or above the head; power exercises are not spotted."
+      },
+      {
+        "id": 4,
+        "q": "If an athlete has an injury that inhibits a portion of the workout, where must the modified program come from?",
+        "opts": [
+          "The athlete's own selection of lighter exercises",
+          "The athletic medicine department, specifying avoided and substituted exercises",
+          "A teammate who had a similar injury",
+          "An unapproved online training template"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.7 requires an injured athlete to receive a modified program from the athletic medicine department that describes which exercises should be avoided and which ones may be substituted."
+      },
+      {
+        "id": 5,
+        "q": "Which beverage container is acceptable inside the strength and conditioning facility?",
+        "opts": [
+          "Glass bottles",
+          "Aluminum cans",
+          "Plastic water bottles",
+          "Open ceramic mugs"
+        ],
+        "correct": 2,
+        "rationale": "Tobacco, food, chewing gum, glass bottles, cans, alcohol, drugs, and banned substances are not allowed; plastic water bottles are acceptable."
+      },
+      {
+        "id": 6,
+        "q": "What is the consequence for spitting in or defacing the strength and conditioning facility?",
+        "opts": [
+          "A verbal warning only",
+          "Extra conditioning drills",
+          "Immediate expulsion from the facility",
+          "A one-hour suspension"
+        ],
+        "correct": 2,
+        "rationale": "Facility rules state that athletes should show respect for equipment and facilities at all times; spitting in or defacing the facility is not tolerated and will result in immediate expulsion."
+      },
+      {
+        "id": 7,
+        "q": "What must non–athletic department personnel do before using the strength and conditioning facility?",
+        "opts": [
+          "Walk in during any team lift without notice",
+          "Obtain permission from the athletic director and sign a waiver form",
+          "Only show a student ID card at the door",
+          "Borrow a former athlete's workout sheet"
+        ],
+        "correct": 1,
+        "rationale": "Non–athletic department personnel are allowed to use the facilities with permission of the athletic director after signing a waiver form."
+      },
+      {
+        "id": 8,
+        "q": "Where should athletes place weight plates when unloading or moving them in the weight room?",
+        "opts": [
+          "Set them flat on the floor next to the rack",
+          "Lean them against equipment or walls",
+          "Move weights from the racks to the bar only, never setting them on the floor or leaning them against equipment or walls",
+          "Stack them in front of emergency exits"
+        ],
+        "correct": 2,
+        "rationale": "Athletes should move weights from the racks to the bar only and never set plates on the floor or lean them against equipment or walls."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which items are strictly prohibited from being worn or brought into the strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "Loose necklaces, bracelets, hanging earrings, and watches",
+          "Tobacco, food, and chewing gum",
+          "Glass bottles and cans",
+          "Alcohol, drugs, and banned substances",
+          "Plastic water bottles and athletic shoes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Loose jewelry, tobacco, food, chewing gum, glass bottles, cans, alcohol, drugs, and banned substances are prohibited; plastic water bottles and athletic shoes are permitted/required."
+      },
+      {
+        "id": 2,
+        "q": "Which requirements apply to athletes before they may participate in the strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "Complete a preparticipation screening and clearance procedure",
+          "Attend an orientation on common resistance training risks and proper exercise execution",
+          "Learn the possible consequences if proper technique is not used",
+          "Have a workout sheet, follow it, and record workout contents",
+          "Sign a contract waiving the need for barbell locks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Athletes must complete preparticipation screening/clearance, attend an orientation covering risks, proper execution, and consequences of improper technique, and follow/record a workout sheet; barbell locks are always required."
+      },
+      {
+        "id": 3,
+        "q": "Which facility access and equipment checkout rules are specified in Section 24.7? (Select all that apply)",
+        "opts": [
+          "All guests and visitors must report to the office to sign a waiver form",
+          "Former athletes must have programs preapproved by a staff supervisor and sign a waiver form",
+          "Athletic department personnel may do personal workouts if they do not interfere with athlete needs",
+          "Equipment leaving the weight room must be checked out by the supervisor and recorded at the supervisor's desk",
+          "Supervisors are financially responsible for users' lost or stolen personal belongings"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Guest waivers, former athlete preapproval + waivers, non-interfering staff workouts, and supervisor equipment checkout are all required rules; supervisors are NOT responsible for users' personal belongings or lost/stolen items."
+      },
+      {
+        "id": 4,
+        "q": "Which safety and equipment-care rules apply during active lifting in the weight room? (Select all that apply)",
+        "opts": [
+          "Use locks on the ends of all barbells",
+          "Do not wear weight belts when the belts could contact equipment upholstery",
+          "Return dumbbells to the rack in the proper order",
+          "Do not drop or throw weights or dumbbells",
+          "Spot all power exercises on lifting platforms"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Barbell locks, protecting upholstery from weight belts, returning dumbbells in proper order, and not dropping/throwing weights are mandatory; power exercises are NOT spotted."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Power exercises should be spotted closely by at least one spotter behind the lifter.",
+        "ans": false,
+        "feedback": "False. Section 24.7 explicitly states that power exercises are not spotted; instead, bumper plates are required on the platforms for all power exercises."
+      },
+      {
+        "id": 2,
+        "q": "On-duty supervisors have authority over all weight room conduct and equipment use and may expel an athlete for failing to follow instructions.",
+        "ans": true,
+        "feedback": "True. On-duty supervisors hold full authority over conduct and equipment use and may expel noncompliant athletes."
+      },
+      {
+        "id": 3,
+        "q": "Athletes may use staff offices and telephones whenever they want without asking permission.",
+        "ans": false,
+        "feedback": "False. Staff offices and telephones are off limits to athletes unless permission to use them is given."
+      },
+      {
+        "id": 4,
+        "q": "Athletes must immediately report any facility-related injury or facility or equipment irregularity to the supervisor on duty.",
+        "ans": true,
+        "feedback": "True. Prompt reporting of injuries and facility or equipment irregularities to the on-duty supervisor is a mandatory rule."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Athletes are required to use **locks** on the ends of all barbells, and **bumper plates** are required on the platforms for all power exercises.",
+        "targets": [
+          "locks",
+          "bumper plates"
+        ],
+        "optionsBank": [
+          "locks",
+          "bumper plates",
+          "weight belts",
+          "chalk blocks",
+          "glass bottles"
+        ],
+        "hint": "Think about what secures plates on a bar and what type of plate is mandatory for platform power lifts."
+      },
+      {
+        "id": 2,
+        "statement": "Athletes should use spotters for bars on the back or front shoulders and bars or dumbbells moving over the face or head, whereas **power exercises** are not **spotted**.",
+        "targets": [
+          "power exercises",
+          "spotted"
+        ],
+        "optionsBank": [
+          "power exercises",
+          "spotted",
+          "squats",
+          "recorded",
+          "checked out"
+        ],
+        "hint": "Recall the key exception in the weight room spotting rules."
+      },
+      {
+        "id": 3,
+        "statement": "If an athlete has an injury that inhibits part of a workout, the athlete must receive a **modified program** from the **athletic medicine** department.",
+        "targets": [
+          "modified program",
+          "athletic medicine"
+        ],
+        "optionsBank": [
+          "modified program",
+          "athletic medicine",
+          "verbal warning",
+          "guest waiver",
+          "equipment checkout"
+        ],
+        "hint": "Consider who prescribes exercise substitutions and restrictions for injured athletes."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the spotting and equipment rules for traditional strength exercises (such as back squats or overhead presses) versus power exercises (such as cleans) as outlined in Section 24.7.",
+        "model": "For exercises that place the bar on the back or front shoulders or move a bar or dumbbells over the face or above the head, athletes must use spotters, and all squats must be performed inside a squat or power rack with locks on the ends of all barbells. In contrast, power exercises are not spotted; instead, bumper plates are required on the lifting platforms for all power exercises, and athletes must not drop or throw weights or dumbbells.",
+        "criteria": [
+          "Specifies that spotters are required for bars on back/front shoulders and bars/dumbbells over the face or head.",
+          "States that squats must be performed inside a squat or power rack and barbell locks are required.",
+          "Explains that power exercises are not spotted and require bumper plates on lifting platforms."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the facility access and waiver requirements for three different non-current-athlete user groups: guests/visitors, former athletes, and non–athletic department personnel.",
+        "model": "All guests and visitors must report to the office to sign a waiver form before using the facility. Former athletes must have their training programs preapproved by a staff supervisor and must also sign a waiver form. Non–athletic department personnel are only permitted to use the facilities after obtaining permission from the athletic director and signing a waiver form.",
+        "criteria": [
+          "States that guests and visitors must report to the office and sign a waiver form.",
+          "States that former athletes need both program preapproval from a staff supervisor and a signed waiver form.",
+          "States that non–athletic department personnel need permission from the athletic director and a signed waiver form."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which certifications must the strength and conditioning professional and all personnel associated with practices and skill instruction acquire and maintain as potential first responders?",
+        "opts": [
+          "Standard first aid, CPR, and AED",
+          "Commercial driver's license and OSHA forklift certification",
+          "Registered dietitian (RD) and physical therapy licensure",
+          "Only a bachelor's degree in business administration"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.7 states that as potential first responders, the S&C professional and personnel associated with practices, skill instruction, and strength and conditioning must acquire and maintain certification in standard first aid, CPR, and AED."
+      },
+      {
+        "id": 2,
+        "q": "In the emergency personnel plan, what type of physician access should be established?",
+        "opts": [
+          "Access only during postseason championship games",
+          "Immediate access or planned access to a physician for timely assessment",
+          "Annual mail-in consultation only",
+          "No physician access is needed if athletic trainers are off site"
+        ],
+        "correct": 1,
+        "rationale": "The emergency plan should include immediate access to or planned access to a physician for assessment of the circumstance in a timely manner."
+      },
+      {
+        "id": 3,
+        "q": "What is the most critical factor in emergency situations, making immediate care of the athletes the first principal role of the emergency team?",
+        "opts": [
+          "Time",
+          "Facility square footage",
+          "Equipment resale value",
+          "Team win-loss record"
+        ],
+        "correct": 0,
+        "rationale": "Text 24.7 explicitly notes that the first principal role is providing immediate care of the athletes, as time is the most critical factor in emergency situations."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following is the second principal role within the emergency team?",
+        "opts": [
+          "Filing insurance claims",
+          "Emergency equipment retrieval",
+          "Post-incident media statements",
+          "Conducting annual performance reviews"
+        ],
+        "correct": 1,
+        "rationale": "The four principal roles are (1) immediate care of the athletes, (2) emergency equipment retrieval, (3) activation of EMS, and (4) directing EMS to the scene."
+      },
+      {
+        "id": 5,
+        "q": "When should facility users be made aware of the types and locations of emergency equipment?",
+        "opts": [
+          "After an injury has already occurred",
+          "Prior to participation",
+          "Only at the end of the academic year",
+          "Only if they ask a custodian"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.7 states that users of the facility should be made aware of the types and locations of emergency equipment before participation."
+      },
+      {
+        "id": 6,
+        "q": "What should be established in addition to a direct line of emergency communication?",
+        "opts": [
+          "A backup plan",
+          "A social media announcement",
+          "A music playlist",
+          "A new strength testing protocol"
+        ],
+        "correct": 0,
+        "rationale": "Facilities must establish a direct line of communication and formulate a backup plan, as immediate communication is crucial to quick delivery of emergency care."
+      },
+      {
+        "id": 7,
+        "q": "Why should the individual calling EMS have been familiarized with the facility location during the orientation meeting?",
+        "opts": [
+          "So they can order new equipment from the manufacturer",
+          "So they can easily direct EMS to the scene along a cleared route for quick entry and exit",
+          "So they can lock all facility exits before EMS arrives",
+          "So they can calculate the facility's load-bearing capacity"
+        ],
+        "correct": 1,
+        "rationale": "Being familiarized with the facility location during orientation makes it easier to direct EMS to the scene along a cleared route and direct transportation line for quick entering and exiting."
+      },
+      {
+        "id": 8,
+        "q": "What participant documentation must be readily available for access by medical personnel during an emergency?",
+        "opts": [
+          "Participant emergency information",
+          "Participant GPA transcripts",
+          "Participant shoe sizes",
+          "Participant locker combinations"
+        ],
+        "correct": 0,
+        "rationale": "Under Emergency Equipment, Section 24.7 states that emergency information for participants should be readily available for access by medical personnel."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are the four principal roles within the emergency team described in Section 24.7? (Select all that apply)",
+        "opts": [
+          "Provide immediate care of the athletes",
+          "Retrieve emergency equipment",
+          "Activate the emergency medical system (EMS)",
+          "Direct EMS to the scene via a cleared route",
+          "Evaluate equipment warranties and resale value"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The four principal roles of the emergency team are immediate athlete care, emergency equipment retrieval, EMS activation, and directing EMS to the scene."
+      },
+      {
+        "id": 2,
+        "q": "Which requirements apply to emergency communication in the strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "Establish a direct line of communication and formulate a backup plan",
+          "Ensure access to a landline or cellular telephone if medical personnel are not on site",
+          "Ensure both participants and overseeing supervisors know the location of the closest workable telephone",
+          "Know workable telephone locations whether inside or outside the facility",
+          "Restrict telephone location knowledge strictly to the athletic director"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "A direct communication line plus backup plan, landline/cellular access when medical staff are off site, and both participants and supervisors knowing the closest workable inside/outside phone are all required."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe emergency equipment readiness in Section 24.7? (Select all that apply)",
+        "opts": [
+          "Emergency equipment should be readily available in an emergency situation",
+          "Standard first aid, CPR, and AED certifications ensure personnel are trained in advance on proper use",
+          "First responders should periodically rehearse",
+          "Participant emergency information should be readily available for medical personnel",
+          "Emergency equipment should be locked in an off-site warehouse"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Emergency equipment and participant emergency information must be readily available, personnel must be trained via first aid/CPR/AED certifications, and first responders should periodically rehearse."
+      },
+      {
+        "id": 4,
+        "q": "What should a setting-specific emergency plan (such as Table 24.2) include? (Select all that apply)",
+        "opts": [
+          "Strategies for handling emergency situations",
+          "Names, titles, and telephone numbers of important emergency team contacts",
+          "A cleared route and direct line for emergency transportation",
+          "Defined roles so the emergency team functions effectively",
+          "Weekly bodybuilding split templates"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "A setting-specific emergency plan (Table 24.2) lists strategies for emergencies, contact names/titles/numbers, cleared transportation routes, and clear team roles."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Only the head strength and conditioning coach—not assistant staff or personnel associated with practices and skill instruction—needs first aid, CPR, and AED certification.",
+        "ans": false,
+        "feedback": "False. The strength and conditioning professional and any personnel associated with practices, skill instruction, and strength and conditioning should acquire and maintain standard first aid, CPR, and AED certifications."
+      },
+      {
+        "id": 2,
+        "q": "Both participants and overseeing supervisors should know the location of the closest workable telephone, whether it is inside or outside the facility.",
+        "ans": true,
+        "feedback": "True. Section 24.7 requires both participants and overseeing supervisors to know the location of the closest workable telephone (inside or outside)."
+      },
+      {
+        "id": 3,
+        "q": "Time is the most critical factor in emergency situations, which is why providing immediate care of the athletes is the first principal role of the emergency team.",
+        "ans": true,
+        "feedback": "True. Immediate care is the first principal role precisely because time is the most critical factor in emergency situations."
+      },
+      {
+        "id": 4,
+        "q": "Facility users should only be shown the locations of emergency equipment after an athlete sustains an injury.",
+        "ans": false,
+        "feedback": "False. Facility users should be made aware of the types and locations of emergency equipment prior to participation."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "As potential first responders, S&C personnel should acquire and maintain professional certification in standard **first aid**, **CPR**, and **AED**.",
+        "targets": [
+          "first aid",
+          "CPR",
+          "AED"
+        ],
+        "optionsBank": [
+          "first aid",
+          "CPR",
+          "AED",
+          "CSCS",
+          "OSHA",
+          "HIPAA"
+        ],
+        "hint": "Recall the three emergency response certifications required for all first responders."
+      },
+      {
+        "id": 2,
+        "statement": "The four principal roles of the emergency team are immediate **care** of the athletes, emergency **equipment** retrieval, activation of **EMS**, and directing EMS to the scene.",
+        "targets": [
+          "care",
+          "equipment",
+          "EMS"
+        ],
+        "optionsBank": [
+          "care",
+          "equipment",
+          "EMS",
+          "budgeting",
+          "scheduling"
+        ],
+        "hint": "Think through the sequential emergency team duties from treatment to ambulance arrival."
+      },
+      {
+        "id": 3,
+        "statement": "To support quick entry and exit, the emergency plan must establish a **cleared route** and a **direct line** for emergency transportation.",
+        "targets": [
+          "cleared route",
+          "direct line"
+        ],
+        "optionsBank": [
+          "cleared route",
+          "direct line",
+          "locked gate",
+          "narrow hallway",
+          "verbal waiver"
+        ],
+        "hint": "Consider what ambulance access requires at the facility entrance."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Outline the four principal roles within the emergency team and explain one key preparation step required to execute each role effectively.",
+        "model": "The four principal roles are: (1) Provide immediate care of the athletes—executed effectively because time is the most critical factor and personnel hold current first aid, CPR, and AED certifications; (2) Emergency equipment retrieval—prepared by ensuring equipment is readily available and making facility users aware of equipment types and locations prior to participation; (3) Activation of the emergency medical system (EMS)—prepared by establishing a direct line of communication (landline or cellular) and a backup plan; and (4) Directing EMS to the scene—prepared by familiarizing the caller with the facility location during the orientation meeting and maintaining a cleared route and direct transportation line for quick entry and exit.",
+        "criteria": [
+          "Correctly lists all four principal roles in sequence: immediate care, equipment retrieval, EMS activation, directing EMS.",
+          "Connects immediate care to time criticality and first aid/CPR/AED readiness.",
+          "Explains prior user awareness of equipment locations, direct/backup communication lines, and orientation familiarity + cleared route for EMS."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the emergency communication and emergency equipment readiness standards required when medical personnel are not immediately on site.",
+        "model": "When medical personnel are not on site, the facility must establish a direct line of communication and a backup plan, ensuring access to a workable landline or cellular telephone. Both participants and overseeing supervisors must know the location of the closest workable telephone, whether inside or outside the facility. Simultaneously, emergency equipment and participant emergency information must be readily available, personnel must be trained in advance through standard first aid, CPR, and AED certifications, and first responders must periodically rehearse emergency procedures.",
+        "criteria": [
+          "Describes establishing a direct communication line, a backup plan, and landline/cellular access.",
+          "States that both participants and supervisors must know the closest workable phone location (inside or outside).",
+          "Includes readily available emergency equipment, accessible participant emergency information, first aid/CPR/AED training, and periodic rehearsal."
+        ]
+      }
+    ]
+  }
+}

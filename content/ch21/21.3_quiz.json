@@ -1,0 +1,1223 @@
+{
+  "course": "Strength & Conditioning / Exercise Science",
+  "chapter": "21",
+  "section": "21.3",
+  "title": "21.3 Periodization Periods",
+  "parts": {
+    "p1": [
+      {
+        "id": "p1-mcq-1",
+        "type": "mcq",
+        "question": "Across the periods of a macrocycle or annual training plan, which two program design variables generally receive the greatest attention?",
+        "options": [
+          "Volume and intensity",
+          "Exercise order and tempo",
+          "Rest intervals and training frequency",
+          "Equipment selection and session duration"
+        ],
+        "answerIndex": 0,
+        "rationale": "Section 21.3 states that across the periods of the training plan, the volume and intensity of the training and conditioning program generally receive the greatest attention, alongside time spent acquiring and perfecting sport-specific technique."
+      },
+      {
+        "id": "p1-mcq-2",
+        "type": "mcq",
+        "question": "In what general direction do periodized training plans systematically shift training foci over weeks or months?",
+        "options": [
+          "From general nonspecific activities of high volume and low intensity toward lower-volume, higher-intensity sport-specific work",
+          "From high-intensity, low-volume sport-specific work toward high-volume general conditioning",
+          "From maximal-load power training toward light recreational activities before competition",
+          "From daily maximal testing toward random exercise selection"
+        ],
+        "answerIndex": 0,
+        "rationale": "Periodized training plans systematically shift training foci from general nonspecific activities of high volume and low intensity toward activities of lower volume and higher intensities to reduce overtraining potential while optimizing performance."
+      },
+      {
+        "id": "p1-mcq-3",
+        "type": "mcq",
+        "question": "Which researchers modified Matveyev's classic three-period model to include a 'first transition' period between the preparatory and competitive periods?",
+        "options": [
+          "Stone, O'Bryant, and Garhammer",
+          "Zatsiorsky and Kraemer",
+          "Selye and Bompa",
+          "Verkoshansky and Nádori"
+        ],
+        "answerIndex": 0,
+        "rationale": "Stone, O'Bryant, and Garhammer modified the classic three-period model (preparatory, competitive, transition) to include a 'first transition' between the preparatory and competitive periods."
+      },
+      {
+        "id": "p1-mcq-4",
+        "type": "mcq",
+        "question": "What are the four distinct, interrelated training periods in contemporary periodization models?",
+        "options": [
+          "Preparatory, first transition, competitive, and second transition",
+          "General, specific, precompetitive, and postcompetitive",
+          "Hypertrophy, basic strength, peaking, and maintenance",
+          "Off-season, preseason, tapering, and detraining"
+        ],
+        "answerIndex": 0,
+        "rationale": "Contemporary periodization models contain four distinct but interrelated training periods: preparatory, first transition, competitive, and second transition."
+      },
+      {
+        "id": "p1-mcq-5",
+        "type": "mcq",
+        "question": "Why is it inaccurate to label classic periodization models (such as Figure 21.4) as 'linear periodization models'?",
+        "options": [
+          "Volume and intensity progressions are actually nonlinear due to loading fluctuations at the microcycle and mesocycle levels",
+          "Classic models keep both volume and intensity constant throughout the entire year",
+          "Classic models only apply to aerobic endurance athletes and never use resistance training",
+          "Classic models eliminate the preparatory period in favor of continuous competition"
+        ],
+        "answerIndex": 0,
+        "rationale": "Even though volume and intensity progressions are often represented graphically as straight lines, they are in fact nonlinear because of loading fluctuations at the microcycle and mesocycle levels."
+      },
+      {
+        "id": "p1-mcq-6",
+        "type": "mcq",
+        "question": "According to Zatsiorsky and Kraemer, how does a training load that is 'stimulating' for a novice athlete affect an advanced athlete?",
+        "options": [
+          "It acts as a maintenance load at best",
+          "It causes immediate overtraining and exhaustion",
+          "It produces greater hypertrophy than in the novice",
+          "It serves as a maximal peaking stimulus"
+        ],
+        "answerIndex": 0,
+        "rationale": "Zatsiorsky and Kraemer demonstrated that a stimulating load for a novice athlete would be a maintenance load at best for advanced athletes."
+      },
+      {
+        "id": "p1-mcq-7",
+        "type": "mcq",
+        "question": "Because advanced athletes train closer to their abilities and have smaller adaptation windows, how does their preparatory phase typically differ from the base novice model?",
+        "options": [
+          "The shift from higher-volume to higher-intensity training can occur earlier, with higher overall training volumes",
+          "They completely eliminate the preparatory period and train only at low volumes",
+          "They use lower overall volumes and delay intensity increases until the second transition",
+          "They avoid all microcycle and mesocycle loading fluctuations"
+        ],
+        "answerIndex": 0,
+        "rationale": "For advanced athletes, the shift from higher-volume to higher-intensity training can occur earlier in the preparatory phase, with higher overall training volumes compared to the base model in Figure 21.4."
+      },
+      {
+        "id": "p1-mcq-8",
+        "type": "mcq",
+        "question": "What analogy does Section 21.3 use to explain how periodized training programs sequence phases toward sport-specific targets?",
+        "options": [
+          "Learning academic concepts by starting with simple skills before progressing to complex concepts",
+          "Building a house from the roof down to the foundation",
+          "Running a marathon without any prior endurance conditioning",
+          "Tuning a musical instrument only on the day of a concert"
+        ],
+        "answerIndex": 0,
+        "rationale": "Section 21.3 compares periodized sequencing to learning academic concepts, where students start with simple concepts and skills to build a sound foundation for more complex items."
+      },
+      {
+        "id": "p1-ms-1",
+        "type": "ms",
+        "question": "Which of the following are the three major divisions of training in classic periodization literature?",
+        "options": [
+          "Preparatory period",
+          "Competitive period",
+          "Transition period",
+          "Hypertrophy period",
+          "Peaking period"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "In classic periodization literature (e.g., Matveyev), the major divisions of training are classified as the preparatory, competitive, and transition periods."
+      },
+      {
+        "id": "p1-ms-2",
+        "type": "ms",
+        "question": "Which statements accurately describe the application of Figure 21.4 to novice athletes?",
+        "options": [
+          "Intensity begins lower and gradually increases",
+          "Volume starts higher and slowly decreases as conditioning improves",
+          "Not all novices tolerate large variable shifts, so smaller fluctuations may be required",
+          "Volume and intensity must remain strictly flat without microcycle variation",
+          "Novices require higher overall volumes than advanced athletes"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "In the novice application of Figure 21.4, intensity starts lower and gradually increases while volume starts higher and slowly decreases; however, smaller fluctuations may be needed for novices who cannot tolerate large changes."
+      },
+      {
+        "id": "p1-ms-3",
+        "type": "ms",
+        "question": "Why do advanced athletes require modifications to the basic novice periodization model?",
+        "options": [
+          "They train closer to their performance abilities",
+          "They have smaller adaptation windows",
+          "They require greater training variation, higher volumes, and higher intensities",
+          "They cannot adapt to nonlinear microcycle fluctuations",
+          "They have larger adaptation windows than novices"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Advanced athletes train closer to their abilities, have smaller adaptation windows, and require greater training variation as well as higher volumes and intensities to continue experiencing appropriate training stimuli."
+      },
+      {
+        "id": "p1-ms-4",
+        "type": "ms",
+        "question": "Which factors must be considered alongside volume and intensity when constructing a periodized training plan?",
+        "options": [
+          "Time spent acquiring sport-specific technique",
+          "Time spent perfecting sport-specific technique",
+          "Microcycle and mesocycle loading fluctuations",
+          "Eliminating all general nonspecific activities",
+          "Keeping training foci identical across all months"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Time spent acquiring and perfecting sport-specific technique must be considered alongside volume and intensity, and microcycle/mesocycle loading fluctuations create nonlinear progressions."
+      },
+      {
+        "id": "p1-tf-1",
+        "type": "tf",
+        "question": "Periodized training plans shift foci from low-volume, high-intensity general activities to high-volume, low-intensity sport-specific activities.",
+        "answer": false,
+        "rationale": "False. Periodized plans shift from high-volume, low-intensity general nonspecific activities toward lower-volume, higher-intensity sport-specific activities."
+      },
+      {
+        "id": "p1-tf-2",
+        "type": "tf",
+        "question": "Stone, O'Bryant, and Garhammer modified the classic three-period model by adding a first transition period between the preparatory and competitive periods.",
+        "answer": true,
+        "rationale": "True. This modification created the four-period contemporary model: preparatory, first transition, competitive, and second transition."
+      },
+      {
+        "id": "p1-tf-3",
+        "type": "tf",
+        "question": "Classic periodization models are truly linear because volume and intensity never fluctuate within microcycles or mesocycles.",
+        "answer": false,
+        "rationale": "False. Although often drawn as straight lines, volume and intensity progressions are nonlinear due to loading fluctuations at the microcycle and mesocycle levels."
+      },
+      {
+        "id": "p1-tf-4",
+        "type": "tf",
+        "question": "According to Zatsiorsky and Kraemer, a training load that stimulates adaptation in a novice athlete is at best a maintenance load for an advanced athlete.",
+        "answer": true,
+        "rationale": "True. Advanced athletes require greater training variation, higher volumes, and higher intensities to stimulate further adaptation."
+      },
+      {
+        "id": "p1-cloze-1",
+        "type": "cloze",
+        "question": "In contemporary periodization models, the four distinct but interrelated periods are preparatory, __________, competitive, and second transition.",
+        "answer": "first transition",
+        "rationale": "Stone, O'Bryant, and Garhammer added the first transition period between the preparatory and competitive periods."
+      },
+      {
+        "id": "p1-cloze-2",
+        "type": "cloze",
+        "question": "Although often drawn as straight lines, volume and intensity progressions in classic periodization models are actually __________ due to microcycle and mesocycle loading fluctuations.",
+        "answer": "nonlinear",
+        "rationale": "The misconception of straight-line graphs led to classic models being falsely termed 'linear periodization models.'"
+      },
+      {
+        "id": "p1-cloze-3",
+        "type": "cloze",
+        "question": "Because advanced athletes train closer to their abilities, they have smaller __________ and require greater training variation, higher volumes, and higher intensities.",
+        "answer": "adaptation windows",
+        "rationale": "Smaller adaptation windows mean advanced athletes need stronger and more varied stimuli to continue progressing."
+      },
+      {
+        "id": "p1-sa-1",
+        "type": "sa",
+        "question": "Explain why classic periodization models (such as Figure 21.4) are falsely called 'linear periodization models.'",
+        "sampleAnswer": "Although volume and intensity trends across the macrocycle are often represented graphically as straight lines, the actual progressions are nonlinear because of daily, microcycle, and mesocycle loading fluctuations.",
+        "rationale": "This distinction is emphasized in Section 21.3 to clarify that classic models incorporate undulating short-term loads."
+      },
+      {
+        "id": "p1-sa-2",
+        "type": "sa",
+        "question": "How should a coach modify the base periodization model for an advanced athlete compared to a novice athlete?",
+        "sampleAnswer": "Because advanced athletes train closer to their maximal abilities and have smaller adaptation windows, the coach should use greater training variation, higher overall training volumes and intensities, and shift earlier from high-volume to higher-intensity training during the preparatory phase.",
+        "rationale": "As Zatsiorsky and Kraemer noted, a stimulating load for a novice is only a maintenance load at best for an advanced athlete."
+      }
+    ],
+    "p2": [
+      {
+        "id": "p2-mcq-1",
+        "type": "mcq",
+        "question": "Which sport season typically corresponds to the preparatory period in a periodized training plan?",
+        "options": [
+          "Off-season",
+          "Preseason",
+          "In-season",
+          "Postseason"
+        ],
+        "answerIndex": 0,
+        "rationale": "According to Section 21.3 and Table 21.2, the preparatory period occurs when there are no competitions and typically corresponds to the off-season."
+      },
+      {
+        "id": "p2-mcq-2",
+        "type": "mcq",
+        "question": "What is the central goal of the preparatory period?",
+        "options": [
+          "To develop a base level of conditioning to increase the athlete's ability to tolerate more intense training",
+          "To peak performance for 1 to 2 weeks of championship competition",
+          "To engage in leisurely recreational sports for mental restoration",
+          "To maximize sport-specific tactical practice while eliminating resistance training"
+        ],
+        "answerIndex": 0,
+        "rationale": "The central goal of the preparatory period is to develop a base level of conditioning in order to increase the athlete's ability to tolerate more intense training."
+      },
+      {
+        "id": "p2-mcq-3",
+        "type": "mcq",
+        "question": "Which two resistance training phases occur sequentially during the preparatory period?",
+        "options": [
+          "Hypertrophy/strength endurance phase followed by the basic strength phase",
+          "Basic strength phase followed by the strength/power phase",
+          "Strength/power phase followed by the peaking phase",
+          "Maintenance phase followed by active rest"
+        ],
+        "answerIndex": 0,
+        "rationale": "In order during the preparatory period, the resistance training phases are the hypertrophy/strength endurance phase (general preparatory) and the basic strength phase (specific preparatory)."
+      },
+      {
+        "id": "p2-mcq-4",
+        "type": "mcq",
+        "question": "According to Table 21.2, what are the intensity and volume prescriptions for the hypertrophy/strength endurance phase?",
+        "options": [
+          "50–75% of 1RM for 3–6 sets of 8–20 repetitions",
+          "80–95% of 1RM for 2–6 sets of 2–6 repetitions",
+          "30–85% of 1RM for 2–5 sets of 2–5 repetitions",
+          "85–93% of 1RM for 2–5 sets of 3–6 repetitions"
+        ],
+        "answerIndex": 0,
+        "rationale": "The hypertrophy/strength endurance phase involves low to moderate intensity (50–75% of 1RM) and high volumes (3–6 sets of 8–20 repetitions)."
+      },
+      {
+        "id": "p2-mcq-5",
+        "type": "mcq",
+        "question": "How does the primary goal of the hypertrophy/strength endurance phase differ between strength/power athletes and endurance athletes?",
+        "options": [
+          "Strength/power athletes target hypertrophy alongside strength endurance, whereas endurance athletes aim to increase strength endurance without significantly increasing hypertrophy",
+          "Endurance athletes target maximal hypertrophy, whereas strength/power athletes avoid hypertrophy",
+          "Strength/power athletes use 80–95% 1RM, whereas endurance athletes use 30% 1RM",
+          "Endurance athletes perform only sport-specific sprints during the general preparatory phase"
+        ],
+        "answerIndex": 0,
+        "rationale": "With strength/power athletes, the primary target is stimulating hypertrophy while increasing strength endurance; with endurance athletes, the goal is increasing strength endurance without significantly increasing hypertrophy."
+      },
+      {
+        "id": "p2-mcq-6",
+        "type": "mcq",
+        "question": "During the general preparatory phase, why might a 100 m sprinter perform 400 m runs at slower speeds alongside back squats and leg curls?",
+        "options": [
+          "To establish a general physical and endurance foundation using nonspecific conditioning before progressing to sport-specific drills",
+          "To peak maximal sprint velocity for an upcoming championship meet",
+          "To induce active rest and injury rehabilitation after the competitive season",
+          "To maximize explosive power output at 87–95% of 1RM"
+        ],
+        "answerIndex": 0,
+        "rationale": "During the general preparatory phase, activities are often nonspecific (e.g., 400 m runs for a 100 m sprinter, double-leg bounding, basic resistance lifts) to establish a foundational endurance and physical base."
+      },
+      {
+        "id": "p2-mcq-7",
+        "type": "mcq",
+        "question": "According to Table 21.2, what are the intensity and volume prescriptions for the basic strength phase?",
+        "options": [
+          "80–95% of 1RM for 2–6 sets of 2–6 repetitions",
+          "50–75% of 1RM for 3–6 sets of 8–20 repetitions",
+          "50% to ≥93% of 1RM for 1–3 sets of 1–3 repetitions",
+          "85–93% of 1RM for 3–6 sets of 3–6 repetitions"
+        ],
+        "answerIndex": 0,
+        "rationale": "The basic strength phase involves higher intensity (80–95% of 1RM) and moderate to high volumes (2–6 sets of 2–6 repetitions)."
+      },
+      {
+        "id": "p2-mcq-8",
+        "type": "mcq",
+        "question": "During which subperiod of the preparatory period does the basic strength phase occur, and what is its primary aim?",
+        "options": [
+          "Specific preparatory phase; to increase the strength of muscles essential to primary sport movements",
+          "General preparatory phase; to maximize lean body mass with high-repetition sets",
+          "Precompetitive subperiod; to translate strength into explosive power",
+          "Postcompetitive subperiod; to maintain strength via recreational activities"
+        ],
+        "answerIndex": 0,
+        "rationale": "The basic strength phase occurs during the specific preparatory phase (later portion of the preparatory period) and aims to increase the strength of muscles essential to primary sport movements."
+      },
+      {
+        "id": "p2-ms-1",
+        "type": "ms",
+        "question": "Which of the following are primary goals of the hypertrophy/strength endurance phase?",
+        "options": [
+          "Increase lean body mass",
+          "Develop a muscular and metabolic endurance base",
+          "Serve as a foundation for higher-intensity training in subsequent phases",
+          "Achieve a 1-to-2-week competitive peak",
+          "Replace all resistance training with recreational volleyball"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The primary goals of the hypertrophy/strength endurance phase are to increase lean body mass, develop a muscular and metabolic endurance base, or both, forming a foundation for subsequent higher-intensity training."
+      },
+      {
+        "id": "p2-ms-2",
+        "type": "ms",
+        "question": "Which training activities characterize the general preparatory phase for a sprinter?",
+        "options": [
+          "Longer-than-race-distance runs (e.g., 400 m runs for a 100 m sprinter) at slower speeds",
+          "Low-intensity plyometrics such as double-leg bounding and hopping",
+          "Basic resistance exercises such as back squat and leg curl",
+          "Sled towing and uphill sprints at near-competitive pace",
+          "1 to 3 sets of 1 to 3 repetitions at ≥93% 1RM"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "In the general preparatory phase, sprinters use longer slower runs, low-intensity plyometrics (double-leg bounding/hopping), and basic resistance exercises (back squat, leg curl)."
+      },
+      {
+        "id": "p2-ms-3",
+        "type": "ms",
+        "question": "Which training activities characterize the specific preparatory (basic strength) phase for a sprinter?",
+        "options": [
+          "Moderate-distance interval sprints",
+          "More complex and specialized plyometric drills",
+          "Sport-specific resistance lifts such as squats, power cleans, and one-leg squats",
+          "Heavier loads (80–95% 1RM) at lower repetitions (2–6 reps) than hypertrophy",
+          "Leisurely swimming and racket sports"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "In the specific preparatory / basic strength phase, a sprinter progresses to moderate-distance interval sprints, complex/specialized plyometrics, and sport-specific lifts (squats, power cleans, one-leg squats) at 80–95% 1RM for 2–6 sets of 2–6 reps."
+      },
+      {
+        "id": "p2-ms-4",
+        "type": "ms",
+        "question": "How is recovery facilitated during the hypertrophy/strength endurance and basic strength phases?",
+        "options": [
+          "Daily variations in training intensity and workload",
+          "Recovery weeks or microcycles placed throughout the phase",
+          "Recovery microcycles placed at the end of a phase before the next phase begins",
+          "Maintaining maximal 1RM loads every single day without variation",
+          "Extending active rest beyond 8 weeks"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Daily variations in training intensity and workload, along with recovery weeks/microcycles placed throughout and at the end of the phase, facilitate recovery."
+      },
+      {
+        "id": "p2-tf-1",
+        "type": "tf",
+        "question": "During the preparatory period, technical, tactical, and sport-specific work is extensive and competitions occur weekly.",
+        "answer": false,
+        "rationale": "False. The preparatory period occurs when there are no competitions, and technical, tactical, or sport-specific work is limited."
+      },
+      {
+        "id": "p2-tf-2",
+        "type": "tf",
+        "question": "The hypertrophy/strength endurance phase uses low to moderate intensity (50–75% of 1RM) and high volume (3–6 sets of 8–20 repetitions).",
+        "answer": true,
+        "rationale": "True. These exact parameters are specified in Table 21.2 and the Key Point."
+      },
+      {
+        "id": "p2-tf-3",
+        "type": "tf",
+        "question": "In the basic strength phase, resistance training becomes less sport-specific and uses higher repetitions than in the hypertrophy phase.",
+        "answer": false,
+        "rationale": "False. In the basic strength phase, resistance training becomes more specific to the sport and uses heavier loads (80–95% 1RM) at lower volumes (2–6 repetitions) than the hypertrophy phase."
+      },
+      {
+        "id": "p2-tf-4",
+        "type": "tf",
+        "question": "Recovery weeks or microcycles are most often placed at the end of a preparatory phase before the next phase of training begins.",
+        "answer": true,
+        "rationale": "True. Daily workload variations and recovery microcycles throughout and at the end of phases facilitate recovery."
+      },
+      {
+        "id": "p2-cloze-1",
+        "type": "cloze",
+        "question": "The preparatory period is traditionally subdivided into two subperiods: the __________ preparatory phase and the specific preparatory phase.",
+        "answer": "general",
+        "rationale": "The preparatory period progresses from the general preparatory phase to the specific preparatory phase."
+      },
+      {
+        "id": "p2-cloze-2",
+        "type": "cloze",
+        "question": "In the hypertrophy/strength endurance phase, training intensity is 50–75% of 1RM and volume is __________ sets of 8–20 repetitions.",
+        "answer": "3–6",
+        "rationale": "Table 21.2 prescribes 3–6 sets of 8–20 repetitions at 50–75% of 1RM."
+      },
+      {
+        "id": "p2-cloze-3",
+        "type": "cloze",
+        "question": "The basic strength phase occurs during the specific preparatory phase and uses __________% of 1RM for 2–6 sets of 2–6 repetitions.",
+        "answer": "80–95",
+        "rationale": "Table 21.2 and the Key Point specify 80–95% of 1RM for 2–6 sets of 2–6 repetitions."
+      },
+      {
+        "id": "p2-sa-1",
+        "type": "sa",
+        "question": "Contrast the training focus and loading parameters of the general preparatory phase versus the specific preparatory phase.",
+        "sampleAnswer": "The general preparatory phase (hypertrophy/strength endurance) uses low-to-moderate intensity (50–75% 1RM) and high volume (3–6 sets of 8–20 reps) with nonspecific activities to build a general physical and endurance base. The specific preparatory phase (basic strength) shifts to higher intensity (80–95% 1RM) and moderate-to-high volume (2–6 sets of 2–6 reps) with sport-specific lifts and drills to strengthen key sport muscles.",
+        "rationale": "This progression bridges general conditioning to sport-specific strength."
+      },
+      {
+        "id": "p2-sa-2",
+        "type": "sa",
+        "question": "Why should an endurance athlete's goal during the hypertrophy/strength endurance phase differ from that of a strength/power athlete?",
+        "sampleAnswer": "Strength/power athletes aim to stimulate hypertrophy alongside strength endurance, whereas endurance athletes aim to increase muscular and metabolic strength endurance without significantly increasing hypertrophy (excessive muscle mass).",
+        "rationale": "Section 21.3 explicitly distinguishes these two athlete populations during the early preparatory period."
+      }
+    ],
+    "p3": [
+      {
+        "id": "p3-mcq-1",
+        "type": "mcq",
+        "question": "Which sport season and subperiod correspond to the first transition period in Table 21.2?",
+        "options": [
+          "Preseason / Precompetitive subperiod",
+          "Off-season / General preparatory subperiod",
+          "In-season / Main competitive subperiod",
+          "Postseason / Postcompetitive subperiod"
+        ],
+        "answerIndex": 0,
+        "rationale": "Table 21.2 maps the first transition period to the precompetitive subperiod and the preseason."
+      },
+      {
+        "id": "p3-mcq-2",
+        "type": "mcq",
+        "question": "What is the central aim of the first transition period?",
+        "options": [
+          "To shift training focus toward the elevation of strength and its translation into power development",
+          "To build a general metabolic endurance base with 8–20 repetition sets",
+          "To maintain strength across a multi-month team-sport schedule",
+          "To provide physical and mental restoration after the competitive season"
+        ],
+        "answerIndex": 0,
+        "rationale": "The central aim of the first transition period is to shift training focus toward the elevation of strength and its translation into power development."
+      },
+      {
+        "id": "p3-mcq-3",
+        "type": "mcq",
+        "question": "What occurs during the last week of the first transition period?",
+        "options": [
+          "Reduced volume, intensity, or both in order to achieve recovery before the competitive period begins",
+          "Maximal 1RM testing on every core and assistance lift",
+          "A sudden doubling of sprint and plyometric volume",
+          "Complete cessation of all physical activity for 4 weeks"
+        ],
+        "answerIndex": 0,
+        "rationale": "The last week of the first transition period is marked by reduced volume, intensity, or both in order to achieve recovery before the beginning of the competition period."
+      },
+      {
+        "id": "p3-mcq-4",
+        "type": "mcq",
+        "question": "According to Table 21.2, what are the overall intensity and volume ranges for the strength/power phase?",
+        "options": [
+          "30–95% of 1RM (depending on the exercise) for 2–5 sets of 2–5 repetitions",
+          "50–75% of 1RM for 3–6 sets of 8–20 repetitions",
+          "80–95% of 1RM for 2–6 sets of 2–6 repetitions",
+          "50% to ≥93% of 1RM for 1–3 sets of 1–3 repetitions"
+        ],
+        "answerIndex": 0,
+        "rationale": "The strength/power phase involves low to very high loads (30–95% of 1RM, depending on the exercise) and low volumes (2–5 sets of 2–5 repetitions)."
+      },
+      {
+        "id": "p3-mcq-5",
+        "type": "mcq",
+        "question": "In Table 21.2, how are the 30–95% 1RM loads of the strength/power phase subdivided between core strength lifts and explosive/power exercises?",
+        "options": [
+          "87–95% of 1RM for core/strength lifts and 30–85% of 1RM for explosive/power exercises",
+          "30–50% of 1RM for core/strength lifts and 87–95% of 1RM for explosive/power exercises",
+          "50–75% of 1RM for core/strength lifts and 80–95% of 1RM for explosive/power exercises",
+          "85–93% of 1RM for all lifts regardless of movement velocity"
+        ],
+        "answerIndex": 0,
+        "rationale": "Table 21.2 notes 87–95% of 1RM (*) for core/strength lifts (very high intensity) and 30–85% of 1RM (**) for power/explosive exercises (low to high intensity)."
+      },
+      {
+        "id": "p3-mcq-6",
+        "type": "mcq",
+        "question": "What specific loads does Section 21.3 cite to illustrate how exercise selection dictates power loading in the strength/power phase?",
+        "options": [
+          "80% of 1RM for hang power cleans vs. 50–70% of 1RM for the bench press throw",
+          "50% of 1RM for hang power cleans vs. 95% of 1RM for the bench press throw",
+          "95% of 1RM for hang power cleans vs. 30% of 1RM for the bench press throw",
+          "60% of 1RM for both hang power cleans and the bench press throw"
+        ],
+        "answerIndex": 0,
+        "rationale": "Section 21.3 cites 80% of 1RM with hang power cleans versus 50–70% of 1RM with the bench press throw to maximize power development."
+      },
+      {
+        "id": "p3-mcq-7",
+        "type": "mcq",
+        "question": "Why does Section 21.3 recommend a 'mixed training approach' during the strength/power phase?",
+        "options": [
+          "Using both heavy-load and low-load training optimizes both maximal strength and explosive power attributes",
+          "Using only light loads prevents muscle fiber recruitment",
+          "Using only maximal loads eliminates the need for speed drills",
+          "Mixing aerobic LSD runs with 20-rep squats maximizes power"
+        ],
+        "answerIndex": 0,
+        "rationale": "In order to address both strength and power development, a mixed training approach is warranted in which heavy- and low-load training is used to optimize both attributes."
+      },
+      {
+        "id": "p3-mcq-8",
+        "type": "mcq",
+        "question": "Which conditioning drills are performed by a sprinter during the strength/power phase?",
+        "options": [
+          "Near-competitive-pace intervals, sled towing, sprints against resistance, uphill sprints, and sprint-mimicking plyometrics",
+          "Long, slow 400 m runs and double-leg hopping only",
+          "Leisurely swimming and racket sports",
+          "General muscular endurance circuits of 15–20 repetitions"
+        ],
+        "answerIndex": 0,
+        "rationale": "In the strength/power phase, a sprinter's interval and speed training intensifies to near competitive pace using sled towing, sprints against resistance, uphill sprints, and plyometric drills that mimic sprinting."
+      },
+      {
+        "id": "p3-ms-1",
+        "type": "ms",
+        "question": "Which statements accurately describe load assignment in the strength/power phase?",
+        "options": [
+          "Power exercises do not follow the typical %RM–repetition relationship",
+          "The specific exercises selected dictate the loading used",
+          "Core strength lifts use 87–95% of 1RM while explosive power exercises use 30–85% of 1RM",
+          "A mixed approach combining heavy and low loads optimizes both strength and power",
+          "All power exercises must be performed at ≥93% of 1RM"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Power exercises do not follow the typical %RM–rep relationship; exercise selection dictates loading (e.g., 80% 1RM hang power clean vs. 50–70% 1RM bench press throw), and a mixed heavy/low-load approach optimizes both strength and power."
+      },
+      {
+        "id": "p3-ms-2",
+        "type": "ms",
+        "question": "How is recovery managed during the first transition period?",
+        "options": [
+          "Variations in training intensity and workload at the microcycle level",
+          "Reduced volume, intensity, or both during the last week of the period",
+          "Low overall resistance training volume (2–5 sets of 2–5 repetitions)",
+          "Increasing volume to 6 sets of 20 repetitions in the final week",
+          "Eliminating all speed drills during the preseason"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Microcycle-level variations in intensity/workload, low volumes (2–5 sets of 2–5 reps), and an unloading final week (reduced volume, intensity, or both) facilitate recovery before competition."
+      },
+      {
+        "id": "p3-ms-3",
+        "type": "ms",
+        "question": "Which speed and plyometric activities belong in a sprinter's strength/power phase?",
+        "options": [
+          "Sled towing",
+          "Sprints against resistance",
+          "Uphill sprints",
+          "Plyometric drills that mimic sprinting",
+          "Slow 1,600 m endurance runs"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "In the strength/power phase, sprinters perform near-competitive-pace speed work including sled towing, sprints against resistance, uphill sprints, and sprint-mimicking plyometrics."
+      },
+      {
+        "id": "p3-ms-4",
+        "type": "ms",
+        "question": "Which characteristics describe the first transition period as defined by Stone, O'Bryant, and Garhammer?",
+        "options": [
+          "Links the preparatory and competitive periods",
+          "Corresponds to the preseason / precompetitive subperiod",
+          "Focuses on elevating strength and translating it into power",
+          "Lasts 1 to 4 weeks after the competitive season ends",
+          "Emphasizes 50–75% 1RM hypertrophy sets"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Stone, O'Bryant, and Garhammer's first transition period links the preparatory and competitive periods (preseason) and focuses on elevating strength and translating it into power."
+      },
+      {
+        "id": "p3-tf-1",
+        "type": "tf",
+        "question": "Load assignments for power exercises in the strength/power phase strictly follow the standard %RM–repetition relationship.",
+        "answer": false,
+        "rationale": "False. As explained in Chapter 17 and Section 21.3, load assignments for power exercises do not follow the typical %RM–repetition relationship."
+      },
+      {
+        "id": "p3-tf-2",
+        "type": "tf",
+        "question": "During the strength/power phase, training volume is low (2–5 sets of 2–5 repetitions).",
+        "answer": true,
+        "rationale": "True. Table 21.2 and the Key Point specify 2–5 sets of 2–5 repetitions."
+      },
+      {
+        "id": "p3-tf-3",
+        "type": "tf",
+        "question": "The last week of the first transition period typically increases both volume and intensity to peak fatigue right before competition.",
+        "answer": false,
+        "rationale": "False. The last week of the first transition period is marked by reduced volume, intensity, or both to achieve recovery before the competitive period."
+      },
+      {
+        "id": "p3-tf-4",
+        "type": "tf",
+        "question": "A mixed training approach using both heavy-load and low-load training is warranted to optimize both strength and power.",
+        "answer": true,
+        "rationale": "True. Heavy- and low-load training together address both maximal strength and explosive power."
+      },
+      {
+        "id": "p3-cloze-1",
+        "type": "cloze",
+        "question": "The first transition period serves as a link between the preparatory and __________ periods.",
+        "answer": "competitive",
+        "rationale": "Stone and colleagues inserted the first transition period between the preparatory and competitive periods."
+      },
+      {
+        "id": "p3-cloze-2",
+        "type": "cloze",
+        "question": "In the strength/power phase, power development may be facilitated with 80% of 1RM for hang power cleans and __________% of 1RM for the bench press throw.",
+        "answer": "50–70",
+        "rationale": "Section 21.3 cites 80% 1RM for hang power cleans and 50–70% 1RM for the bench press throw."
+      },
+      {
+        "id": "p3-cloze-3",
+        "type": "cloze",
+        "question": "The strength/power phase uses low volumes of __________ sets for 2–5 repetitions.",
+        "answer": "2–5",
+        "rationale": "Table 21.2 specifies 2–5 sets of 2–5 repetitions."
+      },
+      {
+        "id": "p3-sa-1",
+        "type": "sa",
+        "question": "Why does optimal loading vary widely (30–95% of 1RM) during the strength/power phase?",
+        "sampleAnswer": "Power exercises do not follow the standard %RM–repetition relationship, and the specific exercise selected dictates optimal loading—such as 87–95% 1RM for core strength lifts, 80% 1RM for hang power cleans, and 50–70% 1RM for bench press throws. A mixed heavy- and low-load approach optimizes both strength and power.",
+        "rationale": "Exercise selection determines whether heavy or ballistic loads best stimulate power and strength."
+      },
+      {
+        "id": "p3-sa-2",
+        "type": "sa",
+        "question": "What happens during the final week of the first transition period, and why?",
+        "sampleAnswer": "Training volume, intensity, or both are reduced during the last week of the first transition period to allow the athlete to achieve recovery before entering the competitive period.",
+        "rationale": "This pre-competition unloading prevents accumulated preseason fatigue from carrying into the competitive period."
+      }
+    ],
+    "p4": [
+      {
+        "id": "p4-mcq-1",
+        "type": "mcq",
+        "question": "During the competitive period, how does time allocation shift between sport-specific skill/tactical practice and physical conditioning (such as resistance training)?",
+        "options": [
+          "Time spent on sport-specific skills and tactics increases dramatically, with a proportional decrease in physical conditioning time",
+          "Time spent on resistance training increases dramatically while sport-specific practice is eliminated",
+          "Both sport-specific practice and resistance training volume double simultaneously",
+          "Conditioning remains at off-season high volumes throughout the competitive season"
+        ],
+        "answerIndex": 0,
+        "rationale": "During the competitive period, time spent practicing sport-specific skills and tactics increases dramatically, accompanied by a proportional decrease in physical conditioning activities such as resistance training."
+      },
+      {
+        "id": "p4-mcq-2",
+        "type": "mcq",
+        "question": "In the context of the fitness–fatigue paradigm, what happens during the competitive period if training workloads (volume or intensity) are reduced too much?",
+        "options": [
+          "Fatigue is reduced, but there is a concomitant decrease in overall fitness that lowers competitive preparedness",
+          "Fitness increases indefinitely while fatigue drops to zero",
+          "Both fitness and fatigue increase simultaneously to peak levels",
+          "The athlete enters the hypertrophy phase automatically"
+        ],
+        "answerIndex": 0,
+        "rationale": "Section 21.3 explains that if training workloads are reduced too much, fatigue drops, but a concomitant decrease in overall fitness occurs, resulting in reduced competitive preparedness."
+      },
+      {
+        "id": "p4-mcq-3",
+        "type": "mcq",
+        "question": "How long does a peaking program typically attempt to place an athlete in peak condition?",
+        "options": [
+          "1 to 2 weeks",
+          "4 to 6 weeks",
+          "8 to 12 weeks",
+          "An entire 6-month team-sport season"
+        ],
+        "answerIndex": 0,
+        "rationale": "Peaking programs attempt to place the athlete in peak condition for about 1 to 2 weeks; trying to extend this longer reduces performance capacity due to fitness loss or overtraining."
+      },
+      {
+        "id": "p4-mcq-4",
+        "type": "mcq",
+        "question": "According to Table 21.2, what are the intensity and volume prescriptions for a peaking program?",
+        "options": [
+          "Very high to low intensity (50% to ≥93% of 1RM) and very low volume (1–3 sets of 1–3 repetitions)",
+          "Low to moderate intensity (50–75% of 1RM) and high volume (3–6 sets of 8–20 repetitions)",
+          "Moderate to high intensity (85–93% of 1RM) and moderate volume (~2–5 sets of 3–6 repetitions)",
+          "High intensity (80–95% of 1RM) and moderate-to-high volume (2–6 sets of 2–6 repetitions)"
+        ],
+        "answerIndex": 0,
+        "rationale": "For peaking, athletes use very high to low intensities (50% to ≥93% of 1RM) and very low volume (1–3 sets of 1–3 repetitions) for 1 to 2 weeks."
+      },
+      {
+        "id": "p4-mcq-5",
+        "type": "mcq",
+        "question": "How does training intensity change across a pre-competition taper during a peaking program?",
+        "options": [
+          "There is a progressive shift from higher-intensity training toward lower-intensity work to reduce fatigue before competition",
+          "Intensity starts at 50% 1RM and climbs to ≥93% 1RM on the day of competition",
+          "Intensity stays locked at 85% 1RM with 20-repetition sets",
+          "Intensity is eliminated completely for 3 weeks prior to competition"
+        ],
+        "answerIndex": 0,
+        "rationale": "Depending on the load reduction strategy, peaking programs result in a progressive shift from higher-intensity training toward lower-intensity work designed to reduce fatigue as the athlete moves through the taper."
+      },
+      {
+        "id": "p4-mcq-6",
+        "type": "mcq",
+        "question": "Which type of competitive program is required for team sports whose competitive period spans many months?",
+        "options": [
+          "A maintenance program",
+          "A 1-to-2-week peaking program",
+          "A general preparatory hypertrophy program",
+          "A 4-week active rest program"
+        ],
+        "answerIndex": 0,
+        "rationale": "For team sports, the competitive period spans an entire season lasting many months, requiring the use of a maintenance program."
+      },
+      {
+        "id": "p4-mcq-7",
+        "type": "mcq",
+        "question": "According to Table 21.2 and the Key Point, what are the intensity and volume prescriptions for an in-season maintenance program?",
+        "options": [
+          "85–93% of 1RM for ~2–5 sets of 3–6 repetitions",
+          "50–75% of 1RM for 3–6 sets of 8–20 repetitions",
+          "30–85% of 1RM for 2–5 sets of 2–5 repetitions",
+          "50% to ≥93% of 1RM for 1–3 sets of 1–3 repetitions"
+        ],
+        "answerIndex": 0,
+        "rationale": "For maintenance, athletes modulate training between moderate and high intensities (85–93% of 1RM) with low to moderate volumes (~2–5 sets of 3–6 repetitions)."
+      },
+      {
+        "id": "p4-mcq-8",
+        "type": "mcq",
+        "question": "In a team-sport maintenance program, on what basis are training loads modulated at the microcycle level?",
+        "options": [
+          "The training, travel, and competitive schedule",
+          "Only the athlete's freshman-to-senior multiyear benchmark",
+          "A fixed 10% weekly increase in volume",
+          "Eliminating all recovery monitoring"
+        ],
+        "answerIndex": 0,
+        "rationale": "At the microcycle level during a team-sport competitive season, training loads are modulated based on the training, travel, and competitive schedule, paired with careful monitoring of performance capacity and recovery."
+      },
+      {
+        "id": "p4-ms-1",
+        "type": "ms",
+        "question": "Which of the following are true regarding peaking programs in the competitive period?",
+        "options": [
+          "They attempt to place the athlete in peak condition for 1 to 2 weeks",
+          "Extending them longer than 1 to 2 weeks reduces performance capacity via fitness loss or overtraining",
+          "They use 50% to ≥93% of 1RM and 1–3 sets of 1–3 repetitions",
+          "They progressively shift from higher-intensity toward lower-intensity work through the taper",
+          "They are designed to last an entire 6-month team-sport season"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Peaking programs target a 1–2 week peak using 50% to ≥93% 1RM and 1–3 sets of 1–3 reps, shifting from higher to lower intensity during the taper; extending them longer risks fitness loss or overtraining."
+      },
+      {
+        "id": "p4-ms-2",
+        "type": "ms",
+        "question": "Which of the following characterize a team-sport maintenance program during the competitive period?",
+        "options": [
+          "Used when the competitive period spans many months",
+          "Modulates intensity between 85% and 93% of 1RM",
+          "Uses low to moderate volumes (~2–5 sets of 3–6 repetitions)",
+          "Modulates microcycle loads around training, travel, and competition schedules",
+          "Requires complete cessation of resistance training"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Team-sport maintenance programs span many months, modulate 85–93% 1RM at ~2–5 sets of 3–6 reps, and adjust microcycle loads around training, travel, and competitions."
+      },
+      {
+        "id": "p4-ms-3",
+        "type": "ms",
+        "question": "During the competitive period, what specific training elements does a sprinter emphasize?",
+        "options": [
+          "Speed",
+          "Reaction time",
+          "Sprint-specific plyometric drills",
+          "Technique training",
+          "High-volume 400 m slow-pace base runs"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "In the competitive period, a sprinter places even more emphasis on speed, reaction time, sprint-specific plyometric drills, and technique training."
+      },
+      {
+        "id": "p4-ms-4",
+        "type": "ms",
+        "question": "What factors must a coach monitor during a team-sport athlete's competitive period?",
+        "options": [
+          "The athlete's performance capacity",
+          "The athlete's recovery",
+          "The interaction of training, travel, and competitive schedule",
+          "Maintaining 8–20 repetition hypertrophy volume",
+          "Ensuring 4 weeks of active rest mid-season"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Careful monitoring of performance capacity and recovery is critical while modulating microcycle loads around training, travel, and competition."
+      },
+      {
+        "id": "p4-tf-1",
+        "type": "tf",
+        "question": "During the competitive period, time spent practicing sport-specific skills and tactics increases dramatically while physical conditioning time decreases proportionally.",
+        "answer": true,
+        "rationale": "True. Sport-specific skill and tactical practice dominates the competitive period."
+      },
+      {
+        "id": "p4-tf-2",
+        "type": "tf",
+        "question": "A peaking program can be safely extended to 6 to 8 weeks without any loss of fitness or risk of overtraining.",
+        "answer": false,
+        "rationale": "False. Peaking programs target 1 to 2 weeks; extending them longer results in reduced performance capacity from fitness loss or potential overtraining."
+      },
+      {
+        "id": "p4-tf-3",
+        "type": "tf",
+        "question": "A maintenance program typically uses moderate to high intensities (85–93% 1RM) and low to moderate volumes (~2–5 sets of 3–6 repetitions).",
+        "answer": true,
+        "rationale": "True. These are the exact Table 21.2 parameters for maintenance."
+      },
+      {
+        "id": "p4-tf-4",
+        "type": "tf",
+        "question": "Reducing training workloads as much as possible during the competitive period always produces the highest competitive preparedness.",
+        "answer": false,
+        "rationale": "False. Per the fitness–fatigue paradigm, reducing workloads too much lowers fatigue but also causes a concomitant drop in overall fitness, reducing preparedness."
+      },
+      {
+        "id": "p4-cloze-1",
+        "type": "cloze",
+        "question": "Peaking programs attempt to place an athlete in peak condition for approximately __________ weeks.",
+        "answer": "1 to 2",
+        "rationale": "Section 21.3 states peaking programs target 1 to 2 weeks."
+      },
+      {
+        "id": "p4-cloze-2",
+        "type": "cloze",
+        "question": "For peaking, athletes use 50% to ≥93% of 1RM with very low volumes of __________ sets of 1–3 repetitions.",
+        "answer": "1–3",
+        "rationale": "Table 21.2 and the Key Point specify 1–3 sets of 1–3 repetitions for peaking."
+      },
+      {
+        "id": "p4-cloze-3",
+        "type": "cloze",
+        "question": "For team-sport maintenance, training is modulated between 85% and 93% of 1RM with approximately __________ sets of 3–6 repetitions.",
+        "answer": "2–5",
+        "rationale": "Table 21.2 and the Key Point specify ~2–5 sets of 3–6 repetitions for maintenance."
+      },
+      {
+        "id": "p4-sa-1",
+        "type": "sa",
+        "question": "Using the fitness–fatigue paradigm, explain the balancing act of the competitive period.",
+        "sampleAnswer": "Adequate volume and intensity must be retained to preserve fitness and competitive preparedness, while strategic reductions in volume, intensity, or both are needed to dissipate fatigue. If workloads are reduced too drastically, fatigue drops but fitness declines as well, reducing preparedness.",
+        "rationale": "Preparedness reflects the summation of fitness and fatigue aftereffects."
+      },
+      {
+        "id": "p4-sa-2",
+        "type": "sa",
+        "question": "Contrast peaking and maintenance programs in terms of duration, sport context, and Table 21.2 loading parameters.",
+        "sampleAnswer": "Peaking lasts 1 to 2 weeks for individual/championship peaks using 50% to ≥93% 1RM for 1–3 sets of 1–3 reps with a progressive taper. Maintenance spans multi-month team-sport seasons using 85–93% 1RM for ~2–5 sets of 3–6 reps, modulated by microcycle around games and travel.",
+        "rationale": "Both sit within the competitive period but serve different competitive calendars."
+      }
+    ],
+    "p5": [
+      {
+        "id": "p5-mcq-1",
+        "type": "mcq",
+        "question": "Which sport season and subperiod correspond to the second transition period in Table 21.2?",
+        "options": [
+          "Postseason / Postcompetitive subperiod",
+          "Preseason / Precompetitive subperiod",
+          "Off-season / General preparatory subperiod",
+          "In-season / Main competitive subperiod"
+        ],
+        "answerIndex": 0,
+        "rationale": "Table 21.2 maps the second transition period to the postcompetitive subperiod and the postseason."
+      },
+      {
+        "id": "p5-mcq-2",
+        "type": "mcq",
+        "question": "What is the typical duration of the second transition (active rest) period, and what is the recommended maximum duration for a healthy athlete?",
+        "options": [
+          "1 to 4 weeks; should not last longer than 4 weeks",
+          "4 to 8 weeks; should last at least 6 weeks",
+          "1 to 2 days; should not exceed 72 hours",
+          "8 to 12 weeks; matches the off-season"
+        ],
+        "answerIndex": 0,
+        "rationale": "The second transition (active rest) period generally lasts 1 to 4 weeks and should not last longer than 4 weeks unless additional time is needed for injury rehabilitation."
+      },
+      {
+        "id": "p5-mcq-3",
+        "type": "mcq",
+        "question": "What is the primary consequence of extending the second transition (active rest) period beyond 4 weeks in an uninjured athlete?",
+        "options": [
+          "The athlete will require a much longer preparatory period to regain performance capacities",
+          "The athlete will automatically peak for the next competitive season",
+          "The athlete's maximal strength will continue to increase without training",
+          "The athlete can skip the general preparatory phase entirely"
+        ],
+        "answerIndex": 0,
+        "rationale": "If active rest is extended for a prolonged duration (>4 weeks), athletes will require a much longer preparatory period in order to regain their performance capacities."
+      },
+      {
+        "id": "p5-mcq-4",
+        "type": "mcq",
+        "question": "Under what condition is it appropriate for the second transition period to exceed 4 weeks?",
+        "options": [
+          "When an athlete requires additional time to recover from an injury",
+          "When a team-sport athlete wants to maximize hypertrophy",
+          "When an advanced athlete wants to skip the basic strength phase",
+          "Whenever the athlete had a successful peaking phase"
+        ],
+        "answerIndex": 0,
+        "rationale": "Section 21.3 states that the second transition period should last no longer than 4 weeks unless an athlete requires additional time to recover from an injury."
+      },
+      {
+        "id": "p5-mcq-5",
+        "type": "mcq",
+        "question": "According to Table 21.2 and Section 21.3, what types of activities are recommended during the second transition (active rest) period?",
+        "options": [
+          "Recreational activities (e.g., volleyball, racket sports, swimming) and very low-volume, very low-load nonsport-specific resistance training (or none)",
+          "Heavy sport-specific squats and power cleans at 87–95% of 1RM",
+          "High-intensity sled towing and uphill sprints",
+          "3–6 sets of 8–20 repetitions at 75% of 1RM"
+        ],
+        "answerIndex": 0,
+        "rationale": "During active rest, athletes avoid aggressive training and perform leisurely recreational activities and very low-volume, nonsport-specific resistance training with very low loads (or no resistance training)."
+      },
+      {
+        "id": "p5-mcq-6",
+        "type": "mcq",
+        "question": "Why must aggressive training be avoided immediately after peak performance or the end of the maintenance phase?",
+        "options": [
+          "So athletes can rehabilitate injuries and rest both physically and mentally",
+          "Because muscles cannot contract for 4 weeks after competition",
+          "Because resistance training is illegal during the postseason",
+          "To force maximal detraining before the off-season"
+        ],
+        "answerIndex": 0,
+        "rationale": "Aggressive training immediately after peak performance or maintenance should be avoided so athletes can rehabilitate injuries and refresh both physically and mentally."
+      },
+      {
+        "id": "p5-mcq-7",
+        "type": "mcq",
+        "question": "What is the secondary use of the active rest concept described in Section 21.3?",
+        "options": [
+          "Structuring 1-week unloading breaks between long phases (e.g., 3 weeks) or periods of training",
+          "Replacing the entire competitive period with recreational swimming",
+          "Eliminating all microcycle variations during the preseason",
+          "Testing 1RM every 3 weeks throughout the year"
+        ],
+        "answerIndex": 0,
+        "rationale": "A secondary use of the active rest concept is structuring 1-week breaks (unloading weeks) between long phases (e.g., 3 weeks) or periods of training."
+      },
+      {
+        "id": "p5-mcq-8",
+        "type": "mcq",
+        "question": "What is the primary purpose of placing a 1-week unloading break between long training phases or periods?",
+        "options": [
+          "To reduce training intensity and volume, prepare the body for the subsequent phase, and reduce overtraining potential",
+          "To maximize hypertrophy before the basic strength phase",
+          "To peak the athlete for a championship competition",
+          "To extend the active rest period beyond 4 weeks"
+        ],
+        "answerIndex": 0,
+        "rationale": "Reducing training load via reduced intensity and volume during a 1-week unloading break prepares the body for the subsequent phase or period and is believed to reduce overtraining potential."
+      },
+      {
+        "id": "p5-ms-1",
+        "type": "ms",
+        "question": "Which of the following are goals of the second transition (active rest / restoration) period?",
+        "options": [
+          "Rehabilitate injuries",
+          "Refresh physically",
+          "Refresh mentally",
+          "Create a linkage between the competitive season and the next preparatory period",
+          "Maximize 1RM strength immediately after competition"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The second transition links the competitive season to the next preparatory period, allowing athletes to rehabilitate injuries and refresh physically and mentally."
+      },
+      {
+        "id": "p5-ms-2",
+        "type": "ms",
+        "question": "Which examples of active rest activities are specifically mentioned for a sprinter during the second transition period?",
+        "options": [
+          "Volleyball",
+          "Racket sports",
+          "Leisurely swimming",
+          "Very low-volume, nonsport-specific resistance training with very low loads",
+          "Near-competitive-pace uphill sprints"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 21.3 cites leisurely volleyball, racket sports, swimming, and very low-volume, nonsport-specific resistance training with very low loads."
+      },
+      {
+        "id": "p5-ms-3",
+        "type": "ms",
+        "question": "Which statements accurately describe the secondary use of active rest as an unloading week?",
+        "options": [
+          "Structured as 1-week breaks between long phases (e.g., 3 weeks) or periods",
+          "Reduces training load by lowering both training intensity and volume",
+          "Prepares the body for the subsequent phase or period",
+          "Helps reduce overtraining potential",
+          "Must last at least 4 weeks between every mesocycle"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Unloading weeks are 1-week breaks between long phases (e.g., 3 weeks) or periods that reduce intensity and volume to prepare the body for the next phase and lower overtraining risk."
+      },
+      {
+        "id": "p5-ms-4",
+        "type": "ms",
+        "question": "Which terms are used in Section 21.3 and Table 21.2 to describe the period following the competitive season?",
+        "options": [
+          "Second transition period",
+          "Active rest",
+          "Restoration period",
+          "Postseason / Postcompetitive",
+          "First transition period"
+        ],
+        "answerIndices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The period is called the second transition period, active rest, or restoration period, and corresponds to the postseason / postcompetitive subperiod."
+      },
+      {
+        "id": "p5-tf-1",
+        "type": "tf",
+        "question": "The second transition (active rest) period generally lasts 1 to 4 weeks.",
+        "answer": true,
+        "rationale": "True. Active rest lasts 1 to 4 weeks and should not exceed 4 weeks unless recovering from injury."
+      },
+      {
+        "id": "p5-tf-2",
+        "type": "tf",
+        "question": "Extending active rest beyond 4 weeks has no impact on how long the next preparatory period needs to be.",
+        "answer": false,
+        "rationale": "False. Extending active rest for a prolonged duration (>4 weeks) forces the athlete to engage in a much longer preparatory period to regain performance capacities."
+      },
+      {
+        "id": "p5-tf-3",
+        "type": "tf",
+        "question": "Table 21.2 notes that the active rest phase involves recreational activities and may not involve resistance training at all.",
+        "answer": true,
+        "rationale": "True. Table 21.2 explicitly lists 'Recreational activities (may not involve resistance training).'"
+      },
+      {
+        "id": "p5-tf-4",
+        "type": "tf",
+        "question": "A 1-week unloading break between 3-week training phases reduces training load by lowering intensity and volume to reduce overtraining potential.",
+        "answer": true,
+        "rationale": "True. This is the secondary use of the active rest concept described at the end of Section 21.3."
+      },
+      {
+        "id": "p5-cloze-1",
+        "type": "cloze",
+        "question": "The second transition period is also referred to as active rest or __________ and generally lasts 1 to 4 weeks.",
+        "answer": "restoration",
+        "rationale": "Section 21.3 refers to the second transition as an active rest or restoration period."
+      },
+      {
+        "id": "p5-cloze-2",
+        "type": "cloze",
+        "question": "The second transition period should generally last no longer than __________ weeks unless an athlete needs additional time to recover from an injury.",
+        "answer": "4",
+        "rationale": "Prolonged active rest beyond 4 weeks requires a much longer preparatory period to regain sporting form."
+      },
+      {
+        "id": "p5-cloze-3",
+        "type": "cloze",
+        "question": "A secondary use of active rest is placing 1-week __________ breaks between long phases (3 weeks) or periods to reduce overtraining potential.",
+        "answer": "unloading",
+        "rationale": "One-week unloading breaks reduce intensity and volume to prepare the body for the subsequent phase."
+      },
+      {
+        "id": "p5-sa-1",
+        "type": "sa",
+        "question": "Why should the second transition (active rest) period be capped at 4 weeks for uninjured athletes?",
+        "sampleAnswer": "If active rest is extended beyond 4 weeks, excessive detraining occurs and the athlete will require a much longer preparatory period to regain their previous performance capacities and sporting form.",
+        "rationale": "Only injury rehabilitation warrants extending the second transition beyond 4 weeks."
+      },
+      {
+        "id": "p5-sa-2",
+        "type": "sa",
+        "question": "Describe the two ways the active rest concept is applied in a periodized training program.",
+        "sampleAnswer": "First, as the 1-to-4-week postseason second transition period using recreational activities and minimal/no resistance training to rehabilitate injuries and refresh physically and mentally. Second, as 1-week unloading breaks placed between long training phases (such as 3-week blocks) or periods to reduce intensity and volume, prepare for the next phase, and lower overtraining risk.",
+        "rationale": "Both applications use strategic load reduction to restore readiness and prevent overtraining."
+      }
+    ]
+  }
+}

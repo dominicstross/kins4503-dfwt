@@ -1,0 +1,90 @@
+{
+  "chapterId": "16.4",
+  "title": "16.4 Variable-Resistance Training Methods",
+  "cards": [
+    {
+      "id": "16.4-01",
+      "tag": "Overload Models",
+      "reference": "Section 16.4",
+      "front": "What are the three methods of applying overload in resistance training, and how do they differ?",
+      "back": "<ul><li><b>Constant external resistance</b> (e.g., free weights): unchanging load across the ROM; realistic muscle coordination and movement patterns.</li><li><b>Accommodating (semi-isokinetic) resistance</b>: controls movement speed or isokinetic resistance; poor external validity (Stone et al.).</li><li><b>Variable resistance</b> (e.g., chains or rubber bands): alters applied resistance with joint angle to match leverage and maximize force across the full ROM.</li></ul>"
+    },
+    {
+      "id": "16.4-02",
+      "tag": "Joint Leverage",
+      "reference": "Section 16.4",
+      "front": "Why do muscle forces vary during constant-loaded free weight exercises like the back squat?",
+      "back": "Muscle forces fluctuate with changing joint <b>mechanical advantages</b> and inertial properties. In the back squat, greatest force production occurs at the <b>top</b> and smallest force occurs at the <b>bottom</b>; under constant loading, a large portion of concentric time is also spent decelerating."
+    },
+    {
+      "id": "16.4-03",
+      "tag": "Biomechanical Rationale",
+      "reference": "Section 16.4",
+      "front": "What three biomechanical objectives are variable-resistance methods proposed to achieve?",
+      "back": "<ul><li>Match changes in <b>joint leverage</b> across the ROM.</li><li>Overcome <b>mechanical disadvantages</b> associated with specific joint angles.</li><li>Provide for <b>compensatory acceleration</b> during the concentric phase.</li></ul>"
+    },
+    {
+      "id": "16.4-04",
+      "tag": "Chain Setup",
+      "reference": "Section 16.4",
+      "front": "How should heavy chains be rigged on a barbell for the squat or bench press, and which athletes should use them?",
+      "back": "Suspend heavy chains from <b>lighter supporting chains</b> so the heavy links touch the floor only at the lowest squat position or chest height in the bench press (furling on descent, unfurling on ascent). Baker recommends reserving chains for <b>intermediate- and elite-level athletes</b> with stable technique."
+    },
+    {
+      "id": "16.4-05",
+      "tag": "Chain Quantification",
+      "reference": "Section 16.4",
+      "front": "What physical factors determine chain resistance, and whose chart quantifies chain mass, length, and diameter?",
+      "back": "Chain resistance is dictated by <b>structure, density, length, diameter, and number of links</b>. <b>Berning et al.</b> developed—and <b>McMaster et al.</b> modified—the practical reference chart (Table 16.1; e.g., a 150 cm, 12.7 mm [1/2 in.] chain weighs 11.1 kg [24.4 lb])."
+    },
+    {
+      "id": "16.4-06",
+      "tag": "Chain Load Calculation",
+      "reference": "Section 16.4",
+      "front": "How is barbell weight prescribed with chains? (Illustrate with a 120 kg 5RM bench press and 11.1 kg top / 0 kg bottom chain load.)",
+      "back": "Sum the top and bottom chain loads, divide by 2, and subtract the average from the target barbell load: <b>Average</b> = (0 + 11.1) / 2 = <b>5.55 kg</b> (12.2 lb). Subtracting 5.55 kg from 120 kg yields <b>114 to 115 kg</b> (251.8–253.0 lb) on the barbell."
+    },
+    {
+      "id": "16.4-07",
+      "tag": "Chain Velocity Mechanisms",
+      "reference": "Section 16.4",
+      "front": "What three mechanisms does Baker propose to explain how suspended chains affect movement velocity?",
+      "back": "<ol><li><b>Bottom-end load reduction</b>: full barbell–chain complex acts only at the top, while floor contact at the bottom allows faster acceleration.</li><li><b>Within-repetition PAP</b>: decreasing barbell mass as links pile on the floor may trigger greater neuromuscular activation.</li><li><b>Eccentric unloading</b>: bottom-end unloading may produce a quicker amortization phase and faster stretch–shortening cycle.</li></ol>"
+    },
+    {
+      "id": "16.4-08",
+      "tag": "Band Research Evidence",
+      "reference": "Section 16.4",
+      "front": "Contrast the acute resistance band findings of Wallace et al., Stevenson et al., and Ebben & Jensen.",
+      "back": "<ul><li><b>Wallace et al.</b>: 35% band load in back squats acutely increased peak power by <b>~13%</b>.</li><li><b>Stevenson et al.</b>: 20% band load acutely increased <b>concentric RFD</b> (supporting Baker &amp; Newton's within-rep PAP).</li><li><b>Ebben &amp; Jensen</b>: 10% band load in squats showed <b>no differences</b> in iEMG or mean GRFs. Longitudinal data remain minimal.</li></ul>"
+    },
+    {
+      "id": "16.4-09",
+      "tag": "Hooke's Law",
+      "reference": "Section 16.4",
+      "front": "State Hooke's law for resistance bands and describe their deformation behavior.",
+      "back": "<b>Tension = Stiffness (k) x Deformation (d)</b>. Band composition (thermoplastic or elastomer) governs stiffness, density, yield, and tensile strength; stretched bands exhibit <b>both linear and curvilinear</b> deformation regions."
+    },
+    {
+      "id": "16.4-10",
+      "tag": "Band Variability",
+      "reference": "Section 16.4",
+      "front": "How much tension variance can exist between two supposedly identical resistance bands?",
+      "back": "A <b>3.2% to 5.2%</b> difference between two supposedly equal bands can result in an <b>8% to 19%</b> difference in mean tension, making careful measurement and pairing essential."
+    },
+    {
+      "id": "16.4-11",
+      "tag": "Band Load Calculation",
+      "reference": "Section 16.4",
+      "front": "How is barbell weight calculated when using bands? (Illustrate with a 150 kg 5RM and 26.6 kg top / 0 kg bottom band load.)",
+      "back": "Average the top and bottom band loads and subtract from the target barbell load: <b>Average</b> = (0 + 26.6) / 2 = <b>13.3 kg</b> (29.2 lb). Subtracting 13.3 kg from 150 kg leaves <b>136 to 137 kg</b> (299.2–301.4 lb) on the barbell."
+    },
+    {
+      "id": "16.4-12",
+      "tag": "Band Application Mechanics",
+      "reference": "Section 16.4",
+      "front": "How are resistance bands anchored to free weights, and how does tension change during a squat?",
+      "back": "Bands attach from the barbell to customized squat-rack anchors or heavy dumbbells. They are <b>slack</b> (zero added tension) at the bottom of the squat, gradually increase stretch resistance during ascent to peak combined bar-and-band load at <b>lockout</b>, and gradually decrease tension during descent."
+    }
+  ]
+}

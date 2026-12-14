@@ -1,0 +1,90 @@
+{
+  "chapterId": "4.4",
+  "title": "4.4 Categories of Hormones",
+  "cards": [
+    {
+      "id": "4.4-01",
+      "tag": "Hormone Categories",
+      "reference": "Section 4.4",
+      "front": "What are the <b>three main molecular categories</b> of hormones, and which amine hormones are most prominent in exercise?",
+      "back": "<ul><li><b>Steroid hormones</b></li><li><b>Polypeptide</b> (or peptide) hormones</li><li><b>Amine hormones</b> (with <b>catecholamines</b> being the most prominent amine hormones involved with exercise)</li></ul>"
+    },
+    {
+      "id": "4.4-02",
+      "tag": "Steroid Hormones",
+      "reference": "Section 4.4",
+      "front": "What are the primary gland sources and solubility properties of <b>steroid hormones</b>?",
+      "back": "Steroid hormones come from the <b>adrenal cortex</b> (e.g., <i>cortisol</i>) and the <b>gonads</b> (e.g., <i>testosterone</i> and <i>estradiol</i>). They are <b>fat soluble</b> and passively diffuse across the cell membrane (sarcolemma), though possible transport mechanisms have also been described."
+    },
+    {
+      "id": "4.4-03",
+      "tag": "Steroid Signaling",
+      "reference": "Section 4.4",
+      "front": "What happens immediately after a <b>steroid hormone</b> diffuses across the sarcolemma?",
+      "back": "It binds with its receptor to form a <b>hormone–receptor complex (H-RC)</b>, causing a <i>conformational shift</i> in the receptor that activates it. The activated H-RC then binds to another H-RC and moves to the <b>nucleus</b>."
+    },
+    {
+      "id": "4.4-04",
+      "tag": "Steroid Signaling",
+      "reference": "Section 4.4",
+      "front": "How does the <b>H-RC</b> promote protein synthesis once it arrives at the DNA in the nucleus?",
+      "back": "The H-RC <b>opens</b> double-stranded DNA to expose transcriptional units, recognizes <b>specific enhancers</b> (upstream regulatory elements) of the target gene, and promotes transcription of that DNA into <b>messenger RNA (mRNA)</b>, which moves into the sarcoplasm for translation by the ribosome."
+    },
+    {
+      "id": "4.4-05",
+      "tag": "Steroid Signaling",
+      "reference": "Section 4.4",
+      "front": "What two steroid pathways are illustrated in <b>Figure 4.3</b>, and are both active in the same cell?",
+      "back": "Figure 4.3 shows <b>testosterone</b> in skeletal muscle or <b>dihydrotestosterone</b> in sex-linked tissues. <b>Only one</b> hormone pathway is targeted for one cell, and each produces different physiological outcomes."
+    },
+    {
+      "id": "4.4-06",
+      "tag": "Protein Synthesis Limit",
+      "reference": "Section 4.4",
+      "front": "Why does steroid-induced <b>mRNA production</b> (e.g., for actin) not guarantee sarcomeric protein accretion?",
+      "back": "Steroid hormone action is completed at the <b>genetic level</b>. Producing mRNA for a specific protein does not necessarily mean the protein is produced by the ribosome and incorporated into the <b>sarcomere</b>—mRNA transcription is only the <i>first part</i> of protein synthesis."
+    },
+    {
+      "id": "4.4-07",
+      "tag": "Polypeptide Hormones",
+      "reference": "Section 4.4",
+      "front": "What are <b>polypeptide hormones</b> made of, and why do they require <b>secondary messengers</b>?",
+      "back": "Polypeptide hormones (e.g., <i>growth hormone</i>, <i>insulin</i>) are made up of <b>chains of amino acids</b>. Because they are <b>not fat soluble</b>, they cannot cross the cell membrane; binding induces a conformational change in a membrane receptor that activates intracellular <b>secondary messengers</b>."
+    },
+    {
+      "id": "4.4-08",
+      "tag": "Polypeptide Signaling",
+      "reference": "Section 4.4",
+      "front": "What <b>three general cellular processes</b> are affected by signaling cascades initiated by polypeptide hormones?",
+      "back": "<ul><li><b>Metabolic processes</b></li><li><b>DNA transcription</b></li><li><b>mRNA translation initiation</b> at the ribosome</li></ul>"
+    },
+    {
+      "id": "4.4-09",
+      "tag": "Insulin Signaling",
+      "reference": "Section 4.4",
+      "front": "How does <b>insulin</b> increase cellular glucose uptake?",
+      "back": "One of the intracellular signals from insulin induces translocation of specific glucose transporters (<b>GLUT4</b>) from the <b>cytosol</b> to the <b>cell membrane</b>, allowing for increased glucose uptake."
+    },
+    {
+      "id": "4.4-10",
+      "tag": "Growth Hormone Signaling",
+      "reference": "Section 4.4",
+      "front": "How does <b>growth hormone</b> transmit a signal to the nucleus in <b>Figure 4.4</b> without entering the cell?",
+      "back": "Growth hormone binds an external membrane receptor and signals via the cytokine-activated <b>Janus kinase (JAK)/signal transducer and activator of transcription (STAT)</b> pathway (with Tyr-P, tyrosinase-related protein), activating the secondary messenger <b>STAT</b>, which enters the cell nucleus."
+    },
+    {
+      "id": "4.4-11",
+      "tag": "Amine Hormones",
+      "reference": "Section 4.4",
+      "front": "From which two <b>amino acids</b> are amine hormones synthesized, and what are the examples of each?",
+      "back": "<ul><li>From <b>tyrosine</b>: <i>epinephrine</i>, <i>norepinephrine</i>, and <i>dopamine</i> (catecholamines)</li><li>From <b>tryptophan</b>: <i>serotonin</i></li></ul>"
+    },
+    {
+      "id": "4.4-12",
+      "tag": "Amine Regulation",
+      "reference": "Section 4.4",
+      "front": "How do <b>amine hormones</b> resemble peptide hormones in signaling, and how do they differ in regulation?",
+      "back": "Like peptide hormones, amine hormones bind to <b>membrane receptors</b> and act via <b>secondary messengers</b>. However, in contrast to peptide hormones, amine hormones are <b>not regulated directly via negative feedback</b>."
+    }
+  ]
+}

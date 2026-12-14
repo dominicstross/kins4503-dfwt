@@ -1,0 +1,538 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How does the De Lorme resistance training protocol structure its three sets of 10 repetitions?",
+        "opts": [
+          "100% of 10RM, then 75% of 10RM, then 50% of 10RM",
+          "50% of 10RM, then 75% of 10RM, then 100% of 10RM",
+          "50% of 1RM for 10 reps, 75% of 1RM for 6 reps, and 100% of 1RM for max reps",
+          "Three sets of 10 repetitions at a constant 75% of 10RM"
+        ],
+        "correct": 1,
+        "rationale": "The De Lorme program uses three sets of 10 repetitions in a pyramid-type design progressing from light to heavy resistance: 50% of 10RM in Set 1, 75% of 10RM in Set 2, and 100% of 10RM in Set 3. The reverse order (100%, 75%, 50%) describes the Oxford system, while 50%/75%/100% of estimated 1RM with 10, 6, and max reps describes the first three sets of Knight's DAPRE system."
+      },
+      {
+        "id": 2,
+        "q": "Which progression characterizes the Oxford system of rehabilitation resistance training?",
+        "opts": [
+          "Three sets of 10 repetitions progressing from heavy to light (100%, 75%, 50% of 10RM)",
+          "Three sets of 10 repetitions progressing from light to heavy (50%, 75%, 100% of 10RM)",
+          "Four sets adjusted daily based on maximal repetitions completed in Set 3",
+          "Two to three sets of 15 to 20 repetitions at submaximal loads below 50% 1RM"
+        ],
+        "correct": 0,
+        "rationale": "The Oxford system reverses De Lorme's pyramid design by progressing from heavy to light resistance across three sets of 10 repetitions: 100% of the athlete's 10RM in Set 1, 75% in Set 2, and 50% in Set 3."
+      },
+      {
+        "id": 3,
+        "q": "In Knight's daily adjustable progressive resistive exercise (DAPRE) system, how are Set 1, Set 2, and Set 3 prescribed?",
+        "opts": [
+          "10 reps at 50% 10RM, 10 reps at 75% 10RM, and 10 reps at 100% 10RM",
+          "10 reps at 50% estimated 1RM, 6 reps at 75% estimated 1RM, and max reps at 100% estimated 1RM",
+          "15 reps at 50% 1RM, 10 reps at 75% 1RM, and 5 reps at 100% 1RM",
+          "Max reps at 50% 1RM, 6 reps at 75% 1RM, and 1 rep at 100% 1RM"
+        ],
+        "correct": 1,
+        "rationale": "Knight's DAPRE protocol prescribes 10 repetitions at 50% of estimated 1RM in Set 1, 6 repetitions at 75% of estimated 1RM in Set 2, and the maximum number of repetitions at 100% of estimated 1RM in Set 3, which then dictates Set 4 and next-session load adjustments."
+      },
+      {
+        "id": 4,
+        "q": "According to Table 22.2 (DAPRE Protocol), if an athlete performs 8 repetitions during Set 3, what resistance adjustment should be made for Set 4 and for the next exercise session?",
+        "opts": [
+          "Same resistance for Set 4; +5 to 10 lb (2.3 to 4.5 kg) for the next session",
+          "+5 to 10 lb (2.3 to 4.5 kg) for Set 4; +5 to 15 lb (2.3 to 6.8 kg) for the next session",
+          "+10 to 15 lb (4.5 to 6.8 kg) for Set 4; +10 to 20 lb (4.5 to 9 kg) for the next session",
+          "-0 to 5 lb (0 to 2.3 kg) for Set 4; same resistance for the next session"
+        ],
+        "correct": 1,
+        "rationale": "Table 22.2 specifies that 7–10 repetitions in Set 3 warrant an increase of +5 to 10 lb (2.3 to 4.5 kg) for Set 4 and +5 to 15 lb (2.3 to 6.8 kg) for the next exercise session. Performing 5–6 reps keeps Set 4 the same; 11+ reps increases Set 4 by 10–15 lb; 3–4 reps reduces Set 4 by 0–5 lb."
+      },
+      {
+        "id": 5,
+        "q": "Which Set 3 repetition range in the DAPRE protocol indicates that the resistance for Set 4 should remain unchanged while the next session's resistance increases by 5 to 10 lb (2.3 to 4.5 kg)?",
+        "opts": [
+          "0–2 repetitions",
+          "3–4 repetitions",
+          "5–6 repetitions",
+          "7–10 repetitions"
+        ],
+        "correct": 2,
+        "rationale": "Per Table 22.2, completing 5–6 repetitions in Set 3 represents the target zone for maintaining the exact same resistance in Set 4 and progressing by +5 to 10 lb (2.3 to 4.5 kg) in the next exercise session."
+      },
+      {
+        "id": 6,
+        "q": "Why may standardized protocols such as De Lorme, Oxford, and Knight (DAPRE) be insufficient as standalone programs for competitive athletes?",
+        "opts": [
+          "They have not been shown to increase muscular strength",
+          "They may be too strict to allow individualization for athletes in different sports",
+          "They prohibit any eccentric muscle actions during rehabilitation",
+          "They require specialized isokinetic dynamometers unavailable in most weight rooms"
+        ],
+        "correct": 1,
+        "rationale": "Although De Lorme, Oxford, and Knight protocols are established strengthening systems shown to increase muscle strength, the textbook notes they may be too strict to allow sport-specific individualization under the SAID principle."
+      },
+      {
+        "id": 7,
+        "q": "In the patellofemoral rehabilitation application table, how do the maturation–remodeling resistance prescriptions differ between a marathon runner and an Olympic lifter?",
+        "opts": [
+          "Marathon runner: 2–3 x 15–20 at 50–75% 1RM; Olympic lifter: 4–5 x 3–8 at >75% 1RM",
+          "Marathon runner: 4–5 x 3–8 at >75% 1RM; Olympic lifter: 2–3 x 15–20 at 50–75% 1RM",
+          "Both athletes perform 3 x 10 at 100% 10RM to maximize hypertrophy",
+          "Marathon runner performs Romanian deadlifts only, whereas the Olympic lifter avoids all squatting"
+        ],
+        "correct": 0,
+        "rationale": "Applying the SAID principle during the maturation–remodeling phase, the marathon runner performs 2–3 sets of 15–20 repetitions at 50–75% 1RM (muscular endurance), while the Olympic lifter performs 4–5 sets of 3–8 repetitions at >75% 1RM (power and strength)."
+      },
+      {
+        "id": 8,
+        "q": "During the inflammatory response phase of patellofemoral rehabilitation, which quadriceps exercises are prescribed for both the marathon runner and the Olympic lifter?",
+        "opts": [
+          "Pain-free isotonic leg extensions at <=50% 1RM",
+          "Isometric quadriceps contractions at multiple knee angles",
+          "None that require quadriceps activity, as relative rest is needed to reduce inflammation",
+          "Bodyweight lunges and squats within a pain-free range of motion"
+        ],
+        "correct": 2,
+        "rationale": "In the application table for patellofemoral injury, both the marathon runner and the Olympic lifter perform no exercises requiring quadriceps activity during the inflammatory response phase because relative rest of the area is needed to reduce inflammation."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately describe Knight's DAPRE protocol? (Select all that apply)",
+        "opts": [
+          "It involves four sets, with repetitions ranging from 10 down to possibly 1 in the final set",
+          "Set 1 consists of 10 repetitions at 50% of estimated 1RM, and Set 2 consists of 6 repetitions at 75% of estimated 1RM",
+          "Set 3 requires the maximum number of repetitions possible at 100% of estimated 1RM",
+          "Set 4 load is fixed at 50% of estimated 1RM regardless of Set 3 performance",
+          "It allows more manipulation of intensity and volume than the De Lorme or Oxford systems"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "DAPRE uses 4 sets (10 to possibly 1 rep in Set 4), starts with 10 reps at 50% estimated 1RM and 6 reps at 75% estimated 1RM, uses max reps at 100% estimated 1RM in Set 3 to adjust Set 4 and the next session, and allows greater intensity/volume manipulation than De Lorme or Oxford."
+      },
+      {
+        "id": 2,
+        "q": "Which goals and exercises apply to BOTH the marathon runner and the Olympic lifter during the fibroblastic repair phase of patellofemoral rehabilitation? (Select all that apply)",
+        "opts": [
+          "Isometric quadriceps strengthening at full knee extension, progressing to multiple angles",
+          "Progression to pain-free isotonic quadriceps strengthening following sports medicine team consultation",
+          "Continued exercise of adjacent areas (hip extensors, knee flexors, plantar flexors)",
+          "Maximal intensity >75% 1RM Romanian deadlifts and squats",
+          "Submaximal intensity <=50% 1RM"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "During the fibroblastic repair phase, both athletes perform isometric quad strengthening (full extension to multiple angles), progress to pain-free isotonics after team consultation, continue adjacent-area exercise, and train at submaximal intensity (<=50% 1RM). High-intensity (>75% 1RM) RDLs belong to the Olympic lifter's maturation–remodeling phase."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following statements accurately contrast the De Lorme and Oxford systems? (Select all that apply)",
+        "opts": [
+          "Both systems use three sets of 10 repetitions in a pyramid-type design",
+          "De Lorme progresses from light to heavy resistance (50%, 75%, 100% of 10RM)",
+          "Oxford progresses from heavy to light resistance (100%, 75%, 50% of 10RM)",
+          "Oxford uses 1RM percentages whereas De Lorme uses 10RM percentages",
+          "Both protocols have been shown to increase muscle strength"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Both De Lorme and Oxford use 3 x 10 pyramid designs based on 10RM percentages (not 1RM) and both increase strength; De Lorme goes light-to-heavy (50% -> 75% -> 100% 10RM) whereas Oxford goes heavy-to-light (100% -> 75% -> 50% 10RM)."
+      },
+      {
+        "id": 4,
+        "q": "According to the patellofemoral rehabilitation table, which adjacent musculature should be maintained during the inflammatory response phase? (Select all that apply)",
+        "opts": [
+          "Hip extensors",
+          "Knee flexors",
+          "Plantar flexors",
+          "Quadriceps femoris via heavy leg extensions"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "During the inflammatory response phase, quadriceps activity is avoided for relative rest while muscular strength, endurance, or power is maintained in adjacent areas: hip extensors, knee flexors, and plantar flexors."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The strength and conditioning professional should apply the same basic program design principles used for uninjured athletes when designing rehabilitation and reconditioning programs.",
+        "ans": true,
+        "feedback": "True. Section 22.5 emphasizes that many clinical rehab protocols omit sport-specific design variables, so the same resistance and aerobic principles used for uninjured athletes should be applied during rehabilitation and reconditioning."
+      },
+      {
+        "id": 2,
+        "q": "In the De Lorme resistance training protocol, the athlete performs the heaviest set (100% of 10RM) first and reduces the load to 50% of 10RM on the third set.",
+        "ans": false,
+        "feedback": "False. Progressing from heavy to light (100%, 75%, 50% of 10RM) describes the Oxford system; De Lorme progresses from light to heavy (50%, 75%, 100% of 10RM)."
+      },
+      {
+        "id": 3,
+        "q": "If an athlete completes 0 to 2 repetitions during Set 3 of the DAPRE protocol, the resistance should be decreased by 5 to 10 lb (2.3 to 4.5 kg) for both Set 4 and the next exercise session.",
+        "ans": true,
+        "feedback": "True. Table 22.2 specifies a reduction of 5 to 10 lb (2.3 to 4.5 kg) for both Set 4 and the next exercise session when 0–2 repetitions are performed in Set 3."
+      },
+      {
+        "id": 4,
+        "q": "During the maturation–remodeling phase of patellofemoral rehabilitation, both a marathon runner and an Olympic weightlifter should use identical 4–5 x 3–8 repetition schemes at >75% 1RM.",
+        "ans": false,
+        "feedback": "False. Under the SAID principle, the marathon runner uses 2–3 x 15–20 at 50–75% 1RM to build muscular endurance, whereas the Olympic lifter uses 4–5 x 3–8 at >75% 1RM to develop sport-specific power."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The **De Lorme** program progresses from light to heavy across three sets of 10 repetitions, whereas the **Oxford** system reverses that progression from heavy to light.",
+        "targets": [
+          "De Lorme",
+          "Oxford"
+        ],
+        "optionsBank": [
+          "De Lorme",
+          "Oxford",
+          "DAPRE",
+          "SAID",
+          "isokinetic"
+        ],
+        "hint": "Recall the two 3 x 10 pyramid rehabilitation protocols that use 50%, 75%, and 100% of 10RM in opposite orders."
+      },
+      {
+        "id": 2,
+        "statement": "In Knight's **DAPRE** system, the number of repetitions performed at 100% of estimated 1RM during **Set 3** determines the resistance adjustment for Set 4 and the next exercise session.",
+        "targets": [
+          "DAPRE",
+          "Set 3"
+        ],
+        "optionsBank": [
+          "DAPRE",
+          "Set 3",
+          "Oxford",
+          "Set 1",
+          "Set 2"
+        ],
+        "hint": "Think of the 4-set daily adjustable protocol and the maximal-effort set that calibrates subsequent loads."
+      },
+      {
+        "id": 3,
+        "statement": "According to the **SAID** principle, the goal of training dictates program design; thus, a marathon runner emphasizes **muscular endurance** with high repetitions during remodeling, whereas an Olympic lifter emphasizes power with fewer repetitions.",
+        "targets": [
+          "SAID",
+          "muscular endurance"
+        ],
+        "optionsBank": [
+          "SAID",
+          "muscular endurance",
+          "DAPRE",
+          "hypertrophy",
+          "active rest"
+        ],
+        "hint": "Consider the acronym for Specific Adaptation to Imposed Demands and the primary physiological quality needed for distance running."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the De Lorme, Oxford, and Knight (DAPRE) resistance training protocols in terms of set-repetition structure, load progression, and adaptability for athletic rehabilitation.",
+        "model": "Both the De Lorme and Oxford systems use 3 sets of 10 repetitions in a pyramid design based on the athlete's 10RM: De Lorme progresses light-to-heavy (50%, 75%, 100% of 10RM), whereas Oxford reverses this heavy-to-light (100%, 75%, 50% of 10RM). Knight's DAPRE system uses 4 sets based on estimated 1RM (10 reps at 50%, 6 reps at 75%, maximum reps at 100% in Set 3, and a final Set 4 ranging from 10 to possibly 1 rep), using Set 3 performance (Table 22.2) to adjust loads for Set 4 and the next session. While DAPRE allows greater manipulation of intensity and volume than De Lorme or Oxford, all three may be too rigid to fully individualize training to specific sport demands.",
+        "criteria": [
+          "Accurately states 3 x 10 structure and opposite 10RM progressions (50/75/100% vs. 100/75/50%) for De Lorme and Oxford.",
+          "Describes DAPRE's 4-set 1RM structure (50% x 10, 75% x 6, 100% x max reps) and Table 22.2 Set 3-driven adjustments.",
+          "Notes DAPRE's greater volume/intensity flexibility and the shared limitation regarding sport-specific individualization."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Using the SAID principle and the patellofemoral rehabilitation table, contrast how a strength and conditioning professional should design maturation–remodeling resistance training for a marathon runner versus an Olympic weightlifter.",
+        "model": "Under the SAID principle, imposed training demands must match the specific adaptation required by the athlete's sport. During the maturation–remodeling phase of patellofemoral rehabilitation, the marathon runner requires muscular endurance, so training uses 2–3 sets of 15–20 repetitions at 50–75% 1RM, adding lunges, squats (progressing knee ROM), and a gradual return to running. In contrast, the Olympic weightlifter requires high-intensity power, so training uses 4–5 sets of 3–8 repetitions at >75% 1RM, adding Romanian deadlifts and squats with progressive knee ROM at movement speeds approaching competition velocity.",
+        "criteria": [
+          "Defines the SAID principle as matching imposed demands to specific sport adaptations.",
+          "Specifies marathon runner remodeling prescription (2–3 x 15–20, 50–75% 1RM, lunges/squats, return to running).",
+          "Specifies Olympic lifter remodeling prescription (4–5 x 3–8, >75% 1RM, Romanian deadlifts/squats, competition-like speeds)."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary guiding principle when designing an aerobic or anaerobic conditioning program for an injured athlete?",
+        "opts": [
+          "Use only low-intensity steady-state cycling regardless of sport",
+          "Mimic specific sport and metabolic demands as closely as possible while respecting contraindications",
+          "Delay all cardiorespiratory training until the maturation–remodeling phase",
+          "Replace all resistance training with deep-water running"
+        ],
+        "correct": 1,
+        "rationale": "Although no single optimal aerobic rehab program has been established, it is generally accepted that reconditioning should mimic specific sport and metabolic demands as closely as possible using Chapter 17 and 20 guidelines while respecting injury contraindications."
+      },
+      {
+        "id": 2,
+        "q": "Which member of the sports medicine team is identified as the ideal professional to prescribe and supervise the aerobic training portion of an injured athlete's reconditioning program?",
+        "opts": [
+          "Team physician",
+          "Registered dietitian",
+          "Strength and conditioning professional",
+          "Sport psychologist"
+        ],
+        "correct": 2,
+        "rationale": "Because of their background in designing and implementing conditioning exercises for healthy athletes, the strength and conditioning professional is the ideal member of the sports medicine team to prescribe and supervise aerobic reconditioning."
+      },
+      {
+        "id": 3,
+        "q": "When rehabilitating a wrestler from a patellofemoral injury, which conditioning approach best matches the athlete's metabolic demands?",
+        "opts": [
+          "Continuous long, slow distance running only",
+          "Interval training combining aerobic and anaerobic systems",
+          "Strict phosphagen-only single-repetition sprints with 5-minute rests",
+          "Complete cessation of cardiorespiratory conditioning until full clearance"
+        ],
+        "correct": 1,
+        "rationale": "The metabolic demands of wrestling involve a combination of aerobic and anaerobic energy systems, making interval training the most appropriate conditioning approach for a wrestler."
+      },
+      {
+        "id": 4,
+        "q": "How do the metabolic reconditioning priorities differ between a marathon runner and an Olympic lifter recovering from the same patellofemoral injury?",
+        "opts": [
+          "Both require immediate high-volume aerobic endurance training",
+          "The marathon runner prioritizes aerobic fitness immediately, whereas the Olympic lifter focuses on maintaining anaerobic fitness",
+          "The Olympic lifter prioritizes aerobic fitness immediately, whereas the marathon runner focuses on anaerobic intervals",
+          "Neither athlete should perform cardiorespiratory conditioning until full knee ROM returns"
+        ],
+        "correct": 1,
+        "rationale": "For the marathon runner, aerobic fitness is of greatest concern and must be addressed immediately; for the Olympic lifter, the program focuses on maintaining anaerobic fitness."
+      },
+      {
+        "id": 5,
+        "q": "How can an athlete with an acute lower-extremity injury improve or maintain oxygen consumption without stressing the injured limb?",
+        "opts": [
+          "By performing exercise with uninjured body regions, such as upper-extremity exercise on an upper body ergometer",
+          "By performing maximal-intensity plyometrics on the injured leg",
+          "By avoiding all physical activity until the inflammatory phase ends",
+          "By restricting training to passive stretching only"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.5 notes that gains in exercise capacity (such as oxygen consumption) can be made through exercise of other uninjured body regions, such as upper-extremity exercise."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is listed in Section 22.5 as a modified aerobic and anaerobic training device for injured athletes?",
+        "opts": [
+          "Isokinetic dynamometer",
+          "Deep-water running",
+          "Smith machine squat rack",
+          "Manual goniometer"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.5 specifically lists the upper body ergometer, deep-water running, lower extremity cycling, and elliptical machines as options to modify aerobic and anaerobic training."
+      },
+      {
+        "id": 7,
+        "q": "When can strategies to maintain cardiorespiratory fitness be implemented during injury rehabilitation?",
+        "opts": [
+          "Only after the maturation–remodeling phase begins",
+          "Only after the athlete is cleared for full-speed sprinting",
+          "Early in rehabilitation, even during the inflammatory response phase",
+          "Only after two months of fibroblastic repair"
+        ],
+        "correct": 2,
+        "rationale": "Strategies to maintain cardiorespiratory fitness can be implemented early, even during the inflammatory response phase, by minimizing stress to healing tissues while applying relevant stresses to uninjured areas."
+      },
+      {
+        "id": 8,
+        "q": "For a soccer player with an acute right knee injury, why is performing weighted single-leg squats with the uninvolved left lower extremity beneficial?",
+        "opts": [
+          "It directly stretches the healing right knee ligaments",
+          "It eliminates the need for any upper-body conditioning",
+          "Exercises targeting the uninvolved limb can improve muscle strength in the involved limb",
+          "It guarantees immediate clearance for full-contact soccer"
+        ],
+        "correct": 2,
+        "rationale": "When modified to protect the involved right knee, exercises targeting the uninvolved left lower extremity can improve muscle strength in the involved limb (cross-education) while maintaining fitness in uninjured regions."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which conditioning devices are specifically identified in Section 22.5 as options for modifying aerobic and anaerobic training during rehabilitation? (Select all that apply)",
+        "opts": [
+          "Upper body ergometer",
+          "Deep-water running",
+          "Lower extremity cycling",
+          "Elliptical machines",
+          "Weighted sled sprints on concrete"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 22.5 explicitly lists the upper body ergometer, deep-water running, lower extremity cycling, and elliptical machines as practical options for modifying aerobic and anaerobic training."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately reflect metabolic reconditioning for athletes with a patellofemoral injury? (Select all that apply)",
+        "opts": [
+          "Aerobic fitness is of primary concern for a marathon runner and must be addressed immediately",
+          "Interval training is most appropriate for a wrestler due to combined aerobic and anaerobic demands",
+          "An Olympic lifter's conditioning program focuses on maintaining anaerobic fitness",
+          "All three athletes should follow the exact same aerobic endurance volume"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Metabolic demands differ markedly: marathoners need immediate aerobic focus, wrestlers need interval training for mixed aerobic/anaerobic demands, and Olympic lifters focus on maintaining anaerobic fitness."
+      },
+      {
+        "id": 3,
+        "q": "For a soccer player with an acute right knee injury, which training strategies are appropriate while protecting the healing knee? (Select all that apply)",
+        "opts": [
+          "Upper-extremity resistance and conditioning exercises",
+          "Modified single-leg exercises (e.g., weighted single-leg squat) on the uninvolved left leg",
+          "Early cardiorespiratory maintenance strategies during the inflammatory response phase",
+          "Unmodified bilateral maximal depth jumps to test knee stability"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The athlete can perform upper-extremity exercises, modified uninvolved left lower-extremity exercises (which can also improve strength in the involved limb), and early cardiorespiratory maintenance while protecting the injured right knee."
+      },
+      {
+        "id": 4,
+        "q": "Which principles guide the strength and conditioning professional when designing conditioning programs for injured athletes? (Select all that apply)",
+        "opts": [
+          "Mimic specific sport and metabolic demands as closely as possible",
+          "Apply prescription guidelines from Chapters 17 and 20 while respecting injury contraindications",
+          "Minimize initial stress to healing tissues while applying relevant stresses to uninjured areas",
+          "Prohibit all exercise of uninjured body regions until full healing occurs"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Conditioning should mimic sport/metabolic demands, integrate Chapter 17 and 20 guidelines around contraindications, and protect healing tissues while stressing uninjured regions."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Research has already determined a single universal aerobic training program that is optimal for all athletes in the rehabilitation setting.",
+        "ans": false,
+        "feedback": "False. Section 22.5 explicitly states that research has yet to determine an optimal aerobic training program for use in the rehabilitation setting; instead, programs should mimic specific sport and metabolic demands."
+      },
+      {
+        "id": 2,
+        "q": "Gains in exercise capacity, such as improved oxygen consumption, can be achieved by exercising uninjured body regions like the upper extremities.",
+        "ans": true,
+        "feedback": "True. While specificity is important, exercising uninjured regions (e.g., upper-extremity exercise) can produce gains in exercise capacity such as oxygen consumption."
+      },
+      {
+        "id": 3,
+        "q": "Cardiorespiratory fitness maintenance should be postponed until the inflammatory response phase has completely resolved.",
+        "ans": false,
+        "feedback": "False. Strategies to maintain cardiorespiratory fitness can be implemented early—even during the inflammatory response phase—by stressing uninjured areas while minimizing stress to healing tissues."
+      },
+      {
+        "id": 4,
+        "q": "Resistance training exercises targeting the uninvolved limb can improve muscle strength in the injured (involved) limb.",
+        "ans": true,
+        "feedback": "True. Section 22.5 notes that exercises targeting the uninvolved limb (e.g., modified single-leg squats on the uninjured leg) can improve muscle strength in the involved limb."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "When rehabilitating a wrestler from a patellofemoral injury, **interval training** is most appropriate because wrestling requires a combination of **aerobic and anaerobic** energy systems.",
+        "targets": [
+          "interval training",
+          "aerobic and anaerobic"
+        ],
+        "optionsBank": [
+          "interval training",
+          "aerobic and anaerobic",
+          "upper body ergometer",
+          "purely phosphagen",
+          "relative rest"
+        ],
+        "hint": "Think about the training method that bridges mixed metabolic demands in combat sports."
+      },
+      {
+        "id": 2,
+        "statement": "Modified conditioning options for injured athletes include the **upper body ergometer**, **deep-water running**, lower extremity cycling, and elliptical machines.",
+        "targets": [
+          "upper body ergometer",
+          "deep-water running"
+        ],
+        "optionsBank": [
+          "upper body ergometer",
+          "deep-water running",
+          "isokinetic dynamometer",
+          "DAPRE",
+          "plyometric depth jump"
+        ],
+        "hint": "Recall the non-weight-bearing or upper-body modalities listed in Section 22.5."
+      },
+      {
+        "id": 3,
+        "statement": "For a soccer player with an acute right knee injury, modified exercises performed by the **uninvolved** left leg can improve muscle strength in the **involved** right leg.",
+        "targets": [
+          "uninvolved",
+          "involved"
+        ],
+        "optionsBank": [
+          "uninvolved",
+          "involved",
+          "antagonist",
+          "proximal",
+          "distal"
+        ],
+        "hint": "Consider the contralateral cross-education effect between the healthy and injured limbs."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Contrast the metabolic reconditioning priorities for a marathon runner, a wrestler, and an Olympic weightlifter who are each recovering from a patellofemoral injury.",
+        "model": "Even with the same patellofemoral diagnosis, conditioning must mimic each sport's specific metabolic demands. For the marathon runner, aerobic fitness is the primary concern and must be addressed immediately (e.g., via modified low-impact aerobic modalities). For the wrestler, whose sport relies on both aerobic and anaerobic systems, interval training is most appropriate. For the Olympic weightlifter, the conditioning program should focus on maintaining anaerobic fitness rather than high-volume aerobic endurance.",
+        "criteria": [
+          "Identifies immediate aerobic fitness priority for the marathon runner.",
+          "Specifies interval training for the wrestler's combined aerobic and anaerobic demands.",
+          "Identifies anaerobic fitness maintenance for the Olympic weightlifter."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how a strength and conditioning professional can maintain cardiorespiratory fitness and lower-body strength during the inflammatory response phase for a soccer player with an acute right knee injury.",
+        "model": "Even during the inflammatory response phase, the athlete should minimize stress to the healing right knee while applying relevant training stresses to uninjured regions. Cardiorespiratory fitness can be maintained using non-impact or upper-body modalities such as an upper body ergometer or deep-water running (as tolerated and cleared) to improve or preserve oxygen consumption. For strength, the athlete can perform upper-extremity resistance training and modified uninvolved left lower-extremity exercises (such as weighted single-leg squats) positioned to protect the involved right knee, which can also improve muscle strength in the involved limb.",
+        "criteria": [
+          "States that cardiorespiratory maintenance can begin during the inflammatory phase by stressing uninjured areas.",
+          "Suggests appropriate modified conditioning devices (e.g., upper body ergometer) and explains oxygen consumption maintenance.",
+          "Explains upper-extremity and modified uninvolved left-leg resistance training (e.g., weighted single-leg squat) and its strength benefit for the involved limb."
+        ]
+      }
+    ]
+  }
+}

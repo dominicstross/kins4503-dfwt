@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "4",
+    "section": "4.8",
+    "ch": "4",
+    "mod": "4.8",
+    "moduleTitle": "4.8 Adaptations in the Endocrine System"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Endocrine Gland Training, Motor Unit Demand, and Adaptation Sites",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Endocrine Gland Training and Motor Unit Support</h2><p>Although organs such as <strong>muscle</strong> and <strong>connective tissue</strong> are the ultimate targets of most resistance training programs, many adaptations occur within the <strong>endocrine system</strong> as well. In other words, when an individual trains muscles, <strong>endocrine glands are also being trained</strong>. However, the involvement of any specific endocrine gland depends on how much support is needed by that gland’s secretions to support the <strong>activated motor units</strong>.</p><p>Exercise selection and activated muscle mass determine whether glandular secretion must rise above baseline. For example, if an athlete performs <strong>wrist curls for sets of 15</strong>, it is doubtful that any endocrine gland will be stimulated to increase hormone release, because the <strong>normal homeostatic concentration</strong> of hormones circulating in the blood is sufficient to meet the needs of such a minor muscle group exercise. Nevertheless, <strong>local receptors</strong> are upregulated in the involved muscle tissue to meet the demands of the motor units recruited for that exercise. Overall, endocrine adaptations are tied directly to changes in the target organs and the toleration of exercise stress.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Small-muscle isolation exercises (such as wrist curls for sets of 15) do not require elevated systemic glandular secretion, yet they still stimulate local receptor upregulation in the active fibers. Exercises that recruit larger motor unit pools impose greater secretory demand on endocrine glands.</p></div><h2>Ten Potential Sites of Endocrine System Adaptation</h2><p>Because the endocrine signaling cascade spans synthesis, transport, clearance, receptor binding, and nuclear transcription, the potential for adaptation across the endocrine system is substantial. The textbook identifies ten distinct sites and mechanisms where adaptations can occur:</p><table class=\"data-table\"><thead><tr><th>Adaptation Level</th><th>Specific Endocrine Adaptation Mechanism</th><th>Physiological Significance</th></tr></thead><tbody><tr><td><strong>Glandular Synthesis &amp; Storage</strong></td><td>Amount of synthesis and storage of hormones; change in the content and sometimes size of secretory cells in the gland</td><td>Determines glandular capacity to manufacture, store, and supply hormones under stress</td></tr><tr><td><strong>Circulatory Transport &amp; Fluid</strong></td><td>Transport of hormones via binding proteins; blood-to-tissue fluid shift occurring with exercise stress</td><td>Governs bioavailability, plasma-to-tissue movement, and circulating concentration</td></tr><tr><td><strong>Clearance &amp; Degradation</strong></td><td>Time needed for clearance of hormones through liver and other tissues; amount of hormonal degradation over time</td><td>Controls how long active hormones remain available in circulation</td></tr><tr><td><strong>Target-Cell Receptors</strong></td><td>How many receptors are in the tissue; how tightly the hormone binds to its receptor (receptor affinity—an uncommon response to exercise training)</td><td>Modulates target-tissue responsiveness; receptor number adapts far more commonly than affinity</td></tr><tr><td><strong>Intracellular &amp; Nuclear Signaling</strong></td><td>Magnitude of the signal sent to the cell nucleus by the H-RC or secondary messenger; degree of interaction with the cell nucleus</td><td>Dictates how much muscle protein is produced in response to the hormonal signal</td></tr></tbody></table>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Homeostatic Control in Acute Stress vs. Chronic Resistance Training",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Homeostatic Control as an Endocrine Strategy</h2><p>Hormones are secreted in response to a need for <strong>homeostatic control</strong> in the body. Rather than acting arbitrarily, the endocrine system functions as part of an overall physiological strategy to bring bodily functions back into their <strong>normal range</strong> following disruption.</p><h2>Acute Resistance Exercise Stress vs. Chronic Resistance Training</h2><p>The homeostatic mechanisms controlled by the endocrine system operate across two distinct timescales: they can be activated in response to an <strong>acute (immediate) resistance exercise stress</strong>, or they can be altered by <strong>chronic (over longer periods of time) resistance training</strong>. The magnitude and pattern of hormonal concentration shifts differ markedly between these two timescales:</p><table class=\"data-table\"><thead><tr><th>Timescale</th><th>Hormonal Concentration Pattern</th><th>Primary Physiological Role</th></tr></thead><tbody><tr><td><strong>Acute (Immediate) Resistance Exercise Stress</strong></td><td><strong>Sharp increase or decrease</strong> in hormonal concentrations</td><td>Rapidly regulates an immediate physiological variable, such as <strong>blood glucose level</strong>, to restore homeostasis</td></tr><tr><td><strong>Chronic (Long-Term) Resistance Training</strong></td><td><strong>More subtle increase or decrease</strong> in chronic resting hormonal concentrations</td><td>Reflects long-term endocrine recalibration and improved toleration of exercise stress</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>When evaluating blood biomarkers in athletes, distinguish acute post-workout spikes or drops (sharp homeostatic adjustments to immediate metabolic stress) from long-term resting baselines, which typically show only subtle shifts even after months of structured resistance training.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Endocrine Gland Training",
+      "def": "Adaptations occurring within endocrine glands alongside muscle and connective tissue when resistance training demands glandular secretions to support activated motor units."
+    },
+    {
+      "term": "Local Receptor Upregulation",
+      "def": "An increase in hormone receptors within active muscle tissue to meet motor unit demands even when systemic glandular release does not increase (e.g., during wrist curls for sets of 15)."
+    },
+    {
+      "term": "Receptor Affinity",
+      "def": "How tightly a hormone binds to its receptor; noted as an uncommon adaptation response to exercise training compared with changes in receptor number."
+    },
+    {
+      "term": "Tissue Clearance Rate",
+      "def": "The time needed for the clearance of hormones through the liver and other tissues, influencing circulating hormone availability."
+    },
+    {
+      "term": "Homeostatic Control",
+      "def": "The endocrine strategy of secreting hormones to bring physiological functions back into normal range following exercise stress."
+    },
+    {
+      "term": "Acute vs. Chronic Hormonal Responses",
+      "def": "Acute resistance exercise stress produces sharp increases or decreases in hormone concentrations to regulate variables like glucose level, whereas chronic resistance training typically produces more subtle shifts in resting hormonal concentrations."
+    }
+  ]
+}

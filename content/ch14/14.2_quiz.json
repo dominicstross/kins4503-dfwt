@@ -1,0 +1,801 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which term describes the range of possible movement about a joint and its surrounding muscles during a passive movement with no voluntary muscular activity?",
+        "opts": [
+          "Dynamic flexibility",
+          "Static flexibility",
+          "Functional mobility",
+          "Plasticity"
+        ],
+        "correct": 1,
+        "rationale": "Static flexibility is defined as the range of possible movement about a joint and its surrounding muscles during a passive movement, requiring no voluntary muscular activity and driven by an external force such as gravity, a partner, or a machine. Dynamic flexibility and mobility require voluntary muscular actions, while plasticity is a connective tissue property."
+      },
+      {
+        "id": 2,
+        "q": "In static flexibility, what provides the force required to produce the stretch?",
+        "opts": [
+          "Voluntary agonist contraction",
+          "Intrafusal fiber activation",
+          "An external force such as gravity, a partner, or a machine",
+          "Antagonist reciprocal contraction"
+        ],
+        "correct": 2,
+        "rationale": "Static flexibility requires no voluntary muscular activity; instead, an external force such as gravity, a partner, or a machine supplies the force for the stretch."
+      },
+      {
+        "id": 3,
+        "q": "How does dynamic range of motion (ROM) generally compare to static ROM?",
+        "opts": [
+          "Dynamic ROM is generally greater than static ROM",
+          "Static ROM is always twice as large as dynamic ROM",
+          "Dynamic ROM is identical to static ROM in all joints",
+          "Dynamic ROM is always smaller than static ROM"
+        ],
+        "correct": 0,
+        "rationale": "The textbook explicitly states that dynamic ROM is generally greater than static ROM, although the relationship between the two remains largely unresolved."
+      },
+      {
+        "id": 4,
+        "q": "Why does the textbook emphasize 'mobility' over viewing flexibility in isolation?",
+        "opts": [
+          "Mobility eliminates the need for balance or postural control",
+          "Normal passive ROM does not guarantee normal movement, whereas mobility integrates control, coordination, and force through ROM",
+          "Mobility only measures passive joint angles without muscular involvement",
+          "Mobility guarantees that the most flexible athlete will win"
+        ],
+        "correct": 1,
+        "rationale": "Normal ROM cannot guarantee normal movement. Mobility frames flexibility as a dynamic quality integrating balance coordination, postural control coordination, perception, motor control, and force production through any demonstrated ROM."
+      },
+      {
+        "id": 5,
+        "q": "What should be the primary aim of flexibility training for an athlete?",
+        "opts": [
+          "Maximizing flexibility across every joint regardless of sport",
+          "Optimizing flexibility in relation to the specific activity",
+          "Eliminating all passive stretching from training",
+          "Achieving hyperflexibility in the spine and hips"
+        ],
+        "correct": 1,
+        "rationale": "The most flexible athlete is not always the most successful; therefore, optimizing flexibility in relation to the specific activity rather than simply maximizing flexibility is the main aim of training."
+      },
+      {
+        "id": 6,
+        "q": "How can developing greater ROM serve as the 'missing link' in an athlete's power program?",
+        "opts": [
+          "It reduces the athlete's total muscle mass",
+          "It eliminates the need for eccentric contractions",
+          "It allows force to be applied over a greater ROM, extending force-application time and increasing impulse",
+          "It converts fast-twitch fibers into slow-twitch fibers"
+        ],
+        "correct": 2,
+        "rationale": "Applying force over a greater ROM extends the time over which the athlete can apply force, which increases impulse and contributes to enhanced performance in a range of sports."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following best describes the relationship between flexibility extremes and injury risk?",
+        "opts": [
+          "Only inflexibility increases injury risk",
+          "Only hyperflexibility increases injury risk",
+          "Both inflexibility and hyperflexibility, as well as flexibility imbalances, can increase injury risk",
+          "Neither inflexibility nor hyperflexibility affects injury risk"
+        ],
+        "correct": 2,
+        "rationale": "Both inflexibility and hyperflexibility can result in higher risks of injury, and an imbalance in flexibility can also predispose an individual to an increased risk of injury."
+      },
+      {
+        "id": 8,
+        "q": "What must be developed in tandem with enhanced ROM to ensure an athlete is optimally prepared for performance?",
+        "opts": [
+          "Passive joint laxity",
+          "The kinetic and kinematic force patterns required through that ROM",
+          "Complete elimination of muscle bulk",
+          "Static balance with eyes closed only"
+        ],
+        "correct": 1,
+        "rationale": "Strength and conditioning professionals should look at both the optimal ROM required and the kinetic/kinematic force patterns required through that ROM, developing them in tandem."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following aspects are integrated into the concept of mobility? (Select all that apply)",
+        "opts": [
+          "Balance coordination",
+          "Postural control coordination",
+          "Perception",
+          "Complete absence of voluntary muscular activity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Mobility entails active movement and integrates balance coordination, postural control coordination, perception, control, and force through ROM. Absence of voluntary muscular activity characterizes static flexibility, not mobility."
+      },
+      {
+        "id": 2,
+        "q": "Which external forces can provide the force for a static flexibility stretch? (Select all that apply)",
+        "opts": [
+          "Gravity",
+          "A partner",
+          "A machine",
+          "Voluntary concentric agonist contraction"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Static flexibility requires no voluntary muscular activity; gravity, a partner, or a machine provides the external force for the stretch."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately reflect the relationship between flexibility and athletic performance? (Select all that apply)",
+        "opts": [
+          "The most flexible athlete is not always the most successful",
+          "Enhanced ROM without appropriate motor control can never maximize performance",
+          "Greater ROM can help athletes assume key technical positions required for their sport",
+          "Direct transfer between static flexibility measures and sport performance is firmly established"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The most flexible athlete is not always the most successful, enhanced ROM without motor control cannot maximize performance, and greater ROM helps achieve key technical positions. Direct transfer between static flexibility and sport performance cannot be determined."
+      },
+      {
+        "id": 4,
+        "q": "Which conditions can elevate an athlete's risk of injury according to Section 14.2? (Select all that apply)",
+        "opts": [
+          "Inflexibility",
+          "Hyperflexibility",
+          "An imbalance in flexibility",
+          "Optimizing sport-specific ROM with motor control"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Inflexibility, hyperflexibility, and flexibility imbalances all increase injury risk, whereas optimizing sport-specific ROM with motor control prepares the athlete safely."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The direct transfer between measures of static flexibility and sport performance is well established in exercise science.",
+        "ans": false,
+        "feedback": "False. The relationship between static and dynamic ROM remains largely unresolved, normal motion cannot guarantee normal movement, and the direct transfer between static flexibility measures and sport performance cannot be determined."
+      },
+      {
+        "id": 2,
+        "q": "Dynamic flexibility requires voluntary muscular actions during active movements.",
+        "ans": true,
+        "feedback": "True. Dynamic flexibility refers to the available ROM during active movements and therefore requires voluntary muscular actions."
+      },
+      {
+        "id": 3,
+        "q": "In all sports, maximizing joint flexibility beyond sport-specific demands guarantees superior athletic performance.",
+        "ans": false,
+        "feedback": "False. The most flexible athlete is not always the most successful; optimizing flexibility for the specific activity is the goal, and hyperflexibility can actually increase injury risk."
+      },
+      {
+        "id": 4,
+        "q": "Applying force over a greater ROM can increase impulse by extending the time over which the athlete applies force.",
+        "ans": true,
+        "feedback": "True. Greater ROM can extend the duration of force application, thereby increasing impulse and contributing to power performance."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The degree of movement that occurs at a joint is called the **range of motion (ROM)**, and **static flexibility** measures passive movement without voluntary muscular activity.",
+        "targets": [
+          "range of motion (ROM)",
+          "static flexibility"
+        ],
+        "optionsBank": [
+          "range of motion (ROM)",
+          "static flexibility",
+          "dynamic flexibility",
+          "plasticity",
+          "stretch tolerance"
+        ],
+        "hint": "Distinguish the joint movement measure from passive flexibility."
+      },
+      {
+        "id": 2,
+        "statement": "Because normal ROM does not guarantee normal movement, **mobility** integrates **balance coordination**, postural control coordination, and perception with active ROM.",
+        "targets": [
+          "mobility",
+          "balance coordination"
+        ],
+        "optionsBank": [
+          "mobility",
+          "balance coordination",
+          "fibrosis",
+          "static flexibility",
+          "elasticity"
+        ],
+        "hint": "Think of the dynamic quality that frames flexibility as controlled movement."
+      },
+      {
+        "id": 3,
+        "statement": "Applying force over a greater ROM can increase **impulse** by extending the **time** over which the athlete can apply force.",
+        "targets": [
+          "impulse",
+          "time"
+        ],
+        "optionsBank": [
+          "impulse",
+          "time",
+          "fibrosis",
+          "hyperflexibility",
+          "static ROM"
+        ],
+        "hint": "Recall the mechanical link between extended ROM and power production."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why a strength and conditioning coach should focus on developing 'mobility' and sport-specific ROM rather than simply maximizing an athlete's static flexibility.",
+        "model": "Normal passive ROM does not guarantee normal active movement, and the direct transfer between static flexibility measures and sport performance cannot be determined. Mobility frames flexibility as a dynamic quality that integrates balance coordination, postural control coordination, perception, and motor control with force production through the available ROM. Because the most flexible athlete is not always the most successful—and both hyperflexibility and flexibility imbalances increase injury risk—training should optimize sport-specific ROM alongside the kinetic and kinematic force patterns required by the sport.",
+        "criteria": [
+          "Distinguishes static flexibility (passive) from mobility (active movement integrating balance, postural control, perception, and force).",
+          "Notes that normal ROM does not guarantee normal movement and static flexibility transfer is undetermined.",
+          "Explains that the goal is optimizing sport-specific ROM rather than maximizing flexibility, noting hyperflexibility/imbalance injury risks."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how increasing functional ROM can enhance an athlete's power output during sport movements.",
+        "model": "Developing greater usable ROM allows an athlete to assume key technical sport positions and apply force over a longer path. By extending the distance and time over which the athlete applies force to the ground or an implement, the athlete increases impulse, which directly enhances power-dependent sport performance—provided that kinetic and kinematic force patterns and motor control are trained in tandem with the increased ROM.",
+        "criteria": [
+          "Identifies that greater ROM allows force application over a larger movement range.",
+          "Explains that extending force-application time increases impulse.",
+          "Emphasizes that force patterns and motor control must be developed in tandem with ROM."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which type of joint allows movement in all anatomical planes and has the greatest ROM of all joints?",
+        "opts": [
+          "Ellipsoidal joint (e.g., wrist)",
+          "Modified hinge joint (e.g., knee)",
+          "Ball-and-socket joint (e.g., hip and shoulder)",
+          "Plane gliding joint"
+        ],
+        "correct": 2,
+        "rationale": "Ball-and-socket joints, such as the hip and shoulder, move in all anatomical planes and have the greatest ROM of all joints, exceeding ellipsoidal (wrist) and modified hinge (knee) joints."
+      },
+      {
+        "id": 2,
+        "q": "Which joint is classified as an ellipsoidal joint that primarily allows movement in the sagittal and frontal planes?",
+        "opts": [
+          "Shoulder",
+          "Hip",
+          "Wrist",
+          "Knee"
+        ],
+        "correct": 2,
+        "rationale": "The wrist is an ellipsoidal joint (an oval-shaped condyle fitting into an elliptical cavity) primarily allowing movement in the sagittal and frontal planes, with significantly less ROM than the shoulder or hip."
+      },
+      {
+        "id": 3,
+        "q": "What is fibrosis as described in the context of aging and flexibility?",
+        "opts": [
+          "An acute increase in stretch tolerance after warm-up",
+          "A process in which fibrous connective tissue replaces degenerating muscle fibers",
+          "The ability of tendon to return to resting length",
+          "Hypertrophy of Type II muscle fibers from resistance training"
+        ],
+        "correct": 1,
+        "rationale": "Older individuals undergo fibrosis, in which fibrous connective tissue replaces degenerating muscle fibers, largely due to inactivity and using less of the available ROM."
+      },
+      {
+        "id": 4,
+        "q": "Which connective tissue property refers to the tendency to assume a new and greater length after a passive stretch?",
+        "opts": [
+          "Elasticity",
+          "Plasticity",
+          "Fibrosis",
+          "Viscosity"
+        ],
+        "correct": 1,
+        "rationale": "Plasticity is the tendency to assume a new and greater length after a passive stretch, whereas elasticity is the ability to return to original resting length after a passive stretch."
+      },
+      {
+        "id": 5,
+        "q": "What is 'stretch tolerance'?",
+        "opts": [
+          "The maximum load a tendon can bear before tearing",
+          "The ability to tolerate the discomfort of stretching",
+          "The duration a muscle spindle remains silent",
+          "The ratio of agonist to antagonist strength"
+        ],
+        "correct": 1,
+        "rationale": "Stretch tolerance is the ability to tolerate the discomfort of stretching; regular stretching increases stretch tolerance, permitting further increases in flexibility."
+      },
+      {
+        "id": 6,
+        "q": "Where is the control of an athlete's ROM ultimately held?",
+        "opts": [
+          "Exclusively within the joint capsule and skin",
+          "At the level of the central and peripheral nervous system",
+          "Only within the sarcomere length of extrafusal fibers",
+          "Solely in the viscosity of synovial fluid"
+        ],
+        "correct": 1,
+        "rationale": "The control of an athlete's ROM is ultimately held at the level of the central and peripheral nervous system (via afferent and efferent reflexive and conscious mechanisms) and less by structural elements."
+      },
+      {
+        "id": 7,
+        "q": "Under what condition can heavy resistance training actually DECREASE joint ROM?",
+        "opts": [
+          "When performed through a full available ROM",
+          "When exercises develop both agonist and antagonist muscles",
+          "When heavy resistance training is performed with limited ROM during the exercises",
+          "When paired with postpractice static stretching"
+        ],
+        "correct": 2,
+        "rationale": "Heavy resistance training with limited ROM during the exercises may decrease ROM. To prevent loss of ROM, athletes should train both agonist and antagonist muscles through the full available ROM."
+      },
+      {
+        "id": 8,
+        "q": "How can excessive muscle bulk affect flexibility in strength and power athletes?",
+        "opts": [
+          "It always increases joint ROM by pushing bones apart",
+          "It can mechanically impede joint movement, such as large biceps/deltoids hindering front squat or power clean racking",
+          "It eliminates the need for warm-up before stretching",
+          "It prevents fibrosis in all muscle groups"
+        ],
+        "correct": 1,
+        "rationale": "A significant increase in muscle bulk may impede joint movement—for instance, large biceps and deltoids can make it difficult to stretch the triceps, rack a power clean, or hold a bar in the front squat."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors affecting flexibility CANNOT be altered by training? (Select all that apply)",
+        "opts": [
+          "Joint structure",
+          "Age",
+          "Sex",
+          "Stretch tolerance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Training cannot alter joint structure, age, or sex, whereas stretch tolerance, neural control, resistance training ROM, and activity level can be manipulated."
+      },
+      {
+        "id": 2,
+        "q": "Which body tissues can influence or limit joint ROM? (Select all that apply)",
+        "opts": [
+          "Muscle tissue and the musculotendinous unit",
+          "Tendons and ligaments",
+          "Fascial sheaths and joint capsules",
+          "Skin"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Muscle tissue, the musculotendinous unit, tendons, ligaments, fascial sheaths, joint capsules, and skin may all limit ROM."
+      },
+      {
+        "id": 3,
+        "q": "Which practices help prevent loss of ROM during a resistance training program? (Select all that apply)",
+        "opts": [
+          "Performing exercises that develop both agonist and antagonist muscles",
+          "Exercising through the full available ROM of the involved joints",
+          "Restricting all heavy lifts to partial quarter-range movements",
+          "Integrating resistance training as an adjunct to stretching"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Developing both agonist and antagonist muscles and exercising through the full available ROM prevents ROM loss and allows resistance training to serve as an effective adjunct to stretching."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about age, sex, and activity level are supported by Section 14.2? (Select all that apply)",
+        "opts": [
+          "Young people tend to be more flexible than older people",
+          "Females tend to be more flexible than males",
+          "Older adults can still improve flexibility with appropriate exercise despite fibrosis",
+          "General physical activity alone improves flexibility without stretching or full-ROM movements"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Young people and females tend to be more flexible, and older adults can improve flexibility with exercise. However, activity level alone does not improve flexibility unless stretching or full-ROM exercises are included."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The knee is a modified hinge joint that moves primarily in the sagittal plane and has less ROM than the wrist or shoulder.",
+        "ans": true,
+        "feedback": "True. The knee is a modified hinge joint with movement primarily in the sagittal plane, giving it less ROM than either ball-and-socket joints (hip/shoulder) or the ellipsoidal wrist joint."
+      },
+      {
+        "id": 2,
+        "q": "Elasticity is the tendency of connective tissue to assume a new and greater length after a passive stretch.",
+        "ans": false,
+        "feedback": "False. Elasticity is the ability to return to original resting length after a passive stretch; plasticity is the tendency to assume a new and greater length after a passive stretch."
+      },
+      {
+        "id": 3,
+        "q": "Reducing muscle bulk is always recommended for shot putters and American football offensive linemen if it slightly restricts shoulder ROM.",
+        "ans": false,
+        "feedback": "False. For large power athletes like shot putters and offensive linemen, the need for large muscles may supersede the need for extreme joint mobility, making bulk reduction inadvisable."
+      },
+      {
+        "id": 4,
+        "q": "Simply being physically active automatically increases flexibility even if no stretching or full-ROM exercises are performed.",
+        "ans": false,
+        "feedback": "False. Activity level alone does not improve flexibility; stretching exercises or exercises requiring the body to move through a full ROM are essential to maintain or increase joint flexibility."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Older individuals undergo **fibrosis**, a process in which **fibrous connective tissue** replaces degenerating muscle fibers.",
+        "targets": [
+          "fibrosis",
+          "fibrous connective tissue"
+        ],
+        "optionsBank": [
+          "fibrosis",
+          "fibrous connective tissue",
+          "elasticity",
+          "plasticity",
+          "hypertrophy"
+        ],
+        "hint": "Recall the age-related tissue change linked to inactivity."
+      },
+      {
+        "id": 2,
+        "statement": "Connective tissue **elasticity** is the ability to return to original resting length after a passive stretch, whereas **plasticity** is the tendency to assume a new and greater length.",
+        "targets": [
+          "elasticity",
+          "plasticity"
+        ],
+        "optionsBank": [
+          "elasticity",
+          "plasticity",
+          "stretch tolerance",
+          "fibrosis",
+          "mobility"
+        ],
+        "hint": "Contrast the two mechanical properties of connective tissue."
+      },
+      {
+        "id": 3,
+        "statement": "Control of an athlete's ROM is ultimately held at the level of the **central and peripheral nervous system** via afferent and **efferent** mechanisms.",
+        "targets": [
+          "central and peripheral nervous system",
+          "efferent"
+        ],
+        "optionsBank": [
+          "central and peripheral nervous system",
+          "efferent",
+          "joint capsule",
+          "muscle bulk",
+          "ligaments"
+        ],
+        "hint": "Identify the primary neural regulator of attainable ROM."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare how elasticity, plasticity, stretch tolerance, and neural control interact to determine an athlete's attainable ROM.",
+        "model": "Elasticity allows connective tissues to return to their original resting length after a passive stretch, whereas plasticity allows them to assume a new, greater length, which stretching programs seek to exploit. Beyond tissue mechanics, stretch tolerance—the ability to tolerate stretching discomfort—increases with regular stretching so athletes can sustain greater stretch loads. Ultimately, however, attainable ROM is governed primarily by the central and peripheral nervous system through afferent and efferent reflexive and conscious pathways.",
+        "criteria": [
+          "Accurately defines elasticity (return to resting length) and plasticity (new, greater length).",
+          "Explains stretch tolerance as tolerating stretch discomfort, which improves with regular stretching.",
+          "Identifies central and peripheral nervous system afferent/efferent control as the ultimate regulator of ROM."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how resistance training and muscle bulk can either enhance or restrict joint ROM, and how a coach should manage these factors for different athletes.",
+        "model": "A well-designed resistance training program performed through full available ROM and balancing agonist and antagonist muscles can increase flexibility and force capacity through that ROM. Conversely, heavy resistance training with limited ROM can reduce flexibility, and large muscle bulk (e.g., large biceps and deltoids) can mechanically impede movements like triceps stretching, racking a power clean, or holding a front squat. Coaches should evaluate sport demands: where mass is paramount (shot putters, offensive linemen), bulk supersedes extreme mobility, whereas in ROM-critical sports, full-ROM balanced lifting and bulk management are prioritized.",
+        "criteria": [
+          "States that full-ROM, agonist-antagonist balanced lifting increases flexibility, whereas limited-ROM heavy lifting decreases it.",
+          "Gives a concrete example of muscle bulk impeding ROM (biceps/deltoids affecting triceps stretch, power clean rack, or front squat).",
+          "Explains sport-specific trade-offs (e.g., offensive linemen/shot putters vs. high-ROM sports)."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How long do the acute, transient improvements in ROM typically last after a single stretching session?",
+        "opts": [
+          "Exactly 7 days",
+          "From 3 minutes to 24 hours",
+          "At least 5 weeks",
+          "Less than 30 seconds"
+        ],
+        "correct": 1,
+        "rationale": "Acute effects of stretching on ROM are transient—greatest immediately after the session—and decline with significant improvements lasting from 3 minutes to 24 hours."
+      },
+      {
+        "id": 2,
+        "q": "What minimum frequency and duration of a dedicated flexibility program has been shown to significantly improve flexibility?",
+        "opts": [
+          "Once every two weeks for 2 weeks",
+          "Twice per week for a minimum of 5 weeks",
+          "Five times per week for 1 week",
+          "Once per month for 6 months"
+        ],
+        "correct": 1,
+        "rationale": "Stretching twice per week for a minimum of five weeks has been shown to significantly improve flexibility."
+      },
+      {
+        "id": 3,
+        "q": "What static stretch hold duration is generally recommended, beyond which diminishing returns occur?",
+        "opts": [
+          "2 to 5 seconds",
+          "15 to 30 seconds (with diminishing returns beyond 30 seconds)",
+          "90 to 120 seconds",
+          "3 to 5 minutes per muscle"
+        ],
+        "correct": 1,
+        "rationale": "A duration of 15 to 30 seconds is generally recommended and outperforms shorter holds; evidence supports 30 seconds and suggests diminishing returns beyond 30 seconds."
+      },
+      {
+        "id": 4,
+        "q": "Within what time window after practice or competition should postpractice stretching be performed to capitalize on elevated muscle temperature?",
+        "opts": [
+          "Within 5 to 10 minutes",
+          "2 to 3 hours later",
+          "The following morning without warm-up",
+          "Immediately before the pregame meal"
+        ],
+        "correct": 0,
+        "rationale": "Postpractice stretching should be performed within 5 to 10 minutes after practice or competition while body and muscle temperature remain elevated, increasing collagen elasticity."
+      },
+      {
+        "id": 5,
+        "q": "Which symptoms should coaches monitor for during stretching because neural and vascular structures are placed under stretch?",
+        "opts": [
+          "Mild muscle warmth and perspiration",
+          "Loss of sensation or radiating pain",
+          "Increased heart rate during warm-up",
+          "Mild discomfort at the end of ROM"
+        ],
+        "correct": 1,
+        "rationale": "Static stretches should be held at mild discomfort (not pain), and because neural and vascular structures are stretched, athletes must be monitored for loss of sensation or radiating pain."
+      },
+      {
+        "id": 6,
+        "q": "Where are muscle spindles located, and what stimulus triggers the stretch reflex?",
+        "opts": [
+          "Near the musculotendinous junction; triggered by slow static holds",
+          "Within intrafusal muscle fibers parallel to extrafusal fibers; triggered by rapid stretching",
+          "Inside joint capsules; triggered by isometric relaxation",
+          "Within bone periosteum; triggered by cold temperatures"
+        ],
+        "correct": 1,
+        "rationale": "Muscle spindles are located within intrafusal muscle fibers running parallel to extrafusal muscle fibers and monitor changes in muscle length; rapid stretching triggers the stretch reflex."
+      },
+      {
+        "id": 7,
+        "q": "What is autogenic inhibition?",
+        "opts": [
+          "Reflexive relaxation in the muscle opposing the contracting muscle",
+          "Reflexive contraction of extrafusal fibers during a ballistic bounce",
+          "Reflexive relaxation occurring in the same muscle that experienced increased tension from an active contraction prior to passive stretch",
+          "Permanent lengthening of ligaments after joint trauma"
+        ],
+        "correct": 2,
+        "rationale": "Autogenic inhibition is relaxation in the same muscle experiencing increased tension, accomplished via active contraction immediately before passive stretch so tension stimulates the GTO."
+      },
+      {
+        "id": 8,
+        "q": "How is reciprocal inhibition achieved during stretching?",
+        "opts": [
+          "By bouncing rapidly at the end of ROM",
+          "By simultaneously contracting the muscle opposing the muscle being passively stretched",
+          "By holding a passive stretch for 3 minutes without any muscle contraction",
+          "By stretching cold muscles without a general warm-up"
+        ],
+        "correct": 1,
+        "rationale": "Reciprocal inhibition occurs when one simultaneously contracts the muscle opposing the muscle being passively stretched; tension in the contracting muscle stimulates the GTO, causing reflexive relaxation of the stretched muscle."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe static stretching parameters and precautions? (Select all that apply)",
+        "opts": [
+          "Hold stretches for 15 to 30 seconds at mild discomfort, not pain",
+          "Precede all stretching sessions with general activity to raise muscle temperature",
+          "Total stretch time throughout a day may be as important as single-stretch duration",
+          "Push through radiating pain and loss of sensation to maximize plasticity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Static stretches should last 15–30 seconds at mild discomfort, be preceded by general warm-up activity, and account for total daily stretch time; radiating pain or loss of sensation requires monitoring and stopping, never pushing through."
+      },
+      {
+        "id": 2,
+        "q": "When should an athlete stretch for optimal benefits according to Section 14.2? (Select all that apply)",
+        "opts": [
+          "Within 5 to 10 minutes following practice and competition",
+          "As a separate session (such as a day-after recovery session) preceded by a thorough general warm-up",
+          "Immediately upon waking in a cold room with no warm-up",
+          "Only once every 6 weeks"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Optimal windows are within 5 to 10 minutes postpractice/competition (leveraging elevated muscle/collagen temperature) and as a separate session preceded by a thorough general warm-up."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe muscle spindles and the stretch reflex? (Select all that apply)",
+        "opts": [
+          "Muscle spindles monitor changes in muscle length",
+          "During a rapid stretch, a sensory neuron innervates a spinal motor neuron to contract extrafusal fibers",
+          "Slow static stretching avoids invoking the stretch reflex",
+          "Rapid ballistic and dynamic stretching never stimulate muscle spindles"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Muscle spindles monitor muscle length, trigger extrafusal contraction via spinal motor neurons during rapid stretch, and are avoided by slow static stretching—whereas rapid ballistic and dynamic movements may stimulate them."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe Golgi tendon organs (GTOs)? (Select all that apply)",
+        "opts": [
+          "GTOs are mechanoreceptors located near the musculotendinous junction",
+          "GTOs are sensitive to increases in muscular tension",
+          "Stimulating the GTO causes a muscle to reflexively relax",
+          "GTOs mediate both autogenic inhibition and reciprocal inhibition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "GTOs sit near the musculotendinous junction, detect increases in muscular tension, cause reflexive muscle relaxation, and mediate both autogenic and reciprocal inhibition."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Holding a static stretch beyond 30 seconds produces substantially greater flexibility gains with no diminishing returns.",
+        "ans": false,
+        "feedback": "False. Evidence supports 30-second holds (15–30 seconds recommended) and indicates diminishing returns beyond 30 seconds."
+      },
+      {
+        "id": 2,
+        "q": "Postpractice stretching within 5 to 10 minutes takes advantage of elevated body temperature, which increases the elastic properties of collagen in muscles and tendons.",
+        "ans": true,
+        "feedback": "True. Elevated body/muscle temperature within 5 to 10 minutes postpractice increases collagen elasticity, allowing greater stretch magnitude."
+      },
+      {
+        "id": 3,
+        "q": "Evidence conclusively proves that postpractice stretching eliminates delayed-onset muscle soreness.",
+        "ans": false,
+        "feedback": "False. The textbook notes that postpractice stretching may decrease muscle soreness, although the evidence on this is ambiguous."
+      },
+      {
+        "id": 4,
+        "q": "In reciprocal inhibition, contracting the opposing muscle stimulates the GTO and causes reflexive relaxation in the muscle being passively stretched.",
+        "ans": true,
+        "feedback": "True. Reciprocal inhibition involves simultaneously contracting the opposing muscle during a passive stretch, stimulating the GTO to reflexively relax the stretched muscle."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "For chronic flexibility gains, stretching **twice per week** for a minimum of **five weeks** with **15 to 30 seconds** per static stretch is recommended.",
+        "targets": [
+          "twice per week",
+          "five weeks",
+          "15 to 30 seconds"
+        ],
+        "optionsBank": [
+          "twice per week",
+          "five weeks",
+          "15 to 30 seconds",
+          "3 minutes",
+          "24 hours",
+          "60 to 90 seconds"
+        ],
+        "hint": "Recall the evidence-based chronic frequency, program duration, and single-stretch hold time."
+      },
+      {
+        "id": 2,
+        "statement": "During a rapid stretch, **muscle spindles** within **intrafusal** fibers trigger a spinal motor neuron to contract extrafusal fibers via the **stretch reflex**.",
+        "targets": [
+          "muscle spindles",
+          "intrafusal",
+          "stretch reflex"
+        ],
+        "optionsBank": [
+          "muscle spindles",
+          "intrafusal",
+          "stretch reflex",
+          "Golgi tendon organs",
+          "autogenic inhibition",
+          "fibrosis"
+        ],
+        "hint": "Identify the length-monitoring proprioceptor, its fiber location, and the resulting reflex."
+      },
+      {
+        "id": 3,
+        "statement": "The **Golgi tendon organ (GTO)** near the musculotendinous junction mediates **autogenic inhibition** in the same muscle and **reciprocal inhibition** in the opposing muscle.",
+        "targets": [
+          "Golgi tendon organ (GTO)",
+          "autogenic inhibition",
+          "reciprocal inhibition"
+        ],
+        "optionsBank": [
+          "Golgi tendon organ (GTO)",
+          "autogenic inhibition",
+          "reciprocal inhibition",
+          "stretch reflex",
+          "muscle spindles",
+          "plasticity"
+        ],
+        "hint": "Distinguish same-muscle vs. opposing-muscle relaxation mediated by tension sensors."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Outline an evidence-based flexibility program for an athlete, specifying frequency, program duration, hold duration, intensity, timing, and safety monitoring.",
+        "model": "A dedicated flexibility program should include stretching at least twice per week for a minimum of five weeks to produce lasting ROM improvements (since acute gains last only 3 minutes to 24 hours). Each static stretch should be held for 15 to 30 seconds (30 seconds optimal, as diminishing returns occur beyond 30 seconds) at a position of mild discomfort—never pain—without compromising joint integrity. Optimal timing is within 5 to 10 minutes after practice or competition (when elevated temperature increases collagen elasticity) or in a separate recovery session preceded by a thorough general warm-up. Coaches must monitor athletes for loss of sensation or radiating pain because neural and vascular structures are stretched.",
+        "criteria": [
+          "Specifies chronic frequency (>=2x/week for >=5 weeks) and hold duration (15–30 s, diminishing returns >30 s).",
+          "States intensity (mild discomfort, not pain) and warm-up/timing windows (5–10 min postpractice or separate session with warm-up).",
+          "Includes safety monitoring for loss of sensation or radiating pain."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the roles of muscle spindles and Golgi tendon organs (GTOs) during stretching, and explain how autogenic inhibition and reciprocal inhibition differ.",
+        "model": "Muscle spindles reside within intrafusal fibers parallel to extrafusal fibers and monitor muscle length; rapid stretching (ballistic/dynamic) triggers a sensory-to-spinal-motor-neuron arc causing extrafusal contraction (the stretch reflex), which limits ROM and is avoided by slow static stretching. Conversely, GTOs are mechanoreceptors near the musculotendinous junction sensitive to muscular tension that trigger reflexive relaxation. In autogenic inhibition, actively contracting a muscle immediately before passively stretching that same muscle stimulates the GTO to relax that same muscle. In reciprocal inhibition, simultaneously contracting the opposing muscle stimulates the GTO to reflexively relax the stretched target muscle.",
+        "criteria": [
+          "Contrasts muscle spindle length monitoring (stretch reflex limiting ROM) with GTO tension sensing (reflexive relaxation).",
+          "Accurately defines autogenic inhibition (pre-stretch contraction of the same muscle).",
+          "Accurately defines reciprocal inhibition (simultaneous contraction of the opposing muscle)."
+        ]
+      }
+    ]
+  }
+}

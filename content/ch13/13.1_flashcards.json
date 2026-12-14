@@ -1,0 +1,97 @@
+{
+  "chapterId": "13.1",
+  "title": "Measuring Parameters of Athletic Performance",
+  "cards": [
+    {
+      "id": "13.1-01",
+      "tag": "Maximal Muscular Strength",
+      "reference": "Section 13.1",
+      "front": "What are the standardized **1RM testing** warm-up, starting load, rest, and attempt guidelines?",
+      "back": "<ul><li>Warm up with light-to-moderate sets (5–10 reps) plus at least two heavier sets (2–5 reps).</li><li>Begin the first 1RM attempt at ~<b>50% of estimated 1RM</b>.</li><li>Rest <b>1–5 minutes</b> between attempts and find the true 1RM within <b>3–5 attempts</b>.</li></ul>"
+    },
+    {
+      "id": "13.1-02",
+      "tag": "Anaerobic Power",
+      "reference": "Section 13.1",
+      "front": "Why does maintaining the same **vertical jump height** after gaining body weight indicate increased power output?",
+      "back": "Jump height depends on takeoff velocity. Propelling a <b>heavier body mass</b> at the <b>same takeoff velocity</b> requires greater force and therefore higher mechanical power output."
+    },
+    {
+      "id": "13.1-03",
+      "tag": "Anaerobic Power",
+      "reference": "Section 13.1",
+      "front": "What is the **eccentric utilization ratio** and how is the **static vertical jump** performed?",
+      "back": "The <b>eccentric utilization ratio</b> equals countermovement vertical jump height divided by static vertical jump height. In the static vertical jump, the athlete holds a <b>110° knee angle for 2–3 seconds</b> to remove the countermovement."
+    },
+    {
+      "id": "13.1-04",
+      "tag": "Anaerobic Power",
+      "reference": "Section 13.1",
+      "front": "How are **Reactive Strength Index (RSI)** and **Margaria-Kalamen** stair power calculated?",
+      "back": "<ul><li><b>RSI (drop jump from 20/30/40 cm box):</b> Jump Height &divide; Contact Time.</li><li><b>Margaria-Kalamen (3rd to 9th step):</b> P (watts) = (w &times; h) &divide; t, where w is weight in newtons (lb &times; 4.45 or kg &times; 9.807), h is vertical rise in meters, and t is time in seconds.</li></ul>"
+    },
+    {
+      "id": "13.1-05",
+      "tag": "Anaerobic Capacity",
+      "reference": "Section 13.1",
+      "front": "What are the duration, energy systems, and protocol for the **300-yard (274 m) shuttle**?",
+      "back": "<b>Anaerobic capacity</b> tests last <b>30–90 seconds</b> and tax the combined phosphagen and anaerobic glycolytic systems. Athletes complete <b>six 50-yard round trips</b> between lines 25 yards (22.86 m) apart, rest <b>5 minutes</b>, and average two trials to 0.1 s."
+    },
+    {
+      "id": "13.1-06",
+      "tag": "Local Muscular Endurance",
+      "reference": "Section 13.1",
+      "front": "What are the protocol benchmarks for the **partial curl-up** and **YMCA bench press** tests?",
+      "back": "<ul><li><b>Partial curl-up:</b> 90° knees, 40 bpm (20/min), tape spacing 4.7 in. (12 cm) for &lt;45 yr or 3.1 in. (8 cm) for &ge;45 yr, max 75 reps.</li><li><b>YMCA bench press:</b> 80 lb (36 kg) males / 35 lb (16 kg) females at 60 bpm (30 reps/min).</li></ul>"
+    },
+    {
+      "id": "13.1-07",
+      "tag": "Aerobic Capacity",
+      "reference": "Section 13.1",
+      "front": "How do the **Yo-Yo IRT1/IRT2** and **Maximal Aerobic Speed (MAS)** tests estimate aerobic capacity?",
+      "back": "<ul><li><b>Yo-Yo IRT:</b> 2 &times; 20 m shuttles with 10 s recovery (5 m jog); IRT1 starts at <b>10 km/h</b> (recommended) and IRT2 at <b>13 km/h</b>; ends after two missed lines.</li><li><b>MAS test:</b> 25 m cones, +1 km/h every 2 min; VO<sub>2</sub>max = <b>3.5 &times; MAS</b> (km/h).</li></ul>"
+    },
+    {
+      "id": "13.1-08",
+      "tag": "Agility",
+      "reference": "Section 13.1",
+      "front": "What is the modern definition of **agility**, and how do the **T-test**, **Hexagon**, **Pro Agility**, and **505** tests differ?",
+      "back": "<b>Agility</b> is a rapid, whole-body change of direction or speed in response to a sport-specific stimulus.<ul><li><b>T-test:</b> Forward sprint, lateral shuffles (no foot crossing), backpedal.</li><li><b>Hexagon:</b> 24-in. sides at 120°, 3 clockwise revolutions (18 hops).</li><li><b>Pro Agility:</b> 5–10–5 yd shuttle from 3-point stance (to 0.01 s).</li><li><b>505:</b> 10 m approach + 5 m turn and return through timing lights.</li></ul>"
+    },
+    {
+      "id": "13.1-09",
+      "tag": "Speed",
+      "reference": "Section 13.1",
+      "front": "Why are **electronic timing devices** preferred over handheld stopwatches in sprint testing?",
+      "back": "Even under ideal conditions, handheld stopwatch times are up to <b>0.24 seconds faster</b> than electronic times because of reaction-time delay at the start gun and early anticipation at the finish line. Short sprints (10 yd) test <i>acceleration</i>, while 40 yd tests <i>maximum speed</i>."
+    },
+    {
+      "id": "13.1-10",
+      "tag": "Flexibility",
+      "reference": "Section 13.1",
+      "front": "What rules govern the **sit-and-reach test** and the **overhead squat** movement screen?",
+      "back": "<ul><li><b>Sit-and-reach:</b> No ballistic bouncing; feet 12 in. (30 cm) apart at 15-in. (38 cm) mark; keep the same method (tape vs. box) across retests.</li><li><b>Overhead squat:</b> Qualitative pass/fail across &ge;5 reps from a lateral view; grip 2&times; shoulder-width, heels down, hip crease below knee, torso parallel to tibia.</li></ul>"
+    },
+    {
+      "id": "13.1-11",
+      "tag": "Balance & Stability",
+      "reference": "Section 13.1",
+      "front": "Distinguish **balance** from **stability**, and summarize the **BESS** and **SEBT** protocols.",
+      "back": "<b>Balance</b> maintains center of gravity over the base of support; <b>stability</b> returns to a desired position after disturbance.<ul><li><b>BESS:</b> 3 stances (double-leg, single-leg nondominant, tandem) &times; 2 surfaces (firm, foam) for 20 s eyes closed; sum errors.</li><li><b>SEBT:</b> 8 lines at 45° (120 cm), &ge;4 practice trials, 15 s rest; anteromedial/medial/posteromedial often sufficient.</li></ul>"
+    },
+    {
+      "id": "13.1-12",
+      "tag": "Body Composition & Anthropometry",
+      "reference": "Section 13.1",
+      "front": "What are the precision rules for **skinfold calipers** and **girth/body mass** measurements?",
+      "back": "<ul><li><b>Skinfolds (r = 0.99):</b> Dry skin pre-exercise; prongs 0.5–1 in. (1–2 cm) from fingers; read in 1–2 s to 0.5 mm; retest if &gt;10% apart; report with <b>&plusmn;3% to &plusmn;5% SEE</b> range.</li><li><b>Body mass &amp; girths:</b> Certified balance scale in morning post-elimination before food/fluids (avoid salty food prior day); spring-loaded <b>Gulick tape</b> across 7 sites.</li></ul>"
+    },
+    {
+      "id": "13.1-13",
+      "tag": "Testing Conditions",
+      "reference": "Section 13.1",
+      "front": "What key **standardization controls** must be enforced across pretests and posttests?",
+      "back": "<ul><li>Never test after fatiguing workouts; arrive normally hydrated with standard nutrition and no pre-test supplements (e.g., creatine monohydrate).</li><li>Keep environment, ground surface (never wet vs. dry), rack pin heights, jump/reach equipment, and <b>time of day</b> identical.</li><li>Use a general dynamic + specific submaximal warm-up and familiarization.</li></ul>"
+    }
+  ]
+}

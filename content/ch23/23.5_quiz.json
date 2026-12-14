@@ -1,0 +1,809 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What are identified in the Key Point as the top priorities when deciding on the placement of equipment in a strength and conditioning facility?",
+        "opts": [
+          "Safety and function",
+          "Aesthetics and equipment cost",
+          "Mirror reflection and music volume",
+          "Storage capacity and ceiling height"
+        ],
+        "correct": 0,
+        "rationale": "Section 23.5's Key Point explicitly states that safety and function are top priorities when deciding on placement of equipment in a facility."
+      },
+      {
+        "id": 2,
+        "q": "What is the minimum recommended space between adjacent barbells and dumbbells to allow movement without danger to the lifter or spotter(s)?",
+        "opts": [
+          "18 inches (46 cm)",
+          "24 inches (61 cm)",
+          "36 inches (91 cm)",
+          "48 inches (122 cm)"
+        ],
+        "correct": 2,
+        "rationale": "Barbells and dumbbells should have a minimum of 36 inches (91 cm) of space between other barbells and dumbbells to allow safe movement between racks without endangering the lifter or spotter(s)."
+      },
+      {
+        "id": 3,
+        "q": "How should tall resistance machines be secured in the strength and conditioning facility?",
+        "opts": [
+          "Placed on rubber mats in the center of the room",
+          "Bolted to the floor, a column, or a wall",
+          "Leaning against mirrors with bumper rails",
+          "Grouped with cardio machines along windows"
+        ],
+        "correct": 1,
+        "rationale": "Tall machines should be bolted to the floor, a column, or a wall so there is no chance that they will tip over, preferably along wall sections without windows or mirrors."
+      },
+      {
+        "id": 4,
+        "q": "Where should shorter equipment be placed according to the visibility guideline in Section 23.5?",
+        "opts": [
+          "Along the perimeter walls near windows",
+          "In a separate enclosed room",
+          "In the middle of the room",
+          "Behind the weightlifting platforms"
+        ],
+        "correct": 2,
+        "rationale": "Using visibility as a guideline, shorter equipment is better placed in the middle of the room so that coaches or trainers can easily see across the facility."
+      },
+      {
+        "id": 5,
+        "q": "When most cardiorespiratory machines require electricity, where must they be positioned unless outlets are in the floor or on a column?",
+        "opts": [
+          "In the center of the free weight area",
+          "Directly inside main walkways",
+          "Along a wall",
+          "Between squat racks"
+        ],
+        "correct": 2,
+        "rationale": "Most machines requiring electricity will have to be placed along a wall unless there are electrical outlets in the floor or on a column, and away from walkways to prevent tripping on equipment or electrical cords."
+      },
+      {
+        "id": 6,
+        "q": "How wide should the two or three main walkways created by aligning racks or machines along the length of the facility be?",
+        "opts": [
+          "At least 24 inches (61 cm) wide",
+          "At least 36 inches (91 cm) wide",
+          "At least 18 inches (46 cm) wide",
+          "At least 12 inches (30 cm) wide"
+        ],
+        "correct": 1,
+        "rationale": "Aligning racks or machines in rows running the length of the facility usually creates two or three main walkways that should be at least 36 inches (91 cm) wide."
+      },
+      {
+        "id": 7,
+        "q": "What distance should be maintained between plate-loaded lifting equipment and nearby weight trees?",
+        "opts": [
+          "12 inches (30 cm)",
+          "24 inches (61 cm)",
+          "36 inches (91 cm)",
+          "60 inches (152 cm)"
+        ],
+        "correct": 2,
+        "rationale": "Weight trees should be placed in close proximity to plate-loaded equipment, while the distance between lifting equipment and trees should be 36 inches (91 cm)."
+      },
+      {
+        "id": 8,
+        "q": "What is the only recommended alternative to placing racks along a wall?",
+        "opts": [
+          "Placing single racks diagonally in front of mirrors",
+          "Arranging a row of two racks with the backs of the racks facing each other",
+          "Clustering racks around the stretching mats",
+          "Placing racks directly beside treadmills"
+        ],
+        "correct": 1,
+        "rationale": "Racks are better placed along a wall unless there is a row of two racks with the backs of the racks facing each other; in any case, there should be at least 36 inches (91 cm) of walking space around the entire rack."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which functional equipment sections are explicitly listed in Section 23.5 for grouping equipment? (Select all that apply)",
+        "opts": [
+          "Stretching and warm-up area",
+          "Agility and plyometrics",
+          "Free weights",
+          "Aerobic area",
+          "Hydrotherapy plunge zone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 23.5 lists stretching and warm-up area, agility and plyometrics, free weights, aerobic area, and resistance machines; a hydrotherapy plunge zone is not listed."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are true regarding cardiorespiratory machine placement? (Select all that apply)",
+        "opts": [
+          "Treadmills, ellipticals, stair machines, and bikes should be grouped together",
+          "Machines requiring electricity go along a wall unless outlets are in the floor or column",
+          "Equipment should be placed away from walkways to minimize tripping on cords",
+          "Cardio machines should be placed directly in front of free-weight mirrors"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Cardio machines should be grouped in their own section, placed along walls (unless floor/column outlets exist), and kept away from walkways to prevent tripping over equipment or electrical cords."
+      },
+      {
+        "id": 3,
+        "q": "Which guidelines apply to the 36-inch (91 cm) clearance standard in Part 1? (Select all that apply)",
+        "opts": [
+          "Minimum space between adjacent barbells and dumbbells",
+          "Distance between plate-loaded lifting equipment and weight trees",
+          "Walking space around an entire rack",
+          "Minimum width of the two or three main facility walkways"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four standards—barbell/dumbbell spacing, lifting equipment to weight tree distance, perimeter walking space around racks, and main walkway width—require at least 36 inches (91 cm)."
+      },
+      {
+        "id": 4,
+        "q": "Which practices support supervisor visibility and structural safety? (Select all that apply)",
+        "opts": [
+          "Placing shorter equipment in the middle of the room",
+          "Bolting tall machines to the floor, a column, or a wall",
+          "Bolting tall equipment preferably along walls without windows or mirrors",
+          "Providing extra space around racks when more than one spotter may be needed"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four practices are recommended in Section 23.5 to maintain clear sightlines, prevent tipping, protect windows/mirrors, and allow multi-spotter access."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Drawing a floor plan helps visualize how to arrange equipment while applying safety and efficiency recommendations.",
+        "ans": true,
+        "feedback": "True. Section 23.5 notes that a floor plan can be drawn to help visualize equipment arrangement based on safety and efficiency guidelines for each mode of exercise."
+      },
+      {
+        "id": 2,
+        "q": "Free weights and racks should ideally be placed in the center of the room, while tall machines should line the windows.",
+        "ans": false,
+        "feedback": "False. Free weights and racks should ideally be organized along the wall (preferably without windows/mirrors for tall equipment), while shorter machines belong in the middle of the room for visibility."
+      },
+      {
+        "id": 3,
+        "q": "Organizing machines in the middle of the room so they can be used as a circuit helps improve traffic flow.",
+        "ans": true,
+        "feedback": "True. Machines lined up in the middle of the room create a walkway on each side, and organizing them as a circuit aids traffic flow."
+      },
+      {
+        "id": 4,
+        "q": "Even when a rack is expected to require multiple spotters, 36 inches (91 cm) is the maximum space that should ever be provided.",
+        "ans": false,
+        "feedback": "False. 36 inches (91 cm) is the minimum; if a spotter is likely to be needed (e.g., on a rack), more space should be provided to allow more than one spotter access to the rack."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Ideally, free weights and racks should be organized along the **wall**, with **walkways** between the free weights and machines to prevent congestion.",
+        "targets": [
+          "wall",
+          "walkways"
+        ],
+        "optionsBank": [
+          "wall",
+          "walkways",
+          "windows",
+          "platforms",
+          "mirrored columns"
+        ],
+        "hint": "Think about perimeter placement and unobstructed movement lanes."
+      },
+      {
+        "id": 2,
+        "statement": "Barbells and dumbbells should have a minimum of **36 inches** (**91 cm**) of space between adjacent barbells and dumbbells.",
+        "targets": [
+          "36 inches",
+          "91 cm"
+        ],
+        "optionsBank": [
+          "36 inches",
+          "91 cm",
+          "24 inches",
+          "61 cm",
+          "18 inches"
+        ],
+        "hint": "This is the standard 3-foot clearance used across free weights and walkways."
+      },
+      {
+        "id": 3,
+        "statement": "**Safety** and **function** are top priorities when deciding on placement of equipment in a facility.",
+        "targets": [
+          "Safety",
+          "function"
+        ],
+        "optionsBank": [
+          "Safety",
+          "function",
+          "Aesthetics",
+          "cost",
+          "acoustics"
+        ],
+        "hint": "Recall the exact two priorities highlighted in the Section 23.5 Key Point."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A facility director wants to place tall selectorized machines in the center of the weight room and line treadmills across a main walkway to reach wall outlets. Critique this layout using Section 23.5 guidelines.",
+        "model": "This layout violates both visibility and tripping-safety guidelines. Shorter equipment—not tall machines—should be placed in the middle of the room so coaches and trainers can see clearly across the facility, whereas tall equipment should be bolted to the floor, a column, or a wall (preferably without windows or mirrors) to prevent tipping. Additionally, cardiorespiratory machines requiring electricity must be grouped in their own section along a wall (unless floor or column outlets exist) and kept away from walkways so athletes do not trip over equipment or electrical cords.",
+        "criteria": [
+          "Identifies that shorter equipment belongs in the center for coach/trainer visibility across the floor",
+          "Explains that tall machines must be bolted to the floor, column, or wall (away from windows/mirrors)",
+          "Notes that cardio machines must be grouped in their own section away from walkways to avoid tripping hazards from machines or cords"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how free-weight racks, barbells, dumbbells, and weight trees should be spaced and arranged to protect lifters and spotters.",
+        "model": "Free weights and racks should ideally be organized along a wall (or in a back-to-back row of two racks) with at least 36 inches (91 cm) of walking space around the entire rack. Barbells and dumbbells require at least 36 inches (91 cm) of space between adjacent barbells and dumbbells, and even more space should be provided around racks when multiple spotters may be needed. Weight trees should be placed close to plate-loaded equipment while maintaining 36 inches (91 cm) between lifting equipment and the trees.",
+        "criteria": [
+          "States the 36-inch (91 cm) minimum between barbells/dumbbells, around racks, and between lifting equipment and weight trees",
+          "Includes extra clearance around racks for multi-spotter access",
+          "Notes wall placement or back-to-back rack rows with main walkways at least 36 inches (91 cm) wide"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the minimum recommended open floor space for a stretching and warm-up area to allow dynamic warm-ups and multi-athlete use?",
+        "opts": [
+          "25 square feet (2.3 m)",
+          "36 square feet (3.3 m)",
+          "49 square feet (4.6 m)",
+          "100 square feet (9.3 m)"
+        ],
+        "correct": 2,
+        "rationale": "If possible, there should be at least 49 square feet (4.6 m) of open space in the stretching and warm-up area so athletes can perform a dynamic warm-up and multiple people can use it at the same time."
+      },
+      {
+        "id": 2,
+        "q": "What is the minimum—and preferred—spacing between circuit training machines to create a 'safety cushion'?",
+        "opts": [
+          "Minimum 12 inches (30 cm); preferred 24 inches (61 cm)",
+          "Minimum 24 inches (61 cm); preferred 36 inches (91 cm)",
+          "Minimum 36 inches (91 cm); preferred 48 inches (122 cm)",
+          "Minimum 48 inches (122 cm); preferred 60 inches (152 cm)"
+        ],
+        "correct": 1,
+        "rationale": "Circuit training machines should be at least 24 inches (61 cm)—preferably 36 inches (91 cm)—away from each other to provide walk space and extra safety space called a safety cushion."
+      },
+      {
+        "id": 3,
+        "q": "How wide should designated walkways in the circuit training area be to allow athletes to move freely?",
+        "opts": [
+          "2 to 3 feet (0.6 to 0.9 m)",
+          "4 to 7 feet (1.2 to 2.1 m)",
+          "8 to 10 feet (2.4 to 3.0 m)",
+          "12 to 14 feet (3.7 to 4.3 m)"
+        ],
+        "correct": 1,
+        "rationale": "Any designated walkways in the circuit training area should be between 4 and 7 feet (1.2 and 2.1 m) wide to provide enough space to move freely."
+      },
+      {
+        "id": 4,
+        "q": "Why is ease of access between machines especially important in the circuit training area?",
+        "opts": [
+          "Injured athletes often use circuit machines to exercise healthy body parts",
+          "Circuit machines must be moved to storage daily",
+          "Olympic barbells are frequently dropped in the circuit zone",
+          "Electrical cords run across the circuit walkways"
+        ],
+        "correct": 0,
+        "rationale": "In many facilities, injured athletes use circuit machines to exercise the body parts that are still healthy, so ease of access is essential for free movement."
+      },
+      {
+        "id": 5,
+        "q": "Which statement accurately describes the use of mats in the stretching and warm-up area?",
+        "opts": [
+          "Thick gymnastics mats are mandatory for all dynamic warm-ups",
+          "Mats are sometimes used so athletes do not lie on a hard floor, but are not necessary",
+          "Mats must cover at least 100 square feet per athlete",
+          "Mats are prohibited due to tripping hazards"
+        ],
+        "correct": 1,
+        "rationale": "Mats are sometimes used in the stretching and warm-up area so athletes do not have to lie on a hard floor, but Section 23.5 notes this is not necessary."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is NOT listed as a typical item in the stretching and warm-up area?",
+        "opts": [
+          "Foam rollers and bands",
+          "PVC pipes",
+          "Tennis balls, golf balls, and softballs",
+          "Farmer's walk handles and hexagonal bars"
+        ],
+        "correct": 3,
+        "rationale": "Farmer's walk handles and hexagonal bars belong to the free weights area; the stretching and warm-up area includes foam rollers, bands, PVC pipes, tennis/golf/softballs, mats, and possibly jump ropes."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is a recommended method for grouping machines in a circuit training area?",
+        "opts": [
+          "By electrical voltage requirement",
+          "By pushing actions and pulling actions",
+          "By athlete jersey number",
+          "By machine purchase price"
+        ],
+        "correct": 1,
+        "rationale": "Circuit machines can be grouped by upper body and lower body, pushing actions and pulling actions, or various body part groupings."
+      },
+      {
+        "id": 8,
+        "q": "What term describes the extra protective walk space between adjacent circuit training machines?",
+        "opts": [
+          "Traffic buffer",
+          "Safety cushion",
+          "Perimeter zone",
+          "Clearance corridor"
+        ],
+        "correct": 1,
+        "rationale": "Section 23.5 explicitly terms the extra space between circuit machines (at least 24 inches, preferably 36 inches) a 'safety cushion.'"
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which equipment items are explicitly mentioned for inclusion in the stretching and warm-up area? (Select all that apply)",
+        "opts": [
+          "Foam rollers and bands",
+          "PVC pipes",
+          "Tennis balls, golf balls, and softballs",
+          "Jump ropes",
+          "Squat racks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The stretching and warm-up area includes soft tissue instruments, mats, bands, foam rollers, PVC pipes, tennis/golf/softballs, and possibly jump ropes; squat racks belong in free weights."
+      },
+      {
+        "id": 2,
+        "q": "Which groupings are given as examples for organizing machines in a circuit training area? (Select all that apply)",
+        "opts": [
+          "Upper body and lower body",
+          "Pushing actions and pulling actions",
+          "Various body part groupings",
+          "Chronological manufacturing year"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 23.5 lists upper/lower body, pushing/pulling actions, and various body part groupings as ways to organize circuit machines."
+      },
+      {
+        "id": 3,
+        "q": "Which spatial measurements apply to the circuit training area? (Select all that apply)",
+        "opts": [
+          "At least 24 inches (61 cm) between machines",
+          "Preferably 36 inches (91 cm) between machines",
+          "Designated walkways 4 to 7 feet (1.2 to 2.1 m) wide",
+          "At least 49 square feet (4.6 m) between each machine"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Circuit machines require >=24 in (preferably 36 in) spacing and 4 to 7 ft (1.2 to 2.1 m) designated walkways; 49 sq ft (4.6 m) applies to the stretching and warm-up area."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe the stretching and warm-up area? (Select all that apply)",
+        "opts": [
+          "Should provide at least 49 square feet (4.6 m) of open space if possible",
+          "Needs enough room for multiple people to use it simultaneously",
+          "Supports dynamic warm-ups",
+          "Mats are strictly mandatory for safety"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The stretching and warm-up area requires >=49 sq ft (4.6 m) for dynamic warm-ups and multi-person use; mats are optional ('not necessary')."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A circuit training area typically lines up or groups machines together to make switching from one machine to the next easy.",
+        "ans": true,
+        "feedback": "True. Grouping or lining up machines facilitates smooth transitions between stations."
+      },
+      {
+        "id": 2,
+        "q": "Circuit training machines should be spaced 12 to 18 inches apart so athletes can transition rapidly.",
+        "ans": false,
+        "feedback": "False. Circuit machines must be at least 24 inches (61 cm)—and preferably 36 inches (91 cm)—apart to provide walk space and a safety cushion."
+      },
+      {
+        "id": 3,
+        "q": "Designated walkways in the circuit training area should be between 4 and 7 feet (1.2 and 2.1 m) wide.",
+        "ans": true,
+        "feedback": "True. Walkways of 4 to 7 feet (1.2 to 2.1 m) allow athletes—including injured athletes—to move freely."
+      },
+      {
+        "id": 4,
+        "q": "Mats are strictly required in every stretching and warm-up area.",
+        "ans": false,
+        "feedback": "False. Mats are sometimes used so athletes do not lie on a hard floor, but Section 23.5 states this is not necessary."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The stretching and warm-up area should have at least **49 square feet** (**4.6 m**) of open space so athletes can perform a dynamic warm-up.",
+        "targets": [
+          "49 square feet",
+          "4.6 m"
+        ],
+        "optionsBank": [
+          "49 square feet",
+          "4.6 m",
+          "100 square feet",
+          "9.3 m",
+          "36 inches"
+        ],
+        "hint": "This open-space minimum is specific to the stretching and warm-up zone."
+      },
+      {
+        "id": 2,
+        "statement": "Circuit training machines should be at least **24 inches** (**61 cm**)—preferably **36 inches** (**91 cm**)—apart to create a **safety cushion**.",
+        "targets": [
+          "24 inches",
+          "61 cm",
+          "36 inches",
+          "91 cm",
+          "safety cushion"
+        ],
+        "optionsBank": [
+          "24 inches",
+          "61 cm",
+          "36 inches",
+          "91 cm",
+          "safety cushion",
+          "12 inches",
+          "traffic lane"
+        ],
+        "hint": "Recall the minimum/preferred spacing and the special term for that buffer."
+      },
+      {
+        "id": 3,
+        "statement": "Designated walkways in the circuit training area should be between **4 and 7 feet** (**1.2 and 2.1 m**) wide.",
+        "targets": [
+          "4 and 7 feet",
+          "1.2 and 2.1 m"
+        ],
+        "optionsBank": [
+          "4 and 7 feet",
+          "1.2 and 2.1 m",
+          "3 and 4 feet",
+          "0.9 and 1.2 m",
+          "36 inches"
+        ],
+        "hint": "Circuit walkways are wider than standard 36-inch floor lanes."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Design a circuit training area for a facility that also serves injured athletes rehabilitating lower-body injuries. Specify machine grouping, inter-machine spacing, and walkway width.",
+        "model": "Group circuit machines logically—such as upper body and lower body, pushing and pulling actions, or specific body-part groupings—so injured athletes can easily access stations that train their healthy body parts. Space machines at least 24 inches (61 cm) apart, and preferably 36 inches (91 cm) apart, to provide an adequate walk space and safety cushion. Finally, maintain designated circuit walkways between 4 and 7 feet (1.2 and 2.1 m) wide so athletes can move freely without obstruction.",
+        "criteria": [
+          "Describes logical machine groupings (upper/lower, push/pull, or body-part) supporting injured athletes",
+          "Specifies >=24 in (61 cm), preferably 36 in (91 cm), inter-machine spacing (safety cushion)",
+          "Specifies 4 to 7 ft (1.2 to 2.1 m) designated walkway width"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the space requirements and equipment recommended for a facility's stretching and warm-up area.",
+        "model": "The stretching and warm-up area should be an open floor zone with at least 49 square feet (4.6 m) of open space when possible, accommodating dynamic warm-ups and multiple athletes simultaneously. Recommended items include soft tissue instruments and mobility tools such as foam rollers, bands, PVC pipes, tennis balls, golf balls, softballs, and possibly jump ropes. Mats may be included so athletes do not have to lie on a hard floor, though they are not necessary.",
+        "criteria": [
+          "States the >=49 sq ft (4.6 m) open-space recommendation for dynamic warm-ups and multi-person use",
+          "Lists multiple textbook soft-tissue/warm-up tools (foam rollers, bands, PVC pipes, balls, jump ropes)",
+          "Notes that mats are optional rather than strictly necessary"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How far apart should weightlifting racks and platforms be spaced so nearby athletes are not injured if someone falls?",
+        "opts": [
+          "1 to 2 feet (0.3 to 0.6 m)",
+          "3 to 4 feet (0.9 to 1.2 m)",
+          "6 to 8 feet (1.8 to 2.4 m)",
+          "10 to 12 feet (3.0 to 3.7 m)"
+        ],
+        "correct": 1,
+        "rationale": "Racks and platforms in the weightlifting area should be spaced 3 to 4 feet (0.9 to 1.2 m) apart so that if someone falls, nearby people are not injured."
+      },
+      {
+        "id": 2,
+        "q": "What must be done with weightlifting racks to prevent movement during use, and what should happen to portable racks when not in use?",
+        "opts": [
+          "Weightlifting racks should be bolted to the floor; portable racks moved to a designated storage area",
+          "Weightlifting racks should sit on carpet; portable racks left in walkways",
+          "Weightlifting racks should be chained to mirrors; portable racks leaned against walls",
+          "Weightlifting racks should be spaced 12 inches apart; portable racks left on platforms"
+        ],
+        "correct": 0,
+        "rationale": "Weightlifting racks should be bolted to the floor so they do not move when in use; if a rack is portable, it should be moved to a designated storage area when not in use."
+      },
+      {
+        "id": 3,
+        "q": "Why should kettlebells placed in their own section be given a large area?",
+        "opts": [
+          "Kettlebells require electrical outlets",
+          "Most kettlebell activities are dynamic and take up lots of space",
+          "Kettlebells must be bolted to a concrete foundation",
+          "Kettlebells require 49 square feet per bell"
+        ],
+        "correct": 1,
+        "rationale": "Kettlebells can be lined up under a dumbbell rack or placed in their own section; because most activities with a kettlebell are dynamic and take up lots of space, that section should be large."
+      },
+      {
+        "id": 4,
+        "q": "In the free weights area, what two benefits come from lining racks and dumbbells along a wall with walking space behind them and at least 36 inches (91 cm) between racked bar ends?",
+        "opts": [
+          "Reduces HVAC air exchanges and lowers decibel levels",
+          "Gives staff space for cleaning and prevents weights from crashing into the wall or mirrors",
+          "Increases ceiling height and eliminates electrical grounding needs",
+          "Allows athletes to perform sprinting drills behind the racks"
+        ],
+        "correct": 1,
+        "rationale": "Maintaining walking space between the wall and weights plus >=36 inches (91 cm) between racked bar ends gives staff more space for cleaning and prevents weights from crashing into walls or mirrors."
+      },
+      {
+        "id": 5,
+        "q": "If weightlifting is performed in an open area without a platform, what surface and foundation are typically used?",
+        "opts": [
+          "Antifungal carpet over wood joists",
+          "Rubber floor with a concrete foundation",
+          "Indoor turf over foam padding",
+          "Hardwood floor over tile"
+        ],
+        "correct": 1,
+        "rationale": "An open weightlifting area without a platform is typically done on a rubber floor with a concrete foundation."
+      },
+      {
+        "id": 6,
+        "q": "Which textbook tables and figures provide aerobic equipment floor space requirements, total equipment space calculations, and example layouts for secondary school and university weight rooms?",
+        "opts": [
+          "Tables 22.1–22.2 and Figures 22.1–22.2",
+          "Tables 23.1–23.2 and Figures 23.3–23.4",
+          "Tables 21.1–21.2 and Figures 21.4–21.5",
+          "Tables 20.4–20.5 and Figures 20.1–20.2"
+        ],
+        "correct": 1,
+        "rationale": "Table 23.1 provides aerobic equipment floor space and spacing requirements, Table 23.2 provides calculations for space needs across equipment types, and Figures 23.3 and 23.4 show secondary school and university weight room layouts."
+      },
+      {
+        "id": 7,
+        "q": "Which items are explicitly listed as free weight equipment in Section 23.5?",
+        "opts": [
+          "Treadmills, ellipticals, stair climbers, and rowers",
+          "Dumbbells, barbells, benches, kettlebells, farmer's walk handles, hexagonal bars, and squat racks",
+          "Foam rollers, PVC pipes, and softballs",
+          "Selectorized leg extension and cable column machines only"
+        ],
+        "correct": 1,
+        "rationale": "Free weight equipment includes dumbbells, barbells, benches, kettlebells, farmer's walk handles, hexagonal bars, squat racks, and any necessary supporting items."
+      },
+      {
+        "id": 8,
+        "q": "What is the primary safety purpose of the aerobic equipment spacing requirements in Table 23.1?",
+        "opts": [
+          "To maximize mirror reflection of natural light",
+          "To allow room to move and prevent accidents caused by falling into equipment",
+          "To keep all cardio machines at least 7 feet from electrical outlets",
+          "To eliminate the need for HVAC air circulation"
+        ],
+        "correct": 1,
+        "rationale": "Table 23.1 outlines the space needed for each piece of aerobic equipment along with required spacing to allow room to move and prevent accidents caused by falling into equipment."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which pieces of equipment are listed as part of the aerobic area? (Select all that apply)",
+        "opts": [
+          "Stationary bicycles",
+          "Stair climbers",
+          "Elliptical machines",
+          "Treadmills and rowers",
+          "Hexagonal bars"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The aerobic area groups cardiopulmonary equipment including stationary bicycles, stair climbers, elliptical machines, treadmills, and rowers; hexagonal bars are free weights."
+      },
+      {
+        "id": 2,
+        "q": "Which configurations can be used for a weightlifting area? (Select all that apply)",
+        "opts": [
+          "Racks with platforms",
+          "A platform standing alone",
+          "An open area without a platform on a rubber floor with a concrete foundation",
+          "Weight trees or racks and bar holders for equipment not in use"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four elements are described in the Weightlifting Area subsection of Section 23.5."
+      },
+      {
+        "id": 3,
+        "q": "Which statements about free weight and kettlebell arrangement are true? (Select all that apply)",
+        "opts": [
+          "Racks and dumbbells should have room to walk between the wall and weights",
+          "At least 36 inches (91 cm) should separate the ends of racked bars",
+          "Kettlebells can be lined up under a dumbbell rack or in their own large section",
+          "Kettlebells should be stored in a tight 24-inch corner because movements are static"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Kettlebell activities are dynamic and take up lots of space, so a dedicated kettlebell section should be large—not tight."
+      },
+      {
+        "id": 4,
+        "q": "When organizing a facility from a blank floor plan, what elements are highlighted in Figures 23.3 and 23.4 and Tables 23.1 and 23.2? (Select all that apply)",
+        "opts": [
+          "Walkway spacing and arrangement",
+          "Organization and grouping of equipment",
+          "Placement of the supervisor's office and windows",
+          "Space-need calculations and aerobic equipment footprint/spacing"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Figures 23.3 and 23.4 illustrate walkway spacing, equipment grouping, and supervisor office/window placement, while Tables 23.1 and 23.2 provide aerobic and general equipment space requirements."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Racks and platforms in the weightlifting area should be spaced 3 to 4 feet (0.9 to 1.2 m) apart.",
+        "ans": true,
+        "feedback": "True. Spacing racks and platforms 3 to 4 feet (0.9 to 1.2 m) apart helps ensure nearby people are not injured if someone falls."
+      },
+      {
+        "id": 2,
+        "q": "Portable weightlifting racks should remain next to platforms in the walkway when not in use.",
+        "ans": false,
+        "feedback": "False. If a rack is portable, it should be moved to a designated storage area when not in use."
+      },
+      {
+        "id": 3,
+        "q": "Sketching equipment onto a blank floor plan helps with equipment placement before installation.",
+        "ans": true,
+        "feedback": "True. Taking a blank floor plan and sketching equipment arrangement helps visualize spacing, walkways, and zoning."
+      },
+      {
+        "id": 4,
+        "q": "Kettlebells can only be stored in a separate room away from the free weights area.",
+        "ans": false,
+        "feedback": "False. Kettlebells can either be lined up under a dumbbell rack or placed in their own large section."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Weightlifting racks and platforms should be spaced **3 to 4 feet** (**0.9 to 1.2 m**) apart so nearby people are not injured if someone falls.",
+        "targets": [
+          "3 to 4 feet",
+          "0.9 to 1.2 m"
+        ],
+        "optionsBank": [
+          "3 to 4 feet",
+          "0.9 to 1.2 m",
+          "4 to 7 feet",
+          "1.2 to 2.1 m",
+          "24 inches"
+        ],
+        "hint": "This is the fall-zone separation between weightlifting platforms."
+      },
+      {
+        "id": 2,
+        "statement": "Weightlifting racks should be **bolted** to the floor, and a **portable** rack should be moved to a designated storage area when not in use.",
+        "targets": [
+          "bolted",
+          "portable"
+        ],
+        "optionsBank": [
+          "bolted",
+          "portable",
+          "taped",
+          "tall",
+          "welded"
+        ],
+        "hint": "Think about permanent anchoring versus movable racks."
+      },
+      {
+        "id": 3,
+        "statement": "Floor space requirements for aerobic equipment are provided in **Table 23.1**, while **Table 23.2** provides calculations to determine space needs for various equipment types.",
+        "targets": [
+          "Table 23.1",
+          "Table 23.2"
+        ],
+        "optionsBank": [
+          "Table 23.1",
+          "Table 23.2",
+          "Figure 23.3",
+          "Figure 23.4",
+          "Table 22.2"
+        ],
+        "hint": "Distinguish the aerobic table from the general space-calculation table."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Outline the key safety and organizational requirements for setting up a weightlifting area and a free-weight kettlebell zone.",
+        "model": "A weightlifting area may use racks with platforms, standalone platforms, or an open rubber floor over a concrete foundation, supported by weight trees or racks and bar holders for unused bars and plates. Racks and platforms must be spaced 3 to 4 feet (0.9 to 1.2 m) apart so a falling lifter does not injure nearby athletes; racks must be bolted to the floor, and portable racks must be moved to storage when not in use. For kettlebells, they may be lined up under a dumbbell rack or placed in a dedicated section that is large enough to accommodate dynamic movements.",
+        "criteria": [
+          "Specifies 3 to 4 ft (0.9 to 1.2 m) spacing between racks and platforms for fall safety",
+          "States that weightlifting racks must be bolted to the floor and portable racks stored when unused",
+          "Explains kettlebell storage under dumbbell racks or in a large dedicated section for dynamic movement"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how a strength and conditioning professional should use floor plans, Figures 23.3–23.4, and Tables 23.1–23.2 to organize an aerobic and full facility layout.",
+        "model": "The designer should start with a blank floor plan and sketch the equipment arrangement to visualize zoning, walkway spacing, and supervision sightlines—modeling layouts after the secondary school and university examples in Figures 23.3 and 23.4, which highlight walkway arrangement, equipment grouping, and supervisor office and window placement. For the aerobic area (stationary bicycles, stair climbers, elliptical machines, treadmills, rowers), Table 23.1 provides exact machine footprints and inter-equipment spacing to prevent falls into adjacent gear, while Table 23.2 provides calculations for total space needs across equipment types.",
+        "criteria": [
+          "Describes sketching equipment onto a blank floor plan to verify walkways, grouping, and office/window sightlines (Figures 23.3–23.4)",
+          "Identifies Table 23.1 for aerobic equipment footprints and fall-prevention spacing",
+          "Identifies Table 23.2 for calculating space needs across various equipment types"
+        ]
+      }
+    ]
+  }
+}

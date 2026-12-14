@@ -1,0 +1,552 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What are the primary purposes of establishing strength and conditioning facility rules and guidelines?",
+        "opts": [
+          "Replacing the need for direct coach supervision during peak hours",
+          "Providing conduct guidance, keeping order, and maintaining a safe, clean, and professional environment",
+          "Eliminating equipment maintenance expenses across the athletic department",
+          "Restricting off-season athletes from entering the weight room"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.6 states that facility rules and guidelines provide participants with guidance on conduct and behavior, keep order, and keep the program on course toward providing a safe, clean, and professional training environment."
+      },
+      {
+        "id": 2,
+        "q": "Where should the common facility rules and guidelines referenced in Figure 24.6 be located?",
+        "opts": [
+          "Stored exclusively inside the athletic director's private office",
+          "Posted in the training area where they can be easily seen",
+          "Distributed only to team captains at the end of the season",
+          "Kept inside the equipment maintenance toolbox"
+        ],
+        "correct": 1,
+        "rationale": "Figure 24.6 lists common facility rules and guidelines that should be posted in the training area where they can be easily seen by all participants."
+      },
+      {
+        "id": 3,
+        "q": "Which combination of facility characteristics can present a logistical challenge for scheduling and developing hours of operation?",
+        "opts": [
+          "Equipment available, size of the facility, and size of the team",
+          "Paint color, ceiling lighting, and locker room tile style",
+          "Alumni donations, ticket sales, and conference television contracts",
+          "Local weather forecasts and stadium turf brand"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.6 identifies the equipment available and the size of the facility or team as key characteristics that can present the coach with a logistical challenge for scheduling and developing hours of operation."
+      },
+      {
+        "id": 4,
+        "q": "When making scheduling decisions, what should the practitioner consider regarding workout format?",
+        "opts": [
+          "Which format requires the fewest cleaning supplies",
+          "What workout format will affect the greatest number of athletes",
+          "Which format allows athletes to train without any supervision",
+          "What format eliminates the need for posted facility rules"
+        ],
+        "correct": 1,
+        "rationale": "When making scheduling decisions, one should consider what workout format will affect the greatest number of athletes."
+      },
+      {
+        "id": 5,
+        "q": "Particularly for small colleges or high schools, what is the goal when organizing the strength and conditioning program schedule?",
+        "opts": [
+          "Allowing the practitioner to work with the maximum number of athletes based on available equipment and time while under a proper supervision ratio",
+          "Scheduling every team at the exact same afternoon hour regardless of floor size",
+          "Limiting facility access solely to varsity starters during the academic year",
+          "Eliminating supervision ratios to maximize floor capacity"
+        ],
+        "correct": 0,
+        "rationale": "For small colleges or high schools, the goal is to organize the program so the practitioner can work with the maximum number of athletes based on the equipment and time available while under a proper supervision ratio."
+      },
+      {
+        "id": 6,
+        "q": "What determines the priority of a team's training time in a shared strength and conditioning facility?",
+        "opts": [
+          "The seniority of the head sport coach",
+          "The season the team is currently in",
+          "The team's cumulative grade point average",
+          "The alphabetical order of the sport's name"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.6 specifies that the priority of a team's training time is dependent on the season they are in."
+      },
+      {
+        "id": 7,
+        "q": "Why do in-season teams typically have scheduling priority over off-season teams?",
+        "opts": [
+          "In-season teams require heavier resistance loads than off-season teams",
+          "In-season training schedules must revolve around the team's practice and game schedule",
+          "Off-season teams are prohibited from using free weights",
+          "In-season teams do not require supervision in the weight room"
+        ],
+        "correct": 1,
+        "rationale": "In-season teams typically have priority over off-season teams because their training schedule often revolves around their practice and game schedule."
+      },
+      {
+        "id": 8,
+        "q": "If a facility cannot accommodate multiple teams at a time, what scheduling compromise may off-season teams have to make?",
+        "opts": [
+          "Train early in the morning",
+          "Cancel all strength training until the postseason",
+          "Train only on weekends without staff present",
+          "Share platforms simultaneously with in-season teams during games"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.6 notes that off-season teams may have to compromise and train early in the morning if the facility cannot accommodate multiple teams at a time."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which goals are directly supported by establishing strength and conditioning facility rules and guidelines? (Select all that apply)",
+        "opts": [
+          "Providing participants with guidance on conduct and behavior",
+          "Keeping order in the facility",
+          "Maintaining a safe, clean, and professional training environment",
+          "Eliminating the need for opening and closing procedures",
+          "Allowing unsupervised athlete workouts"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Facility rules and guidelines provide participants with guidance on conduct and behavior, keep order, and keep the program on course toward a safe, clean, and professional training environment."
+      },
+      {
+        "id": 2,
+        "q": "Which factors dictate the specific application of policies and create logistical scheduling challenges in a facility? (Select all that apply)",
+        "opts": [
+          "Unique characteristics of the strength and conditioning facility",
+          "Equipment available",
+          "Size of the facility",
+          "Size of the team",
+          "National television broadcast ratings"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Each facility is unique, and equipment available, size of the facility, and size of the team can present logistical challenges for scheduling and hours of operation."
+      },
+      {
+        "id": 3,
+        "q": "In small colleges or high schools, organizing the strength and conditioning schedule must balance which constraints? (Select all that apply)",
+        "opts": [
+          "Working with the maximum number of athletes",
+          "Equipment available",
+          "Time available",
+          "Maintaining a proper supervision ratio",
+          "Excluding off-season athletes completely"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The goal in small colleges or high schools is to work with the maximum number of athletes based on the equipment and time available while remaining under a proper supervision ratio."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe seasonal scheduling priority? (Select all that apply)",
+        "opts": [
+          "Team training priority depends on the season the team is in",
+          "In-season teams typically have priority over off-season teams",
+          "In-season training revolves around practice and game schedules",
+          "Off-season teams may have to train early in the morning when capacity is limited",
+          "Off-season teams always receive prime mid-afternoon priority over in-season teams"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Team priority depends on season; in-season teams typically have priority because of practice and game schedules, and off-season teams may have to compromise and train early in the morning when multiple teams cannot fit simultaneously."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Common facility rules and guidelines (Figure 24.6) should be posted in the training area where they can be easily seen.",
+        "ans": true,
+        "feedback": "True. Posting Figure 24.6 in the training area ensures all participants can easily see conduct, safety, and order expectations."
+      },
+      {
+        "id": 2,
+        "q": "All strength and conditioning facilities are identical and apply administrative policies in the exact same manner.",
+        "ans": false,
+        "feedback": "False. Section 24.6 emphasizes that each strength and conditioning facility is unique and has specific characteristics that dictate how policies and activities are applied."
+      },
+      {
+        "id": 3,
+        "q": "Off-season teams typically have scheduling priority over in-season teams because off-season training loads are higher.",
+        "ans": false,
+        "feedback": "False. In-season teams typically have priority over off-season teams because their training schedules must revolve around practices and games."
+      },
+      {
+        "id": 4,
+        "q": "When scheduling in small colleges or high schools, practitioners aim to serve the maximum number of athletes within equipment and time limits while maintaining a proper supervision ratio.",
+        "ans": true,
+        "feedback": "True. Maximizing athlete reach without compromising the proper supervision ratio is the explicit scheduling goal in small-college and high-school settings."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Facility rules and guidelines keep order and guide conduct to maintain a **safe**, **clean**, and **professional** training environment.",
+        "targets": [
+          "safe",
+          "clean",
+          "professional"
+        ],
+        "optionsBank": [
+          "safe",
+          "clean",
+          "professional",
+          "unregulated",
+          "competitive",
+          "private"
+        ],
+        "hint": "Three core adjectives describing the target training environment in Section 24.6."
+      },
+      {
+        "id": 2,
+        "statement": "In small colleges or high schools, scheduling aims to serve the maximum number of athletes based on available **equipment** and **time** while maintaining a proper **supervision ratio**.",
+        "targets": [
+          "equipment",
+          "time",
+          "supervision ratio"
+        ],
+        "optionsBank": [
+          "equipment",
+          "time",
+          "supervision ratio",
+          "ticket revenue",
+          "locker count",
+          "media access"
+        ],
+        "hint": "Two resource constraints and one safety staffing standard."
+      },
+      {
+        "id": 3,
+        "statement": "Because their training revolves around **practice** and **game** schedules, **in-season** teams typically have priority over off-season teams.",
+        "targets": [
+          "practice",
+          "game",
+          "in-season"
+        ],
+        "optionsBank": [
+          "practice",
+          "game",
+          "in-season",
+          "off-season",
+          "intramural",
+          "alumni"
+        ],
+        "hint": "Two competitive-calendar events and the team status with priority."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why a small college or high school strength and conditioning coach must evaluate workout format, available equipment, and supervision ratio when building a facility schedule.",
+        "model": "Because equipment availability, facility size, and team size create logistical constraints, the coach must select a workout format that affects the greatest number of athletes. In small colleges or high schools, the objective is to organize the schedule so the practitioner can train the maximum number of athletes possible within the equipment and time available while strictly maintaining a proper supervision ratio for safety and effectiveness.",
+        "criteria": [
+          "Identifies equipment available, facility size, and team size as logistical scheduling constraints.",
+          "Explains selecting a workout format that affects the greatest number of athletes.",
+          "States the goal of maximizing athlete participation within available equipment and time while maintaining a proper supervision ratio."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how seasonal status determines facility scheduling priority and what compromise off-season teams may need to make when space is limited.",
+        "model": "Team training priority depends on the season each team is in. In-season teams typically receive priority over off-season teams because their training must be coordinated around fixed practice and game schedules. When the facility cannot accommodate multiple teams at the same time, off-season teams may have to compromise by training early in the morning.",
+        "criteria": [
+          "States that scheduling priority depends on the team's season.",
+          "Explains that in-season teams have priority because training revolves around practice and game schedules.",
+          "Notes that off-season teams may need to train early in the morning when the facility cannot hold multiple teams simultaneously."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In the standard Monday–Wednesday–Friday off-season scheduling solution, which days are opened up for in-season teams?",
+        "opts": [
+          "Monday and Wednesday",
+          "Tuesday and Thursday",
+          "Friday and Saturday",
+          "Monday and Friday"
+        ],
+        "correct": 1,
+        "rationale": "Adopting a Monday–Wednesday–Friday format for off-season teams opens the facility to be used by in-season teams on Tuesday and Thursday."
+      },
+      {
+        "id": 2,
+        "q": "Why might a facility administrator switch from the Monday–Wednesday–Friday off-season format to a split-block schedule?",
+        "opts": [
+          "Friday competitions interfere with that organization",
+          "In-season teams refuse to train on Tuesdays",
+          "Facility cleaning is prohibited on Wednesdays",
+          "Off-season teams are not allowed to train three days per week"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.6 explains that if Friday competitions interfere with the M-W-F off-season organization, a second scheduling scenario should be used."
+      },
+      {
+        "id": 3,
+        "q": "In the second scheduling scenario (when Friday competitions interfere), how are off-season teams scheduled?",
+        "opts": [
+          "All off-season teams train together on Saturday and Sunday",
+          "Some off-season teams train Monday–Tuesday–Thursday and others train Tuesday–Thursday–Friday",
+          "Off-season teams train only on Monday and Wednesday",
+          "Off-season teams are suspended until the following semester"
+        ],
+        "correct": 1,
+        "rationale": "In the second scenario, some off-season teams are scheduled on Monday–Tuesday–Thursday and some on Tuesday–Thursday–Friday, opening Monday and Wednesday for in-season teams."
+      },
+      {
+        "id": 4,
+        "q": "Under the split-block second scenario (Mon–Tue–Thu and Tue–Thu–Fri for off-season teams), which days are opened for in-season teams?",
+        "opts": [
+          "Tuesday and Thursday",
+          "Monday and Wednesday",
+          "Thursday and Friday",
+          "Wednesday and Friday"
+        ],
+        "correct": 1,
+        "rationale": "Scheduling some off-season teams on Monday–Tuesday–Thursday and others on Tuesday–Thursday–Friday allows the facility to be used by in-season teams on Monday and Wednesday."
+      },
+      {
+        "id": 5,
+        "q": "To reduce overcrowding in the facility, when does Section 24.6 suggest scheduling off-season teams versus in-season teams by time of day?",
+        "opts": [
+          "Off-season teams early or late; in-season teams during typical afternoon practice times",
+          "Off-season teams during typical afternoon practice times; in-season teams early or late",
+          "Both off-season and in-season teams together during typical afternoon practice times",
+          "Both off-season and in-season teams exclusively after 9:00 p.m."
+        ],
+        "correct": 1,
+        "rationale": "Section 24.6 recommends considering scheduling off-season teams during typical afternoon practice times while scheduling in-season teams early or late to reduce overcrowding."
+      },
+      {
+        "id": 6,
+        "q": "Opening and closing procedures in a strength and conditioning facility are typically based on which three operational pillars?",
+        "opts": [
+          "Daily operations, inspection, and cleaning",
+          "Recruiting, media interviews, and travel",
+          "Equipment sales, architecture bids, and legal waivers",
+          "Supplement distribution, ticket pricing, and alumni events"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.6 states that opening and closing procedures are typically based on the daily operations, inspection, and cleaning of the strength and conditioning facility."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is an example of a supplemental operating procedure recommended for designation in Section 24.6?",
+        "opts": [
+          "Stereo or music use",
+          "Athlete scholarship allocation",
+          "Game-day officiating assignments",
+          "Stadium concession staffing"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.6 specifically lists holidays or the institution's academic calendar, stereo or music use, office hours, storage, and staff locker room activities as areas for designated operating procedures."
+      },
+      {
+        "id": 8,
+        "q": "What is the overarching intent of establishing written opening, closing, and supplemental operating principles?",
+        "opts": [
+          "To eliminate the need for a strength and conditioning director",
+          "To enhance facility efficiency while promoting program effectiveness",
+          "To replace preparticipation medical screening requirements",
+          "To restrict staff communication with sport coaches"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.6 concludes that these written principles are intended to enhance facility efficiency while promoting program effectiveness."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the two weekly scheduling scenarios in Section 24.6? (Select all that apply)",
+        "opts": [
+          "Scenario 1 schedules off-season teams on Monday–Wednesday–Friday to open Tuesday and Thursday for in-season teams",
+          "Scenario 2 is used when Friday competitions interfere with Scenario 1",
+          "Scenario 2 splits off-season teams across Monday–Tuesday–Thursday and Tuesday–Thursday–Friday",
+          "Scenario 2 opens Monday and Wednesday for in-season teams",
+          "Scenario 1 prohibits off-season teams from training on Mondays"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Both Scenario 1 (M-W-F off-season / Tu-Th in-season) and Scenario 2 (split M-Tu-Th and Tu-Th-F off-season / M-W in-season when Friday competitions interfere) are explicitly detailed in Section 24.6."
+      },
+      {
+        "id": 2,
+        "q": "Opening and closing procedures are typically based on which daily facility responsibilities? (Select all that apply)",
+        "opts": [
+          "Daily operations",
+          "Inspection",
+          "Cleaning",
+          "Athletic booster fundraising",
+          "Broadcast scheduling"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Opening and closing policies are typically based on the daily operations, inspection, and cleaning of the strength and conditioning facility."
+      },
+      {
+        "id": 3,
+        "q": "Which supplemental areas should have specific designated operating procedures? (Select all that apply)",
+        "opts": [
+          "Holidays or the institution's academic calendar",
+          "Stereo or music use",
+          "Office hours and storage",
+          "Staff locker room activities",
+          "Opposing team scouting reports"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 24.6 recommends designating specific operating procedures for holidays or the academic calendar, stereo or music use, office hours, storage, and staff locker room activities."
+      },
+      {
+        "id": 4,
+        "q": "Which strategies help reduce facility overcrowding across concurrent sports? (Select all that apply)",
+        "opts": [
+          "Scheduling off-season teams during typical afternoon practice times",
+          "Scheduling in-season teams early or late in the day",
+          "Using structured day-of-week rotation models between in-season and off-season teams",
+          "Having all teams train simultaneously during peak afternoon hours"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Staggering daily time slots (off-season in typical afternoon practice times; in-season early or late) and using weekly rotation models reduce overcrowding."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Adopting a Monday–Wednesday–Friday schedule for off-season teams opens the facility for in-season teams on Tuesday and Thursday.",
+        "ans": true,
+        "feedback": "True. That M-W-F / Tu-Th split is the first weekly scheduling solution presented in Section 24.6."
+      },
+      {
+        "id": 2,
+        "q": "When Friday competitions interfere, scheduling off-season teams on Monday–Tuesday–Thursday and Tuesday–Thursday–Friday opens Monday and Wednesday for in-season teams.",
+        "ans": true,
+        "feedback": "True. Splitting off-season teams across those two 3-day patterns frees Monday and Wednesday for in-season teams."
+      },
+      {
+        "id": 3,
+        "q": "To reduce overcrowding, in-season teams should always be scheduled during typical afternoon practice times while off-season teams train early or late.",
+        "ans": false,
+        "feedback": "False. Section 24.6 specifically suggests scheduling off-season teams during typical afternoon practice times and in-season teams early or late to reduce overcrowding."
+      },
+      {
+        "id": 4,
+        "q": "Written operating principles for opening/closing, holidays, music use, office hours, storage, and staff locker rooms are intended to enhance facility efficiency and promote program effectiveness.",
+        "ans": true,
+        "feedback": "True. Section 24.6 explicitly states that these written principles enhance facility efficiency while promoting program effectiveness."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Adopting a **Monday-Wednesday-Friday** format for off-season teams opens the facility for in-season teams on **Tuesday** and **Thursday**.",
+        "targets": [
+          "Monday-Wednesday-Friday",
+          "Tuesday",
+          "Thursday"
+        ],
+        "optionsBank": [
+          "Monday-Wednesday-Friday",
+          "Tuesday",
+          "Thursday",
+          "Saturday",
+          "Sunday",
+          "Wednesday"
+        ],
+        "hint": "The three-day off-season pattern and the two remaining weekdays."
+      },
+      {
+        "id": 2,
+        "statement": "Opening and closing procedures are typically based on daily **operations**, **inspection**, and **cleaning** of the facility.",
+        "targets": [
+          "operations",
+          "inspection",
+          "cleaning"
+        ],
+        "optionsBank": [
+          "operations",
+          "inspection",
+          "cleaning",
+          "recruiting",
+          "fundraising",
+          "ticketing"
+        ],
+        "hint": "Three routine daily facility management tasks."
+      },
+      {
+        "id": 3,
+        "statement": "Written operating principles are intended to enhance facility **efficiency** while promoting program **effectiveness**.",
+        "targets": [
+          "efficiency",
+          "effectiveness"
+        ],
+        "optionsBank": [
+          "efficiency",
+          "effectiveness",
+          "exclusivity",
+          "complexity",
+          "profitability"
+        ],
+        "hint": "Two outcomes emphasized at the end of Section 24.6."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the two weekly rotation scenarios in Section 24.6 for balancing off-season and in-season team access, and explain when the second scenario is needed.",
+        "model": "In Scenario 1, off-season teams are scheduled on Monday, Wednesday, and Friday, which opens Tuesday and Thursday for in-season teams. When Friday competitions interfere with Scenario 1, Scenario 2 splits off-season teams so some train Monday–Tuesday–Thursday and others train Tuesday–Thursday–Friday, freeing Monday and Wednesday for in-season teams.",
+        "criteria": [
+          "Accurately states Scenario 1 (off-season M-W-F; in-season Tu-Th).",
+          "Identifies Friday competition interference as the trigger for Scenario 2.",
+          "Accurately states Scenario 2 (off-season split between M-Tu-Th and Tu-Th-F; in-season M-W)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "List the core basis for opening and closing procedures and identify at least four supplemental areas that should have designated written operating procedures.",
+        "model": "Opening and closing procedures are typically based on daily operations, inspection, and cleaning of the strength and conditioning facility. Supplemental operating procedures should be designated for holidays or the institution's academic calendar, stereo or music use, office hours, storage, and staff locker room activities to enhance facility efficiency and promote program effectiveness.",
+        "criteria": [
+          "Identifies daily operations, inspection, and cleaning as the basis for opening and closing procedures.",
+          "Lists at least four supplemental areas (holidays/academic calendar, stereo/music use, office hours, storage, staff locker room activities).",
+          "States the goal of enhancing facility efficiency and promoting program effectiveness."
+        ]
+      }
+    ]
+  }
+}

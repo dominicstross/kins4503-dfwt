@@ -1,0 +1,90 @@
+[
+  {
+    "index": 1,
+    "heading": "Facility Location and Load-Bearing Capacity",
+    "bullets": [
+      "Consider location/access, structure/function, environment, and safety/supervision",
+      "Locate ideally on the ground floor away from offices and classrooms",
+      "Prevents building disruptions from dropped weights, music, and training noise",
+      "Non-ground floors require >=100 lb/ft^2 (488 kg/m) load-bearing capacity"
+    ],
+    "transcript": "Welcome, class. Today we examine Section 23.4: Designing the Strength and Conditioning Facility. Before arranging a single rack or dumbbell, facility planners must address four foundational pillars: facility location and access, structural and functional considerations, environmental factors, and safety and supervision. Ideally, the strength and conditioning facility should be located on the ground floor, well away from offices and classrooms. Ground-floor placement prevents noise and vibration from dropped weights, music, and other training sounds from disrupting the rest of the building. If ground-floor placement is not possible, the supporting floor must be structurally stable enough to withstand both heavy stationary machines and dynamic impacts from dropped weights—requiring a minimum load-bearing capacity of 100 pounds per square foot, or 488 kilograms per meter. Next, let's look at supervision sightlines and disability access."
+  },
+  {
+    "index": 2,
+    "heading": "Supervision Location, Access, and Equipment Doors",
+    "bullets": [
+      "Place supervisor station centrally (or elevated) with clear sightlines and mirrors",
+      "Height changes >0.5 in (13 mm) require a ramp (12:1 slope) or wheelchair lift",
+      "Steps need rough edge strips; mechanical lifts or elevators also provide access",
+      "Include double doors—narrow hallways still force wall removal or garage doors"
+    ],
+    "transcript": "Once location is set, planners must design supervision and physical access. The supervisor's station or office should sit in a central location with a clear line of sight and mirrors so staff can observe everyone on the floor; elevating the office over the weight room floor is another effective option. For disability accessibility, any floor height change exceeding 0.5 inches—13 millimeters—requires either a ramp or a wheelchair lift. Ramps must follow a 12-to-1 ratio, running 12 inches for every 1-inch rise, or 30.5 centimeters per 2.5 centimeters, and all steps need a rough strip on the edge to prevent falls. Mechanical lifts or elevators are also viable options. Finally, weight rooms need double doors to move large machines in and out—but remember that double doors cannot overcome a narrow hallway, which may force temporary removal of an outside wall or opening a garage door. Next, let's examine ceiling height and flooring."
+  },
+  {
+    "index": 3,
+    "heading": "Ceiling Height and Flooring Systems",
+    "bullets": [
+      "Recommended ceiling height: 12 to 14 ft (3.66 to 4.27 m) for jumps and Olympic lifts",
+      "Common floors: rubber (rolls, insert tiles, poured; easier to clean) and antifungal carpet",
+      "Indoor turf supports plyometrics, agility, conditioning, ground drills, and sled pushes",
+      "Weightlifting platforms: wood center (prevents shoe catching/sliding) + rubber sides"
+    ],
+    "transcript": "Moving inside the training space, ceiling height and flooring directly govern which exercises can be performed safely. Ceilings must accommodate the athlete's standing height plus vertical clearance for box jumps, vertical jumps, and Olympic lifting exercises—making 12 to 14 feet, or 3.66 to 4.27 meters, the recommended height. On the floor, the most common surfaces are rubber flooring and antifungal carpet; while rubber is usually more expensive, it is easier to clean and comes in rolls, insert tiles, or a poured surface. For plyometrics, agility, conditioning, ground-based movements, and sled pushes, indoor turf is an ideal addition. Finally, weightlifting platforms should be built with a wood middle portion and rubber outer sections—because wood prevents athletic shoes from catching or sliding while the rubber edges absorb barbell drops. Next, let's review lighting, temperature, and humidity."
+  },
+  {
+    "index": 4,
+    "heading": "Lighting, HVAC Temperature, and Relative Humidity",
+    "bullets": [
+      "Combine natural light (windows) and artificial lighting at 50 to 100 lumens",
+      "Mirrors reflect natural light into interior zones lacking direct sunlight",
+      "Zoned HVAC temperature: 68–78 °F (20–25 °C); optimal 72–78 °F (22–25 °C)",
+      "Keep relative humidity <=60% to prevent bacterial/microbial growth and infection"
+    ],
+    "transcript": "Environmental factors strongly influence athlete comfort, safety, and training quality. First, facility lighting should blend natural light from windows with artificial illumination between 50 and 100 lumens, adjusted for ceiling height; strategically placed mirrors also bounce natural light into darker areas of the room. Second, the heating, ventilation, and air conditioning—or HVAC—system should ideally heat and cool individual sections of the facility. While 68 to 78 degrees Fahrenheit, or 20 to 25 degrees Celsius, is an acceptable range, operation is optimal between 72 and 78 degrees Fahrenheit. Third, relative humidity in any physical activity space must never exceed 60 percent, which prevents bacterial and microbial growth and reduces the spread of infections and disease. Next, let's look at air circulation and acoustics."
+  },
+  {
+    "index": 5,
+    "heading": "Air Circulation, Sound Systems, and Noise Control",
+    "bullets": [
+      "Exchange air 8 to 12 times per hour via HVAC/fresh air systems to prevent odors",
+      "Supplement circulation with 2 to 4 ceiling or box fans per 1,200 sq ft (111.5 m)",
+      "Keep sound system <90 decibels with elevated corner speakers aimed at center",
+      "Use sound-absorbing walls/floors near yoga/dance and rubber floors for impact noise"
+    ],
+    "transcript": "To keep the training environment fresh and communicative, air circulation and acoustics require specific engineering targets. An HVAC system, fresh air exchange system, and ceiling or box fans should exchange facility air 8 to 12 times per hour to eliminate odors from stagnant air. When fans are used, a practical guideline is two to four fans for every 1,200 square feet, or 111.5 meters, to prevent stagnant, muggy air. For sound systems, music can boost motivation and rhythm, provided speaker volume stays below 90 decibels so athletes can hear coaching instructions and cues. Speakers should be mounted elevated and in a corner to protect them from damage and project sound evenly toward the middle of the room. Finally, use sound-absorbing material in walls and floors near quiet spaces like yoga or dance rooms, and rely on absorbent rubber flooring to mute impact noise. Next, let's cover electrical service."
+  },
+  {
+    "index": 6,
+    "heading": "Electrical Service and Ground-Fault Protection",
+    "bullets": [
+      "Strength and conditioning facilities require more outlets than typical buildings",
+      "Provide higher-voltage outlets for stair climbers, ellipticals, and treadmills",
+      "Properly ground all electrical service against lightning strikes and power surges",
+      "Install ground-fault circuits to protect athletes during an electrical short"
+    ],
+    "transcript": "Electrical planning is frequently overlooked until heavy cardiovascular machines arrive on site. A strength and conditioning facility typically requires significantly more outlets than standard buildings, and specific outlets must deliver relatively higher voltage to power motorized equipment such as stair climbers, elliptical machines, and treadmills. Just as importantly, electrical safety depends on two protective features: first, the entire electrical service must be properly grounded to protect the system from lightning strikes or power surges; and second, ground-fault circuits must be installed to ensure athlete safety in the event of an electrical short. Coordinating these electrical specifications early prevents overloaded circuits and hazardous retrofits later. On the next slide, let's examine mirror placement and plate clearance."
+  },
+  {
+    "index": 7,
+    "heading": "Mirror Placement and Weight Plate Clearance",
+    "bullets": [
+      "Mirrors provide immediate coaching feedback and make rooms feel larger and brighter",
+      "Place mirrors at least 6 inches (15 cm) away from any training equipment",
+      "Mount mirrors a minimum of 20 inches (51 cm) above the weight room floor",
+      "Creates a 2-inch (5 cm) clearance above standard 18-inch (46 cm) weight plates"
+    ],
+    "transcript": "Mirrors serve a dual purpose in the weight room: when racks and platforms are positioned properly, they act as a coaching tool offering immediate visual feedback on lifting mechanics, and they enhance aesthetics by reflecting light and making the space feel larger. However, mirrors are fragile if mounted without strict clearances. Section 23.4 specifies two exact measurements: mirrors must be placed at least 6 inches—15 centimeters—away from any equipment, and a minimum of 20 inches—51 centimeters—above the floor. Why 20 inches? Because a standard weight plate measures 18 inches, or 46 centimeters, in diameter. Mounting the bottom edge at 20 inches creates a 2-inch, or 5-centimeter, safety buffer so a plate that rolls, bounces, slides, or leans against the wall will not shatter the glass. Next, let's close with ancillary facility considerations."
+  },
+  {
+    "index": 8,
+    "heading": "Hydration, Hygiene, ADA Phone, and Storage",
+    "bullets": [
+      "Place drinking fountains away from training flow (near entrance, bathrooms, lockers)",
+      "Provide locker rooms/showers to support hygiene, infection control, and morale",
+      "Include >=1 ADA wheelchair-accessible phone at the front in/outside an office",
+      "Add bumper rails for walls/balance and size storage for unused equipment"
+    ],
+    "transcript": "To close Section 23.4, five ancillary considerations complete a well-designed facility. First, drinking fountains should sit away from the training area—typically near the entrance, bathrooms, or lockers—so hydration breaks never interrupt traffic flow. Second, locker rooms and at least a shower support post-workout hygiene, reduce infection risk, and boost athlete morale. Third, to comply with the Americans with Disabilities Act, every facility must have at least one wheelchair-accessible phone, ideally at the front inside or just outside an office so emergency services can be called immediately after an accident. Fourth, bumper rails or padding protect mirrors and drywall from impacts and double as balance rails in yoga or dance rooms. Finally, include a dedicated storage room sized to the facility—keeping in mind that unused equipment usually occupies the largest share of storage space. Thank you, class!"
+  }
+]

@@ -1,0 +1,825 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which androgen serves as the primary androgen interacting with skeletal muscle tissue, as opposed to sex-linked tissues such as the prostate?",
+        "opts": [
+          "Testosterone",
+          "Dihydrotestosterone",
+          "Sex hormone-binding globulin",
+          "Luteinizing hormone"
+        ],
+        "correct": 0,
+        "rationale": "Testosterone is the primary androgen interacting with skeletal muscle tissue, whereas dihydrotestosterone is the primary androgen interacting with sex-linked tissues such as the prostate in men. Sex hormone-binding globulin is a transport protein, and luteinizing hormone regulates testosterone production."
+      },
+      {
+        "id": 2,
+        "q": "What is the decisive physiological event required for testosterone to stimulate anabolic functions inside a target cell?",
+        "opts": [
+          "An elevation in total blood testosterone concentration",
+          "Binding of testosterone to its receptor",
+          "Dissociation from albumin in the liver",
+          "Suppression of luteinizing hormone secretion"
+        ],
+        "correct": 1,
+        "rationale": "Although circulating testosterone concentration is important for the anabolic signal, binding of testosterone to its receptor is the key to stimulating anabolic functions. An increase in circulating testosterone alone is an indirect marker rather than an absolute marker of receptor binding."
+      },
+      {
+        "id": 3,
+        "q": "Which combination of acute resistance exercise variables increases serum testosterone concentrations in boys and younger men (<18 years)?",
+        "opts": [
+          "Small muscle group exercises, 50% 1RM, 1 set, and 4-minute rest intervals",
+          "Large muscle group exercises, 85–95% of 1RM, moderate to high volume, and 30-second to 1-minute rest intervals",
+          "Single-joint isolation lifts, 30% 1RM, single set, and 3-minute rest intervals",
+          "Aerobic endurance running, 60% HRmax, and 2-minute rest intervals"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.9 specifies five variables that increase serum testosterone in boys and younger men: large muscle group exercises (deadlift, power clean, squats), heavy resistance (85–95% of 1RM), moderate to high volume (multiple sets/exercises), short rest intervals (30 seconds to 1 minute), and 2 or more years of resistance training experience."
+      },
+      {
+        "id": 4,
+        "q": "Approximately what percentage of total circulating testosterone is accounted for by free testosterone?",
+        "opts": [
+          "0.5% to 2%",
+          "10% to 15%",
+          "25% to 35%",
+          "50% to 60%"
+        ],
+        "correct": 0,
+        "rationale": "Free testosterone (testosterone unbound to transport proteins such as sex hormone-binding globulin) accounts for only 0.5% to 2% of total testosterone. Higher total testosterone concentrations allow for greater absolute amounts of free testosterone."
+      },
+      {
+        "id": 5,
+        "q": "How do circulating testosterone concentrations in women compare with those in men?",
+        "opts": [
+          "Women have 2- to 3-fold higher concentrations than men",
+          "Women have virtually identical resting concentrations to men",
+          "Women have about 15- to 20-fold lower concentrations than men",
+          "Women have 50-fold lower concentrations and no androgen receptors"
+        ],
+        "correct": 2,
+        "rationale": "Women have approximately 15- to 20-fold lower concentrations of circulating testosterone than men. However, women demonstrate a dynamic, rapid upregulation of skeletal muscle androgen receptors within about 1 hour after resistance exercise."
+      },
+      {
+        "id": 6,
+        "q": "In Kvorning and colleagues' classic studies on younger men, what occurred when luteinizing hormone blockers were administered to suppress endogenous testosterone during resistance training?",
+        "opts": [
+          "Gains in muscle strength and lean tissue mass were reduced compared with normal-testosterone men",
+          "Hypertrophy doubled due to compensatory growth hormone surges",
+          "Androgen receptors disappeared completely from skeletal muscle",
+          "Strength gains were unchanged because testosterone plays no role in younger men"
+        ],
+        "correct": 0,
+        "rationale": "When younger men were given luteinizing hormone blockers resulting in very low testosterone concentrations without affecting other anabolic signaling systems, gains in muscle strength and lean tissue mass were reduced compared with men having normal testosterone concentrations."
+      },
+      {
+        "id": 7,
+        "q": "Why does sampling blood 4 or more hours after resistance exercise complicate the interpretation of acute testosterone responses?",
+        "opts": [
+          "Testosterone is permanently cleared from the blood within 30 minutes",
+          "Diurnal variations and recovery phenomena can affect the magnitude or direction of the response",
+          "SHBG destroys all free testosterone after 4 hours",
+          "Testosterone converts completely into dihydrotestosterone in blood"
+        ],
+        "correct": 1,
+        "rationale": "When blood is sampled 4 or more hours after exercise rather than immediately following it, diurnal variations (normal daily fluctuations, highest in the morning in men) or recovery phenomena can alter the magnitude or direction of the acute response, making interpretation difficult."
+      },
+      {
+        "id": 8,
+        "q": "What rapid cellular effect occurs when testosterone binds to cell membrane receptors in addition to intracellular androgen receptors?",
+        "opts": [
+          "Immediate glycogen degradation",
+          "Rapid intracellular calcium release",
+          "Instantaneous GLUT4 degradation",
+          "Inhibition of neurotransmitter synthesis"
+        ],
+        "correct": 1,
+        "rationale": "Research studies show that testosterone also binds to cell membrane receptors, allowing a rapid intracellular effect such as calcium release to occur."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately describe how testosterone interacts with the nervous system and other hormones? (Select all that apply)",
+        "opts": [
+          "Testosterone can promote growth hormone release from the pituitary",
+          "Growth hormone appears to exert a permissive or synergistic effect on testosterone's promotion of protein synthesis",
+          "Testosterone interacts with receptors on neurons and increases neurotransmitter amounts",
+          "Testosterone completely suppresses all neural adaptations in strength and power athletes",
+          "Testosterone can influence structural protein changes in neurons"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Testosterone promotes pituitary GH release, GH has a permissive or synergistic effect on testosterone's protein synthesis promotion, and testosterone interacts with neuronal receptors, increases neurotransmitters, and influences structural protein changes—enhancing force production potential rather than suppressing neural adaptations."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are transport proteins that carry testosterone in the blood circulation? (Select all that apply)",
+        "opts": [
+          "Sex hormone-binding globulin (SHBG)",
+          "Albumin",
+          "Insulin-like growth factor binding protein-3",
+          "GLUT4",
+          "Myosin ATPase"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Following secretion from the testes in men and ovaries/adrenal glands in women, testosterone is transported in blood largely by sex hormone-binding globulin (SHBG) and albumin."
+      },
+      {
+        "id": 3,
+        "q": "Which resistance exercise variables are listed as increasing serum testosterone in boys and younger men (<18 years)? (Select all that apply)",
+        "opts": [
+          "Large muscle group exercises (e.g., deadlift, power clean, squats)",
+          "Heavy resistance (85–95% of 1RM)",
+          "Moderate to high volume (multiple sets, multiple exercises, or both)",
+          "Short rest intervals (30 seconds to 1 minute)",
+          "Two years or more of resistance training experience"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five variables are explicitly listed in Section 4.9 as factors that independently or in combination increase serum testosterone concentrations in boys and younger men."
+      },
+      {
+        "id": 4,
+        "q": "Which findings characterize testosterone responses to aerobic endurance exercise versus resistance exercise? (Select all that apply)",
+        "opts": [
+          "High-intensity aerobic endurance exercise can increase peripheral blood testosterone in men",
+          "Aerobic endurance exercise typically produces substantial muscle fiber hypertrophy whenever testosterone rises",
+          "Oxidative stress during aerobic endurance training may promote a decrease in muscle fiber size to optimize oxygen transport",
+          "In women, skeletal muscle androgen receptors can upregulate rapidly within about 1 hour after resistance exercise",
+          "Pre-workout protein and carbohydrate ingestion can help upregulate skeletal muscle androgen receptor content"
+        ],
+        "correctArray": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "rationale": "High-intensity aerobic exercise can raise blood testosterone (to keep up with protein loss from catabolic stress), but hypertrophy does not typically occur and oxidative stress may even reduce fiber size to optimize oxygen transport. Women exhibit rapid (~1 hour) androgen receptor upregulation, and pre-workout protein/carbohydrate intake can upregulate muscle androgen receptor content."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Heavy resistance training using 1 or 2 repetitions in low volume may not elevate post-workout blood testosterone concentrations yet could still increase the absolute number of androgen receptors.",
+        "ans": true,
+        "feedback": "True. Section 4.9 notes that low-volume, 1–2 repetition heavy training may not cause post-workout changes in circulating testosterone concentrations while still potentially increasing the absolute number of androgen receptors and available binding sites."
+      },
+      {
+        "id": 2,
+        "q": "Training in the morning versus the afternoon has been shown to produce significantly larger absolute increases in maximum strength and permanently alters the diurnal pattern of resting testosterone.",
+        "ans": false,
+        "feedback": "False. To date, time of day of strength training (morning or afternoon) has not been shown to have significant effects on resting total testosterone concentrations, its diurnal pattern, or absolute increases in maximum strength."
+      },
+      {
+        "id": 3,
+        "q": "Younger men (30 years old) exhibit higher post-workout free testosterone concentrations than older men (62 years old).",
+        "ans": true,
+        "feedback": "True. Kraemer and colleagues showed that age affects free testosterone responses to resistance exercise, with 30-year-old men displaying higher post-workout free testosterone concentrations than 62-year-old men."
+      },
+      {
+        "id": 4,
+        "q": "Because high-intensity aerobic endurance exercise increases blood testosterone in men, it routinely induces skeletal muscle fiber hypertrophy.",
+        "ans": false,
+        "feedback": "False. Despite increased testosterone during high-intensity aerobic endurance exercise, hypertrophy does not typically take place; oxidative stress may actually promote a decrease in muscle fiber size to optimize oxygen transport into the cell."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Testosterone is the primary androgen interacting with skeletal muscle, whereas **dihydrotestosterone** is the primary androgen interacting with **sex-linked tissues**.",
+        "targets": [
+          "dihydrotestosterone",
+          "sex-linked tissues"
+        ],
+        "optionsBank": [
+          "dihydrotestosterone",
+          "sex-linked tissues",
+          "growth hormone",
+          "adipose tissue",
+          "cortisol"
+        ],
+        "hint": "Recall the tissue specificity contrast between testosterone in skeletal muscle and its 5-alpha-reduced derivative in tissues such as the prostate."
+      },
+      {
+        "id": 2,
+        "statement": "In the circulation, testosterone is transported largely by **sex hormone-binding globulin** and **albumin**, while unbound **free testosterone** accounts for 0.5% to 2% of total testosterone.",
+        "targets": [
+          "sex hormone-binding globulin",
+          "albumin",
+          "free testosterone"
+        ],
+        "optionsBank": [
+          "sex hormone-binding globulin",
+          "albumin",
+          "free testosterone",
+          "IGFBP-3",
+          "tyrosine"
+        ],
+        "hint": "Identify the two primary blood transport proteins for testosterone and the unbound fraction."
+      },
+      {
+        "id": 3,
+        "statement": "Although women have 15- to 20-fold lower circulating testosterone than men, they exhibit rapid upregulation of skeletal muscle **androgen receptors** within about **1 hour** after resistance exercise.",
+        "targets": [
+          "androgen receptors",
+          "1 hour"
+        ],
+        "optionsBank": [
+          "androgen receptors",
+          "1 hour",
+          "24 hours",
+          "insulin receptors",
+          "somatotrophs"
+        ],
+        "hint": "Think about how female muscle tissue compensates for lower blood testosterone concentrations."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate strength coach designs a morning lifting session for male athletes using 4 sets of 6RM bench press with 3-minute rest periods and finds no post-workout rise in serum total testosterone. Explain why this protocol failed to elevate total testosterone and how the coach should modify it.",
+        "model": "Total serum testosterone increases acutely in men when protocols recruit very large muscle groups (such as deadlifts, power cleans, or squats) rather than smaller upper-body exercises like the bench press. Additionally, resting testosterone in men follows a diurnal pattern (highest in the morning), and acute elevation requires heavy resistance (85–95% 1RM), moderate-to-high volume (multiple sets and exercises), and short rest intervals (30 seconds to 1 minute). Modifying the session to include multi-joint large-muscle exercises with shorter rest intervals will elicit a stronger acute testosterone response.",
+        "criteria": [
+          "Identifies that bench press recruits insufficient muscle mass compared with deadlifts, power cleans, or squats",
+          "Specifies heavy resistance (85–95% 1RM) and moderate-to-high volume",
+          "Identifies short rest intervals (30 seconds to 1 minute) instead of 3 minutes",
+          "Notes immediate post-exercise sampling (avoiding 4+ hour diurnal confounding)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how female athletes achieve meaningful strength and hypertrophy adaptations from heavy resistance training despite having 15- to 20-fold lower circulating testosterone than men.",
+        "model": "While women have 15- to 20-fold lower circulating testosterone and typically show minimal or absent acute total testosterone surges after lifting (with occasional small rises in free testosterone), their skeletal muscle androgen receptors undergo a dynamic, rapid upregulation within about 1 hour post-exercise. This increases receptor binding capacity to utilize the available testosterone. Furthermore, pre-workout protein and carbohydrate ingestion can upregulate androgen receptor content, and testosterone works alongside other anabolic signals such as growth hormone and IGFs within an interdependent neuroendocrine system.",
+        "criteria": [
+          "States the 15- to 20-fold lower circulating testosterone in women",
+          "Explains rapid (~1 hour) upregulation of skeletal muscle androgen receptors",
+          "Mentions enhanced receptor binding/utilization of available testosterone and pre-workout nutrition effects",
+          "Notes that small free testosterone rises and other anabolic hormones also contribute"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Where is the 191-amino-acid, 22 kDa growth hormone monomer primarily produced?",
+        "opts": [
+          "Band 1 somatotrophs of the anterior pituitary gland",
+          "Band 2 somatotrophs of the posterior pituitary gland",
+          "Hepatocytes of the liver",
+          "Zona fasciculata of the adrenal cortex"
+        ],
+        "correct": 0,
+        "rationale": "The primary 191-amino-acid polypeptide monomer (22 kDa) is produced in band 1 somatotrophs of the anterior pituitary gland, whereas band 2 somatotrophs contain larger molecular weight forms such as disulfide-linked aggregates."
+      },
+      {
+        "id": 2,
+        "q": "Why have conventional blood immunoassays (RIA, ELISA, EIA) historically provided an incomplete view of the growth hormone superfamily?",
+        "opts": [
+          "They only detect growth hormone during sleep",
+          "Their antibodies are generally specific to the 22 kDa variant, leaving larger aggregates and splice variants undetected or underdetected",
+          "They destroy disulfide bonds before measurement",
+          "They only measure growth hormone inside skeletal muscle nuclei"
+        ],
+        "correct": 1,
+        "rationale": "Standard immunoassays (RIA, ELISA, EIA) rely on antibodies generally specific to the 22 kDa GH variant, leaving higher-molecular-weight bioactive aggregates and splice variants undetected or underdetected even though bioactive aggregate GH exists in much higher concentrations."
+      },
+      {
+        "id": 3,
+        "q": "Which metabolic stimulus is identified as a substantial driver of acute 22 kDa growth hormone release during resistance exercise?",
+        "opts": [
+          "Decreased blood lactate and elevated blood pH",
+          "Increased hydrogen ion concentration (drop in pH) and elevated lactate concentrations",
+          "Light loads at 28% of 7RM with 4-minute rest intervals",
+          "Complete absence of glycolytic metabolism"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.9 states that a substantial stimulus for 22 kDa GH release is increased hydrogen ion concentration (drop in pH) and elevated lactate concentrations, reflecting a metabolic connection with glycolytic metabolism. Light loads (28% of 7RM) fail to elevate 22 kDa GH."
+      },
+      {
+        "id": 4,
+        "q": "In Kraemer and colleagues' comparison of resistance exercise protocols, which configuration produced the most dramatic increase in serum 22 kDa growth hormone?",
+        "opts": [
+          "5RM loads with 3-minute rest periods",
+          "10RM loads (3 sets per exercise, ~60,000 J total work) with 1-minute rest periods",
+          "28% of 7RM loads with high repetitions",
+          "Single-set 1RM testing with 5-minute rest periods"
+        ],
+        "correct": 1,
+        "rationale": "The most dramatic increases in serum 22 kDa GH occurred with 10RM loads (longer set duration than 5RM), three sets per exercise (~60,000 J total work), and short 1-minute rest periods, which produced higher lactate and GH responses."
+      },
+      {
+        "id": 5,
+        "q": "How do the circadian secretion patterns of 22 kDa GH and bioactive aggregate GH compare?",
+        "opts": [
+          "Both peak exclusively at noon",
+          "22 kDa GH is pulsatile and highest at night during sleep, whereas higher amounts of bioactive GH have not shown a circadian pattern",
+          "Bioactive aggregate GH peaks during sleep while 22 kDa GH is constant",
+          "Neither form shows any pulsatility or sleep-related variation"
+        ],
+        "correct": 1,
+        "rationale": "Secretion of 22 kDa GH is pulsatile (burst-like) with the highest blood levels observed at night during sleep, whereas higher amounts of bioactive GH have not been shown to have a circadian pattern."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is an established physiological role of growth hormone and its superfamily?",
+        "opts": [
+          "Increasing glucose utilization and glycogen synthesis",
+          "Decreasing amino acid transport across cell membranes",
+          "Increasing lipolysis, fatty acid utilization, amino acid transport, and collagen synthesis",
+          "Suppressing immune cell function and renal plasma flow"
+        ],
+        "correct": 2,
+        "rationale": "GH decreases glucose utilization and glycogen synthesis while increasing amino acid transport, protein synthesis, fatty acid utilization, lipolysis, collagen synthesis, cartilage growth, mineral/nitrogen retention, renal plasma flow/filtration, and immune cell function."
+      },
+      {
+        "id": 7,
+        "q": "How does bioactive GH respond in women across strength levels and resistance training?",
+        "opts": [
+          "Bioactive GH is completely absent in women",
+          "Higher resting concentrations of bioactive GH are observed in stronger women and increase with resistance training even when 22 kDa GH changes little",
+          "Older women have higher bioactive GH than younger women",
+          "Endurance exercise is a more potent stimulus for bioactive GH than resistance exercise"
+        ],
+        "correct": 1,
+        "rationale": "In women, resting bioactive GH concentrations increase with resistance training while 22 kDa GH changes little; higher bioactive GH is observed in stronger women, levels are lower in older than younger women, and resistance exercise is a more potent stimulus than endurance exercise."
+      },
+      {
+        "id": 8,
+        "q": "What trend is typically observed for 22 kDa growth hormone responses after long-term resistance training?",
+        "opts": [
+          "A massive increase in single resting 22 kDa GH concentrations",
+          "A reduction in the acute 22 kDa GH response to an absolute exercise stress alongside altered pulsatility",
+          "Complete cessation of pituitary somatotroph activity",
+          "Elimination of all disulfide-linked GH aggregates"
+        ],
+        "correct": 1,
+        "rationale": "Long-term resistance training typically produces little change in single resting 22 kDa GH measurements, while reducing the acute 22 kDa GH response to an absolute exercise stress and altering 22 kDa GH pulsatility characteristics."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are documented physiological actions of growth hormone (GH) and its superfamily? (Select all that apply)",
+        "opts": [
+          "Decreases glucose utilization and glycogen synthesis",
+          "Increases amino acid transport across cell membranes and protein synthesis",
+          "Increases lipolysis and utilization of fatty acids",
+          "Increases collagen synthesis and stimulates cartilage growth",
+          "Decreases retention of nitrogen, sodium, potassium, and phosphorus"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "GH decreases glucose utilization and glycogen synthesis while increasing amino acid transport, protein synthesis, lipolysis, fatty acid utilization, collagen synthesis, and cartilage growth. It increases (not decreases) retention of nitrogen, sodium, potassium, and phosphorus."
+      },
+      {
+        "id": 2,
+        "q": "Which factors are noted in Section 4.9 as altering growth hormone release patterns? (Select all that apply)",
+        "opts": [
+          "Age and male versus female sex",
+          "Sleep and nutrition",
+          "Alcohol consumption",
+          "Exercise (including breath holding, hyperventilation, and hypoxia)",
+          "Estrogen-containing oral contraceptives in women"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "Age, sex, sleep, nutrition, alcohol consumption, exercise (as well as breath holding, hyperventilation, and hypoxia), and estrogen-containing birth control pills all alter GH release patterns."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately compare the 22 kDa GH monomer and bioactive aggregate GH forms? (Select all that apply)",
+        "opts": [
+          "Bioactive aggregate GH consists of multiple GH monomers linked by disulfide bonds in band 2 somatotrophs",
+          "Bioactive GH exists in much higher concentrations in the blood than the 22 kDa monomer",
+          "The 22 kDa monomer has been implicated in cancer via liver IGF-I release",
+          "Bioactive GH has a stronger circadian peak at midnight than 22 kDa GH",
+          "A 44 kDa dimer is formed when two GH monomers bind together"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Band 2 somatotrophs produce disulfide-linked aggregates (e.g., 44 kDa dimers), bioactive GH exists in much higher concentrations than the 22 kDa monomer, and the 22 kDa form has been implicated in cancer via liver IGF-I release. Bioactive GH has not shown a circadian pattern."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe growth hormone responses in women? (Select all that apply)",
+        "opts": [
+          "Women have higher blood concentrations of 22 kDa GH than men throughout the menstrual cycle due to greater secretory frequency and amplitude",
+          "During the early follicular phase, women have significantly higher resting 22 kDa GH than men",
+          "A 5RM protocol with 3-minute rest periods reliably spikes 22 kDa GH in women",
+          "A 10RM protocol with 1-minute rest periods significantly increases serum 22 kDa GH in women",
+          "Hormonal contraception has minimal effects on bioactive GH forms"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "rationale": "Women exhibit higher 22 kDa GH across the menstrual cycle (especially early follicular phase) and respond significantly to 10RM/1-minute rest protocols, whereas 5RM/3-minute rest protocols did not raise 22 kDa GH above rest. Contraceptives increase 22 kDa GH responses but have minimal effects on bioactive GH forms."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A light resistance load of 28% of 7RM performed for high repetitions reliably produces a large increase in serum 22 kDa growth hormone.",
+        "ans": false,
+        "feedback": "False. Vanhelder and colleagues observed that using a light load (28% of 7RM) with a high number of repetitions caused no changes in serum 22 kDa GH, indicating an intensity threshold is required."
+      },
+      {
+        "id": 2,
+        "q": "Because McCall and colleagues found a positive correlation between GH responses and muscle fiber hypertrophy after 20 weeks of training, simple regression proves that 22 kDa GH directly causes hypertrophy.",
+        "ans": false,
+        "feedback": "False. Section 4.9 explicitly cautions that simple regression does not establish cause and effect, and other GH variants may have followed a similar pattern of increase."
+      },
+      {
+        "id": 3,
+        "q": "In general, growth hormone acts on target cells by binding to plasma membrane-bound receptors, and GH binding proteins represent the extracellular domain of the GH receptor.",
+        "ans": true,
+        "feedback": "True. GH is released into peripheral circulation where it attaches to specific binding proteins (representing the extracellular domain of the GH receptor) and acts by binding to plasma membrane-bound receptors on target cells."
+      },
+      {
+        "id": 4,
+        "q": "Evaluating growth hormone adaptations to resistance training requires measuring concentrations over longer periods (2–24 hours) using the area under the time curve rather than single resting snapshots.",
+        "ans": true,
+        "feedback": "True. Because GH is released in pulsatile bursts, 2–24 hour area-under-the-time-curve measurements are needed to capture whether release characteristics have changed with resistance training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The 191-amino-acid **22 kDa** growth hormone monomer is produced in **band 1 somatotrophs**, whereas larger disulfide-linked **aggregates** are produced in band 2 somatotrophs.",
+        "targets": [
+          "22 kDa",
+          "band 1 somatotrophs",
+          "aggregates"
+        ],
+        "optionsBank": [
+          "22 kDa",
+          "band 1 somatotrophs",
+          "aggregates",
+          "osteoblasts",
+          "thyroxine",
+          "monomers"
+        ],
+        "hint": "Recall the two somatotroph bands in the anterior pituitary gland."
+      },
+      {
+        "id": 2,
+        "statement": "Conventional immunoassays such as **radioimmunoassay** and **ELISA** use antibodies specific to the 22 kDa GH variant, leaving larger bioactive forms underdetected.",
+        "targets": [
+          "radioimmunoassay",
+          "ELISA"
+        ],
+        "optionsBank": [
+          "radioimmunoassay",
+          "ELISA",
+          "tibial line assay",
+          "DEXA",
+          "electromyography"
+        ],
+        "hint": "Name two of the antibody-based blood assay techniques listed in Section 4.9."
+      },
+      {
+        "id": 3,
+        "statement": "A substantial metabolic stimulus for 22 kDa GH release during resistance exercise is increased **hydrogen ion** concentration (drop in pH) and elevated **lactate** concentrations.",
+        "targets": [
+          "hydrogen ion",
+          "lactate"
+        ],
+        "optionsBank": [
+          "hydrogen ion",
+          "lactate",
+          "glucose",
+          "creatine kinase",
+          "albumin"
+        ],
+        "hint": "Think about the glycolytic byproducts linked to short-rest 10RM workouts."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why a hypertrophy-oriented workout using 3 sets of 10RM with 1-minute rest periods elevates serum 22 kDa GH far more than a 5RM protocol with 3-minute rest periods, and note the methodological limitation of measuring only 22 kDa GH.",
+        "model": "A 10RM protocol with 3 sets (~60,000 J total work) and short 1-minute rest periods places heavy demand on glycolytic metabolism, elevating hydrogen ion concentration (lowering pH) and blood lactate—both potent stimuli for 22 kDa GH release from the anterior pituitary. In contrast, 5RM sets with >3-minute rests allow greater metabolic recovery and produce smaller 22 kDa GH surges. However, standard immunoassays (RIA, ELISA, EIA) detect only the 22 kDa monomer, leaving higher-molecular-weight bioactive aggregate GH forms and splice variants underdetected, so it remains unclear how rest duration affects all GH superfamily forms.",
+        "criteria": [
+          "Links 10RM and 1-minute rest to glycolytic stress, elevated lactate, and increased H+ (drop in pH)",
+          "Contrasts with 5RM and >3-minute rest producing smaller 22 kDa GH responses",
+          "Identifies that RIA/ELISA/EIA antibodies target only the 22 kDa monomer",
+          "Notes uncertainty regarding how rest periods affect bioactive aggregate GH and splice variants"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the circadian patterns and long-term resistance training adaptations of 22 kDa GH versus bioactive aggregate GH.",
+        "model": "The 22 kDa GH monomer is secreted in pulsatile bursts with a clear circadian peak at night during sleep, whereas higher concentrations of bioactive aggregate GH have not demonstrated a circadian pattern. With long-term resistance training, single resting 22 kDa GH measurements change little while the acute 22 kDa GH response to a fixed absolute workload decreases alongside altered pulsatility. Conversely, resting concentrations of bioactive GH increase with resistance training in women (and are higher in stronger women) even when 22 kDa GH changes little.",
+        "criteria": [
+          "States that 22 kDa GH is pulsatile with a nocturnal sleep peak while bioactive GH shows no circadian pattern",
+          "Notes that acute 22 kDa GH response to an absolute stress decreases with training",
+          "Notes that resting bioactive GH increases with resistance training in women and correlates with strength",
+          "Mentions the need for 2–24 hour area-under-the-curve sampling for 22 kDa GH"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What are the amino acid lengths of IGF-I and IGF-II?",
+        "opts": [
+          "IGF-I is 191 amino acids and IGF-II is 70 amino acids",
+          "IGF-I is 70 amino acids and IGF-II is 67 amino acids",
+          "IGF-I is 51 amino acids and IGF-II is 22 amino acids",
+          "IGF-I is 67 amino acids and IGF-II is 70 amino acids"
+        ],
+        "correct": 1,
+        "rationale": "Insulin-like growth factor I (IGF-I) is a 70-amino-acid polypeptide, and IGF-II is a 67-amino-acid polypeptide whose function is less clear."
+      },
+      {
+        "id": 2,
+        "q": "Which two circulating IGF-I binding proteins (out of IGFBP-1 to IGFBP-6) have been most extensively studied in response to exercise?",
+        "opts": [
+          "IGFBP-1 and IGFBP-3",
+          "IGFBP-2 and IGFBP-4",
+          "IGFBP-5 and IGFBP-6",
+          "SHBG and albumin"
+        ],
+        "correct": 0,
+        "rationale": "At least six circulating IGF-I binding proteins (1 to 6) have been identified, with binding protein-1 and binding protein-3 being the most extensively studied regarding their response to exercise."
+      },
+      {
+        "id": 3,
+        "q": "How long does it take for the liver to synthesize and release IGF following stimulation by growth hormone?",
+        "opts": [
+          "5 to 15 minutes",
+          "30 to 60 minutes",
+          "8 to 24 hours",
+          "5 to 7 days"
+        ],
+        "correct": 2,
+        "rationale": "It takes 8 to 24 hours for IGF to be produced and released from the liver following stimulation by GH, suggesting that acute post-exercise blood IGF-I rises originate from disruption of storage tissues or altered transport."
+      },
+      {
+        "id": 4,
+        "q": "What did studies comparing IGF-I across blood, interstitial fluid (ISF), and skeletal muscle reveal?",
+        "opts": [
+          "Circulating total and free IGF-I increases correlate strongly with muscle IGF-I protein content",
+          "Increases in circulating total and free IGF-I were not correlated with ISF IGF-I concentrations or muscle IGF-I protein content",
+          "IGF-I exists exclusively in peripheral blood and never enters ISF",
+          "Muscle cells cannot produce IGF-I"
+        ],
+        "correct": 1,
+        "rationale": "In men and women, increases in circulating total and free IGF-I were not correlated with increases in interstitial fluid (ISF) IGF-I concentrations or muscle IGF-I protein content, showing that blood IGF-I does not reflect local muscle IGF-I signaling."
+      },
+      {
+        "id": 5,
+        "q": "What is the locally produced, autocrine isoform of IGF-I synthesized by skeletal muscle cells in response to mechanical overload and stretch?",
+        "opts": [
+          "Somatostatin",
+          "Mechano growth factor (MGF)",
+          "Dihydrotestosterone",
+          "Proopiomelanocortin"
+        ],
+        "correct": 1,
+        "rationale": "Mechanical stimulation, overload, and stretch of muscle cells during resistance exercise substantially increase muscle production of an autocrine IGF-I form known as mechano growth factor (MGF)."
+      },
+      {
+        "id": 6,
+        "q": "How do basal resting IGF-I concentrations influence whether an acute resistance exercise bout increases blood IGF-I?",
+        "opts": [
+          "Increases occur more readily when resting concentrations are high (35–45 nmol/L)",
+          "Increases occur more readily when resting concentrations are lower (10–20 nmol/L), whereas high resting levels (35–45 nmol/L) make increases unlikely",
+          "Resting concentrations have no effect on acute IGF-I responses",
+          "Acute IGF-I always drops to zero regardless of resting concentration"
+        ],
+        "correct": 1,
+        "rationale": "Exercise-related increases in blood IGF-I occur more readily when resting concentrations are lower (10 to 20 nmol/L), whereas higher resting concentrations (35–45 nmol/L) make acute exercise-induced increases less probable."
+      },
+      {
+        "id": 7,
+        "q": "In Kraemer and colleagues' multi-day resistance exercise study (Figure 4.7), what nutritional intervention elevated circulating IGF-I concentrations?",
+        "opts": [
+          "Complete fasting during recovery",
+          "Protein-carbohydrate supplementation before and during the 1-hour recovery period",
+          "Pure fat ingestion 4 hours post-exercise",
+          "Electrolyte-only hydration without calories"
+        ],
+        "correct": 1,
+        "rationale": "Kraemer and colleagues showed that IGF-I concentrations were highly sensitive to acute caloric loads, specifically protein-carbohydrate supplementation before and during the 1-hour recovery period across three consecutive training days."
+      },
+      {
+        "id": 8,
+        "q": "How do circulating IGF binding proteins affect IGF availability and degradation?",
+        "opts": [
+          "They immediately destroy IGF in the bloodstream",
+          "They act as a reservoir that prolongs IGF viability, reduces degradation, and restricts access until a target-cell receptor signals release",
+          "They transport IGF exclusively into adipose tissue for storage",
+          "They prevent IGF from ever binding to any cell receptor"
+        ],
+        "correct": 1,
+        "rationale": "Circulating IGF binding proteins restrict peptide access to receptors and serve as a reservoir that keeps IGF viable longer and reduces degradation, with release signaled by receptor availability on the target cell."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which hormones and factors regulate hepatic IGF synthesis or circulating IGF levels? (Select all that apply)",
+        "opts": [
+          "22 kDa growth hormone",
+          "Thyroid hormone",
+          "Testosterone",
+          "Nutritional status and insulin levels",
+          "Epinephrine inhibition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The liver secretes IGFs after 22 kDa GH stimulation, with thyroid hormone and testosterone also regulating IGF synthesis, and nutritional status (caloric intake, protein, nitrogen balance) and insulin acting as key regulatory signals."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe mechano growth factor (MGF) and local muscle IGF-I signaling? (Select all that apply)",
+        "opts": [
+          "At rest, fat cells contain relatively high IGF concentrations while skeletal muscle has very little of its own",
+          "Mechanical stimulation, overload, and stretch substantially increase muscle IGF-I (MGF) production",
+          "Autocrine actions of MGF may be the primary actions of IGF-I in skeletal muscle",
+          "Nonhepatic cells cannot produce IGF without prior liver GH stimulation",
+          "Cells can produce and retain IGFs to exert local effects without entering peripheral blood"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Rested skeletal muscle has little IGF compared with fat cells, but mechanical overload/stretch increases muscle MGF production for autocrine signaling. Nonhepatic tissues can produce and retain IGFs independently of GH without entering peripheral blood."
+      },
+      {
+        "id": 3,
+        "q": "Which biocompartments contain IGF-I in the body, as examined in exercise studies? (Select all that apply)",
+        "opts": [
+          "Peripheral blood",
+          "Interstitial fluid (ISF)",
+          "Within skeletal muscle",
+          "Cerebrospinal fluid only"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.9 explicitly identifies three biocompartments for IGF-I: blood, interstitial fluid (ISF), and muscle—and notes that circulating blood IGF-I increases do not correlate with ISF or muscle IGF-I content."
+      },
+      {
+        "id": 4,
+        "q": "Which findings characterize training adaptations of the IGF-I system? (Select all that apply)",
+        "opts": [
+          "Changes depend on basal starting concentrations (low basal levels increase; high basal levels show no change or decrease)",
+          "Food intake and caloric restriction influence resting and exercise-induced blood IGF-I",
+          "In women, resistance training increased total IGF-I and reduced IGFBP-1 during acute exercise",
+          "Circulating IGF-I always doubles after every 2-month resistance program regardless of starting level"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Training responses depend on starting basal concentrations, nutritional/caloric status, and mode-specific adaptations (such as increased total IGF-I and reduced IGFBP-1 in women). In a 2-month program, IGF-I remained stable despite strength and power gains."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Because hepatic IGF release after GH stimulation takes 8 to 24 hours, immediate post-exercise increases in blood IGF-I are likely due to disruption of IGF-containing cells (such as fat and muscle cells) or altered transport rather than immediate liver synthesis.",
+        "ans": true,
+        "feedback": "True. The 8-to-24-hour hepatic lag indicates that acute blood IGF-I rises stem from cellular disruption of storage tissues or altered release/transport."
+      },
+      {
+        "id": 2,
+        "q": "Insulin-like growth factor I can stimulate the secretion of its own binding proteins from within the skeletal muscle cell itself, modulating cellular responsiveness to IGF.",
+        "ans": true,
+        "feedback": "True. Section 4.9 states that IGF stimulates secretion of its own binding proteins from within the muscle cell, thereby modulating the cell's responsiveness to IGF."
+      },
+      {
+        "id": 3,
+        "q": "In resistance-trained individuals, increases in blood IGF-I concentration accurately reflect the exact magnitude of IGF-I signaling inside the working muscle fiber.",
+        "ans": false,
+        "feedback": "False. Increases in circulating total and free IGF-I do not correlate with interstitial fluid (ISF) IGF-I concentrations or muscle IGF-I protein content."
+      },
+      {
+        "id": 4,
+        "q": "Free forms of IGF-I that are unbound to any binding protein may be the effective elements that directly influence target tissues such as skeletal muscle.",
+        "ans": true,
+        "feedback": "True. Section 4.9 highlights that free IGF-I forms not bound to binding proteins may be the biologically effective elements influencing skeletal muscle."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Insulin-like growth factors, also called **somatomedins**, include the 70-amino-acid **IGF-I** and the 67-amino-acid **IGF-II**.",
+        "targets": [
+          "somatomedins",
+          "IGF-I",
+          "IGF-II"
+        ],
+        "optionsBank": [
+          "somatomedins",
+          "IGF-I",
+          "IGF-II",
+          "catecholamines",
+          "somatotrophs",
+          "androgens"
+        ],
+        "hint": "Recall the alternate historical name for IGFs and their two primary isoforms."
+      },
+      {
+        "id": 2,
+        "statement": "Mechanical overload and stretch of skeletal muscle cells substantially increase local production of **mechano growth factor**, which exerts **autocrine** functions inside muscle.",
+        "targets": [
+          "mechano growth factor",
+          "autocrine"
+        ],
+        "optionsBank": [
+          "mechano growth factor",
+          "autocrine",
+          "endocrine",
+          "cortisol",
+          "tyrosine"
+        ],
+        "hint": "Name the muscle-produced IGF-I isoform and its self-targeting signaling mode."
+      },
+      {
+        "id": 3,
+        "statement": "Among the six circulating IGF-I binding proteins, **binding protein-1** and **binding protein-3** are the most extensively studied in exercise.",
+        "targets": [
+          "binding protein-1",
+          "binding protein-3"
+        ],
+        "optionsBank": [
+          "binding protein-1",
+          "binding protein-3",
+          "albumin",
+          "SHBG",
+          "GLUT4"
+        ],
+        "hint": "Identify the two numbered IGFBPs highlighted in Section 4.9."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A researcher measures no correlation between post-workout blood IGF-I levels and muscle hypertrophy and concludes that IGF-I plays no role in resistance training adaptation. Critique this conclusion using Section 4.9.",
+        "model": "Concluding that IGF-I plays no role based solely on blood measurements overlooks three key mechanisms. First, IGF-I exists across blood, interstitial fluid (ISF), and muscle biocompartments, and circulating IGF-I does not correlate with ISF or intramuscular IGF-I protein content. Second, hepatic IGF release after GH stimulation takes 8 to 24 hours, so immediate blood draws miss delayed endocrine output. Third, mechanical overload stimulates local muscle production of mechano growth factor (MGF), whose autocrine actions inside muscle fibers may be the primary mechanism of IGF-I action without ever entering peripheral blood.",
+        "criteria": [
+          "Notes the lack of correlation between circulating blood IGF-I and ISF or muscle IGF-I content",
+          "Explains the 8-to-24-hour hepatic synthesis and release lag after GH stimulation",
+          "Describes local muscle production of mechano growth factor (MGF) via mechanical overload/stretch",
+          "Identifies autocrine MGF signaling as potentially the primary IGF-I mechanism in muscle"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how basal resting IGF-I levels and peri-workout nutrition influence circulating IGF-I responses to heavy resistance training.",
+        "model": "Acute and chronic blood IGF-I responses depend heavily on starting basal concentrations: individuals with lower resting levels (10–20 nmol/L) readily show exercise-induced increases, whereas those with higher resting levels (35–45 nmol/L) typically show no change or a decrease. In addition, IGF-I is highly sensitive to acute caloric loads and nitrogen balance; protein-carbohydrate supplementation before and during the 1-hour recovery period elevates circulating IGF-I across consecutive training days, whereas caloric restriction suppresses it.",
+        "criteria": [
+          "Contrasts low basal IGF-I (10–20 nmol/L) with high basal IGF-I (35–45 nmol/L)",
+          "Explains that low basal levels permit increases while high basal levels blunt or reverse them",
+          "Identifies the sensitivity of IGF-I to acute caloric loads, nitrogen balance, and caloric restriction",
+          "Cites protein-carbohydrate supplementation before and during the 1-hour recovery period"
+        ]
+      }
+    ]
+  }
+}

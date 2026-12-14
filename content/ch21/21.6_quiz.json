@@ -1,0 +1,1081 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "The annual training plan example in Section 21.6 is based on Scenario A from Chapter 17, which features which type of athlete?",
+        "opts": [
+          "Male collegiate football linebacker",
+          "Female collegiate basketball center",
+          "Male Olympic 400 m sprinter",
+          "Female collegiate cross-country runner"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 explicitly states that the annual training plan example is based on Scenario A from Chapter 17, which concerns a female collegiate basketball center."
+      },
+      {
+        "id": 2,
+        "q": "In the Scenario A annual training plan, the four sport seasons are composed of mesocycles lasting:",
+        "opts": [
+          "1 week only",
+          "2 to 4 weeks",
+          "8 to 12 weeks",
+          "16 to 20 weeks"
+        ],
+        "correct": 1,
+        "rationale": "The text notes that this annual plan example is divided into four sport seasons made up of two- to four-week mesocycles."
+      },
+      {
+        "id": 3,
+        "q": "What alternative organizational approach does Section 21.6 mention for structuring the four sport seasons?",
+        "opts": [
+          "Combining all four seasons into a single 52-week microcycle",
+          "Structuring each sport season as an individual macrocycle",
+          "Eliminating the preseason and postseason entirely",
+          "Using only 1-day training sessions without mesocycles"
+        ],
+        "correct": 1,
+        "rationale": "Although the Scenario A example divides the year into four sport seasons made up of 2- to 4-week mesocycles, the text notes an alternative approach is to structure each season as an individual macrocycle."
+      },
+      {
+        "id": 4,
+        "q": "How many unloading weeks does the athlete undertake after the off-season training period before beginning the preseason?",
+        "opts": [
+          "None; she transitions immediately",
+          "1 or 2 unloading weeks",
+          "4 unloading weeks",
+          "6 unloading weeks"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 states that the athlete begins the preseason period after undertaking one or two unloading weeks following the cessation of the off-season training period."
+      },
+      {
+        "id": 5,
+        "q": "Approximately how long is the preseason period in the Scenario A basketball annual training plan?",
+        "opts": [
+          "6 weeks (July to August)",
+          "3.5 months (mid-August until mid-November)",
+          "20 weeks (November to April)",
+          "1 month (April 4 to May 1)"
+        ],
+        "correct": 1,
+        "rationale": "In this example, the preseason covers about 3.5 months, extending from mid-August until the first game in mid-November."
+      },
+      {
+        "id": 6,
+        "q": "What are the primary goals of the preseason period in Scenario A?",
+        "opts": [
+          "Complete physical rest and recreational games only",
+          "Increasing the intensity of sport-specific training and attention to basketball drills and skills",
+          "Performing 12-minute runs and skinfold testing exclusively",
+          "Eliminating plyometrics and anaerobic conditioning"
+        ],
+        "correct": 1,
+        "rationale": "The goals of the preseason are to increase the intensity of sport-specific training and the attention given to basketball drills and skills."
+      },
+      {
+        "id": 7,
+        "q": "During the preseason in Scenario A, how frequently is resistance training planned?",
+        "opts": [
+          "1 day per week",
+          "3 days per week",
+          "5 days per week",
+          "6 days per week"
+        ],
+        "correct": 1,
+        "rationale": "The resistance training portion of the preseason is planned for three days per week and focuses primarily on strength and power outcomes."
+      },
+      {
+        "id": 8,
+        "q": "Which resistance training outcomes are the primary focus during the preseason in Scenario A?",
+        "opts": [
+          "Muscular endurance and aerobic capacity",
+          "Strength and power outcomes",
+          "Active rest and rehabilitation",
+          "Body composition reduction only"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 specifies that the preseason resistance training portion focuses primarily on strength and power outcomes."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the overall structure of the Scenario A annual training plan? (Select all that apply)",
+        "opts": [
+          "It spans all four sport seasons as a macrocycle for a sport with one competitive season",
+          "Its primary focus is the resistance training component for a female collegiate basketball center",
+          "It illustrates every possible variation of a basketball strength and conditioning program",
+          "It divides the four sport seasons into two- to four-week mesocycles",
+          "It omits all mention of plyometrics, anaerobic conditioning, and aerobic endurance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Scenario A is a single-macrocycle annual plan for a female collegiate basketball center focusing primarily on resistance training across 2- to 4-week mesocycles. It briefly describes other modes (plyometrics, anaerobic, aerobic) and explicitly notes it is not intended to illustrate every aspect of variation."
+      },
+      {
+        "id": 2,
+        "q": "Which characteristics describe the preseason period in Scenario A? (Select all that apply)",
+        "opts": [
+          "Preceded by one or two unloading weeks after the off-season",
+          "Spans approximately 3.5 months from mid-August until mid-November",
+          "Plans resistance training for three days per week",
+          "Places low priority on plyometrics and anaerobic conditioning",
+          "Increases attention given to basketball drills and skills"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "The preseason follows 1–2 unloading weeks, lasts ~3.5 months (mid-August to mid-November), schedules resistance training 3 days/week, and increases basketball drills/skills. Plyometrics and anaerobic conditioning hold high priority when they directly contribute to basketball training."
+      },
+      {
+        "id": 3,
+        "q": "In addition to resistance training, which other training modes are briefly described across the Scenario A annual plan? (Select all that apply)",
+        "opts": [
+          "Plyometrics",
+          "Anaerobic conditioning",
+          "Aerobic endurance",
+          "Altitude tent acclimatization",
+          "Aquatic-only rehabilitation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.6 explicitly lists plyometrics, anaerobic conditioning, and aerobic endurance as the other training modes briefly described alongside resistance training."
+      },
+      {
+        "id": 4,
+        "q": "Where can the reader find the detailed preseason resistance training program that Scenario A builds upon? (Select all that apply)",
+        "opts": [
+          "Chapter 17, \"Program Design for Resistance Training\"",
+          "The table titled \"Application of All Program Design Variables\" in Chapter 17",
+          "Scenario B in Chapter 20",
+          "Background and initial testing information in Chapter 17",
+          "Only in the postseason active rest table"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Section 21.6 directs readers to Chapter 17 ('Program Design for Resistance Training') for Scenario A's background, initial testing, and the table titled 'Application of All Program Design Variables.'"
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Because basketball has one competitive season, the full annual training plan in Section 21.6 is structured as a macrocycle.",
+        "ans": true,
+        "feedback": "True. Section 21.6 defines the full annual training plan as a macrocycle for sports with one competitive season."
+      },
+      {
+        "id": 2,
+        "q": "The Scenario A example is intended to illustrate every aspect of variation for a basketball strength and conditioning program.",
+        "ans": false,
+        "feedback": "False. The text explicitly states that this example is not intended to illustrate every aspect of variation for a strength and conditioning program for basketball."
+      },
+      {
+        "id": 3,
+        "q": "During the preseason, plyometrics and anaerobic conditioning hold high priority, especially if they directly contribute to basketball training.",
+        "ans": true,
+        "feedback": "True. Section 21.6 confirms that plyometrics and anaerobic conditioning hold high priority during the preseason when they directly support basketball training."
+      },
+      {
+        "id": 4,
+        "q": "The preseason period in Scenario A begins in early May and ends in early August.",
+        "ans": false,
+        "feedback": "False. Early May to early August is the off-season (preparatory period); the preseason spans ~3.5 months from mid-August until the first game in mid-November."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The annual training plan in Section 21.6 is based on Scenario A for a female collegiate basketball center and divides four sport seasons into two- to four-week mesocycles.",
+        "targets": [
+          "basketball center",
+          "mesocycles"
+        ],
+        "optionsBank": [
+          "basketball center",
+          "mesocycles",
+          "soccer midfielder",
+          "quadrennials",
+          "macrocycles"
+        ],
+        "hint": "Identify the athlete's position from Scenario A and the 2–4 week cycle unit."
+      },
+      {
+        "id": 2,
+        "statement": "Before starting the preseason, the athlete completes one or two unloading weeks after the cessation of the off-season training period.",
+        "targets": [
+          "unloading",
+          "off-season"
+        ],
+        "optionsBank": [
+          "unloading",
+          "off-season",
+          "maximal",
+          "postseason",
+          "tournament"
+        ],
+        "hint": "Consider the recovery microcycles separating the preparatory season from preseason."
+      },
+      {
+        "id": 3,
+        "statement": "In the Scenario A preseason, resistance training is planned for three days per week with a primary focus on strength and power outcomes.",
+        "targets": [
+          "three",
+          "power"
+        ],
+        "optionsBank": [
+          "three",
+          "power",
+          "five",
+          "hypertrophy",
+          "aerobic"
+        ],
+        "hint": "Recall the weekly lifting frequency and primary neuromuscular outcomes in preseason."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the structural relationship between the Chapter 17 Scenario A program and the Section 21.6 annual training plan, including the two ways the four sport seasons can be organized.",
+        "model": "Section 21.6 continues where the Chapter 17 Scenario A preseason resistance training program for a female collegiate basketball center left off, extending it through the in-season, postseason, and following off-season. While the primary focus is resistance training, it also briefly integrates plyometrics, anaerobic conditioning, and aerobic endurance. The example divides the four sport seasons into 2- to 4-week mesocycles within a single annual macrocycle, though an alternative approach is to structure each sport season as an individual macrocycle.",
+        "criteria": [
+          "Identifies Scenario A as a female collegiate basketball center continuing from Chapter 17",
+          "Explains that the plan spans in-season, postseason, and the next off-season with resistance training as primary focus",
+          "Contrasts 2- to 4-week mesocycles within one macrocycle against structuring each season as an individual macrocycle"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline the timeline, transition protocol, and training priorities of the preseason period for the Scenario A basketball athlete.",
+        "model": "After completing 1 to 2 unloading weeks following the off-season, the athlete enters a ~3.5-month preseason running from mid-August to the first game in mid-November. The goals are to increase sport-specific training intensity and expand focus on basketball drills and skills. Resistance training is performed 3 days per week targeting strength and power outcomes, while plyometrics and anaerobic conditioning hold high priority when they directly contribute to basketball performance.",
+        "criteria": [
+          "Specifies 1 to 2 unloading weeks prior to starting preseason",
+          "States the ~3.5-month window (mid-August to mid-November) and increased focus on sport-specific intensity and basketball drills/skills",
+          "Identifies 3 days/week resistance training for strength/power and high priority for basketball-relevant plyometrics and anaerobic conditioning"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How many unloading weeks separate the preseason from the start of the in-season competition period?",
+        "opts": [
+          "Zero unloading weeks",
+          "1 unloading week",
+          "3 unloading weeks",
+          "4 unloading weeks"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 states that after an unloading week (1 week) following the preseason, the athlete is ready to begin the competition period of training."
+      },
+      {
+        "id": 2,
+        "q": "Approximately how long does the in-season period last in Scenario A, including the four-week tournament period?",
+        "opts": [
+          "10 weeks",
+          "14 weeks",
+          "20 weeks (November until April)",
+          "30 weeks"
+        ],
+        "correct": 2,
+        "rationale": "The in-season period lasts approximately 20 weeks, spanning November until April and including a four-week tournament period."
+      },
+      {
+        "id": 3,
+        "q": "Due to multiple games each week during the in-season, resistance training sessions may be limited to:",
+        "opts": [
+          "15 minutes, 5 times per week",
+          "30 minutes, 1 to 3 times per week",
+          "60 minutes, 4 times per week",
+          "90 minutes, 2 times per week"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 notes that due to multiple weekly games, resistance training may be limited to 30 minutes, one to three times per week, using an undulating regimen."
+      },
+      {
+        "id": 4,
+        "q": "Which resistance training exercises predominate during the in-season undulating regimen?",
+        "opts": [
+          "Isolation assistance exercises only",
+          "Power and basketball-specific nonpower core exercises",
+          "High-repetition bodybuilding isolation lifts",
+          "Circuit weight training machines only"
+        ],
+        "correct": 1,
+        "rationale": "Power and basketball-specific nonpower core exercises predominate in-season, with assistance exercises added for balance."
+      },
+      {
+        "id": 5,
+        "q": "How often should plyometric sessions be conducted in-season, and how are they scheduled relative to resistance training?",
+        "opts": [
+          "4 times per week on the same days as resistance training",
+          "1 or 2 times per week, alternated with resistance training",
+          "3 times per week immediately before games",
+          "Eliminated completely during the in-season"
+        ],
+        "correct": 1,
+        "rationale": "Plyometric sessions should be alternated with resistance training and conducted once or twice weekly, depending on the number of games."
+      },
+      {
+        "id": 6,
+        "q": "How much rest should be afforded between resistance training, plyometrics, and sprint interval sessions during the in-season?",
+        "opts": [
+          "12 hours",
+          "1 day",
+          "2 or 3 days",
+          "7 days"
+        ],
+        "correct": 2,
+        "rationale": "Section 21.6 recommends two or three days of rest between resistance training, plyometrics, and sprint interval sessions, depending on the game schedule."
+      },
+      {
+        "id": 7,
+        "q": "If the team advances in the conference tournament and qualifies for a subsequent post-conference tournament, how are the mesocycles sequenced?",
+        "opts": [
+          "Revert back to mesocycle 2, then progress to mesocycle 3",
+          "Start over at off-season mesocycle 1",
+          "Skip directly to active rest",
+          "Repeat mesocycle 1 indefinitely"
+        ],
+        "correct": 0,
+        "rationale": "The athlete would revert back to mesocycle 2 if the team continues in the conference tournament and progress to mesocycle 3 if the team qualifies for a tournament held after the conference tournament."
+      },
+      {
+        "id": 8,
+        "q": "If the tournament game schedule allows no more than one resistance training session per week, which adjustment should be made?",
+        "opts": [
+          "Perform only assistance exercises and skip power lifts",
+          "Perform all of the week's power and core exercises (if time allows) and omit assistance exercises",
+          "Replace lifting with a 12-minute endurance run",
+          "Double the session to 60 minutes of circuit training"
+        ],
+        "correct": 1,
+        "rationale": "When tournament schedules allow at most one resistance training session per week, the athlete should perform all the week's power and core exercises (time permitting) and omit assistance exercises."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which goals and constraints characterize the in-season competition period in Scenario A? (Select all that apply)",
+        "opts": [
+          "Maintain and possibly improve strength, power, flexibility, and anaerobic conditioning",
+          "Reduced volume of off-court training due to games, practice, and travel",
+          "Majority of the athlete's time is spent on skill and strategy development",
+          "Eliminating all flexibility training during warm-ups and cool-downs",
+          "Lasts approximately 20 weeks from November until April"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "The ~20-week in-season (Nov–April) aims to maintain and possibly improve strength, power, flexibility, and anaerobic conditioning while prioritizing skill/strategy under game and travel constraints. Flexibility training is part of practice and game warm-up and cool-down."
+      },
+      {
+        "id": 2,
+        "q": "Which conditioning and recovery practices are prescribed during the in-season on non-lifting days or within practice? (Select all that apply)",
+        "opts": [
+          "15 to 20 minutes of short sprint intervals once or twice weekly during practice",
+          "Speed, agility, and running conditioning incorporated into practice time",
+          "Flexibility training integrated into practice and game warm-up and cool-down",
+          "Two or three days of rest between resistance, plyometric, and sprint interval sessions",
+          "45 minutes of high-volume hypertrophy isolation work daily"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 21.6 prescribes 15–20 min of short sprint intervals 1–2x/week on non-lifting days, speed/agility/running within practice, flexibility in warm-up/cool-down, and 2–3 days rest between high-stress conditioning modes."
+      },
+      {
+        "id": 3,
+        "q": "Which statements describe the in-season resistance training regimen in Scenario A? (Select all that apply)",
+        "opts": [
+          "Limited to 30 minutes, one to three times per week due to multiple games",
+          "Uses an undulating regimen of varying volume-loads and relative intensities",
+          "Prioritizes power and basketball-specific nonpower core exercises",
+          "Includes assistance exercises for muscular balance when time permits",
+          "Maintains identical loads and repetitions every session"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "In-season lifting is a 30-min, 1–3x/week undulating regimen varying volume-loads and relative intensities, led by power and basketball-specific nonpower core lifts with assistance exercises for balance."
+      },
+      {
+        "id": 4,
+        "q": "How does the athlete manage peaking and exercise selection during tournament play? (Select all that apply)",
+        "opts": [
+          "She can maintain condition and peak again if the team advances in the conference tournament",
+          "Reverts to mesocycle 2 for the conference tournament and progresses to mesocycle 3 for a subsequent tournament",
+          "Omits assistance exercises when restricted to one resistance session per week",
+          "Performs all weekly power and core exercises if time allows during single-session weeks",
+          "Performs only assistance exercises during single-session tournament weeks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The athlete can re-peak by reverting to mesocycle 2 and advancing to mesocycle 3 for post-conference play, and in 1-session/week schedules she prioritizes power and core exercises while omitting assistance lifts."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The goal of the in-season period is strictly to prevent detraining, so improvements in strength or power are impossible.",
+        "ans": false,
+        "feedback": "False. Section 21.6 states that the goals for the in-season are to maintain and possibly improve strength, power, flexibility, and anaerobic conditioning."
+      },
+      {
+        "id": 2,
+        "q": "During the in-season, 15 to 20 minutes of short sprint intervals may be performed once or twice weekly during practice on days without resistance training.",
+        "ans": true,
+        "feedback": "True. On non-resistance-training days, 15 to 20 minutes of various short sprint intervals can be performed 1–2 times weekly during practice."
+      },
+      {
+        "id": 3,
+        "q": "In-season plyometric sessions should always be performed on the exact same day as resistance training.",
+        "ans": false,
+        "feedback": "False. Plyometric sessions should be alternated with resistance training and conducted once or twice weekly, with 2–3 days of rest between resistance, plyometric, and sprint sessions."
+      },
+      {
+        "id": 4,
+        "q": "During tournament weeks allowing only one resistance training session per week, assistance exercises should be omitted in favor of power and core exercises.",
+        "ans": true,
+        "feedback": "True. If the tournament schedule allows no more than one lifting session per week, the athlete should perform all weekly power and core exercises (time permitting) and omit assistance exercises."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During the 20-week in-season, resistance training may be limited to 30 minutes, one to three times per week, using an undulating regimen of varying volume-loads and relative intensities.",
+        "targets": [
+          "30 minutes",
+          "undulating"
+        ],
+        "optionsBank": [
+          "30 minutes",
+          "undulating",
+          "90 minutes",
+          "monotonous",
+          "postseason"
+        ],
+        "hint": "Recall the session duration cap and loading pattern for multi-game weeks."
+      },
+      {
+        "id": 2,
+        "statement": "Two or three days of rest should be afforded between resistance training, plyometrics, and sprint interval sessions, depending on the game schedule.",
+        "targets": [
+          "Two or three",
+          "sprint interval"
+        ],
+        "optionsBank": [
+          "Two or three",
+          "sprint interval",
+          "Five or six",
+          "12-minute run",
+          "skinfold"
+        ],
+        "hint": "Check the recovery spacing recommended between high-intensity neuromuscular modalities."
+      },
+      {
+        "id": 3,
+        "statement": "If restricted to one resistance session per week during a tournament, the athlete should perform power and core exercises and omit assistance exercises.",
+        "targets": [
+          "power and core",
+          "assistance"
+        ],
+        "optionsBank": [
+          "power and core",
+          "assistance",
+          "recreational",
+          "aerobic",
+          "warm-up"
+        ],
+        "hint": "Which exercises are prioritized versus dropped when lifting time is severely restricted?"
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe how resistance training, plyometrics, sprint intervals, and flexibility are integrated and spaced across a typical in-season week in Scenario A.",
+        "model": "Resistance training is limited to 30-minute sessions 1 to 3 times per week using an undulating regimen emphasizing power and basketball-specific nonpower core lifts (plus assistance lifts for balance). Plyometric sessions are alternated with lifting 1 to 2 times weekly depending on game volume. On non-lifting days, 15 to 20 minutes of short sprint intervals are performed 1 to 2 times weekly during practice, while speed, agility, and running are embedded in practice and flexibility is included in warm-ups and cool-downs. Two to three days of rest separate resistance training, plyometrics, and sprint interval sessions.",
+        "criteria": [
+          "States 30-min, 1–3x/week undulating lifting with power/core priority",
+          "Notes 1–2x/week alternating plyometrics and 1–2x/week 15–20 min sprint intervals on non-lifting days",
+          "Specifies 2–3 days of rest between resistance, plyometric, and sprint sessions and flexibility in warm-up/cool-down"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the mesocycle progression and exercise-selection contingency used if the basketball team advances into conference and post-conference tournaments.",
+        "model": "Because of her strong conditioning base, the athlete can maintain fitness and peak again for tournament play by reverting back to mesocycle 2 during the conference tournament and progressing to mesocycle 3 if the team qualifies for a subsequent post-conference tournament. If the tournament schedule permits at most one resistance training session per week, the athlete should complete all of the week's power and core exercises (if time allows) and omit assistance exercises.",
+        "criteria": [
+          "Explains reverting to mesocycle 2 for the conference tournament",
+          "Explains progressing to mesocycle 3 for a post-conference tournament",
+          "Describes omitting assistance exercises while retaining power and core exercises when limited to one session per week"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In Scenario A, how long is the postseason (second transition / active rest) period, and what are its calendar dates?",
+        "opts": [
+          "2 weeks (April 4 to April 18)",
+          "1 month (April 4 until May 1)",
+          "14 weeks (May to August)",
+          "20 weeks (November to April)"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 states that the postseason active rest transition period lasts a month, from April 4 until May 1."
+      },
+      {
+        "id": 2,
+        "q": "What is the primary goal of the postseason active rest period?",
+        "opts": [
+          "Maximize 1RM squat and power clean strength",
+          "Recuperate physically and psychologically from the long in-season",
+          "Conduct the Week 1 basketball testing battery",
+          "Perform high-intensity short sprint intervals"
+        ],
+        "correct": 1,
+        "rationale": "The goal of the postseason active rest period is for the athlete to recuperate physically and psychologically from the long in-season, with no formal or structured workouts."
+      },
+      {
+        "id": 3,
+        "q": "At what intensities and volumes are recreational games and fitness activities performed during the postseason?",
+        "opts": [
+          "High intensities with low volumes",
+          "Low intensities with low volumes",
+          "Moderate intensities with high volumes",
+          "Maximal intensities with moderate volumes"
+        ],
+        "correct": 1,
+        "rationale": "All postseason recreational activities (e.g., swimming, jogging, circuit weight training, volleyball, racquetball, informal basketball) are performed at low intensities with low volumes."
+      },
+      {
+        "id": 4,
+        "q": "Approximately how long is the off-season (preparatory period) in Scenario A, and when does it occur?",
+        "opts": [
+          "1 month, from April 4 to May 1",
+          "14 weeks, from the beginning of May to the beginning of August",
+          "3.5 months, from mid-August to mid-November",
+          "20 weeks, from November to April"
+        ],
+        "correct": 1,
+        "rationale": "The off-season preparatory period lasts about 14 weeks, from the beginning of May to the beginning of August."
+      },
+      {
+        "id": 5,
+        "q": "When should testing be performed in the off-season to determine initial training loads for Mesocycle 1?",
+        "opts": [
+          "During the final week of the off-season",
+          "During the first week of the off-season",
+          "Midway through the conference tournament",
+          "During the postseason active rest period"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 specifies that during the first week of the off-season, testing should be performed so the strength and conditioning professional can determine initial training loads for Mesocycle 1."
+      },
+      {
+        "id": 6,
+        "q": "Which example does Section 21.6 give for estimating a newly added exercise's training load in later off-season mesocycles?",
+        "opts": [
+          "Predicting bench press load from vertical jump height",
+          "Predicting hang clean load from the tested power clean maximum",
+          "Predicting squat load from the 12-minute run",
+          "Predicting deadlift load from skinfold measurements"
+        ],
+        "correct": 1,
+        "rationale": "The text states that the strength and conditioning professional can reasonably predict training load for the hang clean from the tested power clean maximum (or measure the actual RM load)."
+      },
+      {
+        "id": 7,
+        "q": "How does the basketball center's resistance training frequency progress across the off-season?",
+        "opts": [
+          "From 1 day/week to 2 days/week",
+          "From an all-body, 3 times/week regimen to a split routine of 4 training days/week",
+          "From 5 days/week to 2 days/week",
+          "Remains fixed at 30 minutes once per week"
+        ],
+        "correct": 1,
+        "rationale": "The athlete begins the off-season with an all-body, 3 times per week regimen and soon progresses to a split routine of 4 training days per week with intensity variations across the microcycle."
+      },
+      {
+        "id": 8,
+        "q": "When are aerobic endurance exercises scheduled during the off-season in Scenario A?",
+        "opts": [
+          "Immediately before every heavy resistance session",
+          "On nonresistance training days",
+          "Only during the postseason active rest month",
+          "They are completely excluded in the off-season"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 states that aerobic endurance workouts (to maintain or improve body composition and cardiovascular fitness) are scheduled on nonresistance training days."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which recreational activities are listed as appropriate for the postseason active rest period? (Select all that apply)",
+        "opts": [
+          "Swimming and jogging",
+          "Circuit weight training",
+          "Volleyball and racquetball",
+          "Informal basketball",
+          "Maximal 1RM power clean testing"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Postseason active rest includes low-intensity, low-volume recreational games and fitness activities such as swimming, jogging, circuit weight training, volleyball, racquetball, and informal basketball—with no formal or structured workouts."
+      },
+      {
+        "id": 2,
+        "q": "Which basketball-specific monitoring tests are listed for the off-season in Section 21.6? (Select all that apply)",
+        "opts": [
+          "Shoulder and hip flexibility tests",
+          "12-minute run and 300-yard (274 m) shuttle",
+          "Line drill and T-test",
+          "Vertical jump and skinfold measurements",
+          "VO2max cycle ergometer ramp test at altitude"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 21.6 lists shoulder and hip flexibility tests, 12-minute run, 300-yard (274 m) shuttle, line drill, T-test, vertical jump, and skinfold measurements as basketball monitoring tests."
+      },
+      {
+        "id": 3,
+        "q": "Which programming characteristics define the 14-week off-season in Scenario A? (Select all that apply)",
+        "opts": [
+          "Goal is to establish a base level of conditioning to tolerate more intense future training",
+          "Resistance training holds higher priority than in-season",
+          "Training load gradually increases with associated decreases in training volume",
+          "Variations in training intensity across the microcycle allow fatigue to be managed",
+          "Flexibility training is omitted from warm-ups and cool-downs"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The off-season builds a conditioning base, prioritizes resistance training (3x/wk all-body to 4x/wk split), gradually increases load while decreasing volume, varies microcycle intensity to manage fatigue, and emphasizes flexibility in warm-up and cool-down."
+      },
+      {
+        "id": 4,
+        "q": "How can training loads be established when new exercises are added in later off-season mesocycles? (Select all that apply)",
+        "opts": [
+          "Estimated from loads used in similar exercises (e.g., hang clean from power clean max)",
+          "Determined directly from RM testing",
+          "Assigned randomly without reference to prior lifts",
+          "Predicted using skinfold thickness alone"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "When additional exercises are introduced in later mesocycles, training loads can be estimated from loads used in similar exercises (like predicting hang clean from power clean maximum) or measured directly via RM testing."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During the postseason active rest period, the athlete follows formal, structured resistance workouts at moderate-to-high intensity.",
+        "ans": false,
+        "feedback": "False. Section 21.6 states that the postseason active rest period has no formal or structured workouts, and all recreational activities are performed at low intensities with low volumes."
+      },
+      {
+        "id": 2,
+        "q": "The off-season preparatory period in Scenario A lasts approximately 14 weeks, from early May to early August.",
+        "ans": true,
+        "feedback": "True. Following the April 4–May 1 active rest period, the off-season preparatory period runs ~14 weeks from the beginning of May to the beginning of August."
+      },
+      {
+        "id": 3,
+        "q": "During the off-season, training volume gradually increases while training load decreases across mesocycles.",
+        "ans": false,
+        "feedback": "False. Section 21.6 states that off-season advancements involve a gradual increase in loading, with associated decreases in training volume."
+      },
+      {
+        "id": 4,
+        "q": "In the off-season, flexibility training can be emphasized in the warm-up and cool-down portions of each training session.",
+        "ans": true,
+        "feedback": "True. Section 21.6 explicitly notes that flexibility training can be emphasized in the warm-up and cool-down portions of each off-season session."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The postseason active rest period lasts one month with no formal workouts so the athlete can recuperate physically and psychologically from the in-season.",
+        "targets": [
+          "active rest",
+          "psychologically"
+        ],
+        "optionsBank": [
+          "active rest",
+          "psychologically",
+          "peaking",
+          "metabolic",
+          "anaerobic"
+        ],
+        "hint": "Identify the transition phase type and the dual recovery goal."
+      },
+      {
+        "id": 2,
+        "statement": "During Week 1 of the off-season, testing is performed to set initial loads, and later exercises like the hang clean can be predicted from a tested power clean maximum.",
+        "targets": [
+          "hang clean",
+          "power clean"
+        ],
+        "optionsBank": [
+          "hang clean",
+          "power clean",
+          "bench throw",
+          "leg curl",
+          "line drill"
+        ],
+        "hint": "Recall the two Olympic-style lifts used in the textbook's load-prediction example."
+      },
+      {
+        "id": 3,
+        "statement": "In the off-season, the basketball player progresses from a 3 days/week all-body regimen to a 4 days/week split routine while aerobic endurance is placed on nonresistance training days.",
+        "targets": [
+          "split routine",
+          "nonresistance"
+        ],
+        "optionsBank": [
+          "split routine",
+          "nonresistance",
+          "taper",
+          "tournament",
+          "plyometric"
+        ],
+        "hint": "Consider the 4-day lifting format and where aerobic conditioning is scheduled."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe the purpose, duration, and permitted activities of the postseason period in Scenario A.",
+        "model": "Following the competitive season, the postseason (second transition period) is a 1-month active rest window (April 4 to May 1) with no formal or structured workouts. Its goal is physical and psychological recuperation from the long in-season. The athlete engages in low-intensity, low-volume recreational games and fitness activities such as swimming, jogging, circuit weight training, volleyball, racquetball, and informal basketball.",
+        "criteria": [
+          "States the 1-month duration (April 4 to May 1) and absence of formal/structured workouts",
+          "Identifies physical and psychological recuperation as the primary goal",
+          "Lists low-intensity, low-volume recreational activities from the text"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Detail the Week 1 testing battery and the resistance/aerobic programming structure of the 14-week off-season in Scenario A.",
+        "model": "During Week 1 of the ~14-week off-season (early May to early August), testing is performed to set initial Mesocycle 1 loads; later exercises can be estimated from similar lifts (e.g., hang clean from power clean max) or RM-tested. Basketball monitoring tests include shoulder/hip flexibility, 12-min run, 300-yd (274 m) shuttle, line drill, T-test, vertical jump, and skinfolds. Resistance training begins as a 3x/week all-body regimen and progresses to a 4+ day/week split routine with microcycle intensity variations, gradually increasing load and decreasing volume. Aerobic endurance is scheduled on nonresistance days, and flexibility is emphasized in warm-ups and cool-downs.",
+        "criteria": [
+          "Explains Week 1 RM testing and basketball monitoring tests (12-min run, 300-yd shuttle, line drill, T-test, vertical jump, flexibility, skinfolds)",
+          "Describes the progression from 3x/week all-body lifting to 4+ days/week split with rising load and falling volume",
+          "Notes aerobic endurance on nonresistance days and flexibility in warm-up/cool-down"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "For any periodization model to function optimally, which two professionals must plan the program together?",
+        "opts": [
+          "The athletic director and the team nutritionist",
+          "The sport coach and the strength and conditioning professional",
+          "The physical therapist and the equipment manager",
+          "Two rival team captains"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 emphasizes that the sport coach and the strength and conditioning professional must plan the program together to share goals and strategies."
+      },
+      {
+        "id": 2,
+        "q": "Why is joint planning between the sport coach and the strength and conditioning professional considered a critical issue?",
+        "opts": [
+          "It eliminates the need for any testing or monitoring",
+          "It allows all training factors to be integrated to better manage training stress and modulate fatigue and recovery",
+          "It guarantees that all athletes use the exact same 1RM loads",
+          "It removes the need for a postseason active rest period"
+        ],
+        "correct": 1,
+        "rationale": "Working together allows all training factors the athlete engages in to be integrated so as to better manage training stress and modulate fatigue and recovery."
+      },
+      {
+        "id": 3,
+        "q": "What happens when cooperation among all involved professionals is absent in a periodized program?",
+        "opts": [
+          "Athletes peak automatically without tapering",
+          "Optimal performance cannot be fully achieved",
+          "In-season resistance training volume can double safely",
+          "Off-season testing becomes unnecessary"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 states explicitly that without the cooperation of all involved professionals, optimal performance cannot be fully achieved."
+      },
+      {
+        "id": 4,
+        "q": "How should the Scenario A annual plan example be viewed when designing programs for other athletes or sports?",
+        "opts": [
+          "As a rigid template that must be copied verbatim for every sport",
+          "As a representation of only one periodization model that may require subtle to radical variations for other athletes or sports",
+          "As applicable only to track and field sprinters",
+          "As a replacement for individual needs analysis"
+        ],
+        "correct": 1,
+        "rationale": "The text notes that the chapter example represents only one periodization model, and other athletes or sports may require subtle to radical variations in structure."
+      },
+      {
+        "id": 5,
+        "q": "Sharing goals and strategies between coaches primarily helps modulate which physiological variables?",
+        "opts": [
+          "Fatigue and recovery",
+          "Height and limb length",
+          "Academic course scheduling",
+          "Tournament bracket seeding"
+        ],
+        "correct": 0,
+        "rationale": "Joint planning integrates all training factors to better manage training stress and modulate fatigue and recovery."
+      },
+      {
+        "id": 6,
+        "q": "Which statement best reflects the concluding principle of Section 21.6 regarding periodization models?",
+        "opts": [
+          "Only one true periodization model exists in strength and conditioning",
+          "A multitude of periodization models can be adapted to meet the needs of various athletes and sports",
+          "Dual-season sports cannot use periodization",
+          "Sport coaches should never discuss practice schedules with strength coaches"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.6 concludes that it is important to remember that a multitude of periodization models can be adapted to meet the needs of various athletes and sports."
+      },
+      {
+        "id": 7,
+        "q": "Integrating practice drills, conditioning, and weight-room sessions through collaborative planning directly prevents:",
+        "opts": [
+          "Skill acquisition during preseason",
+          "Unmanaged training stress and poorly modulated fatigue",
+          "The need for warm-ups and cool-downs",
+          "Tournament qualification"
+        ],
+        "correct": 1,
+        "rationale": "Integrating all training factors allows staff to manage total training stress and modulate fatigue and recovery effectively."
+      },
+      {
+        "id": 8,
+        "q": "If an athlete competes in a sport with a different calendar or physiological profile than collegiate basketball, the Scenario A structure should:",
+        "opts": [
+          "Be applied without any changes",
+          "Undergo subtle to radical variations to match the athlete's and sport's needs",
+          "Skip the preparatory period entirely",
+          "Avoid any collaboration between coaches"
+        ],
+        "correct": 1,
+        "rationale": "Other athletes or sports may require subtle to radical variations in the structure presented in Scenario A."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "What are the direct benefits of the sport coach and strength and conditioning professional planning the program together? (Select all that apply)",
+        "opts": [
+          "Shared goals and training strategies",
+          "Integration of all training factors the athlete engages in",
+          "Better management of overall training stress",
+          "More effective modulation of fatigue and recovery",
+          "Elimination of all rest days from the calendar"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Collaborative planning enables shared goals/strategies, integration of all training factors, better management of training stress, and modulation of fatigue and recovery."
+      },
+      {
+        "id": 2,
+        "q": "Which conclusions does Section 21.6 emphasize when reviewing the annual plan example? (Select all that apply)",
+        "opts": [
+          "Without cooperation of all involved professionals, optimal performance cannot be fully achieved",
+          "The Scenario A plan is only one example of a periodization model",
+          "Other athletes or sports may require subtle to radical structural variations",
+          "A multitude of periodization models can be adapted to different athletes and sports",
+          "Every collegiate sport must use a 20-week in-season"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 21.6 highlights interdisciplinary cooperation for optimal performance and reminds readers that Scenario A is just one adaptable model among many."
+      },
+      {
+        "id": 3,
+        "q": "Why might another sport require radical variations from the Scenario A basketball blueprint? (Select all that apply)",
+        "opts": [
+          "Different numbers of competitive seasons per year",
+          "Different durations of off-season, preseason, and in-season windows",
+          "Different physiological and sport-specific demands",
+          "Because periodization prohibits any variation across sports"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Different sports vary in competitive calendar structure, seasonal durations, and physiological demands, requiring subtle to radical adaptations of the Scenario A model."
+      },
+      {
+        "id": 4,
+        "q": "Which training factors must be integrated when sport coaches and strength and conditioning professionals collaborate? (Select all that apply)",
+        "opts": [
+          "Resistance training",
+          "Sport-specific practices, drills, and games",
+          "Plyometrics and metabolic conditioning",
+          "Recovery and unloading periods"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 21.6 emphasizes integrating all training factors the athlete engages in—court practices, lifting, plyometrics, conditioning, and recovery—to manage stress and fatigue."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Without the cooperation of the sport coach and the strength and conditioning professional, optimal performance cannot be fully achieved.",
+        "ans": true,
+        "feedback": "True. Section 21.6 explicitly states that without the cooperation of all involved professionals, optimal performance cannot be fully achieved."
+      },
+      {
+        "id": 2,
+        "q": "The Scenario A basketball blueprint is the only valid periodization model for collegiate sports.",
+        "ans": false,
+        "feedback": "False. Section 21.6 emphasizes that Scenario A represents only one periodization model and that a multitude of models can be adapted to meet diverse athlete and sport needs."
+      },
+      {
+        "id": 3,
+        "q": "Joint planning between coaches allows all training factors to be integrated so that training stress is better managed and fatigue and recovery are modulated.",
+        "ans": true,
+        "feedback": "True. Working together integrates all training factors to manage training stress and modulate fatigue and recovery."
+      },
+      {
+        "id": 4,
+        "q": "Other athletes or sports may require subtle to radical variations in the annual plan structure presented in Scenario A.",
+        "ans": true,
+        "feedback": "True. Section 21.6 explicitly notes that other athletes or sports may require subtle to radical variations in structure."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "For any periodization model to function optimally, the sport coach and the strength and conditioning professional must plan together to share goals and strategies.",
+        "targets": [
+          "sport coach",
+          "strength and conditioning professional"
+        ],
+        "optionsBank": [
+          "sport coach",
+          "strength and conditioning professional",
+          "equipment manager",
+          "team statistician",
+          "athlete's agent"
+        ],
+        "hint": "Identify the two coaching/conditioning roles that must collaborate."
+      },
+      {
+        "id": 2,
+        "statement": "Working together allows all training factors to be integrated so as to better manage training stress and modulate fatigue and recovery.",
+        "targets": [
+          "training stress",
+          "fatigue and recovery"
+        ],
+        "optionsBank": [
+          "training stress",
+          "fatigue and recovery",
+          "travel budgets",
+          "skinfold calipers",
+          "tournament seeds"
+        ],
+        "hint": "What physiological variables are managed and modulated by joint planning?"
+      },
+      {
+        "id": 3,
+        "statement": "Other athletes or sports may require subtle to radical variations, as a multitude of periodization models can be adapted to meet diverse needs.",
+        "targets": [
+          "subtle to radical",
+          "adapted"
+        ],
+        "optionsBank": [
+          "subtle to radical",
+          "adapted",
+          "identical",
+          "prohibited",
+          "eliminated"
+        ],
+        "hint": "How flexible are periodization models across different sports?"
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why collaboration between the sport coach and the strength and conditioning professional is essential for an annual periodized plan to succeed.",
+        "model": "For any periodization model to function optimally, the sport coach and strength and conditioning professional must plan together to share goals and strategies. Joint planning allows all training factors—practices, games, resistance training, plyometrics, and conditioning—to be integrated so total training stress is managed and fatigue and recovery are modulated effectively. Without cooperation among all involved professionals, optimal performance cannot be fully achieved.",
+        "criteria": [
+          "Identifies shared goals and strategies between sport coach and S&C professional",
+          "Explains integration of all training factors to manage stress and modulate fatigue/recovery",
+          "States that optimal performance cannot be fully achieved without professional cooperation"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Discuss why a strength and conditioning professional should treat the Scenario A annual plan as a flexible example rather than a universal template.",
+        "model": "The Scenario A collegiate basketball plan illustrates just one way to structure an annual periodized program. Because different athletes and sports vary in competitive schedules, seasonal lengths, training age, and physiological demands, subtle to radical structural variations may be needed. A multitude of periodization models exist and can be adapted to meet the specific needs of each athlete and sport.",
+        "criteria": [
+          "States that Scenario A represents only one possible periodization model",
+          "Explains that other athletes or sports may require subtle to radical variations",
+          "Notes that a multitude of periodization models can be adapted to specific athlete and sport needs"
+        ]
+      }
+    ]
+  }
+}

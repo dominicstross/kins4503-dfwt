@@ -1,0 +1,1092 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In practical terms, what is the primary purpose of logically and systematically varying and integrating training in a periodized plan?",
+        "opts": [
+          "To eliminate the need for mesocycle and microcycle planning",
+          "To direct training responses while managing fatigue and optimizing performance according to seasonal demands",
+          "To keep volume and intensity constant throughout the entire annual schedule",
+          "To replace sport-specific practice with year-round hypertrophy training"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.4 states that periodization involves a logical, systematic variation and integration of training to direct training responses while managing fatigue and optimizing performance in accordance with the seasonal demands of the sport and athletes."
+      },
+      {
+        "id": 2,
+        "q": "Why must a periodized training program incorporate structured variation of volume, intensity, frequency, foci, and exercise selection?",
+        "opts": [
+          "To avoid monotony, staleness, and overtraining potential",
+          "To ensure athletes peak continuously for 16 consecutive weeks",
+          "To eliminate the preparatory period in collegiate sports",
+          "To prevent any need for active rest during the postseason"
+        ],
+        "correct": 0,
+        "rationale": "The text explicitly notes that structured variation of key training variables (volume, intensity, training frequency, training foci, exercise selection) is required to avoid monotony, staleness, and overtraining potential."
+      },
+      {
+        "id": 3,
+        "q": "In a classic intercollegiate or professional sport schedule, which periodization period corresponds directly to the off-season?",
+        "opts": [
+          "First transition period",
+          "Competition period",
+          "Preparatory period",
+          "Second transition period"
+        ],
+        "correct": 2,
+        "rationale": "Section 21.4 specifies that the off-season should be considered the preparatory period, which is subdivided into general and specific preparatory phases."
+      },
+      {
+        "id": 4,
+        "q": "Approximately how far before the first major competition does the off-season typically end (when the preseason begins), recognizing that this varies greatly?",
+        "opts": [
+          "About 1 week before the first major competition",
+          "About 6 weeks before the first major competition",
+          "About 16 weeks before the first major competition",
+          "About 24 weeks before the first major competition"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that the off-season typically lasts from the end of the postseason to the beginning of the preseason, which can be about 6 weeks before the first major competition (although this varies greatly)."
+      },
+      {
+        "id": 5,
+        "q": "How is the off-season preparatory period structured to prepare an athlete for the upcoming competitive season?",
+        "opts": [
+          "It is subdivided into general and specific preparatory phases broken down into interlinked mesocycles",
+          "It consists solely of 1-week active rest blocks with no resistance training",
+          "It omits basic strength and focuses exclusively on tournament peaking",
+          "It maintains a single unchanging microcycle for the entire year"
+        ],
+        "correct": 0,
+        "rationale": "The preparatory period is subdivided into general and specific preparatory phases that are broken down into interlinked mesocycles to prepare the athlete for the subsequent competitive season."
+      },
+      {
+        "id": 6,
+        "q": "In Figure 21.5, what do the abbreviations HP and BS represent within the off-season strength training focus?",
+        "opts": [
+          "High power and ballistic speed",
+          "Hypertrophy/strength endurance and basic strength",
+          "Heavy peaking and base stamina",
+          "High-intensity plyometrics and body composition"
+        ],
+        "correct": 1,
+        "rationale": "The caption to Figure 21.5 defines HP as hypertrophy/strength endurance and BS as basic strength, both of which form cyclical mesocycle rotations during the off-season."
+      },
+      {
+        "id": 7,
+        "q": "If an American football player needs to gain muscle mass during the off-season, how should the cyclical mesocycle rotations be adjusted?",
+        "opts": [
+          "Prescribe more mesocycles targeting the active rest (AR) phase",
+          "Skip the preparatory period and begin strength/power (SP) immediately",
+          "Prescribe more mesocycles targeting the hypertrophy/strength endurance phase",
+          "Reduce training frequency to one session every two weeks"
+        ],
+        "correct": 2,
+        "rationale": "Section 21.4 explicitly uses this example: if an American football player needs to gain muscle mass, more mesocycles that target the hypertrophy phase will be prescribed."
+      },
+      {
+        "id": 8,
+        "q": "What determines the selection of cyclical mesocycle rotations (such as hypertrophy/strength endurance and basic strength) during the off-season?",
+        "opts": [
+          "Only the number of tournament games in the previous year",
+          "The sport and the individual athlete's needs",
+          "A fixed 1-week limit on all preparatory mesocycles",
+          "Eliminating all exercise selection changes"
+        ],
+        "correct": 1,
+        "rationale": "The text states that cyclical rotations of hypertrophy/strength endurance and basic strength mesocycles are selected based on the sport and the athlete's needs."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are the four classic sport seasons in most intercollegiate and professional sports? (Select all that apply)",
+        "opts": [
+          "Off-season",
+          "Preseason",
+          "In-season",
+          "Postseason",
+          "Quadrennial season"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Most intercollegiate and professional sports have an annual schedule that includes an off-season, preseason, in-season, and postseason."
+      },
+      {
+        "id": 2,
+        "q": "Which training variables are explicitly listed in Section 21.4 as requiring structured variation to avoid monotony, staleness, and overtraining potential? (Select all that apply)",
+        "opts": [
+          "Volume",
+          "Intensity",
+          "Training frequency",
+          "Training foci and exercise selection",
+          "Athlete chronological age"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 21.4 specifies structured variation of volume, intensity, training frequency, training foci, and exercise selection to avoid monotony, staleness, and overtraining potential."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe the off-season preparatory period? (Select all that apply)",
+        "opts": [
+          "It typically lasts from the end of the postseason to the beginning of the preseason",
+          "It is subdivided into general and specific preparatory phases",
+          "It is broken down into interlinked mesocycles",
+          "It may include several rotations of hypertrophy/strength endurance and basic strength mesocycles",
+          "It is primarily dedicated to active rest (AR) with no strength focus"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The off-season (preparatory period) runs from the end of the postseason to the start of the preseason, splits into general and specific preparatory phases, uses interlinked mesocycles, and rotates HP and BS foci. Active rest belongs to the postseason."
+      },
+      {
+        "id": 4,
+        "q": "Which abbreviations from Figure 21.5 are correctly matched to their strength training focus? (Select all that apply)",
+        "opts": [
+          "HP = hypertrophy/strength endurance",
+          "BS = basic strength",
+          "SP = strength/power",
+          "AR = active rest",
+          "SP = supercompensation peaking"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Figure 21.5 defines HP = hypertrophy/strength endurance, BS = basic strength, AR = active rest, and SP = strength/power."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The overall annual plan or macrocycle is structured based on the competitive season to sequentially develop specific attributes required by the athlete.",
+        "ans": true,
+        "feedback": "True. Based on the competitive season, the annual plan or macrocycle is structured to sequentially develop specific attributes required by the athlete."
+      },
+      {
+        "id": 2,
+        "q": "The off-season always begins exactly 6 weeks before the first major competition and never varies by sport.",
+        "ans": false,
+        "feedback": "False. The off-season lasts until the beginning of the preseason, which can be about 6 weeks before the first major competition, and the text explicitly notes that this varies greatly."
+      },
+      {
+        "id": 3,
+        "q": "Off-season mesocycle rotations between hypertrophy/strength endurance and basic strength are selected based on both the sport and the athlete's individual needs.",
+        "ans": true,
+        "feedback": "True. Cyclical rotations of HP and BS mesocycles are tailored to the sport and the athlete's needs, such as prescribing more hypertrophy mesocycles for a football player needing muscle mass."
+      },
+      {
+        "id": 4,
+        "q": "Structured variation of key training variables increases the likelihood of monotony, staleness, and overtraining.",
+        "ans": false,
+        "feedback": "False. Structured variation of volume, intensity, training frequency, training foci, and exercise selection is implemented specifically to avoid monotony, staleness, and overtraining potential."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "To avoid monotony, staleness, and overtraining potential, the training program must involve structured variation of key training variables such as **volume**, **intensity**, and **exercise selection**.",
+        "targets": [
+          "volume",
+          "intensity",
+          "exercise selection"
+        ],
+        "optionsBank": [
+          "volume",
+          "intensity",
+          "exercise selection",
+          "detraining",
+          "tournament seeding",
+          "active rest"
+        ],
+        "hint": "Section 21.4 lists volume, intensity, training frequency, training foci, and exercise selection as key variables."
+      },
+      {
+        "id": 2,
+        "statement": "The **off-season** corresponds to the **preparatory** period and is subdivided into general and specific phases broken down into interlinked **mesocycles**.",
+        "targets": [
+          "off-season",
+          "preparatory",
+          "mesocycles"
+        ],
+        "optionsBank": [
+          "off-season",
+          "preparatory",
+          "mesocycles",
+          "postseason",
+          "competition",
+          "tournaments"
+        ],
+        "hint": "Connect the first sport season to its corresponding periodization period and structural block."
+      },
+      {
+        "id": 3,
+        "statement": "During the off-season, an athlete may complete cyclical rotations of mesocycles focusing on **hypertrophy/strength endurance** and **basic strength** based on the sport and the athlete's **needs**.",
+        "targets": [
+          "hypertrophy/strength endurance",
+          "basic strength",
+          "needs"
+        ],
+        "optionsBank": [
+          "hypertrophy/strength endurance",
+          "basic strength",
+          "needs",
+          "active rest",
+          "supercompensation",
+          "postseason"
+        ],
+        "hint": "Recall the HP and BS abbreviations from Figure 21.5 and what guides their prescription."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how an American football strength and conditioning coach should structure the off-season preparatory period for a lineman who needs to gain muscle mass before the preseason.",
+        "model": "The coach should treat the off-season as the preparatory period, dividing it into general and specific preparatory phases composed of interlinked mesocycles. Because the lineman needs to gain muscle mass, the coach should prescribe more mesocycles targeting the hypertrophy/strength endurance (HP) phase before rotating into basic strength (BS) mesocycles, while varying volume, intensity, frequency, foci, and exercise selection to prevent monotony, staleness, and overtraining.",
+        "criteria": [
+          "Identifies the off-season as the preparatory period subdivided into general and specific phases and interlinked mesocycles",
+          "Prescribes additional mesocycles targeting the hypertrophy/strength endurance (HP) phase for muscle mass gain",
+          "Notes the need for structured variation of training variables to avoid monotony, staleness, and overtraining potential"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how the four classic sport seasons map onto the four periods of a periodized training model and their strength training foci.",
+        "model": "Most intercollegiate and professional sports divide the annual schedule into off-season, preseason, in-season, and postseason. The off-season corresponds to the preparatory period (hypertrophy/strength endurance and basic strength), the preseason corresponds to the first transition period (strength/power), the in-season corresponds to the competition period (peaking/unloading or maintenance), and the postseason corresponds to the second transition period (active rest).",
+        "criteria": [
+          "Maps off-season to preparatory period (HP and BS)",
+          "Maps preseason to first transition period (SP)",
+          "Maps in-season to competition period and postseason to second transition period (AR)"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which periodization period is typically undertaken during the preseason?",
+        "opts": [
+          "General preparatory period",
+          "First transition period",
+          "Second transition period",
+          "Postseason restoration period"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.4 states that after the completion of the off-season, the preseason leads into the first major competition and the first transition period is often undertaken at this time."
+      },
+      {
+        "id": 2,
+        "q": "What is the primary resistance training focus during the preseason first transition period?",
+        "opts": [
+          "Hypertrophy/strength endurance (HP)",
+          "Active rest (AR)",
+          "Strength/power (SP)",
+          "General aerobic base building"
+        ],
+        "correct": 2,
+        "rationale": "During the preseason, the first transition period focuses on the strength/power (SP) phase of resistance training to prepare the athlete for the competitive period."
+      },
+      {
+        "id": 3,
+        "q": "According to Section 21.4, when should the foundational physical capacities needed for the sport primarily be built?",
+        "opts": [
+          "During the preseason",
+          "During the off-season",
+          "During the final microcycle of the in-season",
+          "During the postseason"
+        ],
+        "correct": 1,
+        "rationale": "The text emphasizes that the preseason is not the time to build foundational physical capacities needed for the sport; this should occur primarily in the off-season."
+      },
+      {
+        "id": 4,
+        "q": "What is the primary role of the preseason in relation to the off-season and competitive period?",
+        "opts": [
+          "To replace the off-season when training time is short",
+          "To capitalize on the off-season and elevate the athlete's performance capacity during the competitive period",
+          "To induce detraining so athletes feel rested",
+          "To maintain low intensity and high hypertrophy volume"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.4 explains that the preseason is designed to capitalize on the off-season and elevate the athlete's performance capacity during the competitive period."
+      },
+      {
+        "id": 5,
+        "q": "How long before the first major competition does the preseason typically begin?",
+        "opts": [
+          "About 6 weeks before the first major competition (though this varies greatly)",
+          "About 1 day before the first major competition",
+          "About 16 weeks after the final contest",
+          "Only during tournament play"
+        ],
+        "correct": 0,
+        "rationale": "In the Off-Season section, the text notes that the off-season lasts until the beginning of the preseason, which can be about 6 weeks before the first major competition (although this varies greatly)."
+      },
+      {
+        "id": 6,
+        "q": "Which programming mistake does Section 21.4 explicitly warn coaches to avoid during the preseason?",
+        "opts": [
+          "Focusing on the strength/power phase",
+          "Trying to build foundational physical capacities during the preseason instead of the off-season",
+          "Leading into the first major competition",
+          "Capitalizing on prior off-season adaptations"
+        ],
+        "correct": 1,
+        "rationale": "The text states it is very important to note that the preseason is not the time to build the foundational physical capacities needed for the sport; that should occur primarily in the off-season."
+      },
+      {
+        "id": 7,
+        "q": "In Figure 21.5, the abbreviation SP associated with the preseason stands for:",
+        "opts": [
+          "Specific preparatory",
+          "Strength/power",
+          "Seasonal progression",
+          "Sport practice"
+        ],
+        "correct": 1,
+        "rationale": "Figure 21.5 defines SP as strength/power, which is the resistance training focus of the first transition period during the preseason."
+      },
+      {
+        "id": 8,
+        "q": "Which sequence correctly represents the transition from off-season to competition?",
+        "opts": [
+          "Postseason -> Preseason -> Off-Season",
+          "Off-Season (Preparatory) -> Preseason (First Transition / SP) -> In-Season (Competition)",
+          "Preseason (Active Rest) -> Off-Season (SP) -> In-Season",
+          "In-Season -> Preseason -> Off-Season"
+        ],
+        "correct": 1,
+        "rationale": "Following the off-season preparatory period, the preseason undertakes the first transition period (strength/power) to lead into the in-season competitive period."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the preseason in Section 21.4? (Select all that apply)",
+        "opts": [
+          "It follows the completion of the off-season and leads into the first major competition",
+          "It corresponds to the first transition period",
+          "It focuses on the strength/power (SP) phase of resistance training",
+          "It is designed to capitalize on the off-season and elevate performance capacity",
+          "It is the primary time to build foundational physical capacities from scratch"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The preseason follows the off-season, undertakes the first transition period focusing on SP, and capitalizes on off-season gains to elevate performance capacity. Foundational capacities should be built primarily in the off-season."
+      },
+      {
+        "id": 2,
+        "q": "Which statements reflect proper preseason vs. off-season division of labor? (Select all that apply)",
+        "opts": [
+          "Foundational physical capacities should be built primarily in the off-season",
+          "Preseason prepares the athlete for the subsequent competitive period",
+          "Preseason converts off-season foundations through strength/power training",
+          "Preseason should focus primarily on active rest and detraining"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Foundational capacities belong in the off-season, whereas the preseason (first transition) focuses on strength/power to prepare for competition. Active rest belongs in the postseason."
+      },
+      {
+        "id": 3,
+        "q": "Which factors characterize the timing and role of the preseason? (Select all that apply)",
+        "opts": [
+          "Begins after the off-season ends (often about 6 weeks before the first major competition, though varying greatly)",
+          "Leads directly into the first major competition",
+          "Aims to elevate the athlete's performance capacity during the competitive period",
+          "Replaces all in-season mesocycles"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The preseason begins after the off-season (often ~6 weeks before the first major contest), leads into the first major competition, and aims to elevate performance capacity for the competitive period."
+      },
+      {
+        "id": 4,
+        "q": "If a coach attempts to build foundational hypertrophy and basic strength for the first time during the preseason, what principle from Section 21.4 is violated? (Select all that apply)",
+        "opts": [
+          "Foundational physical capacities should be built primarily in the off-season",
+          "The preseason is meant to focus on the strength/power phase of the first transition period",
+          "The preseason is designed to capitalize on the off-season rather than start from zero",
+          "The postseason should immediately precede the first major competition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.4 stresses that foundational capacities belong in the off-season, while the preseason undertakes the first transition (strength/power) to capitalize on that base."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The preseason is the ideal time to build an athlete's foundational physical capacities needed for the sport.",
+        "ans": false,
+        "feedback": "False. Section 21.4 explicitly warns that the preseason is not the time to build foundational physical capacities; this should occur primarily in the off-season."
+      },
+      {
+        "id": 2,
+        "q": "During the preseason, the first transition period is often undertaken with a focus on the strength/power (SP) phase of resistance training.",
+        "ans": true,
+        "feedback": "True. The preseason aligns with the first transition period and emphasizes the strength/power phase to prepare the athlete for competition."
+      },
+      {
+        "id": 3,
+        "q": "The preseason is designed to capitalize on the off-season and elevate the athlete's performance capacity during the competitive period.",
+        "ans": true,
+        "feedback": "True. Building on the off-season base, the preseason elevates performance capacity entering the competitive season."
+      },
+      {
+        "id": 4,
+        "q": "The preseason immediately follows the competitive in-season and precedes the off-season.",
+        "ans": false,
+        "feedback": "False. The preseason follows the completion of the off-season and leads into the first major competition (in-season)."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "After the completion of the off-season, the **preseason** leads into the first major competition and undertakes the **first transition** period focusing on the **strength/power** phase.",
+        "targets": [
+          "preseason",
+          "first transition",
+          "strength/power"
+        ],
+        "optionsBank": [
+          "preseason",
+          "first transition",
+          "strength/power",
+          "postseason",
+          "second transition",
+          "active rest"
+        ],
+        "hint": "Connect the preseason to its periodization period and resistance training focus."
+      },
+      {
+        "id": 2,
+        "statement": "The preseason is not the time to build **foundational** physical capacities needed for the sport; this should occur primarily in the **off-season**.",
+        "targets": [
+          "foundational",
+          "off-season"
+        ],
+        "optionsBank": [
+          "foundational",
+          "off-season",
+          "detraining",
+          "postseason",
+          "tournament"
+        ],
+        "hint": "Recall when base physical capacities must be established."
+      },
+      {
+        "id": 3,
+        "statement": "The preseason is designed to **capitalize** on the off-season and **elevate** the athlete's performance capacity during the **competitive** period.",
+        "targets": [
+          "capitalize",
+          "elevate",
+          "competitive"
+        ],
+        "optionsBank": [
+          "capitalize",
+          "elevate",
+          "competitive",
+          "detrain",
+          "suppress",
+          "postseason"
+        ],
+        "hint": "Describe how the preseason bridges off-season preparation to competition."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Why does Section 21.4 caution coaches against trying to build foundational physical capacities during the preseason?",
+        "model": "Section 21.4 explains that foundational physical capacities should be established primarily during the off-season preparatory period. The preseason corresponds to the first transition period (strength/power phase) and is designed to capitalize on the off-season base to elevate performance capacity leading into the first major competition, rather than starting foundational conditioning late.",
+        "criteria": [
+          "States that foundational physical capacities should be built primarily in the off-season",
+          "Identifies the preseason as the first transition period focused on strength/power (SP)",
+          "Explains that the preseason is meant to capitalize on the off-season base and elevate performance capacity for competition"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline the primary resistance training shift and seasonal objective as an athlete moves from the off-season into the preseason.",
+        "model": "Moving from the off-season (preparatory period) into the preseason, resistance training shifts from cyclical rotations of hypertrophy/strength endurance (HP) and basic strength (BS) to the first transition period's strength/power (SP) phase. This shift prepares the athlete for the competitive period and elevates performance capacity ahead of the first major competition.",
+        "criteria": [
+          "Contrasts off-season HP/BS rotations with preseason strength/power (SP)",
+          "Links preseason to the first transition period",
+          "Identifies preparation for the first major competition and elevation of performance capacity"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is typically included within the competition, or in-season, period?",
+        "opts": [
+          "Only preseason exhibition scrimmages",
+          "All contests scheduled for the given year, including any tournament games",
+          "Only postseason active rest activities",
+          "Only general preparatory hypertrophy blocks"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.4 defines the competition (in-season) period as containing all the contests scheduled for the given year, including any tournament games."
+      },
+      {
+        "id": 2,
+        "q": "How long does a typical long competition season last according to Section 21.4, creating unique programming challenges?",
+        "opts": [
+          "1 to 2 weeks",
+          "3 to 4 weeks",
+          "12 to 16+ weeks",
+          "52 weeks"
+        ],
+        "correct": 2,
+        "rationale": "The text notes that most sports have a long competition season (12–16+ weeks) that requires multiple mesocycles arranged around key contests."
+      },
+      {
+        "id": 3,
+        "q": "What is one effective solution for structuring mesocycles during a long 12- to 16+-week competition season?",
+        "opts": [
+          "Structure 3- or 4-week mesocycle blocks that unload the athlete in the last microcycle",
+          "Eliminate all unloading microcycles to maximize fatigue",
+          "Train at maximum volume every week without variation",
+          "Switch exclusively to active rest for all 16 weeks"
+        ],
+        "correct": 0,
+        "rationale": "One solution presented in Section 21.4 is to structure 3- or 4-week mesocycle blocks that unload the athlete in the last microcycle."
+      },
+      {
+        "id": 4,
+        "q": "What is the purpose of unloading the athlete in the final microcycle of a 3- or 4-week in-season mesocycle?",
+        "opts": [
+          "To induce detraining before critical contests",
+          "To allow for fatigue reduction and performance supercompensation before critical contests",
+          "To build maximal muscle hypertrophy right before a tournament",
+          "To eliminate the need for preseason training"
+        ],
+        "correct": 1,
+        "rationale": "Unloading in the last microcycle allows for fatigue reduction and performance supercompensation before critical contests."
+      },
+      {
+        "id": 5,
+        "q": "Does unloading before critical contests mean the athlete is in poor condition for other scheduled contests during the mesocycle?",
+        "opts": [
+          "Yes, athletes lose all fitness between unloading weeks",
+          "No, varying training intensities and volumes across the mesocycle modulates preparedness",
+          "Yes, because intensity and volume must remain at zero during non-critical weeks",
+          "No, because athletes skip all non-critical contests"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.4 clarifies that this does not mean the athlete is in poor condition for other contests, because varying training intensities and volumes across the mesocycle modulates preparedness."
+      },
+      {
+        "id": 6,
+        "q": "How are training intensity and volume manipulated across an in-season mesocycle to peak preparedness before competitive engagements?",
+        "opts": [
+          "They are held completely static from week 1 to week 16",
+          "They are increased or decreased to maintain physical capacities while reducing fatigue and peaking preparedness",
+          "Only volume is increased continuously while intensity drops to zero",
+          "Only active rest is performed"
+        ],
+        "correct": 1,
+        "rationale": "Specifically, training intensity and volume are increased or decreased in order to maintain physical capacities while reducing fatigue and peaking preparedness before competitive engagements."
+      },
+      {
+        "id": 7,
+        "q": "What is the second (alternative) in-season programming approach described in Section 21.4?",
+        "opts": [
+          "A hypertrophy-only program with high volume and low intensity",
+          "A maintenance program that modulates moderate intensities with low to moderate volumes",
+          "A complete cessation of resistance training for 12–16 weeks",
+          "A 4-week postseason active rest block"
+        ],
+        "correct": 1,
+        "rationale": "The text states that the other approach is to design a maintenance program that modulates moderate intensities with low to moderate volumes."
+      },
+      {
+        "id": 8,
+        "q": "Why do most sports require multiple mesocycles during the in-season?",
+        "opts": [
+          "Because a single 1-week microcycle cannot cover a 12- to 16+-week season with key contests",
+          "Because athletes cannot perform resistance training in-season",
+          "Because the off-season is shorter than 1 week",
+          "Because tournament games occur in the postseason only"
+        ],
+        "correct": 0,
+        "rationale": "Most sports have a long season (12–16+ weeks) that requires multiple mesocycles arranged around key contests."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the in-season (competition) period? (Select all that apply)",
+        "opts": [
+          "It contains all scheduled contests for the year, including tournament games",
+          "Most sports have a long season of 12 to 16+ weeks",
+          "It requires multiple mesocycles arranged around key contests",
+          "It is exclusively dedicated to postseason active rest"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The in-season includes all scheduled contests and tournament games, often lasts 12–16+ weeks, and requires multiple mesocycles arranged around key contests."
+      },
+      {
+        "id": 2,
+        "q": "Which strategies are presented in Section 21.4 for managing an in-season competitive schedule? (Select all that apply)",
+        "opts": [
+          "Structuring 3- or 4-week mesocycle blocks that unload in the last microcycle",
+          "Modulating training intensity and volume across the mesocycle to maintain capacities and peak preparedness",
+          "Designing a maintenance program that modulates moderate intensities with low to moderate volumes",
+          "Avoiding all resistance training for the entire 12–16+ week season"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.4 describes 3- or 4-week mesocycles with a final unloading microcycle, modulating intensity and volume across the block, and using a maintenance program with moderate intensities and low to moderate volumes."
+      },
+      {
+        "id": 3,
+        "q": "What are the direct benefits of unloading the athlete in the final microcycle of a 3- or 4-week in-season mesocycle? (Select all that apply)",
+        "opts": [
+          "Fatigue reduction before critical contests",
+          "Performance supercompensation before critical contests",
+          "Ability to peak preparedness ahead of competitive engagements",
+          "Permanent detraining of muscular strength"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Unloading in the final microcycle reduces fatigue, promotes performance supercompensation, and peaks preparedness before critical contests."
+      },
+      {
+        "id": 4,
+        "q": "Which parameters characterize an in-season maintenance program in Section 21.4? (Select all that apply)",
+        "opts": [
+          "Modulates moderate intensities",
+          "Uses low to moderate volumes",
+          "Aims to maintain physical capacities during the competitive season",
+          "Requires maximal hypertrophy volumes of 6 sets of 20 repetitions every day"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "A maintenance program modulates moderate intensities with low to moderate volumes to maintain physical capacities across the season."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The in-season period includes all scheduled contests for the given year as well as any tournament games.",
+        "ans": true,
+        "feedback": "True. The competition (in-season) period contains all contests scheduled for the given year, including any tournament games."
+      },
+      {
+        "id": 2,
+        "q": "Structuring 3- or 4-week mesocycles with an unloading final microcycle leaves the athlete in poor condition for all other non-critical contests.",
+        "ans": false,
+        "feedback": "False. Section 21.4 explicitly notes this does not leave the athlete in poor condition for other contests because varying intensities and volumes across the mesocycle modulates preparedness."
+      },
+      {
+        "id": 3,
+        "q": "An in-season maintenance program modulates moderate intensities with low to moderate volumes.",
+        "ans": true,
+        "feedback": "True. Section 21.4 identifies designing a maintenance program that modulates moderate intensities with low to moderate volumes as the second in-season approach."
+      },
+      {
+        "id": 4,
+        "q": "A long competition season of 12 to 16+ weeks can typically be managed with a single 1-week mesocycle.",
+        "ans": false,
+        "feedback": "False. Long competition seasons (12–16+ weeks) require multiple mesocycles arranged around key contests."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Long competition seasons lasting **12 to 16+ weeks** require multiple **mesocycles** arranged around **key contests**.",
+        "targets": [
+          "12 to 16+ weeks",
+          "mesocycles",
+          "key contests"
+        ],
+        "optionsBank": [
+          "12 to 16+ weeks",
+          "mesocycles",
+          "key contests",
+          "1 to 2 days",
+          "postseasons",
+          "active rest"
+        ],
+        "hint": "Recall the typical duration of a long competition season and how blocks are organized."
+      },
+      {
+        "id": 2,
+        "statement": "One in-season solution structures **3- or 4-week** mesocycle blocks that **unload** the athlete in the last microcycle to allow for fatigue reduction and performance **supercompensation** before critical contests.",
+        "targets": [
+          "3- or 4-week",
+          "unload",
+          "supercompensation"
+        ],
+        "optionsBank": [
+          "3- or 4-week",
+          "unload",
+          "supercompensation",
+          "12-week",
+          "overload",
+          "detraining"
+        ],
+        "hint": "Identify the block length, final microcycle action, and physiological outcome."
+      },
+      {
+        "id": 3,
+        "statement": "An alternative in-season approach is a **maintenance** program that modulates **moderate** intensities with **low to moderate** volumes.",
+        "targets": [
+          "maintenance",
+          "moderate",
+          "low to moderate"
+        ],
+        "optionsBank": [
+          "maintenance",
+          "moderate",
+          "low to moderate",
+          "hypertrophy",
+          "maximal",
+          "very high"
+        ],
+        "hint": "Contrast the maintenance program's intensity and volume levels."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the two in-season programming approaches described in Section 21.4 for a team competing in a 14-week season.",
+        "model": "Across a 14-week season (within the 12–16+ week range), a coach can either (1) structure 3- or 4-week mesocycle blocks that unload the athlete in the final microcycle to reduce fatigue and induce performance supercompensation before critical contests while varying intensity and volume to modulate preparedness for other games, or (2) use a maintenance program that modulates moderate intensities with low to moderate volumes to preserve physical capacities.",
+        "criteria": [
+          "Describes 3- or 4-week mesocycle blocks with an unloading final microcycle for fatigue reduction and supercompensation",
+          "Explains how varying intensity and volume modulates preparedness for all contests",
+          "Describes the maintenance program modulating moderate intensities with low to moderate volumes"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does unloading before marquee contests not compromise an athlete's readiness for other regular-season games?",
+        "model": "Unloading in the final microcycle of a 3- or 4-week mesocycle does not leave the athlete in poor condition for other contests because training intensities and volumes are varied across the entire mesocycle. This systematic increase and decrease in loading maintains physical capacities and modulates preparedness throughout the block while peaking readiness for critical contests.",
+        "criteria": [
+          "Notes that training intensity and volume vary across the mesocycle",
+          "Explains that this variation maintains physical capacities and modulates preparedness for non-marquee contests",
+          "Connects final-microcycle unloading to fatigue reduction and peaking before critical contests"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which periodization period corresponds to the postseason after the final contest?",
+        "opts": [
+          "Preparatory period",
+          "First transition period",
+          "Competition period",
+          "Second transition period"
+        ],
+        "correct": 3,
+        "rationale": "Section 21.4 states that after the final contest, the postseason or second transition period provides the athlete with relative or active rest."
+      },
+      {
+        "id": 2,
+        "q": "What is the primary purpose of the postseason (second transition period)?",
+        "opts": [
+          "To maximize strength/power immediately before a tournament",
+          "To provide relative or active rest before the beginning of the next year's off-season or preparatory period",
+          "To accumulate maximal hypertrophy volume",
+          "To test 1RM every single day"
+        ],
+        "correct": 1,
+        "rationale": "The postseason (second transition period) provides the athlete with relative or active rest before the beginning of the next year's off-season or preparatory period."
+      },
+      {
+        "id": 3,
+        "q": "In Figure 21.5, what does the abbreviation AR represent during the postseason?",
+        "opts": [
+          "Aerobic resistance",
+          "Active rest",
+          "Adaptive recovery",
+          "Annual rotation"
+        ],
+        "correct": 1,
+        "rationale": "The caption of Figure 21.5 explicitly defines AR as active rest."
+      },
+      {
+        "id": 4,
+        "q": "What happens as the duration of the postseason becomes longer?",
+        "opts": [
+          "The athlete experiences greater performance supercompensation",
+          "The greater the chance for detraining",
+          "The general preparatory phase in the next off-season becomes unnecessary",
+          "Strength/power capacity automatically increases"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.4 warns that the longer the postseason, the greater the chance for detraining."
+      },
+      {
+        "id": 5,
+        "q": "What is the direct consequence of greater detraining during an extended postseason?",
+        "opts": [
+          "An increased need for a longer general preparatory phase during the next off-season",
+          "Immediate readiness to begin strength/power (SP) training without a base",
+          "Shorter off-season mesocycles",
+          "Elimination of the basic strength phase"
+        ],
+        "correct": 0,
+        "rationale": "Greater detraining during a prolonged postseason results in an increased need for a longer general preparatory phase during the next off-season."
+      },
+      {
+        "id": 6,
+        "q": "When does the postseason begin in the annual sport calendar?",
+        "opts": [
+          "Six weeks before the first major competition",
+          "Immediately after the final contest of the competitive season",
+          "In the middle of the 12–16+ week competition period",
+          "At the end of the general preparatory phase"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.4 states that the postseason begins after the final contest."
+      },
+      {
+        "id": 7,
+        "q": "Which phase immediately follows the postseason in the annual training cycle?",
+        "opts": [
+          "The competitive period",
+          "The first transition period",
+          "The next year's off-season (preparatory period)",
+          "Tournament play"
+        ],
+        "correct": 2,
+        "rationale": "The postseason provides relative or active rest before the beginning of the next year's off-season or preparatory period."
+      },
+      {
+        "id": 8,
+        "q": "Why should coaches monitor the length of the postseason rather than letting athletes take an indefinite break?",
+        "opts": [
+          "To prevent excessive detraining that would require a longer general preparatory phase next off-season",
+          "To force athletes to peak during the off-season",
+          "To eliminate the need for basic strength training",
+          "To keep fatigue as high as possible year-round"
+        ],
+        "correct": 0,
+        "rationale": "Because a longer postseason increases the chance for detraining and forces a longer general preparatory phase during the next off-season, postseason duration must be managed."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the postseason in Section 21.4? (Select all that apply)",
+        "opts": [
+          "It occurs after the final contest",
+          "It corresponds to the second transition period",
+          "It provides relative or active rest before the next year's off-season",
+          "It is designed for peak strength/power competition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The postseason occurs after the final contest, represents the second transition period, and provides relative or active rest before the next off-season."
+      },
+      {
+        "id": 2,
+        "q": "What are the consequences of an overly long postseason? (Select all that apply)",
+        "opts": [
+          "Greater chance for detraining",
+          "Increased need for a longer general preparatory phase during the next off-season",
+          "Delayed progression into higher-intensity phases next year",
+          "Automatic elevation of strength/power without training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "A longer postseason increases the chance for detraining, which creates an increased need for a longer general preparatory phase during the next off-season."
+      },
+      {
+        "id": 3,
+        "q": "Which terms are directly associated with the postseason in Section 21.4 and Figure 21.5? (Select all that apply)",
+        "opts": [
+          "Second transition period",
+          "Relative or active rest (AR)",
+          "Detraining risk",
+          "Linkage before the next off-season or preparatory period",
+          "12–16+ week tournament schedule"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The postseason is the second transition period featuring relative or active rest (AR), carries detraining risk if prolonged, and precedes the next off-season preparatory period."
+      },
+      {
+        "id": 4,
+        "q": "How does postseason management affect the subsequent annual macrocycle? (Select all that apply)",
+        "opts": [
+          "It provides recovery before the next off-season preparatory period",
+          "Its duration influences how much detraining occurs",
+          "Excessive postseason duration lengthens the required general preparatory phase next year",
+          "It completely eliminates the need for an off-season"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Postseason active rest prepares the athlete for the next off-season, but excessive length increases detraining and lengthens the next general preparatory phase."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The postseason corresponds to the second transition period and occurs after the final contest.",
+        "ans": true,
+        "feedback": "True. After the final contest, the postseason (second transition period) provides relative or active rest."
+      },
+      {
+        "id": 2,
+        "q": "The longer the postseason, the lower the chance for detraining.",
+        "ans": false,
+        "feedback": "False. Section 21.4 states the opposite: the longer the postseason, the greater the chance for detraining."
+      },
+      {
+        "id": 3,
+        "q": "Greater detraining during a long postseason results in an increased need for a longer general preparatory phase during the next off-season.",
+        "ans": true,
+        "feedback": "True. Prolonged postseason detraining requires a longer general preparatory phase in the following off-season to rebuild the conditioning base."
+      },
+      {
+        "id": 4,
+        "q": "The postseason provides relative or active rest before the beginning of the next year's off-season or preparatory period.",
+        "ans": true,
+        "feedback": "True. Relative or active rest bridges the end of the competitive year to the next preparatory period."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "After the final contest, the **postseason** or **second transition** period provides the athlete with relative or **active rest** before the next year's off-season.",
+        "targets": [
+          "postseason",
+          "second transition",
+          "active rest"
+        ],
+        "optionsBank": [
+          "postseason",
+          "second transition",
+          "active rest",
+          "preseason",
+          "first transition",
+          "strength/power"
+        ],
+        "hint": "Identify the final season, its periodization period, and its recovery focus."
+      },
+      {
+        "id": 2,
+        "statement": "The longer the postseason, the greater the chance for **detraining**, which results in an increased need for a longer **general preparatory** phase during the next **off-season**.",
+        "targets": [
+          "detraining",
+          "general preparatory",
+          "off-season"
+        ],
+        "optionsBank": [
+          "detraining",
+          "general preparatory",
+          "off-season",
+          "supercompensation",
+          "strength/power",
+          "in-season"
+        ],
+        "hint": "Trace the cause-and-effect relationship of an extended postseason."
+      },
+      {
+        "id": 3,
+        "statement": "In Figure 21.5, the postseason strength training focus is **active rest**, abbreviated as **AR**, which precedes the next **preparatory** period.",
+        "targets": [
+          "active rest",
+          "AR",
+          "preparatory"
+        ],
+        "optionsBank": [
+          "active rest",
+          "AR",
+          "preparatory",
+          "basic strength",
+          "BS",
+          "competitive"
+        ],
+        "hint": "Use the abbreviation from Figure 21.5 and the next period in the annual cycle."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the trade-off a coach must manage when determining the length of an athlete's postseason.",
+        "model": "After the final contest, the postseason (second transition period) provides necessary relative or active rest (AR) before the next off-season. However, the coach must limit how long it lasts because the longer the postseason, the greater the chance for detraining, which creates an increased need for a longer general preparatory phase during the next off-season.",
+        "criteria": [
+          "Identifies the postseason as the second transition period providing relative or active rest",
+          "Explains that a longer postseason increases the chance for detraining",
+          "Notes that greater detraining requires a longer general preparatory phase in the next off-season"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "If a collegiate athlete takes an extended break after their final contest and returns significantly deconditioned, how must the next off-season be adjusted according to Section 21.4?",
+        "model": "Because an extended postseason increases detraining, the athlete will require a longer general preparatory phase at the start of the next off-season to rebuild foundational conditioning before progressing into specific preparatory work and basic strength.",
+        "criteria": [
+          "Connects the extended postseason break to detraining",
+          "States the need for a longer general preparatory phase during the next off-season",
+          "Places this adjustment before progressing to later preparatory/preseason phases"
+        ]
+      }
+    ]
+  }
+}

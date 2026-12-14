@@ -1,0 +1,1100 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why is 'anabolic-androgenic steroids' a more accurate term than 'anabolic steroids' for synthetic derivatives of testosterone?",
+        "opts": [
+          "They stimulate protein synthesis (anabolic) while also governing male primary and secondary sex characteristics (androgenic)",
+          "They are secreted exclusively by the adrenal medulla rather than the Leydig cells",
+          "They act solely on skeletal muscle tissue without binding to any other organs",
+          "They prevent red blood cell production while accelerating fat oxidation"
+        ],
+        "correct": 0,
+        "rationale": "Testosterone and its synthetic derivatives stimulate protein synthesis (anabolic) and govern male primary and secondary sex characteristics such as body hair, voice deepening, male pattern baldness, libido, sperm production, and aggressiveness (androgenic)."
+      },
+      {
+        "id": 2,
+        "q": "Why is native, unmodified testosterone considered a poor ergogenic aid when administered orally or by injection?",
+        "opts": [
+          "It undergoes rapid degradation in the body before maintaining effective blood concentrations",
+          "It cannot cross the sarcolemma or bind to androgen receptors",
+          "It converts 100% into erythropoietin in the kidneys",
+          "It is only active when inhaled as a bronchodilator"
+        ],
+        "correct": 0,
+        "rationale": "Native testosterone undergoes rapid degradation when given orally or by injection; chemical modifications (1940–1960) were required to retard degradation and sustain effective blood levels at lower concentrations."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following is an injectable anabolic steroid listed in Table 11.1 (as opposed to an orally active-only compound)?",
+        "opts": [
+          "Nandrolone esters (Deca-Durabolin)",
+          "Oxandrolone (Anavar)",
+          "Oxymetholone (Anadrol 50)",
+          "Fluoxymesterone (Halotestin)"
+        ],
+        "correct": 0,
+        "rationale": "Table 11.1 lists nandrolone esters (Deca-Durabolin), testosterone esters (Depo-Testosterone), stanozolol, methenolone enanthate, boldenone undecylenate, and trenbolone acetate as injectable steroids, whereas oxandrolone, oxymetholone, and fluoxymesterone are orally active."
+      },
+      {
+        "id": 4,
+        "q": "In Forbes's classic dose-response investigation of anabolic steroids, what mathematical relationship was demonstrated between total steroid dose and increases in lean body mass?",
+        "opts": [
+          "A logarithmic relationship",
+          "An inverse exponential relationship",
+          "A strict linear threshold with zero effect below 300 mg/day",
+          "A parabolic curve that drops to zero at higher doses"
+        ],
+        "correct": 0,
+        "rationale": "Forbes demonstrated a logarithmic relationship between total anabolic steroid dose and lean body mass: low doses produce slight effects, while progressively larger doses produce progressive augmentation of lean body mass."
+      },
+      {
+        "id": 5,
+        "q": "Why are injectable anabolic steroids generally more potent than oral anabolic steroids?",
+        "opts": [
+          "They are delivered intramuscularly (deep gluteal) and do not require modification to survive immediate liver metabolism",
+          "They are excreted unchanged in urine within 30 minutes",
+          "They selectively bind only to Type I slow-twitch muscle fibers",
+          "They completely bypass blood circulation and act directly on the brain stem"
+        ],
+        "correct": 0,
+        "rationale": "Injectable steroids are delivered intramuscularly (typically deep gluteal) and are more potent due to their delivery route and because they do not require chemical modification to protect them from immediate hepatic (liver) metabolism."
+      },
+      {
+        "id": 6,
+        "q": "What did Pope and colleagues term the altered self-image in bodybuilders who believe they look small and weak despite being large and muscular?",
+        "opts": [
+          "Muscle dysmorphia ('reverse anorexia nervosa')",
+          "Sympathetic overtraining syndrome",
+          "Acromegaly",
+          "Exercise-induced hypogonadism"
+        ],
+        "correct": 0,
+        "rationale": "Pope and colleagues termed this condition 'reverse anorexia nervosa' or muscle dysmorphia, which drives extreme steroid dosing and polydrug use."
+      },
+      {
+        "id": 7,
+        "q": "In the 8-week nandrolone decanoate (200 mg/week) study in experienced male bodybuilders, how did body composition and water ratios behave 6 weeks after cessation?",
+        "opts": [
+          "Body mass remained 1.6 kg (3.5 lb) above baseline with no alteration in extracellular/intracellular water ratios",
+          "All gained mass disappeared within 48 hours because it was 100% interstitial water",
+          "Fat mass doubled above baseline while fat-free mass dropped below baseline",
+          "Intracellular water dropped by 50% while extracellular water tripled"
+        ],
+        "correct": 0,
+        "rationale": "Nandrolone decanoate increased body mass (+2.2 kg) and fat-free mass (+2.6 kg) without altering fat-free mass hydration or extracellular/intracellular water ratios; 6 weeks post-cessation, body mass remained 1.6 kg above baseline."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following was a methodological flaw that caused early scientific studies to miss the ergogenic effects of anabolic steroids?",
+        "opts": [
+          "Using physiological replacement doses rather than suprapharmacologic doses and testing strength on a non-specific exercise mode",
+          "Testing only Olympic weightlifters with 10+ years of training experience",
+          "Measuring vastus lateralis fiber cross-sectional area via biopsy",
+          "Using unannounced year-round urine and blood testing"
+        ],
+        "correct": 0,
+        "rationale": "Early studies often used physiological doses (merely replacing endogenous production), tested strength with an exercise mode different from training, or used minimally trained subjects."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following dosing practices characterize typical athletic anabolic steroid regimens? (Select all that apply)",
+        "opts": [
+          "Stacking multiple drugs simultaneously for a presumed additive effect",
+          "Cyclic patterns alternating weeks/months of use with discontinued periods",
+          "Pyramiding (stepping dosages up over weeks and stepping down at cycle end)",
+          "Using an average of 3.1 agents over 5–10 weeks at 5–29 times physiological replacement doses",
+          "Taking a single 15 mg/day replacement dose continuously for 5 years without breaks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Typical athletic regimens involve stacking (average 3.1 agents), cyclic use (5–10 weeks), pyramiding (step-up/step-down), and suprapharmacologic doses 5–29 times replacement levels."
+      },
+      {
+        "id": 2,
+        "q": "Which adverse effects in Table 11.2 are associated with anabolic steroid abuse in females? (Select all that apply)",
+        "opts": [
+          "Menstrual cycle irregularities",
+          "Clitoromegaly",
+          "Deepening of voice and masculinization",
+          "Premature epiphyseal plate closure and tendon tears",
+          "Testicular atrophy and decreased sperm count"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Table 11.2 lists menstrual irregularities, clitoromegaly, deepening of voice, and masculinization specifically for females, plus musculoskeletal risks (premature epiphyseal plate closure, tendon tears) affecting users."
+      },
+      {
+        "id": 3,
+        "q": "In the 1-year international bodybuilder case study (53 mg/day self-injected androgens), which physiological and health outcomes were documented? (Select all that apply)",
+        "opts": [
+          "Gain of approximately 7 kg (15 lb) of fat-free weight",
+          "Approximately 11% increase in vastus lateralis mean fiber area in 6 months",
+          "Atrophic testicles and suppressed LH, FSH, and testosterone after withdrawal",
+          "Significantly lowered HDL cholesterol indicating higher atherogenesis risk",
+          "A 20% increase in HDL cholesterol and doubling of sperm count"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The case study documented ~7 kg fat-free weight gain, ~11% fiber area growth, and significant strength gains alongside testicular atrophy, suppressed LH/FSH/testosterone, and markedly reduced HDL cholesterol."
+      },
+      {
+        "id": 4,
+        "q": "Which psychological effects are associated with anabolic steroid use in the textbook? (Select all that apply)",
+        "opts": [
+          "Increased irritability and aggressiveness in nearly 60% of users",
+          "Mood swings, mania, and psychotic episodes",
+          "Potential threat to self and others due to elevated aggressiveness",
+          "Recovery of psychological/behavioral changes when steroid use is discontinued",
+          "Permanent irreversible dementia in 100% of users after a single injection"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Nearly 60% of users experience increased irritability and aggressiveness, alongside mood swings, mania, and psychotic episodes, though behavioral changes generally reverse upon discontinuation."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Testosterone is secreted primarily by the interstitial Leydig cells in the testes, with smaller quantities produced by the adrenal glands and ovaries.",
+        "ans": true,
+        "feedback": "True. Leydig cells in the testes are the primary source of testosterone, while adrenal glands (both sexes) and ovaries (females) secrete much smaller amounts."
+      },
+      {
+        "id": 2,
+        "q": "Because fat-free mass gains from anabolic steroids vanish immediately within 48 hours of stopping the drug, pre-competition testing alone detects all prior steroid use.",
+        "ans": false,
+        "feedback": "False. Fat-free mass gains can persist for weeks to months after cessation (e.g., 1.6 kg above baseline 6 weeks post-nandrolone), which is why unannounced year-round drug testing is required."
+      },
+      {
+        "id": 3,
+        "q": "In national surveys of male American high school seniors, approximately 7% reported using or having used anabolic steroids, with over one-fourth citing improved appearance as their main reason.",
+        "ans": true,
+        "feedback": "True. Surveys showed ~7% of male high school seniors used steroids, one-third were outside school sports, and over one-fourth cited appearance rather than athletic performance."
+      },
+      {
+        "id": 4,
+        "q": "Testosterone propionate has a longer half-life in circulation (3 months) than testosterone buciclate (1.5 days).",
+        "ans": false,
+        "feedback": "False. Testosterone propionate remains in circulation for approximately 1.5 days, whereas testosterone buciclate lasts for 3 months after a single injection."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Athletes often combine multiple steroids simultaneously in a practice called **stacking** and gradually raise then lower dosages in a **pyramid** pattern.",
+        "targets": [
+          "stacking",
+          "pyramid"
+        ],
+        "optionsBank": [
+          "stacking",
+          "pyramid",
+          "blood doping",
+          "partitioning",
+          "downregulation"
+        ],
+        "hint": "Think about simultaneous polydrug administration versus step-up/step-down dosing across a cycle."
+      },
+      {
+        "id": 2,
+        "statement": "Testosterone is secreted primarily by the interstitial **Leydig** cells in the testes, and its synthetic derivatives are most accurately called **anabolic-androgenic** steroids.",
+        "targets": [
+          "Leydig",
+          "anabolic-androgenic"
+        ],
+        "optionsBank": [
+          "Leydig",
+          "anabolic-androgenic",
+          "somatotroph",
+          "prohormone",
+          "ergolytic"
+        ],
+        "hint": "Consider the testicular endocrine cell type and the dual tissue-building and masculinizing properties."
+      },
+      {
+        "id": 3,
+        "statement": "Bodybuilders with **muscle dysmorphia** perceive themselves as small and weak despite large musculature and often abuse high-dose steroids alongside other drugs, raising risks such as **gynecomastia** and hepatic tumors.",
+        "targets": [
+          "muscle dysmorphia",
+          "gynecomastia"
+        ],
+        "optionsBank": [
+          "muscle dysmorphia",
+          "gynecomastia",
+          "acromegaly",
+          "gigantism",
+          "claudication"
+        ],
+        "hint": "Pope called this 'reverse anorexia nervosa,' and Table 11.2 lists male breast tissue enlargement as an endocrine/genitourinary adverse effect."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why early scientific studies concluded that anabolic steroids had little effect on athletic performance, and contrast those findings with studies on experienced strength-trained athletes.",
+        "model": "Early studies suffered from three major methodological flaws: (1) administering physiological replacement doses rather than the suprapharmacologic doses (5–29x replacement) used by athletes, which simply suppressed endogenous testosterone and replaced it; (2) testing strength using an exercise mode different from the training stimulus, masking specific gains; and (3) using minimally trained subjects whose rapid novice neural gains obscured drug effects. When supraphysiologic androgens are given to experienced resistance-trained athletes, strength gains are consistently two- to threefold higher than in non-supplementing peers.",
+        "criteria": [
+          "Identifies physiological vs. suprapharmacologic dosing flaw",
+          "Identifies non-specific strength testing mode and untrained subject flaws",
+          "States that experienced strength athletes achieve 2–3x greater strength gains"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does the persistence of lean body mass after stopping anabolic steroids necessitate unannounced year-round drug testing?",
+        "model": "Research (such as the 8-week nandrolone decanoate trial in bodybuilders) shows that gains in fat-free mass (+2.6 kg) occur without altering fat-free mass hydration or extracellular/intracellular water ratios, and body mass remains significantly elevated (+1.6 kg) even 6 weeks after drug cessation, with benefits lasting several months. Consequently, an athlete could complete a steroid cycle, discontinue use long enough to test negative at competition, and still retain a competitive muscle and strength advantage—making unannounced year-round testing essential.",
+        "criteria": [
+          "Notes that fat-free mass gains are not merely temporary water retention",
+          "Cites persistence of elevated lean/body mass for weeks to months post-cessation",
+          "Connects lingering ergogenic advantage to the inadequacy of competition-day-only testing"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How do the intrinsic androgenic activities of androstenedione and DHEA compare with that of testosterone?",
+        "opts": [
+          "Androstenedione has 1/5th and DHEA has 1/10th the biological activity of testosterone",
+          "Both have 5 to 10 times greater biological activity than testosterone",
+          "Both have identical 1:1 biological activity with testosterone",
+          "Androstenedione has 10 times the activity of DHEA and 2 times that of testosterone"
+        ],
+        "correct": 0,
+        "rationale": "Prohormones are weak androgens: androstenedione and DHEA possess only 1/5th and 1/10th the biological activity of testosterone, respectively."
+      },
+      {
+        "id": 2,
+        "q": "What did Broeder and colleagues' Andro Project conclude regarding androstenedione supplementation during high-intensity resistance training in men aged 35 to 65 years?",
+        "opts": [
+          "It failed to enhance training adaptations while raising estrogens, downregulating testosterone synthesis, and worsening blood lipid and CHD risk profiles",
+          "It doubled maximal bench press strength and increased HDL cholesterol by 25%",
+          "It produced lean body mass gains identical to 300 mg/day Dianabol with zero side effects",
+          "It permanently eliminated the need for endogenous testosterone production"
+        ],
+        "correct": 0,
+        "rationale": "Broeder et al. found that manufacturer-recommended prohormone dosages did not enhance resistance training adaptations, but increased estrogen-related compounds and DHEA-sulfate, downregulated testosterone synthesis, and worsened blood lipids and coronary heart disease risk."
+      },
+      {
+        "id": 3,
+        "q": "Under which U.S. federal law were testosterone precursors (prohormones) such as androstenediol and norandrostenedione classified as controlled substances requiring a physician's prescription?",
+        "opts": [
+          "The 2004 Anabolic Steroid Control Act",
+          "The 1994 Dietary Supplement Health and Education Act (DSHEA)",
+          "The 1986 Recombinant Hormone Safety Act",
+          "The 2007 Mitchell Report Enforcement Act"
+        ],
+        "correct": 0,
+        "rationale": "Testosterone precursors were officially listed as controlled substances under the 2004 Anabolic Steroid Control Act passed by the U.S. Congress."
+      },
+      {
+        "id": 4,
+        "q": "Which pituitary hormone does human chorionic gonadotropin (HCG) closely mimic in structure and function?",
+        "opts": [
+          "Luteinizing hormone (LH)",
+          "Follicle-stimulating hormone (FSH)",
+          "Erythropoietin (EPO)",
+          "Adrenocorticotropic hormone (ACTH)"
+        ],
+        "correct": 0,
+        "rationale": "HCG, obtained from the placenta of pregnant women, closely resembles luteinizing hormone (LH) in structure and function."
+      },
+      {
+        "id": 5,
+        "q": "Why do male anabolic steroid users inject HCG at the end of a steroid cycle?",
+        "opts": [
+          "To stimulate testicular Leydig cells and reactivate suppressed endogenous testosterone production",
+          "To directly block β-adrenergic receptors during shooting competitions",
+          "To accelerate liver degradation of oral methandrostenolone",
+          "To induce caloric restriction without changing diet"
+        ],
+        "correct": 0,
+        "rationale": "Endogenous testosterone production is suppressed at the end of a steroid cycle; HCG mimics LH to stimulate Leydig cells, nearly doubling testicular testosterone within 4 days of a large intramuscular injection."
+      },
+      {
+        "id": 6,
+        "q": "What does scientific research conclude about HCG injections used with low-calorie diets for weight loss in overweight women?",
+        "opts": [
+          "HCG is ineffective for weight loss; the accompanying caloric restriction drives the weight loss",
+          "HCG triples resting metabolic rate independently of caloric intake",
+          "HCG converts adipose tissue directly into skeletal muscle protein",
+          "HCG is banned by the FDA exclusively because it causes rapid fat gain"
+        ],
+        "correct": 0,
+        "rationale": "Research shows HCG is not effective for inducing weight loss; the severe caloric restriction accompanying the injections is the main driver of weight loss."
+      },
+      {
+        "id": 7,
+        "q": "How does naturally elevated insulin following postworkout carbohydrate ingestion benefit healthy athletes?",
+        "opts": [
+          "It suppresses muscle protein breakdown via anticatabolic effects without safety concerns",
+          "It causes immediate coma and insulin-dependent diabetes",
+          "It stimulates Leydig cells to double testosterone within 4 days",
+          "It blocks glucose and amino acid uptake into muscle cells"
+        ],
+        "correct": 0,
+        "rationale": "Endogenous insulin secreted by the pancreas in response to postworkout carbohydrate ingestion safely suppresses muscle protein breakdown (anticatabolic effect) while facilitating glucose and amino acid uptake."
+      },
+      {
+        "id": 8,
+        "q": "Which severe adverse outcomes are associated with injecting exogenous insulin in a previously healthy athlete?",
+        "opts": [
+          "Immediate death, coma, or development of insulin-dependent diabetes",
+          "Premature epiphyseal plate closure and clitoromegaly",
+          "Gigantism and acromegaly",
+          "Bronchospasm and intermittent claudication"
+        ],
+        "correct": 0,
+        "rationale": "Exogenous insulin injection in a previously healthy athlete carries life-threatening risks including immediate death, coma, and the development of insulin-dependent diabetes."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following compounds are listed in the textbook as examples of prohormones banned under the Anabolic Steroid Control Act of 2004? (Select all that apply)",
+        "opts": [
+          "Androstanediol and androstanedione",
+          "Norandrostenediol and norandrostenedione",
+          "19-nor-4-androstenediol and 19-nor-5-androstenediol",
+          "Bolasterone and 1-testosterone",
+          "Erythropoietin and clenbuterol"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The textbook's banned prohormone list includes androstanediol, androstanedione, bolasterone, methyltestosterone, norandrostenediol, norandrostenedione, 19-nor-4-androstenediol, 19-nor-5-androstenediol, and 1-testosterone."
+      },
+      {
+        "id": 2,
+        "q": "Which findings emerged from controlled trials of oral DHEA (100–150 mg) and androstenedione (100–300 mg) in men? (Select all that apply)",
+        "opts": [
+          "No significant gains in strength or lean tissue",
+          "No increases in serum testosterone concentrations",
+          "Elevated serum estradiol and estrone with 300 mg androstenedione",
+          "Lowered HDL cholesterol levels",
+          "Tripled maximal squat strength within 8 weeks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Controlled trials showed no strength, lean tissue, or testosterone gains, whereas androstenedione raised estradiol/estrone and lowered HDL cholesterol."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe Human Chorionic Gonadotropin (HCG)? (Select all that apply)",
+        "opts": [
+          "Obtained from the placenta of pregnant women and used in OTC pregnancy tests",
+          "Offers females no performance-enhancing ability",
+          "Common injection side effects include pain, swelling, and tenderness at the site",
+          "Can nearly double male testosterone within 4 days after a large IM injection",
+          "Directly stimulates pancreatic beta cells to secrete insulin"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "HCG is placental, serves as the OTC pregnancy indicator, offers no ergogenic benefit to females, causes local injection-site pain/swelling/tenderness, and can nearly double male testosterone in 4 days."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe insulin physiology and misuse? (Select all that apply)",
+        "opts": [
+          "Secreted by the pancreas in response to elevated blood glucose or amino acids like leucine",
+          "Facilitates cellular uptake of glucose and amino acids and increases protein synthesis",
+          "Rumored among bodybuilders to potentiate growth hormone and IGF-I",
+          "Postworkout carbohydrate ingestion safely leverages its anticatabolic effect",
+          "Oral insulin tablets are the primary ergogenic form used by endurance cyclists"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Pancreatic insulin responds to glucose/leucine to drive nutrient uptake and protein synthesis; bodybuilders inject it to potentiate GH/IGF-I, whereas postworkout carbohydrate safely triggers endogenous insulin."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Although 100 mg of androstenedione or DHEA raised testosterone threefold in healthy women, clinical trials in men show prohormones fail to enhance strength or muscle size.",
+        "ans": true,
+        "feedback": "True. Despite the earlier finding in women, controlled trials in young and middle-aged men consistently show no strength, lean mass, or serum testosterone improvements."
+      },
+      {
+        "id": 2,
+        "q": "All prohormone supplements on the market have been thoroughly tested in highly trained competitive athletes via both oral and injectable routes.",
+        "ans": false,
+        "feedback": "False. Research has focused almost exclusively on a few oral prohormones (DHEA, androstenediol, 19-nor-androstenedione, 19-nor-androstenediol) and has not been conducted in highly trained competitive athletes or via non-oral routes."
+      },
+      {
+        "id": 3,
+        "q": "In obese women given HCG injections alongside low-calorie diets, no adverse effects were reported for blood pressure or routine blood work, though HCG itself did not cause the weight loss.",
+        "ans": true,
+        "feedback": "True. One study in obese women reported no blood pressure or routine blood work adverse effects, and research confirms caloric restriction—not HCG—drives the weight loss."
+      },
+      {
+        "id": 4,
+        "q": "Endogenous insulin secreted after postworkout carbohydrate ingestion is dangerous and commonly causes immediate death in healthy athletes.",
+        "ans": false,
+        "feedback": "False. Natural endogenous insulin elevation after carbohydrate intake carries no safety concerns in healthy individuals; the lethal risks apply to exogenous insulin injection."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Androstenedione and DHEA possess only **1/5th** and **1/10th** the biological activity of testosterone, respectively, and were classified as controlled substances under the **2004** Anabolic Steroid Control Act.",
+        "targets": [
+          "1/5th",
+          "1/10th",
+          "2004"
+        ],
+        "optionsBank": [
+          "1/5th",
+          "1/10th",
+          "2004",
+          "1994",
+          "1/2",
+          "3/4"
+        ],
+        "hint": "Recall the weak fractional androgenic potencies and the year Congress regulated prohormones."
+      },
+      {
+        "id": 2,
+        "statement": "HCG mimics **luteinizing** hormone to stimulate testicular **Leydig** cells, which is why male steroid users inject it at the end of a cycle.",
+        "targets": [
+          "luteinizing",
+          "Leydig"
+        ],
+        "optionsBank": [
+          "luteinizing",
+          "Leydig",
+          "follicle-stimulating",
+          "anterior pituitary",
+          "adrenal"
+        ],
+        "hint": "HCG acts on the same testicular target cells as LH."
+      },
+      {
+        "id": 3,
+        "statement": "Insulin is secreted by the **pancreas** in response to blood glucose or **leucine**, and exogenous injection risks coma, insulin-dependent **diabetes**, or immediate death.",
+        "targets": [
+          "pancreas",
+          "leucine",
+          "diabetes"
+        ],
+        "optionsBank": [
+          "pancreas",
+          "leucine",
+          "diabetes",
+          "kidney",
+          "acromegaly",
+          "epinephrine"
+        ],
+        "hint": "Identify the endocrine organ, the key branched-chain amino acid secretagogue, and the metabolic disease."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Summarize the findings of the Andro Project (Broeder et al.) and explain why prohormone supplementation can increase cardiovascular risk without improving strength.",
+        "model": "In the Andro Project, men aged 35 to 65 years performing high-intensity resistance training with manufacturer-recommended androstenedione dosages showed no improvements in strength or training adaptations. Instead, supplementation significantly increased estrogen-related compounds (estradiol and estrone) and DHEA-sulfate, downregulated endogenous testosterone synthesis, lowered HDL cholesterol, and unfavorably altered blood lipid and coronary heart disease risk profiles.",
+        "criteria": [
+          "Notes absence of strength or resistance-training adaptation gains",
+          "Identifies elevated estrogens and DHEA-S alongside downregulated endogenous testosterone",
+          "Explains unfavorable blood lipid shifts (lower HDL) increasing coronary heart disease risk"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the physiological mechanism and safety of endogenous postworkout insulin elevation with exogenous insulin injection.",
+        "model": "Endogenous insulin is naturally secreted by the pancreas in response to postworkout carbohydrate or amino acid (leucine) ingestion, facilitating glucose and amino acid uptake and suppressing muscle protein breakdown (anticatabolic effect) with no safety concerns in healthy individuals. In contrast, exogenous insulin injections—used by some bodybuilders attempting to potentiate growth hormone and IGF-I—bypass normal physiological regulation and carry severe risks including coma, insulin-dependent diabetes, and immediate death.",
+        "criteria": [
+          "Describes natural pancreatic secretion after CHO/leucine and anticatabolic suppression of protein breakdown",
+          "States exogenous injection is used to potentiate GH/IGF-I",
+          "Lists coma, insulin-dependent diabetes, and immediate death as exogenous risks"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Where is endogenous human growth hormone (HGH) secreted, and which liver-derived peptide hormone mediates many of its anabolic actions?",
+        "opts": [
+          "Anterior pituitary gland; insulin-like growth factor I (IGF-I)",
+          "Posterior pituitary gland; luteinizing hormone (LH)",
+          "Adrenal cortex; cortisol",
+          "Kidneys; erythropoietin (EPO)"
+        ],
+        "correct": 0,
+        "rationale": "HGH is a protein hormone secreted by the anterior pituitary gland, and many of its actions are mediated through insulin-like growth factor I (IGF-I) produced and secreted by the liver."
+      },
+      {
+        "id": 2,
+        "q": "Why must pharmacologic human growth hormone be injected rather than taken orally?",
+        "opts": [
+          "Because HGH is a protein molecule that would be completely metabolized (digested) if taken orally",
+          "Because HGH is a lipid that cannot dissolve in gastric acid",
+          "Because oral HGH immediately triggers acromegaly within 1 hour",
+          "Because HGH is only active when absorbed through the nasal mucosa"
+        ],
+        "correct": 0,
+        "rationale": "HGH is a protein molecule; oral ingestion results in complete metabolism without benefit, so injection is required."
+      },
+      {
+        "id": 3,
+        "q": "What distinguishes gigantism from acromegaly as consequences of excess growth hormone?",
+        "opts": [
+          "Gigantism occurs in childhood (abnormally tall stature), whereas acromegaly occurs after puberty once linear growth has stopped (bone widening, arthritis, organ enlargement)",
+          "Gigantism is caused by EPO abuse, whereas acromegaly is caused by insulin",
+          "Gigantism affects only females, whereas acromegaly affects only males",
+          "Gigantism is reversible in 48 hours, whereas acromegaly only affects red blood cells"
+        ],
+        "correct": 0,
+        "rationale": "Excess HGH during childhood causes gigantism (abnormal height), whereas excess HGH after puberty—after linear bone growth has ceased—causes acromegaly (bone widening, arthritis, organ enlargement, metabolic abnormalities)."
+      },
+      {
+        "id": 4,
+        "q": "When was a blood test for human growth hormone first introduced at the Summer Olympic Games?",
+        "opts": [
+          "2004 Summer Olympic Games in Athens, Greece",
+          "1986 Summer Olympic Games in Seoul",
+          "1994 Winter Olympic Games in Lillehammer",
+          "1956 Summer Olympic Games in Melbourne"
+        ],
+        "correct": 0,
+        "rationale": "HGH cannot be detected in urine drug tests; a blood test for HGH was first introduced at the 2004 Summer Olympic Games in Athens, Greece."
+      },
+      {
+        "id": 5,
+        "q": "What is the difference between autologous and homologous blood doping?",
+        "opts": [
+          "Autologous transfuses one's own stored blood, whereas homologous transfuses type-matched blood from another person",
+          "Autologous uses recombinant EPO, whereas homologous uses clenbuterol",
+          "Autologous is legal in the Olympic Games, whereas homologous is banned",
+          "Autologous reduces hematocrit, whereas homologous increases plasma volume only"
+        ],
+        "correct": 0,
+        "rationale": "Autologous blood doping reinfuses one's own refrigerated or frozen blood, while homologous blood doping transfuses blood from another donor with the same blood type."
+      },
+      {
+        "id": 6,
+        "q": "In the 6-week erythropoietin (EPO) study in normal men, what changes were observed in hematocrit, aerobic capacity, and time to exhaustion?",
+        "opts": [
+          "Hematocrit rose from 44.5% to 50%, aerobic capacity rose 6%–8%, and time to exhaustion improved up to 17%",
+          "Hematocrit dropped from 50% to 40% while time to exhaustion fell by 17%",
+          "Hematocrit rose to 75% with zero change in hemoglobin or aerobic capacity",
+          "Hemoglobin fell by 10% while anaerobic 1RM strength doubled"
+        ],
+        "correct": 0,
+        "rationale": "Six weeks of EPO increased hematocrit from 44.5% to 50%, hemoglobin by 10%, aerobic capacity by 6%–8%, and time to exhaustion by up to 17%."
+      },
+      {
+        "id": 7,
+        "q": "Why does dehydration during an aerobic endurance event dramatically worsen the cardiovascular danger of EPO misuse?",
+        "opts": [
+          "Dehydration reduces plasma volume and further increases blood viscosity, eliminating any safety margin against clotting, stroke, and embolism",
+          "Dehydration causes HGH to convert into insulin in the kidneys",
+          "Dehydration halts red blood cell production permanently within 10 minutes",
+          "Dehydration lowers systolic blood pressure to zero by diluting hematocrit"
+        ],
+        "correct": 0,
+        "rationale": "EPO already elevates red blood cell mass and blood viscosity; dehydration during prolonged endurance exercise further thickens blood, eliminating the safety margin and raising risks of clotting, hypertension, stroke, cerebral/pulmonary embolism, and death."
+      },
+      {
+        "id": 8,
+        "q": "Why is exogenous EPO considered less predictable and riskier than red blood cell infusion?",
+        "opts": [
+          "Once EPO is injected, the stimulus for producing red blood cells is no longer under control",
+          "EPO is immediately destroyed by stomach acid even when injected",
+          "Red blood cell infusion cannot raise hematocrit above 30%",
+          "EPO only stimulates white blood cells and platelets"
+        ],
+        "correct": 0,
+        "rationale": "Unlike infusing a known volume of red blood cells, once EPO is injected into the body, the erythropoietic stimulus for producing new red blood cells cannot be turned off or controlled."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological functions are attributed to human growth hormone (HGH) in the textbook? (Select all that apply)",
+        "opts": [
+          "Stimulating bone and skeletal muscle growth",
+          "Maintaining blood glucose levels",
+          "Increasing glucose and amino acid uptake into muscle cells",
+          "Stimulating release of fatty acids from fat cells",
+          "Directly stimulating red blood cell production in the kidneys"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "HGH stimulates bone and skeletal muscle growth, maintains blood glucose, increases muscle cell uptake of glucose and amino acids, and stimulates fatty acid release from adipocytes."
+      },
+      {
+        "id": 2,
+        "q": "Which adverse effects are associated with supraphysiologic HGH abuse in athletes? (Select all that apply)",
+        "opts": [
+          "Acromegaly (bone widening, arthritis, organ enlargement)",
+          "Diabetes in prone individuals and metabolic abnormalities",
+          "Cardiovascular dysfunction and hypertension",
+          "Muscle, joint, and bone pain and accelerated osteoarthritis",
+          "Immediate drop in hematocrit and severe anemia"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "HGH abuse risks acromegaly, diabetes, cardiovascular dysfunction, hypertension, abnormal organ growth, muscle/joint/bone pain, and accelerated osteoarthritis."
+      },
+      {
+        "id": 3,
+        "q": "Which facts accurately describe the history and evidence of HGH use? (Select all that apply)",
+        "opts": [
+          "Until 1986, HGH was harvested only from human cadaver pituitaries because animal GH does not cross-react with human receptors",
+          "Nightly recombinant HGH for 6 months in GH-deficient men increased LBM by 12 lb (5.4 kg)",
+          "A 12-month HGH therapy study without resistance training showed no isokinetic strength gains",
+          "No controlled studies demonstrate HGH efficacy in professional athletes due to ethical constraints",
+          "HGH is easily detected in standard urine drug tests"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Prior to 1986 cadaver pituitaries were the only source; GH-deficient men gained 5.4 kg LBM over 6 months, 12 months without lifting yielded no strength gain, and HGH cannot be detected in urine (requiring the 2004 Athens blood test)."
+      },
+      {
+        "id": 4,
+        "q": "Which cardiovascular complications are linked to EPO-induced elevations in hematocrit and blood viscosity? (Select all that apply)",
+        "opts": [
+          "Increased risk of blood clotting",
+          "Elevations in systolic blood pressure",
+          "Stroke",
+          "Cerebral or pulmonary embolism and cyclist deaths",
+          "Premature epiphyseal plate closure"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "EPO-induced hyperviscosity elevates risks of blood clotting, systolic hypertension, stroke, cerebral or pulmonary embolism, and death."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Because animal growth hormone does not cross-react with human HGH receptors, cadaver pituitaries were the sole source of HGH until recombinant DNA technology arrived in 1986.",
+        "ans": true,
+        "feedback": "True. Human HGH receptors cannot cross-react with animal GH, making cadaver pituitaries the only source until 1986 recombinant DNA technology."
+      },
+      {
+        "id": 2,
+        "q": "Although recombinant HGH is widely available for clinical use, no controlled studies have shown it improves strength in professional athletes.",
+        "ans": true,
+        "feedback": "True. Ethical constraints prevent controlled trials in professional athletes, and a 12-month clinical trial without resistance training showed no isokinetic strength improvement."
+      },
+      {
+        "id": 3,
+        "q": "Erythropoietin (EPO) is secreted by the anterior pituitary gland and decreases hemoglobin concentration by 10%.",
+        "ans": false,
+        "feedback": "False. EPO is produced by the kidneys and stimulates red blood cell production, increasing hemoglobin concentration by 10% and hematocrit from 44.5% to 50%."
+      },
+      {
+        "id": 4,
+        "q": "Chronic aerobic endurance exercise naturally increases blood EPO levels, whereas exogenous EPO injection removes physiological control over red blood cell production.",
+        "ans": true,
+        "feedback": "True. Blood EPO rises naturally with chronic endurance training, whereas exogenous EPO creates an uncontrolled stimulus for erythropoiesis."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Many actions of human growth hormone are mediated by **IGF-I**, which is secreted by the **liver** in response to HGH stimulation.",
+        "targets": [
+          "IGF-I",
+          "liver"
+        ],
+        "optionsBank": [
+          "IGF-I",
+          "liver",
+          "EPO",
+          "kidney",
+          "pancreas"
+        ],
+        "hint": "Identify the peptide hormone and the organ that produces it downstream of HGH."
+      },
+      {
+        "id": 2,
+        "statement": "Excess HGH secretion in childhood causes **gigantism**, whereas excess HGH after puberty causes **acromegaly**, characterized by bone widening and organ enlargement.",
+        "targets": [
+          "gigantism",
+          "acromegaly"
+        ],
+        "optionsBank": [
+          "gigantism",
+          "acromegaly",
+          "muscle dysmorphia",
+          "gynecomastia",
+          "bradycardia"
+        ],
+        "hint": "Contrast pre-pubertal linear overgrowth with post-pubertal bone widening."
+      },
+      {
+        "id": 3,
+        "statement": "Erythropoietin is produced in the **kidneys** and increases **blood viscosity**, which when combined with **dehydration** can cause fatal clotting, stroke, or embolism.",
+        "targets": [
+          "kidneys",
+          "blood viscosity",
+          "dehydration"
+        ],
+        "optionsBank": [
+          "kidneys",
+          "blood viscosity",
+          "dehydration",
+          "adrenal medulla",
+          "hypoglycemia",
+          "bradycardia"
+        ],
+        "hint": "Name the organ of EPO synthesis, the rheological consequence of excess RBCs, and the endurance fluid-loss factor."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the documented body composition and strength outcomes of recombinant HGH therapy with its health risks when abused by athletes.",
+        "model": "In GH-deficient men, 6 months of nightly recombinant HGH increased lean body mass by 12 lb (5.4 kg) and reduced fat mass similarly, and trained adults showed modest body composition changes over 6 weeks. However, a 12-month study without resistance training showed no isokinetic strength gains, and no controlled trials confirm efficacy in professional athletes. When athletes abuse HGH at supraphysiologic doses, they risk acromegaly (bone widening, arthritis, organ enlargement), diabetes, cardiovascular dysfunction, hypertension, muscle/joint/bone pain, and accelerated osteoarthritis.",
+        "criteria": [
+          "Cites LBM/fat changes in GH-deficient or trained subjects vs. lack of proven strength gains",
+          "Notes absence of controlled trials in professional athletes",
+          "Lists acromegaly and at least three other systemic adverse effects (diabetes, hypertension, cardiovascular dysfunction, osteoarthritis)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why exogenous EPO misuse poses a severe cardiovascular hazard for endurance athletes compared with natural altitude training or red blood cell infusion.",
+        "model": "Exogenous EPO stimulates uncontrolled red blood cell production, raising hematocrit (e.g., 44.5% to 50%) and blood viscosity. Unlike red blood cell infusion, once EPO is injected, the erythropoietic stimulus cannot be turned off. Elevated viscosity increases risks of blood clotting, systolic hypertension, stroke, and cerebral or pulmonary embolism. During endurance events, dehydration further reduces plasma volume and compounds hyperviscosity, eliminating any safety margin and contributing to cyclist deaths.",
+        "criteria": [
+          "Explains hyperviscosity from elevated hematocrit/RBC mass",
+          "Notes that EPO stimulus cannot be controlled once injected (unlike RBC infusion)",
+          "Explains how endurance dehydration compounds viscosity to trigger clotting, stroke, embolism, or death"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why are certain β-adrenergic agonists (such as clenbuterol) referred to as 'partitioning agents'?",
+        "opts": [
+          "They produce increases in lean muscle mass while simultaneously decreasing stored body fat",
+          "They separate red blood cells from blood plasma in the kidneys",
+          "They block norepinephrine from binding to cardiac β-receptors during archery",
+          "They convert prohormones into insulin in the pancreas"
+        ],
+        "correct": 0,
+        "rationale": "Because β-agonists stimulate lipolysis and thermogenesis and have been shown to increase lean mass while decreasing stored fat, they are referred to as partitioning agents."
+      },
+      {
+        "id": 2,
+        "q": "Why do athletes using clenbuterol typically follow a cyclic schedule (3 weeks on / 3 weeks off, with 2 days on / 2 days off during the 'on' phase)?",
+        "opts": [
+          "To avoid β-receptor downregulation",
+          "To prevent premature epiphyseal plate closure",
+          "To stimulate luteinizing hormone in Leydig cells",
+          "To increase stomach acid for oral HGH absorption"
+        ],
+        "correct": 0,
+        "rationale": "Athletes cycle clenbuterol (typically at twice clinical dosage in capsules) because it is believed to prevent β-receptor downregulation."
+      },
+      {
+        "id": 3,
+        "q": "What is the primary physiological source of evidence for clenbuterol's effects, and why is its ergogenic efficacy in healthy athletes uncertain?",
+        "opts": [
+          "Data come mainly from heart failure patients, muscle-wasting conditions, and animal models rather than healthy human athletes",
+          "All human trials were conducted exclusively on Olympic archers",
+          "Clenbuterol is an endogenous pituitary peptide tested only in cadavers",
+          "Double-blind RCTs in NFL linemen proved it doubles 1RM squat in 2 weeks"
+        ],
+        "correct": 0,
+        "rationale": "Data on clenbuterol's effectiveness come primarily from heart failure patients, muscle-wasting conditions, and animal models, leaving human athletic efficacy data scarce."
+      },
+      {
+        "id": 4,
+        "q": "How do β-blockers exert their ergogenic effect in precision sports such as archery and marksmanship?",
+        "opts": [
+          "By blocking β-adrenergic receptors from norepinephrine and epinephrine, reducing anxiety and tremors",
+          "By stimulating lipolysis and thermogenesis to raise core temperature",
+          "By increasing hematocrit from 44.5% to 50%",
+          "By increasing maximal heart rate and 10 km running speed"
+        ],
+        "correct": 0,
+        "rationale": "β-Blockers prevent catecholamines (epinephrine and norepinephrine) from binding to β-receptors, reducing anxiety and hand tremors during steady, controlled movements."
+      },
+      {
+        "id": 5,
+        "q": "In shooting studies comparing different doses of the β-blocker oxprenolol (80 mg vs. 40 mg), what was observed?",
+        "opts": [
+          "The group taking the higher 80 mg dose shot with greater accuracy",
+          "Both doses completely eliminated the ability to hold a bow or rifle",
+          "Only the 40 mg dose improved accuracy while 80 mg caused immediate coma",
+          "Neither dose had any effect on slow or fast shooting accuracy"
+        ],
+        "correct": 0,
+        "rationale": "Studies showed β-blockers improve both slow and fast shooting accuracy, and shooters taking 80 mg oxprenolol achieved greater accuracy than those taking 40 mg."
+      },
+      {
+        "id": 6,
+        "q": "What did Tesch (229) observe in bowlers whose performance improved while taking the β-blocker oxprenolol?",
+        "opts": [
+          "They had significantly higher heart rates before, during, and after competition than non-responders",
+          "Their heart rates dropped to zero during competition",
+          "They gained 7 kg of fat-free mass in 8 weeks",
+          "They experienced acromegaly and premature epiphyseal closure"
+        ],
+        "correct": 0,
+        "rationale": "Tesch reported that bowlers whose performance improved under oxprenolol blockade maintained significantly higher heart rates before, during, and after competition, suggesting some degree of arousal remains important."
+      },
+      {
+        "id": 7,
+        "q": "Why are β-blockers considered 'ergolytic' for aerobic endurance athletes?",
+        "opts": [
+          "They reduce maximal heart rate, oxygen consumption, and 10 km race performance while increasing ratings of perceived exertion (RPE)",
+          "They increase blood viscosity and trigger fatal pulmonary embolism",
+          "They cause muscle dysmorphia and gynecomastia",
+          "They double endogenous testosterone within 4 days"
+        ],
+        "correct": 0,
+        "rationale": "β-Blockers impair cardiovascular exercise responses by lowering maximal heart rate, oxygen consumption, and 10 km race performance while elevating RPE."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following is a documented clinical risk associated with β-blocker use?",
+        "opts": [
+          "Bronchospasm, heart failure, prolonged hypoglycemia, bradycardia, heart block, and intermittent claudication",
+          "Gigantism and acromegaly",
+          "Clitoromegaly and male pattern baldness",
+          "Insulin-dependent diabetes and liver tumors"
+        ],
+        "correct": 0,
+        "rationale": "Documented clinical risks of β-blockers include bronchospasm, heart failure, prolonged hypoglycemia, bradycardia, heart block, and intermittent claudication."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological processes are regulated by epinephrine and mimicked by synthetic β-adrenergic agonists? (Select all that apply)",
+        "opts": [
+          "Lipolysis (the breakdown of fat)",
+          "Thermogenesis (increased energy expenditure producing heat)",
+          "Bronchodilation (reversing bronchial restriction)",
+          "Partitioning (increasing lean mass while decreasing stored fat)",
+          "Blocking catecholamines to lower maximal heart rate"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "β-Agonists are chemically related to epinephrine, stimulate lipolysis and thermogenesis, act as bronchodilators (e.g., clenbuterol), and function as partitioning agents."
+      },
+      {
+        "id": 2,
+        "q": "Which potential side effects are suggested for oral capsule clenbuterol use? (Select all that apply)",
+        "opts": [
+          "Transient tachycardia and palpitations",
+          "Hyperthermia",
+          "Tremors and dizziness",
+          "Insomnia",
+          "Bradycardia and heart block"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Suggested side effects of clenbuterol include transient tachycardia, hyperthermia, tremors, dizziness, palpitations, and insomnia (whereas bradycardia and heart block are risks of β-blockers)."
+      },
+      {
+        "id": 3,
+        "q": "Which ergolytic effects do β-blockers produce during aerobic endurance exercise? (Select all that apply)",
+        "opts": [
+          "Reduced maximal heart rate",
+          "Reduced oxygen consumption",
+          "Impaired 10 km race time performance",
+          "Increased rate of perceived exertion (RPE)",
+          "Increased maximal sprint velocity by 17%"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "β-Blockers impair aerobic exercise by reducing maximal heart rate, oxygen consumption, and 10 km race performance while increasing RPE."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe β-blockers in sport? (Select all that apply)",
+        "opts": [
+          "They block β-adrenergic receptors, preventing epinephrine and norepinephrine from binding",
+          "They improve slow and fast shooting accuracy in precision sports like archery and marksmanship",
+          "They may upregulate β-receptors during aerobic training, causing an exaggerated sympathetic response upon cessation",
+          "They are prescribed clinically by cardiologists for hypertension and cardiovascular disease",
+          "They are taken in capsules to stimulate lipolysis and fat loss"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "β-Blockers block EPI/NE receptors, improve precision shooting accuracy, may upregulate β-receptors after aerobic training, and treat hypertension/CVD clinically."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Athletes typically take clenbuterol via inhalation (the standard asthma route) rather than in capsule form.",
+        "ans": false,
+        "feedback": "False. Athletes consume clenbuterol in capsule form at roughly twice the clinical dosage, in contrast to the clinical inhalation route."
+      },
+      {
+        "id": 2,
+        "q": "Although clenbuterol side effects such as tachycardia, tremors, and insomnia are suggested, actual documented adverse events and human efficacy data in healthy athletes are limited.",
+        "ans": true,
+        "feedback": "True. Both documented adverse events and controlled human efficacy data in healthy athletes remain scarce."
+      },
+      {
+        "id": 3,
+        "q": "In precision shooting sports, a higher dose of oxprenolol (80 mg) produced greater shooting accuracy than a lower dose (40 mg).",
+        "ans": true,
+        "feedback": "True. Shooters taking 80 mg oxprenolol demonstrated greater shooting accuracy than those taking 40 mg."
+      },
+      {
+        "id": 4,
+        "q": "β-Blockers enhance 10 km running performance and lower ratings of perceived exertion (RPE).",
+        "ans": false,
+        "feedback": "False. β-Blockers are ergolytic in endurance exercise, impairing 10 km race performance, reducing maximal heart rate and oxygen consumption, and increasing RPE."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Synthetic β-adrenergic agonists such as **clenbuterol** are related to **epinephrine** and are called **partitioning** agents because they increase lean mass while reducing fat.",
+        "targets": [
+          "clenbuterol",
+          "epinephrine",
+          "partitioning"
+        ],
+        "optionsBank": [
+          "clenbuterol",
+          "epinephrine",
+          "partitioning",
+          "oxprenolol",
+          "ergolytic",
+          "testosterone"
+        ],
+        "hint": "Identify the popular bronchodilator, the adrenal medulla catecholamine, and the body-composition term."
+      },
+      {
+        "id": 2,
+        "statement": "Athletes cycle clenbuterol (3 weeks on / 3 weeks off) to avoid **β-receptor** downregulation, though capsule use risks **tachycardia**, tremors, and insomnia.",
+        "targets": [
+          "β-receptor",
+          "tachycardia"
+        ],
+        "optionsBank": [
+          "β-receptor",
+          "tachycardia",
+          "Leydig",
+          "bradycardia",
+          "acromegaly"
+        ],
+        "hint": "Cycling aims to preserve receptor sensitivity while stimulants elevate heart rate."
+      },
+      {
+        "id": 3,
+        "statement": "Unlike stimulants, **β-blockers** prevent norepinephrine and epinephrine from binding, reducing tremors in **archery** but acting as **ergolytic** agents in 10 km running.",
+        "targets": [
+          "β-blockers",
+          "archery",
+          "ergolytic"
+        ],
+        "optionsBank": [
+          "β-blockers",
+          "archery",
+          "ergolytic",
+          "prohormones",
+          "ergogenic",
+          "powerlifting"
+        ],
+        "hint": "Contrast precision-sport anxiety reduction with endurance performance impairment."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why clenbuterol is classified as a partitioning agent and describe the cycling rationale and limitations of the scientific evidence in athletes.",
+        "model": "Clenbuterol is a synthetic β-adrenergic agonist (bronchodilator) related to epinephrine that stimulates lipolysis and thermogenesis while promoting lean mass accretion and fat loss, earning the label partitioning agent. Athletes ingest capsules at twice clinical doses on a cyclic schedule (3 weeks on / 3 weeks off, with 2 days on / 2 days off) to prevent β-receptor downregulation. However, efficacy evidence comes largely from heart failure patients, muscle-wasting conditions, and animal models, so human athletic efficacy and documented adverse event data remain scarce.",
+        "criteria": [
+          "Defines partitioning agent (increases lean mass, decreases fat via lipolysis/thermogenesis)",
+          "Describes the cyclic dosing schedule to avoid β-receptor downregulation",
+          "Notes that evidence comes from clinical/animal models rather than healthy athletes"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the ergogenic role of β-blockers in precision sports with their ergolytic and clinical risks in endurance athletes.",
+        "model": "β-Blockers prevent epinephrine and norepinephrine from binding to β-adrenergic receptors, reducing anxiety and hand tremors to improve accuracy in precision sports like archery and marksmanship (with 80 mg oxprenolol outperforming 40 mg). Conversely, in endurance sports they are ergolytic: they reduce maximal heart rate, oxygen consumption, and 10 km race performance while increasing RPE. Clinical risks include bronchospasm, heart failure, prolonged hypoglycemia, bradycardia, heart block, and intermittent claudication.",
+        "criteria": [
+          "Explains β-receptor blockade reducing anxiety/tremors in precision sports",
+          "Details ergolytic effects in endurance (lower max HR, VO2, 10 km time; higher RPE)",
+          "Lists at least three clinical risks (e.g., bronchospasm, bradycardia, hypoglycemia, heart failure)"
+        ]
+      }
+    ]
+  }
+}

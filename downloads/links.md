@@ -1,4 +1,4 @@
-﻿## Course-Wide Resources
+## Course-Wide Resources
 - [NSCA Certification & Resources](https://www.nsca.com) | National Strength and Conditioning Association standards, journals, and CSCS resources
 - [PubMed Exercise Science Literature](https://pubmed.ncbi.nlm.nih.gov) | Peer-reviewed strength, conditioning, and sports physiology research database
 

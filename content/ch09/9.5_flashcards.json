@@ -1,0 +1,90 @@
+{
+  "chapterId": "9.5",
+  "title": "Minerals",
+  "cards": [
+    {
+      "id": "9.5-01",
+      "tag": "Mineral Classification",
+      "reference": "Section 9.5",
+      "front": "Which elements are classified as the <b>major minerals</b>, and what three athletic functions do minerals support?",
+      "back": "<b>Major minerals:</b> calcium, phosphorus, magnesium, iron, and the electrolytes sodium, potassium, and chloride.<br><b>Three key athletic roles:</b><ul><li>Bone health</li><li>Oxygen-carrying capacity</li><li>Fluid and electrolyte balance</li></ul>"
+    },
+    {
+      "id": "9.5-02",
+      "tag": "Enzyme & Trace Minerals",
+      "reference": "Section 9.5",
+      "front": "Compare the enzymatic roles of <b>magnesium</b>, <b>zinc</b>, and <b>selenium</b> from Table 9.9.",
+      "back": "<ul><li><b>Magnesium:</b> Activates nearly 100 enzymes; supports nerve/muscle function and bone/tooth structure.</li><li><b>Zinc:</b> Essential part of >100 enzymes for digestion, metabolism, reproduction, and wound healing.</li><li><b>Selenium:</b> Essential component of a key antioxidant enzyme; supports growth, development, and thyroid iodine use.</li></ul>"
+    },
+    {
+      "id": "9.5-03",
+      "tag": "Trace Minerals (Table 9.9)",
+      "reference": "Section 9.5",
+      "front": "What are the primary functions of <b>iodine</b>, <b>chromium</b>, <b>copper</b>, <b>molybdenum</b>, and <b>manganese</b>?",
+      "back": "<ul><li><b>Iodine:</b> Part of thyroid hormone; regulates growth, development, and energy metabolism.</li><li><b>Chromium:</b> Aids glucose metabolism and may help regulate blood sugar/insulin in diabetes.</li><li><b>Copper:</b> Iron metabolism, nervous system, bone health, protein synthesis, skin/hair/eye pigmentation.</li><li><b>Molybdenum:</b> DNA/RNA metabolism and uric acid production.</li><li><b>Manganese:</b> Skeletal/connective tissue development and carbohydrate metabolism.</li></ul>"
+    },
+    {
+      "id": "9.5-04",
+      "tag": "Iron Physiology",
+      "reference": "Section 9.5",
+      "front": "What are the two oxygen-transport proteins containing <b>iron</b>, and how do their roles differ?",
+      "back": "<ul><li><b>Hemoglobin:</b> Protein in red blood cells that transfers oxygen throughout the body.</li><li><b>Myoglobin:</b> Protein that transports oxygen within skeletal muscles.</li></ul>Iron also supports growth, development, cell functioning, and hormone synthesis/functioning."
+    },
+    {
+      "id": "9.5-05",
+      "tag": "Iron Deficiency Prevalence",
+      "reference": "Section 9.5",
+      "front": "What prevalence rates of <b>iron deficiency</b> are reported by NHANES and in female aerobic endurance athletes?",
+      "back": "<ul><li><b>NHANES teenage girls (16–19 yr):</b> ~16% iron deficient.</li><li><b>NHANES women (20–49 yr):</b> ~12% iron deficient.</li><li><b>Female aerobic endurance athletes:</b> >1 in 4 (>25%) tested positive in some studies.</li></ul>"
+    },
+    {
+      "id": "9.5-06",
+      "tag": "Iron Deficiency Stages",
+      "reference": "Section 9.5",
+      "front": "List the three sequential stages of <b>iron deficiency</b> in order of severity and note when performance is impaired.",
+      "back": "1. <b>Depletion</b><br>2. <b>Marginal deficiency</b><br>3. <b>Anemia</b> (iron deficiency anemia)<br>Even <i>marginal iron deficiency</i> may impair athletic performance because iron carries oxygen to working muscles."
+    },
+    {
+      "id": "9.5-07",
+      "tag": "Iron Deficiency Symptoms",
+      "reference": "Section 9.5",
+      "front": "Define <b>glossitis</b> and <b>pica</b>, and list other common symptoms of iron deficiency anemia.",
+      "back": "<ul><li><b>Glossitis:</b> An inflamed tongue.</li><li><b>Pica:</b> Desire to eat nonfood substances (laundry starch, dirt, clay, ice).</li><li><b>Other symptoms:</b> Weakness, fatigue, irritability, poor concentration, headache, decreased exercise capacity, hair loss, dry mouth, feeling cold often, and shortness of breath during routine activities.</li></ul>"
+    },
+    {
+      "id": "9.5-08",
+      "tag": "Iron Bioavailability",
+      "reference": "Section 9.5",
+      "front": "Compare <b>heme iron</b> and <b>nonheme iron</b> in food sources, absorption rates, and concurrent food sensitivity.",
+      "back": "<ul><li><b>Heme iron:</b> Animal foods (red meats, fish, poultry); <b>15%–35% absorbed</b>; <i>unaffected</i> by other foods eaten concurrently.</li><li><b>Nonheme iron:</b> Plant/non-meat foods (vegetables, grains, fortified cereals); <b>2%–20% absorbed</b>; strongly affected by meal inhibitors and enhancers.</li></ul>"
+    },
+    {
+      "id": "9.5-09",
+      "tag": "Nonheme Iron Modifiers",
+      "reference": "Section 9.5",
+      "front": "Which dietary compounds <b>inhibit</b> nonheme iron absorption, and what two strategies <b>enhance</b> it?",
+      "back": "<b>Inhibitors:</b> Phytic acid (spinach), tannins (tea, wine), calcium (dairy, multivitamins), polyphenols, phytates (legumes, whole grains), and some soy proteins.<br><b>Enhancers:</b> Consuming <b>vitamin C</b>–rich foods/beverages or pairing nonheme sources with <b>heme iron</b> (e.g., spinach with meat)."
+    },
+    {
+      "id": "9.5-10",
+      "tag": "Iron Supplementation",
+      "reference": "Section 9.5",
+      "front": "Who should recommend <b>iron supplements</b>, and why is professional guidance necessary?",
+      "back": "Only a <b>medical doctor or registered dietitian</b> should recommend iron supplements because forms vary in elemental iron, bioavailability, and stomach upset, and <b>calcium</b> and <b>supplemental magnesium</b> can interfere with iron absorption."
+    },
+    {
+      "id": "9.5-11",
+      "tag": "Calcium Homeostasis & Bone",
+      "reference": "Section 9.5",
+      "front": "Up to what percentage of <b>peak bone mineral density</b> occurs in late adolescence, and what happens when dietary calcium falls short?",
+      "back": "Up to <b>90%</b> of peak bone mineral density occurs during late adolescence. When dietary calcium falls short, calcium is pulled from <b>bone</b> to keep levels constant in <b>blood, muscle, and intercellular fluids</b>, increasing future risk of osteopenia, osteoporosis, and fractures."
+    },
+    {
+      "id": "9.5-12",
+      "tag": "Calcium AI & Nutrient Density",
+      "reference": "Section 9.5",
+      "front": "What NHANES calcium shortfalls exist in females, and how does <b>nutrient density</b> differ from caloric density?",
+      "back": "<ul><li><b>NHANES calcium AI met from diet alone:</b> Only 15% of 9–13 yr females and <10% of females aged 14–18 and >51 yr.</li><li><b>Nutrient-dense foods:</b> High in vitamins, minerals, fiber, and plant compounds (milk, vegetables, protein foods, grains).</li><li><b>Calorie-dense, nutrient-poor foods:</b> High calories with few nutrients (potato chips, desserts, candy).</li></ul>"
+    }
+  ]
+}

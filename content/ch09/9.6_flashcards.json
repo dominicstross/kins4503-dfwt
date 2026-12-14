@@ -1,0 +1,90 @@
+{
+  "chapterId": "9.6",
+  "title": "Fluid and Electrolytes",
+  "cards": [
+    {
+      "id": "9.6-01",
+      "tag": "Hydration Physiology",
+      "reference": "Section 9.6",
+      "front": "What percentage of total body weight does <b>water</b> represent, and what are its primary physiological roles?",
+      "back": "Water represents <b>45% to 75%</b> of body weight and serves as a:<ul><li>Lubricant, shock absorber, building material, and solvent</li><li>Thermoregulator (sweat cooling skin)</li><li>Nutrient transporter and waste remover</li><li>Maintainer of fluid balance and normal blood pressure</li></ul>"
+    },
+    {
+      "id": "9.6-02",
+      "tag": "Heat Acclimatization & Risk",
+      "reference": "Section 9.6",
+      "front": "What three sweat adaptations occur with <b>heat acclimatization</b>, and which populations face elevated dehydration risk?",
+      "back": "Heat acclimatization produces <b>greater sweat volume</b>, <b>lower sweat electrolyte concentration</b>, and a <b>lower temperature threshold for sweating onset</b>. Elevated risk occurs in <b>early-season / less-trained athletes</b>, <b>older adults</b>, <b>children</b> (higher surface area–body mass ratio, higher heat production, lower sweat dissipation, blunted thirst), and those with <b>sickle cell trait</b> or <b>cystic fibrosis</b>."
+    },
+    {
+      "id": "9.6-03",
+      "tag": "Dehydration Thresholds",
+      "reference": "Section 9.6",
+      "front": "How does <b>2% to 3%</b> body weight loss from dehydration affect athletic performance and cardiovascular function?",
+      "back": "Even mild dehydration (<b>2% to 3%</b> weight loss) raises core temperature and fatigue while reducing <b>motivation, neuromuscular control, accuracy, power, strength, and muscular endurance</b>. Progressive dehydration lowers plasma volume, <b>stroke volume, cardiac output, blood pressure, and muscle blood flow</b>, increases heart rate, exacerbates <b>symptomatic exertional rhabdomyolysis</b>, and raises <b>heatstroke and death</b> risk."
+    },
+    {
+      "id": "9.6-04",
+      "tag": "Fluid Balance AI",
+      "reference": "Section 9.6",
+      "front": "What are the daily <b>Adequate Intake (AI)</b> values for total water across men, women, pregnant women, and lactating women?",
+      "back": "<ul><li><b>Men:</b> 3.7 L/day (125.1 fl oz; 15.6 cups)</li><li><b>Women:</b> 2.7 L/day (91.3 fl oz; 11.4 cups)</li><li><b>Pregnant women:</b> 3.0 L/day (101.4 fl oz; 12.7 cups)</li><li><b>Lactating women:</b> 3.8 L/day (128.49 fl oz; 16.1 cups)</li></ul><i>All beverages (including coffee, tea, juice, soda) and food moisture count toward AI.</i>"
+    },
+    {
+      "id": "9.6-05",
+      "tag": "Sport Sweat Losses",
+      "reference": "Section 9.6",
+      "front": "Compare hourly and 4.5-hour two-a-day sweat losses in <b>NFL backs/receivers</b> vs. <b>NFL linemen</b>, and note <b>NBA</b> and sedentary losses.",
+      "back": "<ul><li><b>NFL backs/receivers (93 ± 6 kg):</b> 1.4 ± 0.45 L/h; <b>6.4 ± 2.0 L</b> in 4.5 h</li><li><b>NFL linemen (135.6 ± 17 kg):</b> 2.25 ± 0.68 L/h; <b>10.1 ± 3.1 L</b> in 4.5 h</li><li><b>NBA (40-min game, 21 ± 8 min played):</b> 1.0–4.6 L (mean <b>2.2 ± 0.8 L</b>)</li><li><b>Sedentary respiration + sweat:</b> ~0.3 L/h (20.2 fl oz; 2.5 cups)</li></ul>"
+    },
+    {
+      "id": "9.6-06",
+      "tag": "Sweat Rate & Weight Tracking",
+      "reference": "Section 9.6",
+      "front": "How is <b>1-hour sweat rate</b> calculated, and what fluid deficit does each pound lost represent?",
+      "back": "<b>Sweat Rate</b> = Preexercise Body Weight − Postexercise Body Weight + Fluid Intake During Exercise − Urine Produced (measured in dry, minimal clothing after voiding). Each <b>1 lb (0.45 kg)</b> lost equals <b>16 oz (0.5 L)</b> of fluid, and a loss of <b>2% or more</b> indicates inadequate fluid replacement."
+    },
+    {
+      "id": "9.6-07",
+      "tag": "Hydration Biomarkers (Table 9.10)",
+      "reference": "Section 9.6",
+      "front": "List the <b>euhydrated (EUH) cutoffs</b> and acute vs. chronic validity for the five biomarkers in <b>Table 9.10</b>.",
+      "back": "<ul><li><b>Total body water:</b> &lt;2% (Low practicality; Acute &amp; chronic)</li><li><b>Plasma osmolality:</b> &lt;290 mOsmol (Medium practicality; Acute &amp; chronic)</li><li><b>Urine specific gravity (USG):</b> &lt;1.020 g/ml (High practicality; Chronic)</li><li><b>Urine osmolality:</b> &lt;700 mOsmol (High practicality; Chronic)</li><li><b>Body weight:</b> &lt;1% (High practicality; Acute &amp; chronic)</li></ul>"
+    },
+    {
+      "id": "9.6-08",
+      "tag": "Urine Assessment Pitfalls",
+      "reference": "Section 9.6",
+      "front": "Why can <b>USG/urine volume</b> immediately post-dehydration and <b>urine color</b> be misleading?",
+      "back": "<ul><li><b>Hypotonic diuresis:</b> Rapidly drinking large volumes of hypotonic fluid produces copious urine before true rehydration is achieved.</li><li><b>Urine color confounders:</b> Very subjective; <i>beets/blackberries/meds</i> turn urine pink/red/light brown, <i>B vitamins/carotenoids</i> turn it dark/bright yellow or orange, and <i>artificial dyes</i> turn it blue or green.</li></ul>"
+    },
+    {
+      "id": "9.6-09",
+      "tag": "Sweat Electrolytes",
+      "reference": "Section 9.6",
+      "front": "What are the major <b>electrolytes lost in sweat</b> in order, and how wide is <b>sweat sodium</b> variability?",
+      "back": "In descending order: <b>sodium chloride</b>, followed by <b>potassium</b>, <b>magnesium</b>, and <b>calcium</b>. Sweat sodium ranges from <b>0.2 to &gt;12.5 g/L (10 to &gt;544 mEq/L)</b>. Because &lt;2% of U.S. adults meet potassium targets and sport drinks contain little potassium, athletes should eat tomatoes, citrus fruits, melons, potatoes, bananas, and milk."
+    },
+    {
+      "id": "9.6-10",
+      "tag": "Hyponatremia",
+      "reference": "Section 9.6",
+      "front": "What defines <b>hyponatremia</b>, what are its severity thresholds, and how is it prevented?",
+      "back": "Caused by excessive hydration with plain water or no-/low-sodium fluids:<ul><li><b>&lt;130 mmol/L:</b> Hyponatremia; intracellular swelling</li><li><b>&lt;125 mmol/L:</b> Headache, nausea, vomiting, cramps, swollen hands/feet, restlessness, disorientation</li><li><b>&lt;120 mmol/L:</b> Cerebral edema, seizures, coma, brain stem herniation, respiratory arrest, death</li></ul><b>Prevention:</b> Do not weigh more postexercise than preexercise, and consume sodium via sport drinks or food."
+    },
+    {
+      "id": "9.6-11",
+      "tag": "During-Activity Guidelines",
+      "reference": "Section 9.6",
+      "front": "What are the <b>IOM adult sport drink</b> and <b>AAP pediatric</b> fluid guidelines during exercise?",
+      "back": "<ul><li><b>Fluid temperature:</b> Cool, <b>10–15 °C (50–59 °F)</b></li><li><b>Adults (IOM, prolonged/hot):</b> 20–30 mEq/L Na (460–690 mg, Cl anion), 2–5 mEq/L K (78–195 mg), 5%–10% CHO (multiple-transportable: glucose, fructose, maltodextrin)</li><li><b>Children (88 lb / 40 kg):</b> 5 oz (148–150 ml) every 20 min</li><li><b>Adolescents (132 lb / 60 kg):</b> 9 oz (250–266 ml) every 20 min; 15–20 mmol/L NaCl (+90% voluntary intake)</li></ul>"
+    },
+    {
+      "id": "9.6-12",
+      "tag": "Postexercise Rehydration",
+      "reference": "Section 9.6",
+      "front": "When dehydration is significant or <b>&lt;12 hours</b> remain before the next bout, how much fluid and electrolyte should an athlete consume?",
+      "back": "Consume approximately <b>1.5 L (50 oz)</b> of electrolyte-containing fluid per <b>1 kg</b> of body weight lost (<b>0.7 L or 24 oz per 1 lb lost</b>) to compensate for increased urine production from large fluid boluses. When more time is available, normal salted meals, snacks, and water suffice."
+    }
+  ]
+}

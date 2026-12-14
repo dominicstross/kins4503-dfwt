@@ -1,0 +1,534 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Although muscle and connective tissue are the ultimate targets of most resistance training programs, what other system undergoes adaptations simultaneously?",
+        "opts": [
+          "The endocrine system (endocrine glands are also trained)",
+          "Only the digestive enzyme system",
+          "Exclusively the renal filtration tubules",
+          "Only the peripheral auditory receptors"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 states that although organs such as muscle and connective tissue are the ultimate targets of most resistance training programs, many adaptations occur within the endocrine system as well—meaning when one trains muscles, endocrine glands are also being trained."
+      },
+      {
+        "id": 2,
+        "q": "What determines the extent of any endocrine gland's involvement during resistance exercise?",
+        "opts": [
+          "How much support is needed by that gland's secretions to support the activated motor units",
+          "The athlete's chronological age regardless of exercise selection",
+          "The ambient temperature of the training facility alone",
+          "Whether the exercise is performed before or after lunch"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 explains that the involvement of any endocrine gland depends on how much support is needed by that gland's secretions to support the activated motor units."
+      },
+      {
+        "id": 3,
+        "q": "Why is it doubtful that performing wrist curls for sets of 15 will stimulate an endocrine gland to increase hormone release?",
+        "opts": [
+          "The normal homeostatic concentration of hormones in circulation can meet the needs of such a minor muscle group exercise",
+          "Forearm muscles completely lack hormone receptors",
+          "Wrist curls block all blood flow through the liver",
+          "Endocrine glands only respond to aerobic running"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 notes that if one just does wrist curls for sets of 15, the normal homeostatic concentration of hormones going through circulation is able to meet the needs of such a minor muscle group exercise, so increased glandular release is doubtful."
+      },
+      {
+        "id": 4,
+        "q": "During a minor muscle group exercise such as wrist curls for sets of 15, what adaptation still occurs in the active muscle tissue?",
+        "opts": [
+          "Local receptors are upregulated in the muscle tissue involved to meet motor unit demands",
+          "Secretory cells in the pituitary gland double in volume immediately",
+          "Hormones are permanently cleared from the liver within seconds",
+          "Receptor affinity drops to zero across all skeletal muscles"
+        ],
+        "correct": 0,
+        "rationale": "Even when systemic glandular secretion does not increase during wrist curls for sets of 15, Section 4.8 specifies that local receptors are upregulated in the muscle tissue involved to meet the needs of the motor units used for that exercise."
+      },
+      {
+        "id": 5,
+        "q": "Which of the following is explicitly described in Section 4.8 as an UNCOMMON response to exercise training?",
+        "opts": [
+          "Changes in how tightly the hormone binds to its receptor (receptor affinity)",
+          "Changes in the number of receptors present in the tissue",
+          "Changes in the amount of synthesis and storage of hormones",
+          "Changes in the transport of hormones via binding proteins"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 lists 'How tightly the hormone binds to its receptor (receptor affinity)' among potential adaptation sites and explicitly notes that 'this is an uncommon response to exercise training.'"
+      },
+      {
+        "id": 6,
+        "q": "Which organ is specifically named in Section 4.8 in relation to the time needed for hormone clearance?",
+        "opts": [
+          "The liver (and other tissues)",
+          "The spleen",
+          "The gallbladder",
+          "The pancreas"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 lists 'Time needed for the clearance of hormones through liver and other tissues' as one of the ten potential types of endocrine system adaptation."
+      },
+      {
+        "id": 7,
+        "q": "Which endocrine adaptation site directly dictates how much muscle protein is produced?",
+        "opts": [
+          "The degree of interaction with the cell nucleus",
+          "Blood-to-tissue fluid shift during exercise stress",
+          "The size of secretory cells in the adrenal medulla",
+          "The rate of venous pooling in the lower extremities"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 explicitly states that 'The degree of interaction with the cell nucleus (which dictates how much muscle protein to produce)' is a key potential site of endocrine adaptation."
+      },
+      {
+        "id": 8,
+        "q": "According to Section 4.8, endocrine adaptations in resistance training are related to what two overarching factors?",
+        "opts": [
+          "Changes in the target organs and the toleration of exercise stress",
+          "Only joint range of motion and ligament stiffness",
+          "Exclusively resting heart rate and lung vital capacity",
+          "Dietary fat intake and sleep duration alone"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 states directly that endocrine adaptations are related to changes in the target organs and the toleration of exercise stress."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are listed in Section 4.8 as potential types of adaptation in the endocrine system? (Select all that apply)",
+        "opts": [
+          "Amount of synthesis and storage of hormones",
+          "Transport of hormones via binding proteins",
+          "Time needed for clearance of hormones through liver and other tissues",
+          "Elimination of all nuclear DNA transcription",
+          "How many receptors are in the tissue"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Section 4.8 lists hormone synthesis/storage, transport via binding proteins, liver/tissue clearance time, and tissue receptor number among the ten potential endocrine adaptation sites. Eliminating nuclear DNA transcription is not listed."
+      },
+      {
+        "id": 2,
+        "q": "Which intracellular or glandular mechanisms are included among the ten potential endocrine adaptations in Section 4.8? (Select all that apply)",
+        "opts": [
+          "Change in the content and in some cases the size of secretory cells in the gland",
+          "Magnitude of the signal sent to the cell nucleus by the H-RC or secondary messenger",
+          "Degree of interaction with the cell nucleus (dictating muscle protein production)",
+          "Permanent destruction of all binding proteins in plasma"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.8 includes changes in secretory cell content/size, magnitude of the H-RC or secondary messenger nuclear signal, and degree of nuclear interaction dictating muscle protein production."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe what happens when an athlete performs wrist curls for sets of 15? (Select all that apply)",
+        "opts": [
+          "It is doubtful any endocrine gland is stimulated to increase hormone release",
+          "Normal homeostatic hormone concentrations in circulation can meet the exercise needs",
+          "Local receptors are upregulated in the muscle tissue involved",
+          "Systemic pituitary and adrenal gland secretions spike maximally"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.8 uses wrist curls for sets of 15 to illustrate that minor muscle group exercise relies on normal homeostatic circulating hormone concentrations without stimulating glandular release, while still upregulating local receptors in the active muscle."
+      },
+      {
+        "id": 4,
+        "q": "Which circulatory and degradation factors can adapt within the endocrine system according to Section 4.8? (Select all that apply)",
+        "opts": [
+          "Amount of hormonal degradation that takes place over a given period of time",
+          "How much blood-to-tissue fluid shift occurs with exercise stress",
+          "How tightly the hormone binds to its receptor (though uncommon with training)",
+          "Complete cessation of hepatic blood flow during exercise"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.8 explicitly includes hormonal degradation over time, blood-to-tissue fluid shift with exercise stress, and receptor affinity (noting it is an uncommon training response)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "When an athlete trains skeletal muscles with resistance exercise, endocrine glands are also being trained.",
+        "ans": true,
+        "feedback": "True. Section 4.8 states explicitly that 'when one trains muscles, endocrine glands are also being trained.'"
+      },
+      {
+        "id": 2,
+        "q": "Performing wrist curls for sets of 15 is sufficient to stimulate major systemic hormone release from endocrine glands.",
+        "ans": false,
+        "feedback": "False. Section 4.8 notes it is doubtful any endocrine gland will be stimulated to increase hormone release during wrist curls for sets of 15 because normal homeostatic hormone concentrations meet the needs of that minor muscle group."
+      },
+      {
+        "id": 3,
+        "q": "Changing how tightly a hormone binds to its receptor (receptor affinity) is a very common adaptation to exercise training.",
+        "ans": false,
+        "feedback": "False. Section 4.8 explicitly notes that receptor affinity ('how tightly the hormone binds to its receptor') is an uncommon response to exercise training."
+      },
+      {
+        "id": 4,
+        "q": "The degree of interaction with the cell nucleus dictates how much muscle protein is produced.",
+        "ans": true,
+        "feedback": "True. Section 4.8 lists 'The degree of interaction with the cell nucleus (which dictates how much muscle protein to produce)' as one of the ten endocrine adaptation sites."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The involvement of any endocrine gland depends on how much support is needed by that gland's **secretions** to support the **activated** motor units.",
+        "targets": [
+          "secretions",
+          "activated"
+        ],
+        "optionsBank": [
+          "secretions",
+          "activated",
+          "inhibited",
+          "tendons",
+          "capillaries"
+        ],
+        "hint": "Think about what the gland releases and which motor units require support."
+      },
+      {
+        "id": 2,
+        "statement": "During wrist curls for sets of 15, normal **homeostatic** hormone concentrations meet the demand, yet **local** receptors are upregulated in the involved muscle tissue.",
+        "targets": [
+          "homeostatic",
+          "local"
+        ],
+        "optionsBank": [
+          "homeostatic",
+          "local",
+          "supramaximal",
+          "hepatic",
+          "cardiac"
+        ],
+        "hint": "Contrast baseline circulating hormone levels with receptor changes inside the active muscle."
+      },
+      {
+        "id": 3,
+        "statement": "Endocrine adaptations include the time needed for hormone **clearance** through the **liver** and other tissues, as well as the number of receptors in the tissue.",
+        "targets": [
+          "clearance",
+          "liver"
+        ],
+        "optionsBank": [
+          "clearance",
+          "liver",
+          "transcription",
+          "pancreas",
+          "spleen"
+        ],
+        "hint": "Consider the primary organ named in Section 4.8 for hormone removal from circulation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why an isolation exercise like wrist curls for sets of 15 produces a different endocrine response than a large-muscle-mass exercise, and describe what still adapts locally in the forearm musculature.",
+        "model": "According to Section 4.8, endocrine gland involvement depends on how much secretory support is needed for the activated motor units. Because wrist curls for sets of 15 recruit only a minor muscle group, the normal homeostatic concentration of hormones already circulating in the blood is sufficient, so it is doubtful that any endocrine gland will be stimulated to increase hormone release. However, local receptors are still upregulated in the involved muscle tissue to meet the demands of the activated motor units.",
+        "criteria": [
+          "States that glandular involvement depends on secretory support needed for activated motor units",
+          "Explains that normal homeostatic circulating hormone concentrations suffice for minor muscle group exercises like wrist curls (sets of 15)",
+          "Notes that local receptors are still upregulated in the involved muscle tissue"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Identify at least four distinct sites or mechanisms of adaptation in the endocrine system listed in Section 4.8, and note which receptor-level adaptation is uncommon with exercise training.",
+        "model": "Section 4.8 identifies ten potential adaptation sites, including: (1) amount of synthesis and storage of hormones, (2) transport via binding proteins, (3) clearance time through the liver and other tissues, (4) hormonal degradation over time, (5) blood-to-tissue fluid shift, (6) receptor affinity, (7) number of receptors in the tissue, (8) secretory cell content and size in the gland, (9) magnitude of the H-RC or secondary messenger signal to the nucleus, and (10) degree of nuclear interaction dictating muscle protein production. Of these, receptor affinity—how tightly a hormone binds to its receptor—is explicitly noted as an uncommon response to exercise training.",
+        "criteria": [
+          "Accurately lists at least four of the ten endocrine adaptation sites from Section 4.8",
+          "Connects nuclear interaction or H-RC/secondary messenger signaling to muscle protein production",
+          "Identifies receptor affinity (tightness of hormone-receptor binding) as an uncommon response to exercise training"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 4.8, what is the overarching physiological purpose of hormone secretion in the body?",
+        "opts": [
+          "Homeostatic control—bringing physiological functions back into normal range",
+          "Permanently elevating resting metabolic rate above normal range",
+          "Preventing all protein synthesis during recovery",
+          "Eliminating neural input to skeletal muscle fibers"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 states that hormones are secreted in response to a need for homeostatic control in the body, acting as part of an overall strategy to bring physiological functions back into normal range."
+      },
+      {
+        "id": 2,
+        "q": "On what two timescales can endocrine-controlled homeostatic mechanisms be affected by resistance exercise?",
+        "opts": [
+          "Activated by acute (immediate) resistance exercise stress or altered by chronic (longer-term) resistance training",
+          "Only during sleep and never during waking exercise",
+          "Exclusively during a single warm-up set with no chronic changes",
+          "Only after 10 years of complete detraining"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 specifies that homeostatic mechanisms controlled by the endocrine system can be activated in response to an acute (immediate) resistance exercise stress or altered by chronic (over longer periods of time) resistance training."
+      },
+      {
+        "id": 3,
+        "q": "How does the endocrine system typically mediate acute homeostatic changes in response to immediate resistance exercise stress?",
+        "opts": [
+          "Through a sharp increase or decrease in hormonal concentrations",
+          "By keeping all hormone concentrations completely flat for 48 hours",
+          "By eliminating all circulating binding proteins",
+          "By permanently shrinking endocrine gland secretory cells"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 states that the mechanism mediating acute homeostatic changes to acute resistance exercise stress is typically a sharp increase or decrease in hormonal concentrations."
+      },
+      {
+        "id": 4,
+        "q": "Which physiological variable is specifically cited in Section 4.8 as being regulated by sharp acute hormonal shifts?",
+        "opts": [
+          "Glucose level",
+          "Bone mineral density",
+          "Tendon cross-sectional area",
+          "Motor neuron axon diameter"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 specifically uses 'glucose level' as the example of a physiological variable regulated by a sharp acute increase or decrease in hormonal concentrations."
+      },
+      {
+        "id": 5,
+        "q": "How do chronic resting hormonal concentrations typically change in response to long-term resistance training?",
+        "opts": [
+          "A more subtle increase or decrease usually occurs",
+          "A massive, permanent tenfold spike in every resting hormone",
+          "Complete disappearance of all resting hormones from blood",
+          "Identical sharp spikes as seen during an acute lifting bout"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 contrasts acute sharp shifts with chronic training, stating that a more subtle increase or decrease usually occurs in chronic resting hormonal concentrations in response to resistance training."
+      },
+      {
+        "id": 6,
+        "q": "Which statement best contrasts acute versus chronic hormonal responses in Section 4.8?",
+        "opts": [
+          "Acute stress triggers sharp concentration shifts for immediate regulation, whereas chronic training produces more subtle shifts in resting concentrations",
+          "Chronic training triggers sharp immediate spikes, whereas acute stress produces no concentration change",
+          "Both acute and chronic responses always produce identical sharp hormonal spikes",
+          "Neither acute nor chronic resistance exercise affects homeostatic endocrine mechanisms"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 explicitly contrasts sharp increases or decreases during acute resistance exercise stress with more subtle increases or decreases in chronic resting hormonal concentrations."
+      },
+      {
+        "id": 7,
+        "q": "When the endocrine system responds to acute resistance exercise stress, what is its strategic objective?",
+        "opts": [
+          "To bring disrupted physiological functions back into normal range",
+          "To prevent skeletal muscle fibers from recruiting motor units",
+          "To halt all hepatic clearance of hormones indefinitely",
+          "To replace the nervous system during muscle contraction"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 defines the endocrine system as part of an overall strategy for homeostatic control to bring physiological functions back into normal range."
+      },
+      {
+        "id": 8,
+        "q": "Why might a sports scientist see only small differences in resting blood hormone levels after months of resistance training?",
+        "opts": [
+          "Chronic resistance training usually produces only a subtle increase or decrease in resting hormonal concentrations",
+          "Resistance training never causes any adaptations in the endocrine system",
+          "Resting blood samples cannot detect any hormones after training",
+          "Endocrine glands stop secreting hormones once training becomes chronic"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.8 explains that while acute exercise stress causes sharp concentration changes, chronic resistance training typically produces a more subtle increase or decrease in resting hormonal concentrations."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe homeostatic control by the endocrine system in Section 4.8? (Select all that apply)",
+        "opts": [
+          "Hormones are secreted in response to a need for homeostatic control in the body",
+          "The endocrine system helps bring physiological functions back into normal range",
+          "Homeostatic mechanisms can be activated by acute resistance exercise stress",
+          "Homeostatic mechanisms can be altered by chronic resistance training",
+          "Hormones only act when blood glucose is completely absent"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.8 states that hormones are secreted for homeostatic control to return physiological functions to normal range, and can be activated acutely or altered chronically by resistance training."
+      },
+      {
+        "id": 2,
+        "q": "Which characteristics describe the acute endocrine response to immediate resistance exercise stress? (Select all that apply)",
+        "opts": [
+          "Typically involves a sharp increase or decrease in hormonal concentrations",
+          "Regulates a physiological variable such as glucose level",
+          "Responds to immediate exercise stress",
+          "Always remains unchanged compared to resting baseline"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.8 specifies that acute resistance exercise stress is mediated by a sharp increase or decrease in hormonal concentrations to regulate variables such as glucose level."
+      },
+      {
+        "id": 3,
+        "q": "Which characteristics describe the chronic endocrine response to longer-term resistance training? (Select all that apply)",
+        "opts": [
+          "Develops over longer periods of time",
+          "Usually shows a more subtle increase or decrease in resting hormonal concentrations",
+          "Alters endocrine-controlled homeostatic mechanisms",
+          "Produces sharper single-bout spikes than acute exercise stress"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.8 explains that chronic resistance training occurs over longer periods of time, alters homeostatic mechanisms, and usually produces a more subtle increase or decrease in chronic resting hormonal concentrations."
+      },
+      {
+        "id": 4,
+        "q": "Which pairs correctly match the timescale with its hormonal pattern from Section 4.8? (Select all that apply)",
+        "opts": [
+          "Acute (immediate) resistance exercise stress -> sharp increase or decrease in hormonal concentrations",
+          "Chronic (longer-term) resistance training -> more subtle increase or decrease in resting hormonal concentrations",
+          "Homeostatic control -> strategy to bring physiological functions back into normal range",
+          "Acute exercise stress -> permanent elimination of glucose regulation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Acute stress triggers sharp shifts to regulate variables like glucose, chronic training produces more subtle resting changes, and homeostatic control restores functions to normal range."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Hormones are secreted as part of an overall homeostatic strategy to bring physiological functions back into normal range.",
+        "ans": true,
+        "feedback": "True. Section 4.8 states that hormones are secreted in response to a need for homeostatic control to bring physiological functions back into normal range."
+      },
+      {
+        "id": 2,
+        "q": "Acute resistance exercise stress typically produces only subtle, barely detectable changes in hormonal concentrations.",
+        "ans": false,
+        "feedback": "False. Section 4.8 states that acute resistance exercise stress is typically mediated by a sharp increase or decrease in hormonal concentrations (e.g., to regulate glucose level)."
+      },
+      {
+        "id": 3,
+        "q": "Chronic resistance training over longer periods of time usually produces more subtle increases or decreases in resting hormonal concentrations.",
+        "ans": true,
+        "feedback": "True. Section 4.8 explicitly notes that a more subtle increase or decrease usually occurs in chronic resting hormonal concentrations in response to resistance training."
+      },
+      {
+        "id": 4,
+        "q": "Homeostatic mechanisms controlled by the endocrine system can be altered only by acute exercise stress and never by chronic training.",
+        "ans": false,
+        "feedback": "False. Section 4.8 states that endocrine-controlled homeostatic mechanisms can be activated by acute resistance exercise stress or altered by chronic resistance training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Hormones are secreted in response to a need for **homeostatic** control to bring physiological functions back into **normal** range.",
+        "targets": [
+          "homeostatic",
+          "normal"
+        ],
+        "optionsBank": [
+          "homeostatic",
+          "normal",
+          "catabolic",
+          "supramaximal",
+          "random"
+        ],
+        "hint": "Think about the body's regulatory strategy for restoring physiological balance."
+      },
+      {
+        "id": 2,
+        "statement": "Acute resistance exercise stress is typically mediated by a **sharp** increase or decrease in hormonal concentrations to regulate a physiological variable such as **glucose** level.",
+        "targets": [
+          "sharp",
+          "glucose"
+        ],
+        "optionsBank": [
+          "sharp",
+          "glucose",
+          "subtle",
+          "calcium",
+          "hemoglobin"
+        ],
+        "hint": "Recall the magnitude of acute concentration shifts and the specific metabolic variable named."
+      },
+      {
+        "id": 3,
+        "statement": "Over longer periods of time, **chronic** resistance training usually produces a more **subtle** increase or decrease in resting hormonal concentrations.",
+        "targets": [
+          "chronic",
+          "subtle"
+        ],
+        "optionsBank": [
+          "chronic",
+          "subtle",
+          "acute",
+          "sharp",
+          "irreversible"
+        ],
+        "hint": "Contrast long-term resting adaptations with immediate exercise responses."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare and contrast how the endocrine system mediates homeostatic control during acute resistance exercise stress versus chronic resistance training.",
+        "model": "Hormones are secreted for homeostatic control to bring physiological functions back into normal range. During acute (immediate) resistance exercise stress, the endocrine system typically mediates homeostasis through a sharp increase or decrease in hormonal concentrations to regulate a physiological variable such as glucose level. By contrast, chronic (longer-term) resistance training alters endocrine-controlled homeostatic mechanisms through a more subtle increase or decrease in chronic resting hormonal concentrations.",
+        "criteria": [
+          "Defines homeostatic control as bringing physiological functions back into normal range",
+          "Describes acute stress as producing sharp increases or decreases in hormone concentrations (e.g., regulating glucose level)",
+          "Describes chronic training as producing more subtle increases or decreases in resting hormonal concentrations"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A strength and conditioning coach measures resting blood hormones before and after a 16-week resistance training program and sees only minor resting changes despite strong hypertrophy. Using Section 4.8, explain why this is physiologically expected.",
+        "model": "Section 4.8 explains that chronic resistance training typically produces only a more subtle increase or decrease in resting hormonal concentrations, whereas sharp hormonal spikes or drops occur acutely in response to immediate exercise stress. Furthermore, endocrine adaptations are not limited to resting blood levels—they also occur at target-tissue receptors (such as receptor number), intracellular H-RC or secondary messenger signaling, nuclear interaction dictating muscle protein production, synthesis/storage, binding-protein transport, and hepatic clearance.",
+        "criteria": [
+          "Notes that chronic resistance training usually causes only subtle changes in resting hormonal concentrations",
+          "Contrasts subtle chronic resting shifts with sharp acute exercise-induced hormonal changes",
+          "References non-blood-level endocrine adaptations (e.g., receptor number, nuclear signaling, synthesis/storage, or clearance)"
+        ]
+      }
+    ]
+  }
+}

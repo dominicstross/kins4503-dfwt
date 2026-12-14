@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "12",
+    "section": "12.2",
+    "ch": "12",
+    "mod": "12.2",
+    "moduleTitle": "12.2 Testing Terminology"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Foundational Testing, Measurement, and Evaluation Concepts",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Consistent Terminology in Strength and Conditioning</h2><p>To communicate clearly and accurately with athletes and colleagues, strength and conditioning professionals must use consistent, standardized testing terminology. Ambiguity between collecting data, administering an assessment, and interpreting outcomes can lead to miscommunication across coaching staffs, sports medicine teams, and athletes. Establishing precise definitions ensures that every member of the performance team understands both the procedures being performed and the decisions derived from the results.</p><h3>Test and Field Test</h3><p>A <strong>test</strong> is defined as a procedure for assessing ability in a particular endeavor. Within athletic settings, assessments vary in their logistical demands and setting. A <strong>field test</strong> is a specific type of test used to assess ability that is performed away from the laboratory and does not require extensive training or expensive equipment. Because field tests can be administered efficiently in gyms, tracks, or playing fields, they provide practical accessibility for evaluating large groups of athletes without specialized laboratory instrumentation.</p><h3>Measurement Versus Evaluation</h3><p>Although often confused in casual conversation, <strong>measurement</strong> and <strong>evaluation</strong> represent distinct, sequential stages of the assessment process. <strong>Measurement</strong> is the objective process of collecting test data—for example, recording a sprint time, a vertical jump height, or a maximal load lifted. <strong>Evaluation</strong> is the subsequent process of analyzing test results for the purpose of making decisions. For instance, a coach conducts an evaluation when examining physical performance test results to determine whether an athlete's training program is effectively helping achieve the established training goals or whether program modifications are required.</p><table class=\"data-table\"><thead><tr><th>Term</th><th>Core Definition</th><th>Primary Focus &amp; Setting</th></tr></thead><tbody><tr><td><strong>Test</strong></td><td>A procedure for assessing ability in a particular endeavor</td><td>Standardized performance task</td></tr><tr><td><strong>Field Test</strong></td><td>A test performed away from the laboratory without extensive training or expensive equipment</td><td>Practical, non-laboratory athletic settings</td></tr><tr><td><strong>Measurement</strong></td><td>The process of collecting test data</td><td>Raw data acquisition and recording</td></tr><tr><td><strong>Evaluation</strong></td><td>The process of analyzing test results for the purpose of making decisions</td><td>Program effectiveness and modification decisions</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Collecting numbers during a combine or team testing day is only <em>measurement</em>. The true coaching value emerges during <em>evaluation</em>—when the strength and conditioning professional analyzes those measurements against program objectives to decide whether to maintain, progress, or modify an athlete's training prescription.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Temporal Testing Sequence and Formative Evaluation",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Pretest, Midtest, and Posttest Progression</h2><p>Testing across a training cycle follows a deliberate temporal sequence—beginning before training starts, continuing at intervals during training, and concluding after the training period ends. Each testing point serves a distinct programmatic purpose.</p><h3>Pretest</h3><p>A <strong>pretest</strong> is a test administered before the beginning of training to determine the athlete's initial basic ability levels. Establishing this baseline allows the coach to design the training program in keeping with the athlete's initial training level and the overall program objectives, ensuring that initial loads, volumes, and exercise selections are appropriately matched to the individual.</p><h3>Midtest and Formative Evaluation</h3><p>A <strong>midtest</strong> is a test administered one or more times during the training period to assess progress and modify the program as needed to maximize benefit. Midtests form the foundation for <strong>formative evaluation</strong>, defined as periodic reevaluation based on midtests administered during the training, usually at regular intervals. Formative evaluation serves multiple critical functions: it enables ongoing monitoring of the athlete's progress, supports individualized adjustment of the training program according to the athlete's specific needs, allows the coach to evaluate the effectiveness of different training methods, and facilitates the collection of normative data. Furthermore, regular modification of the training program based on formative evaluation keeps the training program fresh and interesting and helps avoid physical and mental staleness.</p><h3>Posttest</h3><p>A <strong>posttest</strong> is a test administered after the training period to determine the success of the training program in achieving the training objectives. Comparing posttest outcomes against pretest baselines and midtest trajectories provides an objective appraisal of overall program efficacy.</p><table class=\"data-table\"><thead><tr><th>Temporal Term</th><th>Timing Relative to Training</th><th>Primary Programmatic Purpose</th></tr></thead><tbody><tr><td><strong>Pretest</strong></td><td>Before the beginning of training</td><td>Determine initial basic ability levels; design program to match initial level and objectives</td></tr><tr><td><strong>Midtest</strong></td><td>One or more times during the training period</td><td>Assess interim progress and modify the program to maximize benefit</td></tr><tr><td><strong>Formative Evaluation</strong></td><td>Periodic, usually at regular intervals during training</td><td>Monitor progress, individualize adjustments, evaluate training methods, collect normative data, and prevent physical and mental staleness</td></tr><tr><td><strong>Posttest</strong></td><td>After the training period</td><td>Determine the success of the training program in achieving training objectives</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Do not wait until the end of a macrocycle to discover that a training block missed its target. Scheduling regular midtests for <em>formative evaluation</em> allows you to pivot training methods early, build internal team normative data, and introduce purposeful program variety that prevents physical and mental staleness.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "test",
+      "def": "A procedure for assessing ability in a particular endeavor."
+    },
+    {
+      "term": "field test",
+      "def": "A test used to assess ability that is performed away from the laboratory and does not require extensive training or expensive equipment."
+    },
+    {
+      "term": "measurement",
+      "def": "The process of collecting test data."
+    },
+    {
+      "term": "evaluation",
+      "def": "The process of analyzing test results for the purpose of making decisions, such as determining whether a training program is effective or needs modification."
+    },
+    {
+      "term": "pretest",
+      "def": "A test administered before the beginning of training to determine the athlete's initial basic ability levels and design the program accordingly."
+    },
+    {
+      "term": "midtest",
+      "def": "A test administered one or more times during the training period to assess progress and modify the program as needed to maximize benefit."
+    },
+    {
+      "term": "formative evaluation",
+      "def": "Periodic reevaluation based on midtests administered during the training, usually at regular intervals, to monitor progress, individualize adjustments, evaluate training methods, collect normative data, and help avoid physical and mental staleness."
+    },
+    {
+      "term": "posttest",
+      "def": "A test administered after the training period to determine the success of the training program in achieving the training objectives."
+    }
+  ]
+}

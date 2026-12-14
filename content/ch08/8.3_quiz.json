@@ -1,0 +1,811 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which of the following is one of the six characteristics of the ideal performance state listed by Williams and Krane (42)?",
+        "opts": [
+          "Continuous conscious analysis of biomechanical technique",
+          "A distortion of time and space, in which time seems to slow",
+          "Heightened awareness of crowd and coaching criticism",
+          "A deliberate sense of maximal muscular strain"
+        ],
+        "correct": 1,
+        "rationale": "Williams and Krane (42) list six characteristics of the ideal performance state, including a distortion of time and space in which time seems to slow. Conversely, the state involves no thinking about or analysis of performance, a narrow focus on the activity itself (not crowd/coach), and a sense of effortlessness."
+      },
+      {
+        "id": 2,
+        "q": "In the ideal performance state, the absence of thinking about or analysis of performance is directly related to which motor learning stage?",
+        "opts": [
+          "Cognitive verbalization",
+          "Motor stage of automaticity",
+          "Associative error correction",
+          "Conscious cortical inhibition"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.3 explicitly links 'no thinking about or analysis of performance' to the motor stage of automaticity, allowing the athlete to trust skill and conditioning and 'let it happen.'"
+      },
+      {
+        "id": 3,
+        "q": "During the ideal performance state, an athlete trusts their skill and conditioning and 'lets it happen' without interference from negative associative processes in which brain structure?",
+        "opts": [
+          "Cerebellum",
+          "Brainstem",
+          "Cerebral cortex",
+          "Hypothalamus"
+        ],
+        "correct": 2,
+        "rationale": "The textbook specifies that athletes in the ideal performance state trust their skill and conditioning levels and 'let it happen' without interference from negative associative processes in the cerebral cortex."
+      },
+      {
+        "id": 4,
+        "q": "Which attentional pattern characterizes an athlete experiencing the ideal performance state?",
+        "opts": [
+          "Broad external scanning of teammates and scoreboard",
+          "A narrow focus of attention concentrated on the activity itself",
+          "Alternating focus between past mistakes and future outcomes",
+          "Hypervigilance toward audience reactions"
+        ],
+        "correct": 1,
+        "rationale": "Williams and Krane identify a narrow focus of attention concentrated on the activity itself, paired with an adaptive focus on task-relevant cues and absence of negative self-talk."
+      },
+      {
+        "id": 5,
+        "q": "How does NBA player Kobe Bryant describe auditory and environmental perception when he is 'in that zone'?",
+        "opts": [
+          "Every individual voice in the crowd becomes sharper and louder",
+          "Everything becomes one noise and he becomes oblivious to surroundings, crowd, and team",
+          "He actively monitors his coach's sideline instructions between shots",
+          "He mentally rehearses every mechanical cue of his jump shot"
+        ],
+        "correct": 1,
+        "rationale": "In his quoted description, Bryant explains that everything becomes 'one noise,' he stays in the present without breaking rhythm, and he becomes oblivious to his surroundings, the crowd, or the team."
+      },
+      {
+        "id": 6,
+        "q": "According to Section 8.3, what foundational elements largely support Kobe Bryant's focused, confident psychological state?",
+        "opts": [
+          "Innate talent independent of physical preparation",
+          "A sound physical training program and a history of performance success",
+          "Complete avoidance of off-season weightlifting",
+          "Frequent conscious analysis of shooting mechanics during games"
+        ],
+        "correct": 1,
+        "rationale": "The textbook emphasizes that Bryant's mental state rests largely on a sound physical training program (sprints, court training, off-season weightlifting) combined with a history of performance success."
+      },
+      {
+        "id": 7,
+        "q": "Which emotional/cognitive state is explicitly absent during the ideal performance state?",
+        "opts": [
+          "Strong feeling of efficacy",
+          "Sense of personal control",
+          "Fear of failure and negative self-talk",
+          "Adaptive focus on task-relevant cues"
+        ],
+        "correct": 2,
+        "rationale": "The ideal performance state is marked by an absence of fear (no fear of failure) and an absence of negative self-talk, alongside high efficacy, personal control, and task-relevant focus."
+      },
+      {
+        "id": 8,
+        "q": "How is the sensation of movement experienced by an athlete in the ideal performance state?",
+        "opts": [
+          "As a voluntary, step-by-step mechanical checklist",
+          "As a sense of effortlessness—an involuntary experience",
+          "As heightened awareness of muscular fatigue",
+          "As a hesitant, cautious execution pattern"
+        ],
+        "correct": 1,
+        "rationale": "Williams and Krane list 'a sense of effortlessness—an involuntary experience' as one of the six hallmark characteristics of the ideal performance state."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are included among the six characteristics of the ideal performance state listed by Williams and Krane (42)? (Select all that apply)",
+        "opts": [
+          "Absence of fear—no fear of failure",
+          "A sense of effortlessness—an involuntary experience",
+          "A sense of personal control",
+          "Continuous analytical self-critique",
+          "A distortion of time and space, in which time seems to slow"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Williams and Krane's six characteristics are absence of fear, no thinking about or analysis of performance, narrow focus on the activity, sense of effortlessness, sense of personal control, and distortion of time and space. Continuous analytical self-critique contradicts automaticity."
+      },
+      {
+        "id": 2,
+        "q": "Which psychological qualities characterize the ideal performance state as representing what applied sport psychology programs attempt to promote? (Select all that apply)",
+        "opts": [
+          "Absence of negative self-talk",
+          "Strong feeling of efficacy",
+          "Adaptive focus on task-relevant cues",
+          "Trust in skill and conditioning levels",
+          "Heightened ego-defensive monitoring"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.3 states that the ideal performance state features absence of negative self-talk, a strong feeling of efficacy, an adaptive focus on task-relevant cues, and trust in skill and conditioning levels to 'let it happen.'"
+      },
+      {
+        "id": 3,
+        "q": "According to Kobe Bryant's account of being in 'the zone,' which experiences occur? (Select all that apply)",
+        "opts": [
+          "Supreme confidence that the shot is going in",
+          "Everything slows down",
+          "Staying in the present without breaking rhythm",
+          "Obliviousness to surroundings, crowd, and team",
+          "Deliberately focusing on what is happening around the court"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Bryant describes supreme confidence, everything slowing down, staying in the present to preserve rhythm, and becoming oblivious to surroundings, crowd, or team—specifically noting you do NOT try to focus on what is going on around you."
+      },
+      {
+        "id": 4,
+        "q": "Which preparatory physical activities are cited in Section 8.3 as contributing to Kobe Bryant's focused, confident psychological state? (Select all that apply)",
+        "opts": [
+          "Arduously running sprints",
+          "Training on the court",
+          "Lifting weights in the off-season",
+          "Avoiding physical conditioning to save mental energy"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook explicitly notes that Bryant exhibits phenomenal physical prowess by arduously running sprints, training on the court, and lifting weights in the off-season, which alongside performance success underpins his mental state."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In the ideal performance state, athletes actively analyze their biomechanics step by step to ensure flawless execution.",
+        "ans": false,
+        "feedback": "False. A defining characteristic of the ideal performance state is no thinking about or analysis of performance, which corresponds to the motor stage of automaticity."
+      },
+      {
+        "id": 2,
+        "q": "During the ideal performance state, athletes trust their skill and conditioning levels and 'let it happen' without interference from negative associative processes in the cerebral cortex.",
+        "ans": true,
+        "feedback": "True. Trusting preparation allows automatic execution without negative cortical associative interference."
+      },
+      {
+        "id": 3,
+        "q": "Athletes in the ideal performance state typically report that time seems to speed up uncontrollably.",
+        "ans": false,
+        "feedback": "False. Williams and Krane note a distortion of time and space in which time seems to slow down, as also echoed by Kobe Bryant's description."
+      },
+      {
+        "id": 4,
+        "q": "Kobe Bryant's focused, confident psychological state rested largely on a sound physical training program and a history of performance success.",
+        "ans": true,
+        "feedback": "True. Section 8.3 emphasizes that physical prowess from sprints, court work, and off-season weightlifting plus past success strongly supports his psychological readiness."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the ideal performance state, the absence of conscious performance analysis is related to the motor stage of **automaticity**, and execution proceeds without negative associative interference from the **cerebral cortex**.",
+        "targets": [
+          "automaticity",
+          "cerebral cortex"
+        ],
+        "optionsBank": [
+          "automaticity",
+          "cerebral cortex",
+          "tachycardia",
+          "trait anxiety",
+          "eustress"
+        ],
+        "hint": "Think about the motor learning stage of effortless execution and the brain region where negative associative thoughts occur."
+      },
+      {
+        "id": 2,
+        "statement": "Applied sport psychology programs promote the ideal performance state, which features an absence of **negative self-talk**, a strong feeling of **efficacy**, and an adaptive focus on **task-relevant cues**.",
+        "targets": [
+          "negative self-talk",
+          "efficacy",
+          "task-relevant cues"
+        ],
+        "optionsBank": [
+          "negative self-talk",
+          "efficacy",
+          "task-relevant cues",
+          "ego involvement",
+          "distress",
+          "catastrophizing"
+        ],
+        "hint": "Recall the three internal psychological features listed immediately after Williams and Krane's six characteristics."
+      },
+      {
+        "id": 3,
+        "statement": "Williams and Krane list a **narrow focus** of attention concentrated on the activity itself, a sense of **effortlessness**, and a sense of **personal control** among the six characteristics of the ideal performance state.",
+        "targets": [
+          "narrow focus",
+          "effortlessness",
+          "personal control"
+        ],
+        "optionsBank": [
+          "narrow focus",
+          "effortlessness",
+          "personal control",
+          "somatic anxiety",
+          "cocontraction"
+        ],
+        "hint": "Identify three of the six subjective qualities reported by athletes in the zone."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate basketball player says she plays best when she 'stops overthinking and just reacts,' yet struggles to replicate that state in high-stakes games. Using Williams and Krane's six characteristics and the cerebral cortex mechanism from Section 8.3, explain what characterizes the ideal performance state.",
+        "model": "The ideal performance state is characterized by six features identified by Williams and Krane: (1) absence of fear of failure, (2) no thinking about or analysis of performance (linked to the motor stage of automaticity), (3) a narrow focus of attention concentrated on the activity itself, (4) a sense of effortlessness (an involuntary experience), (5) a sense of personal control, and (6) a distortion of time and space in which time seems to slow. In this state, the athlete experiences no negative self-talk, strong efficacy, and an adaptive focus on task-relevant cues, trusting their skill and conditioning to 'let it happen' without interference from negative associative processes in the cerebral cortex.",
+        "criteria": [
+          "Names at least four to six of Williams and Krane's characteristics (absence of fear, no analysis/automaticity, narrow focus, effortlessness, personal control, time/space distortion).",
+          "Identifies absence of negative self-talk, strong efficacy, and focus on task-relevant cues.",
+          "Explains trusting skill/conditioning to 'let it happen' without negative associative processes in the cerebral cortex."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "How does Kobe Bryant's description of 'the zone' illustrate the link between physical preparation and the ideal performance state?",
+        "model": "Kobe Bryant describes 'the zone' as supreme confidence where everything slows down, crowd and team noise merges into 'one noise,' and he stays locked in the present without letting anything break his rhythm. Section 8.3 emphasizes that this elite mental state rests largely on a sound physical training program—arduously running sprints, training on the court, and lifting weights in the off-season—combined with a history of performance success, demonstrating that preparatory physical effort underpins a focused, confident psychological state.",
+        "criteria": [
+          "Summarizes key elements of Bryant's zone experience (supreme confidence, slowing down, 'one noise,' staying in the present).",
+          "Connects his mental state to a sound physical training program (sprints, court training, off-season weightlifting).",
+          "Notes the contribution of a history of performance success."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How does Section 8.3 define arousal?",
+        "opts": [
+          "A negatively perceived emotional state of worry and fear",
+          "A blend of physiological and psychological activation referring to the intensity of motivation at any given moment",
+          "A substantial imbalance between physical demand and response capability",
+          "A stable personality disposition to perceive environments as threatening"
+        ],
+        "correct": 1,
+        "rationale": "Arousal is defined as a blend of physiological and psychological activation in an individual and refers to the intensity of motivation at any given moment (40). It is not automatically pleasant or unpleasant."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is NOT listed in Section 8.3 as an index or measurement of arousal?",
+        "opts": [
+          "Heart rate and blood pressure",
+          "Electroencephalography (EEG) and electromyography (EMG)",
+          "Catecholamine levels and the activation–deactivation checklist",
+          "Bone mineral density and VO2max"
+        ],
+        "correct": 3,
+        "rationale": "Arousal is indexed by heart rate, blood pressure, EEG, EMG, catecholamine levels, or self-report instruments such as the activation–deactivation checklist—not bone mineral density or VO2max."
+      },
+      {
+        "id": 3,
+        "q": "Why is anxiety considered a subcategory of arousal?",
+        "opts": [
+          "Because anxiety occurs only during sleep or coma",
+          "Because anxiety is a negatively perceived emotional state (nervousness, worry, apprehension, or fear) paired with physiological activation",
+          "Because anxiety eliminates autonomic neural outflow",
+          "Because anxiety is identical to eustress"
+        ],
+        "correct": 1,
+        "rationale": "Anxiety is a subcategory of arousal because it combines physiological activation of the body with a negative perception of a situation (nervousness, worry, apprehension, or fear)."
+      },
+      {
+        "id": 4,
+        "q": "Which physical symptoms are cited as evidence of somatic anxiety?",
+        "opts": [
+          "Slowed heart rate and muscle relaxation",
+          "Tense muscles, tachycardia (fast heart rate), and upset stomach",
+          "Distortion of time slowing and effortless movement",
+          "Increased selective attention and low endocrine activity"
+        ],
+        "correct": 1,
+        "rationale": "Somatic anxiety is the physical reaction component of anxiety, evidenced by tense muscles, tachycardia (fast heart rate), and upset stomach."
+      },
+      {
+        "id": 5,
+        "q": "How do state anxiety and trait anxiety differ?",
+        "opts": [
+          "State anxiety is a permanent personality trait, whereas trait anxiety is a brief mood state",
+          "State anxiety is a short-term, changeable subjective experience of apprehension and uncertainty, whereas trait anxiety is a stable personality disposition to perceive environments as threatening",
+          "Trait anxiety involves autonomic outflow, whereas state anxiety has no physiological component",
+          "State anxiety only occurs in nonathletes"
+        ],
+        "correct": 1,
+        "rationale": "State anxiety is a short-term, changeable mood state of apprehension and uncertainty with elevated autonomic/voluntary neural outflow and endocrine activity. Trait anxiety is a stable, enduring personality disposition that acts as a primer for state anxiety."
+      },
+      {
+        "id": 6,
+        "q": "How does high trait anxiety impair performance during a complex decision-making task?",
+        "opts": [
+          "It reduces heart rate below optimal levels",
+          "It floods attentional capacity with task-irrelevant cognitions (failure, catastrophe, ego concerns), compromising selective attention",
+          "It permanently blocks catecholamine release",
+          "It creates a sense of effortlessness and automaticity"
+        ],
+        "correct": 1,
+        "rationale": "People with high trait anxiety tend to flood attentional capacity with task-irrelevant cognitions—thoughts of failure, catastrophe, or ego-oriented concerns—which compromises selective attention during complex decision-making."
+      },
+      {
+        "id": 7,
+        "q": "What distinguishes a nonanxious state from an anxious state regarding arousal?",
+        "opts": [
+          "In a nonanxious state, arousal is zero; in an anxious state, arousal is moderate",
+          "In a nonanxious state, arousal is under the athlete's control; in an anxious state, arousal is relatively uncontrolled and typically too high",
+          "In a nonanxious state, arousal cannot be lowered",
+          "In an anxious state, skeletal muscles are completely relaxed"
+        ],
+        "correct": 1,
+        "rationale": "In a nonanxious state, arousal is under the athlete's control and can be elevated or lowered as needed. In an anxious state, arousal is relatively uncontrolled and typically too high, causing tense muscles, a racing heart, and intrusive negative thoughts."
+      },
+      {
+        "id": 8,
+        "q": "Which trio of factors is usually present when uncertainty initiates ineffective state anxiety?",
+        "opts": [
+          "Low ego involvement, high confidence, and narrow task focus",
+          "High ego involvement (threat to self-esteem), perceived discrepancy between ability and demands, and fear of consequences of failure",
+          "Automaticity, eustress, and effortlessness",
+          "Low trait anxiety, low heart rate, and high EMG"
+        ],
+        "correct": 1,
+        "rationale": "Ineffective state anxiety initiated by uncertainty typically involves (1) high ego involvement (perceived threat to self-esteem), (2) a perceived discrepancy between ability and demands for athletic success, and (3) fear of the consequences of failure (such as loss of approval from teammates, coach, family, or peers)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are true statements about arousal according to Section 8.3? (Select all that apply)",
+        "opts": [
+          "It is a blend of physiological and psychological activation",
+          "It is always present to some degree on a continuum from deep sleep/coma to high excitement",
+          "It is automatically associated with unpleasant events",
+          "It can be indexed by heart rate, blood pressure, EEG, EMG, catecholamines, or the activation–deactivation checklist"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Arousal is a blend of physiological and psychological activation on a continuum from comatose/asleep to highly excited, indexed by HR, BP, EEG, EMG, catecholamines, or self-report checklists. It is NOT automatically associated with pleasant or unpleasant events."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological and psychological changes accompany state anxiety? (Select all that apply)",
+        "opts": [
+          "Subjective experience of apprehension and uncertainty",
+          "Elevated autonomic and voluntary neural outflow",
+          "Increased endocrine activity",
+          "Guaranteed negative effect on every athlete regardless of skill or task complexity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "State anxiety involves apprehension/uncertainty with elevated autonomic and voluntary neural outflow and increased endocrine activity. Although generally negative, its performance effects can be positive, negative, or indifferent depending on skill level, personality, and task complexity."
+      },
+      {
+        "id": 3,
+        "q": "Which factors typically accompany uncertainty to trigger ineffective state anxiety? (Select all that apply)",
+        "opts": [
+          "High ego involvement where the athlete perceives a threat to self-esteem",
+          "Perceived discrepancy between one's ability and the demands for athletic success",
+          "Fear of the consequences of failure (loss of approval from teammates, coach, family, or peers)",
+          "Strong feeling of efficacy and automaticity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 8.3 lists high ego involvement, perceived ability–demand discrepancy, and fear of failure's social consequences as the three factors usually present when uncertainty initiates ineffective state anxiety."
+      },
+      {
+        "id": 4,
+        "q": "How do athletes with low trait anxiety compare to athletes with high trait anxiety? (Select all that apply)",
+        "opts": [
+          "Low trait anxiety athletes can handle higher levels of pressure",
+          "Low trait anxiety athletes have a lower probability of personal catastrophizing",
+          "High trait anxiety athletes flood attentional capacity with task-irrelevant cognitions",
+          "High trait anxiety is a short-term mood state rather than a personality disposition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Athletes with low trait anxiety handle higher pressure due to decreased personal catastrophizing, whereas high trait anxiety (a stable personality disposition) floods attention with task-irrelevant cognitions."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Arousal is inherently an unpleasant emotional state that always impairs athletic performance.",
+        "ans": false,
+        "feedback": "False. Arousal is simply a measurement of physiological and psychological activation and is not automatically associated with pleasant or unpleasant events."
+      },
+      {
+        "id": 2,
+        "q": "State anxiety can have positive, negative, or indifferent effects on athletic performance depending on skill level, personality, and task complexity.",
+        "ans": true,
+        "feedback": "True. While state anxiety is a generally negative experience, its effect on performance varies with the athlete's skill level, personality, and task complexity."
+      },
+      {
+        "id": 3,
+        "q": "Trait anxiety acts as a primer for the athlete to experience state anxiety.",
+        "ans": true,
+        "feedback": "True. Trait anxiety is a stable disposition to perceive environments as threatening, which primes the athlete to experience state anxiety."
+      },
+      {
+        "id": 4,
+        "q": "In a nonanxious state, the athlete has no control over arousal levels and cannot elevate or lower them.",
+        "ans": false,
+        "feedback": "False. In a nonanxious state, arousal is under the athlete's control and can be elevated or lowered as needed; it is in an anxious state that arousal becomes relatively uncontrolled."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Anxiety incorporates a mental component called **cognitive anxiety** and a physical reaction called **somatic anxiety**, which can manifest as tense muscles, **tachycardia**, and upset stomach.",
+        "targets": [
+          "cognitive anxiety",
+          "somatic anxiety",
+          "tachycardia"
+        ],
+        "optionsBank": [
+          "cognitive anxiety",
+          "somatic anxiety",
+          "tachycardia",
+          "eustress",
+          "automaticity",
+          "bradycardia"
+        ],
+        "hint": "Recall the two components of anxiety and the medical term for a fast heart rate."
+      },
+      {
+        "id": 2,
+        "statement": "Whereas **state anxiety** is a short-term, changeable experience of apprehension and uncertainty, **trait anxiety** is a stable personality disposition that primes an athlete to perceive environments as threatening.",
+        "targets": [
+          "state anxiety",
+          "trait anxiety"
+        ],
+        "optionsBank": [
+          "state anxiety",
+          "trait anxiety",
+          "eustress",
+          "arousal",
+          "effortlessness"
+        ],
+        "hint": "Distinguish between the acute mood state and the enduring personality disposition."
+      },
+      {
+        "id": 3,
+        "statement": "Arousal refers to the intensity of **motivation** at any given moment and can be indexed physiologically by HR, BP, EEG, EMG, and **catecholamine** levels, or via self-report using the **activation–deactivation checklist**.",
+        "targets": [
+          "motivation",
+          "catecholamine",
+          "activation–deactivation checklist"
+        ],
+        "optionsBank": [
+          "motivation",
+          "catecholamine",
+          "activation–deactivation checklist",
+          "cortisol",
+          "ego involvement"
+        ],
+        "hint": "Check the definition of arousal and its neuroendocrine and self-report indices."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A midfielder with high trait anxiety freezes during complex tactical decisions in a championship match, reporting a racing heart, tense muscles, and thoughts of letting his coach down. Use Section 8.3 (including Figure 8.1 concepts) to explain how trait anxiety, state anxiety, cognitive/somatic anxiety, and uncontrolled arousal interact here.",
+        "model": "Trait anxiety is a stable personality disposition to perceive environments as threatening and acts as a primer for state anxiety. High trait anxiety floods attentional capacity with task-irrelevant cognitions (failure, catastrophe, ego concerns), compromising selective attention during complex decision-making. Triggered by uncertainty, high ego involvement, perceived ability–demand discrepancy, and fear of losing the coach's approval, the athlete enters ineffective state anxiety—an uncontrolled, overly high arousal state with both cognitive anxiety (worry about failure) and somatic anxiety (tense muscles, tachycardia).",
+        "criteria": [
+          "Defines trait anxiety as a stable disposition priming state anxiety and flooding attention with task-irrelevant cognitions.",
+          "Distinguishes cognitive anxiety (worry/catastrophizing) from somatic anxiety (tense muscles, tachycardia).",
+          "Identifies uncertainty and the three initiators (ego involvement, ability–demand discrepancy, fear of failure/disapproval) producing uncontrolled arousal."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast a 'psyched-up' athlete with a 'flat' athlete in terms of arousal, and list four objective or self-report ways arousal can be indexed.",
+        "model": "Arousal is a blend of physiological and psychological activation reflecting motivation intensity on a continuum from deep sleep/coma to high excitement. A 'psyched-up' athlete shows high activation with positive thoughts and a strong sense of control, whereas a 'flat' athlete shows minimal activation with wandering thoughts and boredom. Arousal can be indexed by heart rate, blood pressure, electroencephalography (EEG), electromyography (EMG), catecholamine levels, or self-report instruments such as the activation–deactivation checklist.",
+        "criteria": [
+          "Contrasts high activation/positive thoughts/control ('psyched-up') with minimal activation/wandering thoughts/boredom ('flat').",
+          "Notes arousal's neutral continuum from deep sleep/coma to high excitement.",
+          "Lists at least four indices (HR, BP, EEG, EMG, catecholamines, activation–deactivation checklist)."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How is stress formally defined in Section 8.3?",
+        "opts": [
+          "Any physiological elevation in heart rate during exercise",
+          "A substantial imbalance between demand (physical, psychological, or both) and response capability, where failure to meet that demand has important consequences",
+          "A permanent personality disposition toward worry",
+          "The absence of fear during automatic motor execution"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.3 defines stress as a substantial imbalance between demand (physical, psychological, or both) and response capability, under conditions in which failure to meet that demand has important consequences (31)."
+      },
+      {
+        "id": 2,
+        "q": "What is a stressor?",
+        "opts": [
+          "The physiological fatigue felt after competition",
+          "An environmental or cognitive event that precipitates stress (the stress response)",
+          "A self-report checklist used to measure arousal",
+          "A state of complete emotional neutrality"
+        ],
+        "correct": 1,
+        "rationale": "A stressor is defined as an environmental or cognitive event that precipitates stress (i.e., the stress response)."
+      },
+      {
+        "id": 3,
+        "q": "What determines whether a stressor produces distress rather than eustress?",
+        "opts": [
+          "Whether the stressor is physical rather than cognitive",
+          "Whether the individual's perception of the stressor is negative",
+          "Whether heart rate exceeds 150 beats per minute",
+          "Whether the athlete has completed off-season weightlifting"
+        ],
+        "correct": 1,
+        "rationale": "Both eustress and distress generate arousal, but ONLY when the perception of the stressor is negative (distress) does it also generate anxiety."
+      },
+      {
+        "id": 4,
+        "q": "Which components comprise eustress according to Section 8.3?",
+        "opts": [
+          "Cognitive anxiety and somatic anxiety",
+          "Positive mental energy and physiological arousal",
+          "Tachycardia and loss of selective attention",
+          "Negative self-talk and fear of failure"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.3 explicitly states that eustress comprises positive mental energy and physiological arousal, without generating anxiety."
+      },
+      {
+        "id": 5,
+        "q": "Which components comprise distress according to Section 8.3?",
+        "opts": [
+          "Positive mental energy and automaticity",
+          "Cognitive anxiety and somatic anxiety",
+          "Effortlessness and time distortion",
+          "Low arousal and boredom"
+        ],
+        "correct": 1,
+        "rationale": "When perception of a stressor is negative (distress), it generates anxiety in addition to arousal; therefore, distress comprises cognitive and somatic anxiety."
+      },
+      {
+        "id": 6,
+        "q": "Which statement accurately compares eustress and distress with respect to arousal?",
+        "opts": [
+          "Only distress generates arousal; eustress lowers arousal",
+          "Only eustress generates arousal; distress eliminates arousal",
+          "Both eustress and distress generate arousal, but only distress also generates anxiety",
+          "Neither eustress nor distress affects physiological arousal"
+        ],
+        "correct": 2,
+        "rationale": "Section 8.3 states that both eustress and distress generate arousal, but only negative perception of the stressor (distress) also generates anxiety."
+      },
+      {
+        "id": 7,
+        "q": "Which condition is required for an imbalance between demand and response capability to constitute stress?",
+        "opts": [
+          "The athlete must be asleep",
+          "Failure to meet that demand must have important consequences",
+          "The demand must be purely cognitive with no physical load",
+          "The athlete must have low trait anxiety"
+        ],
+        "correct": 1,
+        "rationale": "By definition, stress involves a substantial imbalance between demand and response capability under conditions in which failure to meet that demand has important consequences."
+      },
+      {
+        "id": 8,
+        "q": "An athlete views an upcoming championship lift as an exciting challenge that fuels positive mental energy and physiological activation without worry. This is an example of:",
+        "opts": [
+          "Distress",
+          "Eustress",
+          "Trait anxiety",
+          "Somatic anxiety"
+        ],
+        "correct": 1,
+        "rationale": "A positive stress state comprising positive mental energy and physiological arousal without anxiety is eustress."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which elements are part of the formal definition of stress in Section 8.3? (Select all that apply)",
+        "opts": [
+          "A substantial imbalance between demand and response capability",
+          "Demands that may be physical, psychological, or both",
+          "Conditions in which failure to meet the demand has important consequences",
+          "A requirement that the perception of the event is always negative"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Stress is a substantial imbalance between physical/psychological demand and response capability when failure has important consequences. It is not always negative—it can be eustress (positive) or distress (negative)."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe a stressor? (Select all that apply)",
+        "opts": [
+          "It can be an environmental event",
+          "It can be a cognitive event",
+          "It precipitates the stress response",
+          "It is identical to somatic anxiety"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "A stressor is an environmental or cognitive event that precipitates stress (the stress response); somatic anxiety is a physical component of distress/anxiety, not the precipitating event itself."
+      },
+      {
+        "id": 3,
+        "q": "Which characteristics belong to distress rather than eustress? (Select all that apply)",
+        "opts": [
+          "Negative perception of the stressor",
+          "Generates anxiety in addition to arousal",
+          "Comprises cognitive and somatic anxiety",
+          "Comprises positive mental energy without anxiety"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Distress arises from a negative perception of a stressor and generates arousal plus cognitive and somatic anxiety, whereas eustress comprises positive mental energy and physiological arousal."
+      },
+      {
+        "id": 4,
+        "q": "Which outcomes occur during eustress? (Select all that apply)",
+        "opts": [
+          "Physiological arousal is generated",
+          "Positive mental energy is generated",
+          "Anxiety is absent because the stressor is not perceived negatively",
+          "Tachycardia and cognitive worry dominate performance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Eustress generates physiological arousal and positive mental energy without generating anxiety, because anxiety occurs only when perception of the stressor is negative."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Stressors can be either environmental events or cognitive events.",
+        "ans": true,
+        "feedback": "True. Section 8.3 defines a stressor as an environmental or cognitive event that precipitates the stress response."
+      },
+      {
+        "id": 2,
+        "q": "Both eustress and distress generate physiological arousal.",
+        "ans": true,
+        "feedback": "True. Both states generate arousal, but only distress (negative perception) also generates anxiety."
+      },
+      {
+        "id": 3,
+        "q": "Eustress comprises cognitive anxiety and somatic anxiety.",
+        "ans": false,
+        "feedback": "False. Distress comprises cognitive and somatic anxiety, whereas eustress comprises positive mental energy and physiological arousal."
+      },
+      {
+        "id": 4,
+        "q": "An imbalance between demand and response capability is still considered stress even if failing to meet the demand has no important consequences.",
+        "ans": false,
+        "feedback": "False. The definition of stress specifically requires conditions in which failure to meet the demand has important consequences."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Stress** is a substantial imbalance between demand and **response capability** under conditions in which failure to meet that demand has **important consequences**.",
+        "targets": [
+          "Stress",
+          "response capability",
+          "important consequences"
+        ],
+        "optionsBank": [
+          "Stress",
+          "response capability",
+          "important consequences",
+          "Arousal",
+          "automaticity",
+          "trait anxiety"
+        ],
+        "hint": "Recall the three core clauses of McGrath's definition of stress cited in Section 8.3."
+      },
+      {
+        "id": 2,
+        "statement": "A **stressor** is an environmental or **cognitive** event that precipitates the **stress response**.",
+        "targets": [
+          "stressor",
+          "cognitive",
+          "stress response"
+        ],
+        "optionsBank": [
+          "stressor",
+          "cognitive",
+          "stress response",
+          "somatic",
+          "eustress",
+          "tachycardia"
+        ],
+        "hint": "Identify the precipitating event and the two domains from which it can arise."
+      },
+      {
+        "id": 3,
+        "statement": "Both eustress and distress generate **arousal**, but **distress** comprises cognitive and somatic anxiety, whereas **eustress** comprises positive mental energy and physiological arousal.",
+        "targets": [
+          "arousal",
+          "distress",
+          "eustress"
+        ],
+        "optionsBank": [
+          "arousal",
+          "distress",
+          "eustress",
+          "trait anxiety",
+          "catastrophizing"
+        ],
+        "hint": "Compare the shared activation output with the two opposite stress states."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Define stress and stressor according to Section 8.3, and explain how two athletes facing the exact same competitive stressor can experience either eustress or distress.",
+        "model": "Stress is a substantial imbalance between demand (physical, psychological, or both) and response capability, under conditions in which failure to meet that demand has important consequences. A stressor is the environmental or cognitive event that precipitates the stress response. Both eustress and distress generate physiological arousal, but perception determines the outcome: if an athlete perceives the stressor positively, they experience eustress (positive mental energy and physiological arousal); if they perceive it negatively, they experience distress (arousal plus cognitive and somatic anxiety).",
+        "criteria": [
+          "Accurately defines stress (demand vs. response capability imbalance with important consequences for failure).",
+          "Defines stressor as an environmental or cognitive event precipitating stress.",
+          "Explains that both generate arousal, while negative perception yields distress (cognitive/somatic anxiety) and positive perception yields eustress (positive mental energy)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why is it important for a strength and conditioning coach to recognize that a stressor can be cognitive as well as environmental?",
+        "model": "Because a stressor can be either environmental (such as a loud crowd or heavy barbell load) or cognitive (such as internal worry or perceived threat to self-esteem), athletes can trigger a stress response even from internal thoughts alone. Recognizing cognitive stressors helps coaches address how athletes appraise demands so that arousal translates into positive mental energy (eustress) rather than cognitive and somatic anxiety (distress).",
+        "criteria": [
+          "Distinguishes environmental stressors from cognitive stressors.",
+          "Explains that internal thoughts/appraisals can precipitate the stress response.",
+          "Connects appraisal management to shifting distress toward eustress."
+        ]
+      }
+    ]
+  }
+}

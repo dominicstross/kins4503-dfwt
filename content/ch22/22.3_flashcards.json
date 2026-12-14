@@ -1,0 +1,90 @@
+{
+  "chapterId": "22.3",
+  "title": "22.3 Tissue Healing",
+  "cards": [
+    {
+      "id": "22.3-01",
+      "tag": "Tissue Healing Overview",
+      "reference": "Section 22.3",
+      "front": "What three components are involved in returning an athlete to competition following injury, and what are the three general phases of tissue healing?",
+      "back": "<ul><li><b>Return-to-competition components:</b> Healing of the injured tissues, preparation of these tissues for return to function, and using proper techniques to maximize rehabilitation and reconditioning.</li><li><b>Three phases of healing (Table 22.1):</b> (1) Inflammatory response phase, (2) Fibroblastic repair phase, and (3) Maturation–remodeling phase.</li></ul>"
+    },
+    {
+      "id": "22.3-02",
+      "tag": "Tissue Healing Factors",
+      "reference": "Section 22.3",
+      "front": "Which systemic and local factors affect the timing of events within each phase of tissue healing?",
+      "back": "Timing differs for each tissue type and is affected by:<ul><li><b>Age</b></li><li><b>Lifestyle</b></li><li><b>Degree of injury</b></li><li><b>The structure that has been damaged</b></li></ul>"
+    },
+    {
+      "id": "22.3-03",
+      "tag": "Inflammatory Response Phase",
+      "reference": "Section 22.3",
+      "front": "What are the hallmark characteristics of the <b>inflammatory response phase</b> according to Table 22.1?",
+      "back": "<ul><li><b>Pain, swelling, and redness</b></li><li><b>Decreased collagen synthesis</b></li><li><b>Increased number of inflammatory cells</b></li></ul>Both local and systemic inflammation occur and are necessary for normal tissue healing."
+    },
+    {
+      "id": "22.3-04",
+      "tag": "Inflammatory Mediators",
+      "reference": "Section 22.3",
+      "front": "What triggers the release of <b>histamine</b> and <b>bradykinin</b> after tissue damage, and what vascular changes do they cause?",
+      "back": "A <b>locally hypoxic environment</b> causes some tissue death, releasing chemical mediators including <b>histamine</b> and <b>bradykinin</b>. These substances further increase <b>local blood flow</b> and <b>capillary permeability</b>, producing redness and swelling."
+    },
+    {
+      "id": "22.3-05",
+      "tag": "Edema and Pain",
+      "reference": "Section 22.3",
+      "front": "What is <b>edema</b>, and why do edema and inflammatory substances cause an initial decrease in muscular function?",
+      "back": "<b>Edema</b> is the escape of fluid into surrounding tissues due to increased capillary permeability. It <b>inhibits contractile tissues</b> and significantly limits function, while inflammatory substances also <b>stimulate pain fibers</b>, further reducing function."
+    },
+    {
+      "id": "22.3-06",
+      "tag": "Phagocytosis",
+      "reference": "Section 22.3",
+      "front": "How are tissue debris and pathogens cleared from an injured area during the inflammatory response phase?",
+      "back": "They are removed by <b>increased blood flow</b> and <b>phagocytosis</b>, a process that releases <b>macrophages</b> to search for and remove cellular debris that may slow healing."
+    },
+    {
+      "id": "22.3-07",
+      "tag": "Inflammatory Timeline",
+      "reference": "Section 22.3",
+      "front": "How long does the <b>inflammatory response phase</b> typically last, and what happens if it fails to resolve on time?",
+      "back": "It typically lasts <b>2 to 3 days</b> (and usually <b>less than 1 week</b>), though compromised blood supply or severe structural damage can prolong it. If it does not end within a reasonable time, <b>subsequent healing phases may not occur</b>, delaying rehabilitation."
+    },
+    {
+      "id": "22.3-08",
+      "tag": "Fibroblastic Repair Phase",
+      "reference": "Section 22.3",
+      "front": "When does the <b>fibroblastic repair phase</b> occur, and what are its defining Table 22.1 characteristics?",
+      "back": "It begins as early as <b>2 days</b> after injury (once inflammation ends) and may last up to <b>2 months</b>.<ul><li><b>Collagen fiber production</b> (random Type III collagen)</li><li><b>Decreased collagen fiber organization</b></li><li><b>Decreased number of inflammatory cells</b></li></ul>Also characterized by <b>catabolism</b> of nonviable tissue and formation of <b>new capillaries</b> and <b>scar tissue</b>."
+    },
+    {
+      "id": "22.3-09",
+      "tag": "Type III Collagen Biomechanics",
+      "reference": "Section 22.3",
+      "front": "Why is scar tissue formed during the <b>fibroblastic repair phase</b> weaker than original tissue and less efficient at transmitting force?",
+      "back": "<b>Type III collagen</b> is deposited <i>randomly</i> along the injured structure. Because collagen fibers are strongest when aligned <b>longitudinally to the primary line of stress</b>, having many new fibers positioned <b>transversely</b> limits force transmission and leaves optimal strength unachieved."
+    },
+    {
+      "id": "22.3-10",
+      "tag": "Maturation–Remodeling Phase",
+      "reference": "Section 22.3",
+      "front": "What collagen shift and Table 22.1 outcomes define the <b>maturation–remodeling phase</b>?",
+      "back": "Production shifts from weaker Type III collagen to stronger <b>Type I collagen</b>. Table 22.1 hallmarks:<ul><li><b>Proper collagen fiber alignment</b></li><li><b>Increased tissue strength</b></li></ul>"
+    },
+    {
+      "id": "22.3-11",
+      "tag": "Mechanical Loading & Remodeling",
+      "reference": "Section 22.3",
+      "front": "How does increased mechanical loading affect scar tissue collagen fibers during the <b>maturation–remodeling phase</b>?",
+      "back": "With increased loading, newly formed scar tissue collagen fibers begin to <b>hypertrophy</b> (thicken) and <b>align themselves along the lines of stress</b>, becoming stronger and allowing a return to function."
+    },
+    {
+      "id": "22.3-12",
+      "tag": "Remodeling Timeline & Strength Limit",
+      "reference": "Section 22.3",
+      "front": "How long can the <b>maturation–remodeling phase</b> last, and does healed tissue ever match the original tissue's strength?",
+      "back": "Tissue remodeling can last <b>months to years</b> after injury. Although fiber and tissue strength improve substantially, the healed tissue is <b>not as strong as the original tissue it has replaced</b>."
+    }
+  ]
+}

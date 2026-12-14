@@ -1,0 +1,803 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which statement accurately describes prepubertal anthropometric differences between boys and girls?",
+        "opts": [
+          "Before puberty, there are essentially no differences in height, weight, and body size between boys and girls.",
+          "Prepubertal boys average 15% more muscle mass and significantly greater stature than girls.",
+          "Prepubertal girls have significantly greater bone mineral density and broader shoulders than boys.",
+          "Prepubertal girls enter a testosterone-driven growth spurt two years before boys."
+        ],
+        "correct": 0,
+        "rationale": "The textbook states that before puberty there are essentially no differences in height, weight, and body size between boys and girls; sex-related anthropometric discrepancies emerge as puberty begins due to hormonal changes."
+      },
+      {
+        "id": 2,
+        "q": "Why do adult men tend to achieve greater overall stature than adult women even though estrogen also stimulates bone growth?",
+        "opts": [
+          "Estrogen halts all long-bone growth before age 10 in females.",
+          "Boys have a longer growth period and commence puberty at a later stage.",
+          "Testosterone prevents epiphyseal plate fusion until age 30 in males.",
+          "Girls lack osteoblastic ossification centers in the diaphysis."
+        ],
+        "correct": 1,
+        "rationale": "Although estrogen stimulates bone growth, boys have a longer growth period and commence puberty at a later stage, which explains why adult men tend to achieve greater overall stature than adult women."
+      },
+      {
+        "id": 3,
+        "q": "In terms of absolute total muscular strength, how do women generally compare with men?",
+        "opts": [
+          "Women generally have about one-third the absolute strength of men.",
+          "Women generally have about one-half the absolute strength of men.",
+          "Women generally have about two-thirds the absolute strength of men.",
+          "Women and men have identical absolute upper-body strength."
+        ],
+        "correct": 2,
+        "rationale": "In terms of absolute strength, women generally have about two-thirds the strength of men, with lower-body absolute strength closer to male values than upper-body absolute strength."
+      },
+      {
+        "id": 4,
+        "q": "When muscular strength is expressed relative to body weight, what is the typical sex comparison?",
+        "opts": [
+          "Women's upper-body strength is equal to men's, while lower-body strength is half of men's.",
+          "Women's lower-body strength is similar to men's, while upper-body strength remains somewhat less.",
+          "Both upper- and lower-body strength are twice as high in men relative to body weight.",
+          "Relative to body weight, women exceed men in upper-body pressing strength."
+        ],
+        "correct": 1,
+        "rationale": "When expressed relative to body weight, the lower-body strength of women is similar to that of men, whereas the upper-body strength of women is still somewhat less because women carry less muscle mass above the waist."
+      },
+      {
+        "id": 5,
+        "q": "What happens to sex-related differences in muscular strength when strength is expressed relative to muscle cross-sectional area?",
+        "opts": [
+          "Men still produce twice the peak force per unit of cross-sectional area.",
+          "Women produce significantly more force per cross-sectional area in Type II fibers.",
+          "No significant difference exists between sexes, indicating that muscle quality is not sex specific.",
+          "Differences widen in the lower body due to broader male hips."
+        ],
+        "correct": 2,
+        "rationale": "When strength is expressed relative to muscle cross-sectional area, no significant difference exists between sexes, indicating that muscle quality (peak force per cross-sectional area) is not sex specific."
+      },
+      {
+        "id": 6,
+        "q": "During full snatch or clean pulling movements, what was the power output of competitive female lifters relative to total body weight compared with men?",
+        "opts": [
+          "About 35% of men's power output",
+          "About 63% of men's power output",
+          "About 88% of men's power output",
+          "100% identical to men's power output"
+        ],
+        "correct": 1,
+        "rationale": "Measurements comparing power outputs of competitive lifters during the entire snatch or clean pulling movements revealed that women's power output relative to total body weight was about 63% of men's, with similar findings in untrained women."
+      },
+      {
+        "id": 7,
+        "q": "Which factor is NOT cited as a contributor to lower absolute upper-body strength in men versus women?",
+        "opts": [
+          "Men having broader shoulders relative to hips that support more muscle tissue",
+          "Men having a mechanical advantage for muscles acting at the shoulder",
+          "Women having less fat-free mass distribution above the waist",
+          "Women possessing a fundamentally different muscle fiber type distribution"
+        ],
+        "correct": 3,
+        "rationale": "The textbook explicitly notes that muscle fibers in men and women are similar in fiber type distribution and histochemical characteristics, whereas men have larger muscle fiber cross-sectional area, broader shoulders, and more upper-body muscle mass."
+      },
+      {
+        "id": 8,
+        "q": "Even after expressing power output relative to fat-free mass, men still generally outperform women in power tasks. Which two mechanisms are proposed to partly explain this?",
+        "opts": [
+          "Rate of force development and muscle activation recruitment strategy",
+          "Resting hemoglobin concentration and vital capacity",
+          "Type I fiber percentage and tendon collagen density",
+          "Basal metabolic rate and sweat gland density"
+        ],
+        "correct": 0,
+        "rationale": "Although the data are equivocal, the textbook states that sex-related differences in the rate of force development and the recruitment strategy of muscle activation could partly explain residual differences in power output beyond fat-free mass."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which anthropometric and body composition characteristics are typical of adult women compared with adult men on average? (Select all that apply)",
+        "opts": [
+          "More body fat",
+          "Less muscle mass",
+          "Lower bone mineral density",
+          "Lighter total body weight",
+          "Broader shoulders relative to hips"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "On average, adult women tend to have more body fat, less muscle, lower bone mineral density, lighter total body weight, and broader hips relative to their waist and shoulders—whereas men tend to have broader shoulders relative to their hips."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe skeletal muscle fibers in men and women? (Select all that apply)",
+        "opts": [
+          "Fiber type distribution is similar between men and women.",
+          "Histochemical characteristics are similar between men and women.",
+          "Men tend to have a larger muscle fiber cross-sectional area than women.",
+          "Peak force per cross-sectional area (muscle quality) is significantly higher in men."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Men and women have similar muscle fiber type distribution and histochemical characteristics, while men tend to have a larger muscle fiber cross-sectional area. Muscle quality (peak force per cross-sectional area) is not sex specific."
+      },
+      {
+        "id": 3,
+        "q": "Which statements are true regarding relative strength comparisons between men and women? (Select all that apply)",
+        "opts": [
+          "Relative to fat-free mass, differences in strength between men and women tend to disappear.",
+          "Limited data suggest eccentric strength may be more similar than concentric strength relative to fat-free mass.",
+          "Relative to body weight, lower-body strength of women is similar to that of men.",
+          "Differences between two women can never exceed the difference between a man and a woman."
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Relative to fat-free mass, strength differences tend to disappear (and eccentric strength may be even more similar than concentric), and relative to body weight, women's lower-body strength is similar to men's. However, interindividual variation is wide—differences between two women or two men can exceed differences between a man and a woman."
+      },
+      {
+        "id": 4,
+        "q": "Which benefits of regular resistance training for women are highlighted in the introduction to Section 7.2? (Select all that apply)",
+        "opts": [
+          "Improved overall health",
+          "Reduced risk of degenerative diseases such as osteoporosis",
+          "Reduced injury rates",
+          "Enhanced overall sporting performance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Women who regularly participate in resistance training improve their health, reduce their risk of degenerative diseases (e.g., osteoporosis) and injury rates, and enhance overall sporting performance."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Extremely low body fat percentages in female athletes—even when lower than those of untrained men—may be associated with adverse health consequences.",
+        "ans": true,
+        "feedback": "True. Although some female athletes have lower fat percentages than untrained men, the textbook notes that extremely low fat percentages in women may be associated with adverse health consequences."
+      },
+      {
+        "id": 2,
+        "q": "Relative to muscle cross-sectional area, men demonstrate significantly higher muscle quality than women.",
+        "ans": false,
+        "feedback": "False. When strength is expressed relative to muscle cross-sectional area, no significant difference exists between sexes, indicating that muscle quality (peak force per cross-sectional area) is not sex specific."
+      },
+      {
+        "id": 3,
+        "q": "In some cases, strength differences between two women may be greater than differences between a man and a woman.",
+        "ans": true,
+        "feedback": "True. The textbook emphasizes that there is a wide range of strength abilities and that differences between two women (or two men) may exceed differences between a man and a woman."
+      },
+      {
+        "id": 4,
+        "q": "Women's absolute upper-body strength is closer to male values than their absolute lower-body strength.",
+        "ans": false,
+        "feedback": "False. The absolute lower-body strength of women is generally closer to male values than their absolute upper-body strength because women tend to have less muscle mass above the waist."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During puberty, **estrogen** increases fat deposition and breast development in girls, whereas **testosterone** increases bone formation and protein synthesis in boys.",
+        "targets": [
+          "estrogen",
+          "testosterone"
+        ],
+        "optionsBank": [
+          "estrogen",
+          "testosterone",
+          "cortisol",
+          "progesterone",
+          "insulin"
+        ],
+        "hint": "Identify the primary female and male gonadal sex hormones driving pubertal body composition divergence."
+      },
+      {
+        "id": 2,
+        "statement": "In terms of absolute strength, women generally possess about **two-thirds** the strength of men, whereas relative to **muscle cross-sectional area**, no significant sex difference exists.",
+        "targets": [
+          "two-thirds",
+          "muscle cross-sectional area"
+        ],
+        "optionsBank": [
+          "two-thirds",
+          "muscle cross-sectional area",
+          "one-half",
+          "total body height",
+          "resting heart rate"
+        ],
+        "hint": "Recall the absolute strength fraction and the denominator that demonstrates equal muscle quality."
+      },
+      {
+        "id": 3,
+        "statement": "During full snatch or clean pulls, women's power output relative to total body weight was about **63%** of men's, with differences narrowed when expressed relative to **fat-free mass**.",
+        "targets": [
+          "63%",
+          "fat-free mass"
+        ],
+        "optionsBank": [
+          "63%",
+          "fat-free mass",
+          "25%",
+          "bone mineral density",
+          "serum cortisol"
+        ],
+        "hint": "Match the Olympic pulling power ratio and the body-composition denominator that narrows the sex gap."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A female collegiate athlete has lower absolute upper-body strength than male teammates of similar height. Explain the anatomical and physiological basis for this difference and explain why muscle quality is not sex specific.",
+        "model": "Adult women generally possess about two-thirds the absolute strength of men, with upper-body absolute strength showing a larger gap than lower-body strength. This occurs because women tend to carry less fat-free mass above the waist, have smaller individual muscle fiber cross-sectional areas, and have narrower shoulders relative to hips (whereas men's broader shoulders support more muscle tissue and provide a mechanical advantage at the shoulder). However, when strength is expressed relative to muscle cross-sectional area, no significant difference exists between men and women, and muscle fiber type distribution and histochemical characteristics are similar—demonstrating that muscle quality (peak force per cross-sectional area) is not sex specific.",
+        "criteria": [
+          "Notes women have ~two-thirds absolute strength with a larger upper-body than lower-body gap.",
+          "Explains fat-free mass distribution above the waist, smaller fiber cross-sectional area, and shoulder breadth/mechanical advantage.",
+          "States that strength per muscle cross-sectional area shows no sex difference, proving muscle quality is not sex specific."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does normalizing strength and power to fat-free mass narrow or eliminate sex differences in strength, yet leave a residual gap in power tasks such as vertical jump or snatch pulls?",
+        "model": "When strength is expressed relative to fat-free mass, differences between men and women tend to disappear (and eccentric strength may be even more similar than concentric strength) because lower absolute strength in women is largely driven by lower total muscle quantity. Similarly, normalizing jump and lifting power scores to fat-free mass narrows the sex gap. However, men still generally outperform women in power tasks even after accounting for fat-free mass; although data are equivocal, sex-related differences in rate of force development (RFD) and muscle activation recruitment strategies may partly explain this remaining difference.",
+        "criteria": [
+          "Explains that normalizing to fat-free mass removes most strength differences (especially eccentric strength).",
+          "Notes that fat-free mass normalization narrows but does not fully eliminate the power gap.",
+          "Identifies potential sex-related differences in rate of force development and muscle activation recruitment strategy."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How do relative (percentage) strength gains from resistance training in women compare with those in men?",
+        "opts": [
+          "Women gain strength at roughly half the relative rate of men.",
+          "Women can increase strength at the same relative rate as men or faster.",
+          "Women show only neural gains and cannot experience muscle hypertrophy.",
+          "Women require anabolic steroids to achieve measurable hypertrophy."
+        ],
+        "correct": 1,
+        "rationale": "Although absolute strength gains are often greater for men, relative (percentage) increases are about the same or greater in women, which may reflect lower average baseline neuromuscular levels in females."
+      },
+      {
+        "id": 2,
+        "q": "When precise imaging such as computed tomography (CT) is used over short-term training (up to 16 weeks), how do relative gains in muscle hypertrophy compare between men and women?",
+        "opts": [
+          "Relative hypertrophy gains are similar between sexes.",
+          "Men experience tenfold greater relative hypertrophy than women.",
+          "Women lose muscle cross-sectional area during the first 16 weeks.",
+          "Only single-joint exercises produce hypertrophy in women."
+        ],
+        "correct": 0,
+        "rationale": "When sophisticated techniques such as computed tomography are used to measure muscle cross-sectional area, relative short-term gains (up to 16 weeks) in muscle hypertrophy are similar between sexes."
+      },
+      {
+        "id": 3,
+        "q": "Why might complex multijoint movements (squat, clean and jerk, snatch) delay observable muscle hypertrophy in the trunk and legs compared with single-joint exercises?",
+        "opts": [
+          "Multijoint movements recruit fewer motor units than biceps curls.",
+          "Complex multijoint movements may require a relatively longer neural adaptation period.",
+          "Multijoint lifts suppress pituitary growth hormone release.",
+          "Single-joint exercises produce higher systemic testosterone."
+        ],
+        "correct": 1,
+        "rationale": "More complex multijoint movements (such as the squat, clean and jerk, and snatch) may require a relatively longer neural adaptation period than single-joint exercises (such as the biceps curl), thereby delaying muscle hypertrophy in the trunk and legs."
+      },
+      {
+        "id": 4,
+        "q": "Which three interrelated components define the female athlete triad?",
+        "opts": [
+          "Testosterone, growth hormone, and IGF-I",
+          "Energy availability, menstrual function, and bone mineral density",
+          "Body fat percentage, VO2max, and muscular power",
+          "Iron intake, hydration status, and sleep duration"
+        ],
+        "correct": 1,
+        "rationale": "The female athlete triad refers to the interrelationships among energy availability, menstrual function, and bone mineral density in female athletes training with insufficient caloric intake relative to expenditure."
+      },
+      {
+        "id": 5,
+        "q": "How is amenorrhea defined in Section 7.2, and what endocrine mechanism causes it?",
+        "opts": [
+          "Absence of a menstrual cycle for more than 3 months, caused by reduced secretion frequency of luteinizing hormone by the pituitary gland",
+          "Absence of a menstrual cycle for 14 days, caused by elevated adrenal epinephrine",
+          "Irregular ovulation for 1 month, caused by excessive dietary protein",
+          "Absence of a menstrual cycle for 12 months, caused by excess thyroid hormone"
+        ],
+        "correct": 0,
+        "rationale": "Amenorrhea is defined as the absence of a menstrual cycle for more than three months and is caused by a reduced secretion frequency of luteinizing hormone (LH) by the pituitary gland."
+      },
+      {
+        "id": 6,
+        "q": "Which resistance training characteristic promotes greater degrees of osteogenesis (bone formation) in females?",
+        "opts": [
+          "Very low intensities and non-weight-bearing rest",
+          "Higher intensities of resistance training, especially beginning in preadolescence",
+          "Eliminating all mechanical loading during adolescence",
+          "Passive stretching without external resistance"
+        ],
+        "correct": 1,
+        "rationale": "The mechanical loading stress of resistance training increases skeletal remodeling and bone mass; higher intensities of resistance training promote greater osteogenesis, and preadolescence is an opportune time for weight-bearing activities."
+      },
+      {
+        "id": 7,
+        "q": "A female middle-distance runner with heavy training volume is at risk for female athlete triad if she fails to consume adequate levels of which nutrients highlighted in the text?",
+        "opts": [
+          "Calcium, vitamin D, and protein (alongside overall energy)",
+          "Sodium, chloride, and caffeine",
+          "Vitamin C, zinc, and creatine",
+          "Simple sugars and saturated fat only"
+        ],
+        "correct": 0,
+        "rationale": "The textbook gives the example of a female middle-distance runner failing to consume sufficient calcium, vitamin D, and protein, increasing the risk of negative energy balance and early onset of the female athlete triad."
+      },
+      {
+        "id": 8,
+        "q": "Which athletic population is noted as being at higher risk for clinical eating disorders or disordered eating behaviors?",
+        "opts": [
+          "Athletes in sports using subjective scoring based on aesthetics (e.g., dance or gymnastics)",
+          "Athletes competing exclusively in throwing events",
+          "Athletes who perform only low-volume resistance training twice a week",
+          "Postmenopausal recreational walkers"
+        ],
+        "correct": 0,
+        "rationale": "Females at high risk of eating disorders are likely to be those involved in sports or activities that use subjective scoring based on aesthetics (e.g., dance or gymnastics) and should be referred to trained medical and dietary professionals."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors can influence the degree of muscle hypertrophy achieved by female athletes during resistance training? (Select all that apply)",
+        "opts": [
+          "Regular participation in high-volume or high-intensity training programs",
+          "Individual variation in endogenous testosterone concentrations",
+          "Complexity of the exercise movement (multijoint vs. single-joint neural adaptation period)",
+          "Genetic disposition to develop a large muscle mass"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four factors are cited in Section 7.2: high-volume/high-intensity training, higher endogenous testosterone concentrations, movement complexity (longer neural adaptation in multijoint lifts), and genetic disposition."
+      },
+      {
+        "id": 2,
+        "q": "Which health and performance consequences are associated with amenorrhea and prolonged reproductive suppression in female athletes? (Select all that apply)",
+        "opts": [
+          "Bone stress fractures",
+          "Osteoporosis",
+          "Endocrine and gastrointestinal complications",
+          "Sporting performance decrements",
+          "Accelerated muscle fiber hyperplasia"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Low energy availability and amenorrhea increase the risk of osteoporosis, bone stress fractures, endocrine and gastrointestinal complications, and sporting performance decrements."
+      },
+      {
+        "id": 3,
+        "q": "Which causes of insufficient energy intake in female athletes are identified in Section 7.2? (Select all that apply)",
+        "opts": [
+          "An inadvertent lack of a biological drive to match activity-induced energy expenditure",
+          "Clinical eating disorders",
+          "Disordered eating behaviors",
+          "Excessive secretion of pituitary luteinizing hormone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Insufficient energy intake may reflect an inadvertent lack of biological drive to match high training expenditure or clinical eating disorders / disordered eating behaviors. Amenorrhea involves reduced—not excessive—LH secretion frequency."
+      },
+      {
+        "id": 4,
+        "q": "Which professional referrals are recommended when a female athlete is at risk for nutritional deficiencies or eating disorders? (Select all that apply)",
+        "opts": [
+          "A fully qualified registered sport dietician",
+          "Trained medical professionals",
+          "Trained dietary professionals",
+          "Unsupervised peer nutritionists"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Athletes at risk for nutritional deficiencies should receive a nutritional assessment by a fully qualified registered sport dietician, and those in high-risk aesthetic sports with suspected eating disorders should be referred to trained medical and dietary professionals."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Relative (percentage) strength increases during resistance training can be equal to or greater in women than in men, partly because females often start at lower baseline neuromuscular levels.",
+        "ans": true,
+        "feedback": "True. Although absolute gains are often greater for men, relative percentage increases are about the same or greater in women, which may reflect lower average baseline neuromuscular levels."
+      },
+      {
+        "id": 2,
+        "q": "Non-steroid-using female weightlifters, bodybuilders, and track and field athletes demonstrate that muscle hypertrophy is possible in women.",
+        "ans": true,
+        "feedback": "True. Their muscular development demonstrates that muscle hypertrophy is clearly possible in women who regularly perform high-volume or high-intensity training without anabolic steroids."
+      },
+      {
+        "id": 3,
+        "q": "Amenorrhea is defined as the absence of a menstrual cycle for more than 14 days and is caused by elevated pituitary LH secretion.",
+        "ans": false,
+        "feedback": "False. Amenorrhea is defined as the absence of a menstrual cycle for more than three months and is caused by a reduced secretion frequency of luteinizing hormone by the pituitary gland."
+      },
+      {
+        "id": 4,
+        "q": "Resistance training can attenuate age-related declines in bone mineral density in females by applying mechanical loading that stimulates skeletal remodeling.",
+        "ans": true,
+        "feedback": "True. Mechanical loading stress from resistance training directly increases skeletal remodeling and bone mass across various skeletal regions, helping attenuate age-related BMD declines."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "When measured with **computed tomography**, relative short-term gains in muscle hypertrophy up to **16 weeks** are similar between men and women.",
+        "targets": [
+          "computed tomography",
+          "16 weeks"
+        ],
+        "optionsBank": [
+          "computed tomography",
+          "16 weeks",
+          "left-wrist radiography",
+          "2 years",
+          "skinfold calipers"
+        ],
+        "hint": "Recall the imaging method and the short-term duration showing equal relative hypertrophy."
+      },
+      {
+        "id": 2,
+        "statement": "The **female athlete triad** describes the interrelationships among **energy availability**, menstrual function, and bone mineral density.",
+        "targets": [
+          "female athlete triad",
+          "energy availability"
+        ],
+        "optionsBank": [
+          "female athlete triad",
+          "energy availability",
+          "dynamic knee valgus",
+          "luteinizing hormone",
+          "muscle quality"
+        ],
+        "hint": "Identify the clinical syndrome and the dietary/expenditure balance component."
+      },
+      {
+        "id": 3,
+        "statement": "**Amenorrhea** is the absence of a menstrual cycle for more than **three months**, caused by reduced pituitary secretion frequency of luteinizing hormone.",
+        "targets": [
+          "Amenorrhea",
+          "three months"
+        ],
+        "optionsBank": [
+          "Amenorrhea",
+          "three months",
+          "Osteogenesis",
+          "two weeks",
+          "Hyperplasia"
+        ],
+        "hint": "Match the menstrual condition and its diagnostic duration threshold."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why a female athlete starting a resistance training program centered on squats, cleans, and snatches might experience rapid strength gains before noticeable trunk and leg hypertrophy appears.",
+        "model": "Women can increase strength at the same relative rate as men or faster—partly due to lower average baseline neuromuscular levels—and neural adaptations play a major early role. Additionally, the textbook notes that movement complexity influences hypertrophy timing: complex multijoint exercises like the squat, clean and jerk, and snatch require a relatively longer neural adaptation period than single-joint exercises (such as the biceps curl), which can delay measurable muscle hypertrophy in the trunk and legs even as strength improves.",
+        "criteria": [
+          "Explains rapid early relative strength gains via lower baseline neuromuscular levels and neural adaptations.",
+          "Notes that complex multijoint lifts (squat, clean and jerk, snatch) require a longer neural adaptation period than single-joint lifts.",
+          "Connects this longer neural phase to delayed observable hypertrophy in the trunk and legs."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A female cross-country runner performs high-volume training alongside resistance exercise but reports skipping meals and missing her menstrual period for four months. Identify her clinical risk, its endocrine mechanism, and appropriate management steps.",
+        "model": "Missing a menstrual cycle for more than three months indicates amenorrhea, a hallmark of the female athlete triad (interrelationships among energy availability, menstrual function, and bone mineral density). Low energy availability from high training expenditure and insufficient intake (including inadequate calories, calcium, vitamin D, and protein) reduces pituitary luteinizing hormone (LH) secretion frequency, suppressing reproductive function and increasing the risk of osteoporosis, bone stress fractures, endocrine/GI complications, and performance decrements. Management requires ensuring nutritional intake supports training and referring her to a qualified registered sport dietician and medical professionals to evaluate energy balance and potential disordered eating.",
+        "criteria": [
+          "Identifies amenorrhea (>3 months) and the female athlete triad components.",
+          "Explains reduced pituitary LH secretion frequency and risks of osteoporosis, stress fractures, and performance loss.",
+          "Recommends nutritional support (energy, calcium, vitamin D, protein) and referral to a registered sport dietician and medical professional."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Because skeletal muscle physiology and sport-involved muscle groups are the same in men and women, what is the only real difference in resistance training program design between sexes?",
+        "opts": [
+          "Women must avoid multijoint free-weight lifts.",
+          "The amount of absolute resistance used, scaled to individual strength capabilities.",
+          "Women should perform only single-joint machine exercises.",
+          "Men require rest periods while women do not."
+        ],
+        "correct": 1,
+        "rationale": "Because muscle physiology and involved muscle groups are identical across sexes, the only real difference between programs for men and women is generally the amount of absolute resistance used for a given exercise, based on individual strength capabilities."
+      },
+      {
+        "id": 2,
+        "q": "Which textbook benchmark demonstrates the upper-body and whole-body strength potential of resistance-trained female athletes?",
+        "opts": [
+          "Elite female gymnasts performing 40 pull-ups and competitive female weightlifters cleaning and jerking over 2x body weight",
+          "Female athletes restricting lifting to 5-pound dumbbells",
+          "Women achieving maximal strength only through endurance running",
+          "Female lifters avoiding overhead lifts after puberty"
+        ],
+        "correct": 0,
+        "rationale": "The textbook cites observations that elite female gymnasts can perform 40 pull-ups and competitive female weightlifters can clean and jerk more than two times their body weight."
+      },
+      {
+        "id": 3,
+        "q": "What practical programming adjustment is recommended for women who have difficulty performing multijoint free-weight exercises (e.g., snatches and cleans) due to upper-body strength limitations?",
+        "opts": [
+          "Eliminate all upper-body exercises permanently.",
+          "Add one or two upper-body exercises or one or two extra sets.",
+          "Replace all lifting with static stretching.",
+          "Train only the lower body year-round."
+        ],
+        "correct": 1,
+        "rationale": "The textbook notes that adding one or two upper-body exercises or one or two extra sets may benefit women who struggle with multijoint free-weight exercises due to upper-body strength limitations."
+      },
+      {
+        "id": 4,
+        "q": "How much more likely are female athletes (particularly in soccer and basketball) to incur an anterior cruciate ligament (ACL) tear compared with male players?",
+        "opts": [
+          "2 times more likely",
+          "4 times more likely",
+          "6 times more likely",
+          "10 times more likely"
+        ],
+        "correct": 2,
+        "rationale": "According to multiple reports cited in Section 7.2, female athletes are six times more likely to incur an ACL tear than male players, with over 15,000 debilitating knee injuries estimated annually in female intercollegiate athletes."
+      },
+      {
+        "id": 5,
+        "q": "What is believed to be the MOST significant contributing factor to heightened ACL injury risk in female athletes?",
+        "opts": [
+          "Use of wrist wraps during weightlifting",
+          "A neuromuscular deficiency leading to abnormal biomechanics (increased dynamic knee valgus upon ground contact)",
+          "Excessive upper-body muscle mass",
+          "Training with heavy multijoint lifts before puberty"
+        ],
+        "correct": 1,
+        "rationale": "While anatomical and hormonal factors may contribute, the textbook states that the most significant contributing factor is a neuromuscular deficiency, which leads to abnormal biomechanics—specifically increased dynamic knee valgus upon contact with the ground."
+      },
+      {
+        "id": 6,
+        "q": "How do most ACL injuries occur in female athletes?",
+        "opts": [
+          "Direct helmet-to-knee collisions only",
+          "Noncontact mechanisms such as deceleration, lateral pivoting, or landing",
+          "Slow walking between drills",
+          "Isometric upper-body pressing"
+        ],
+        "correct": 1,
+        "rationale": "Most ACL injuries in female athletes occur from noncontact mechanisms, such as deceleration, lateral pivoting, or landing."
+      },
+      {
+        "id": 7,
+        "q": "When is preparatory conditioning recommended to optimize training adaptations and reduce ACL injury risk in females?",
+        "opts": [
+          "Only after an athlete sustains her first knee injury",
+          "Before puberty, through a well-balanced program of resistance, plyometrics, agility, and balance training",
+          "Only during the senior year of college",
+          "Exclusively after age 25"
+        ],
+        "correct": 1,
+        "rationale": "Evidence suggests that youth should participate in preparatory conditioning before puberty to optimize training adaptations and enhance neuromuscular control of the knee joint before sport participation."
+      },
+      {
+        "id": 8,
+        "q": "Which warm-up strategy is explicitly recommended in the ACL injury-reduction sidebar?",
+        "opts": [
+          "Skip warm-ups to preserve energy for cutting drills.",
+          "Perform only passive static stretching before explosive jumping.",
+          "Precede every session with a general dynamic warm-up and a specific warm-up targeting key groups such as the posterior chain.",
+          "Use only upper-body aerobic ergometry before lower-body plyometrics."
+        ],
+        "correct": 2,
+        "rationale": "The sidebar recommends preceding every exercise session with a general dynamic warm-up and a specific warm-up using movements resembling the activity and activating key muscle groups (e.g., posterior chain muscle groups)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which benefits do snatches, cleans, and derivative weightlifting movements provide for female athletes? (Select all that apply)",
+        "opts": [
+          "Large-muscle-mass, multijoint strength adaptations that transfer well to sport and recreation",
+          "Relatively high caloric cost that aids maintenance of healthy body composition",
+          "Complete elimination of all upper-body training needs without progression",
+          "Development of total-body power and coordination"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Snatches, cleans, and derivatives train large muscle mass through multijoint movements that transfer well to sport and carry a relatively high caloric cost supporting healthy body composition. However, women with upper-body strength limitations may still benefit from adding 1–2 extra upper-body exercises or sets."
+      },
+      {
+        "id": 2,
+        "q": "Which potential causative factors have been proposed to contribute to higher ACL injury rates in female athletes? (Select all that apply)",
+        "opts": [
+          "Neuromuscular deficiency causing dynamic knee valgus",
+          "Joint laxity, limb alignment, notch dimensions, and ligament size",
+          "Hormonal changes, shoe–surface interaction, and use of ankle braces",
+          "Skill level and training deficiencies"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 7.2 lists joint laxity, limb alignment, notch dimensions, ligament size, body movement, shoe–surface interaction, skill level, hormonal changes, ankle braces, and training deficiencies—with neuromuscular deficiency causing dynamic knee valgus identified as the most significant factor."
+      },
+      {
+        "id": 3,
+        "q": "Which training modalities should be included in a well-balanced ACL risk-reduction conditioning program for female athletes? (Select all that apply)",
+        "opts": [
+          "Resistance training",
+          "Plyometric training",
+          "Speed, agility, and balance training",
+          "Flexibility training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 7.2 and its ACL sidebar emphasize a year-round, periodized program combining resistance, plyometric, speed and agility, balance, and flexibility training."
+      },
+      {
+        "id": 4,
+        "q": "Which strategies appear in the Section 7.2 sidebar 'How Can Female Athletes Reduce Their Risk of ACL Injury?' (Select all that apply)",
+        "opts": [
+          "Preparticipation screening by a sports medicine physician with musculoskeletal testing",
+          "Teaching and repeatedly demonstrating correct jumping, landing, twisting, and cutting mechanics",
+          "Providing augmented feedback during training sessions",
+          "Recommending appropriate clothing and footwear during practices and games"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four strategies are explicitly listed in the ACL injury-reduction sidebar alongside year-round periodized conditioning, dynamic/specific posterior-chain warm-ups, and early childhood injury-prevention participation."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Because muscle physiology differs fundamentally between men and women, women require completely different exercise selections than men.",
+        "ans": false,
+        "feedback": "False. Because physiological muscle characteristics and sport-involved muscle groups are the same for men and women, the only real program difference is generally the amount of absolute resistance used."
+      },
+      {
+        "id": 2,
+        "q": "Over 15,000 debilitating knee injuries are estimated to occur annually in female intercollegiate athletes.",
+        "ans": true,
+        "feedback": "True. Based on reports that females are six times more likely to incur an ACL tear than males, observers suggest over 15,000 debilitating knee injuries can occur in female intercollegiate athletes in a given year."
+      },
+      {
+        "id": 3,
+        "q": "Most ACL injuries in female athletes result from direct contact collisions rather than noncontact movements.",
+        "ans": false,
+        "feedback": "False. Most ACL injuries in female athletes occur from noncontact mechanisms such as deceleration, lateral pivoting, or landing."
+      },
+      {
+        "id": 4,
+        "q": "Adequate energy intake, quality protein, and healthy fat consumption support optimal training adaptations in female athletes alongside neuromuscular conditioning.",
+        "ans": true,
+        "feedback": "True. Section 7.2 highlights the importance of consuming adequate energy, quality protein, and healthy fats within a well-rounded diet to optimize training adaptations."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Female athletes are **six times** more likely to tear an anterior cruciate ligament than male players, most commonly via **noncontact** mechanisms like deceleration, pivoting, or landing.",
+        "targets": [
+          "six times",
+          "noncontact"
+        ],
+        "optionsBank": [
+          "six times",
+          "noncontact",
+          "two times",
+          "collision-only",
+          "isometric"
+        ],
+        "hint": "Recall the female-to-male ACL risk multiplier and the primary injury mechanism."
+      },
+      {
+        "id": 2,
+        "statement": "The most significant contributor to female ACL injury risk is a **neuromuscular deficiency** that produces increased **dynamic knee valgus** upon ground contact.",
+        "targets": [
+          "neuromuscular deficiency",
+          "dynamic knee valgus"
+        ],
+        "optionsBank": [
+          "neuromuscular deficiency",
+          "dynamic knee valgus",
+          "high testosterone",
+          "muscle quality",
+          "hyperplasia"
+        ],
+        "hint": "Identify the motor-control deficit and the resulting inward knee collapse."
+      },
+      {
+        "id": 3,
+        "statement": "Adding one or two **upper body** exercises or extra sets helps women who struggle with multijoint lifts, while snatches and cleans carry a high **caloric cost**.",
+        "targets": [
+          "upper body",
+          "caloric cost"
+        ],
+        "optionsBank": [
+          "upper body",
+          "caloric cost",
+          "single-joint",
+          "diaphysis",
+          "amenorrhea"
+        ],
+        "hint": "Match the targeted strength region and metabolic benefit of Olympic lifts."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A coach argues that female basketball players should avoid heavy squats and cleans and instead do light high-repetition isolation exercises. Critique this approach using Section 7.2.",
+        "model": "Because the physiological characteristics of skeletal muscle and the muscle groups used in sport do not differ between sexes, women's resistance programs do not need to differ fundamentally from men's—only absolute loads scale to individual capability. Heavy multijoint exercises such as squats, cleans, snatches, and derivatives transfer well to sport, carry a high caloric cost supporting healthy body composition, and stimulate osteogenesis to protect bone mineral density. Where upper-body strength limits full/partial cleans or snatches, coaches should add one or two upper-body exercises or extra sets rather than eliminating multijoint training.",
+        "criteria": [
+          "Explains that muscle physiology is identical across sexes and only absolute resistance scales.",
+          "Notes the sport transfer, caloric cost, and osteogenic benefits of multijoint lifts (squats, cleans, snatches).",
+          "Recommends adding 1–2 upper-body exercises or sets if upper-body strength limits Olympic lift execution."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline an evidence-based ACL injury-reduction program for a female soccer team based on Section 7.2 and its sidebar.",
+        "model": "Female athletes are six times more likely to suffer ACL tears—mostly via noncontact deceleration, lateral pivoting, or landing—driven primarily by neuromuscular deficiency causing increased dynamic knee valgus upon ground contact. An effective program should begin with preparticipation screening by a sports medicine physician, year-round periodized conditioning combining resistance, plyometric, speed/agility, balance, and flexibility training (ideally initiated before puberty), general dynamic and specific posterior-chain warm-ups before every session, repeated mastery of jumping/landing/twisting/cutting mechanics with augmented coaching feedback, appropriate footwear/clothing, and adequate energy, protein, and healthy fat intake.",
+        "criteria": [
+          "Identifies noncontact mechanisms and neuromuscular deficiency / dynamic knee valgus as the primary target.",
+          "Includes physician screening, year-round multimodal conditioning (resistance, plyometrics, agility, balance, flexibility), and early initiation.",
+          "Specifies posterior-chain specific warm-ups, movement mechanics mastery with augmented feedback, and proper footwear/nutrition."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When an acute bout of resistance exercise increases blood hormone concentrations, what happens to the probability of hormone–receptor interaction?",
+        "opts": [
+          "It is completely eliminated",
+          "It might be greater",
+          "It decreases by half regardless of training status",
+          "It becomes independent of target-cell receptors"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 states that when exercise acutely increases blood concentrations of hormones, the probability of interaction with receptors might be greater, provided the target function is not already near a genetic maximum."
+      },
+      {
+        "id": 2,
+        "q": "Why might a skeletal muscle cell that has already reached its maximum size with long-term training fail to add further protein despite endogenous hormonal signals?",
+        "opts": [
+          "The cell permanently stops transcribing all DNA",
+          "Receptors are not as sensitive to increased hormonal exposure when close to a genetic maximum",
+          "Blood flow to the muscle fiber ceases completely",
+          "Endogenous hormones are converted into exogenous drugs"
+        ],
+        "correct": 1,
+        "rationale": "When a physiological function is already close to a genetic maximum (with little adaptive potential left), the receptor is not as sensitive to increased hormonal exposure, so a maximally sized muscle cell may not respond to endogenous signals for further protein accretion."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following is cited in Section 4.6 as a disease example in which chronically elevated resting hormone levels can cause receptor desensitization?",
+        "opts": [
+          "Osteoporosis",
+          "Type 2 diabetes mellitus",
+          "Iron-deficiency anemia",
+          "Exercise-induced asthma"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 explicitly identifies type 2 diabetes mellitus (alongside exogenous drug use) as an example where chronically elevated resting hormone levels can lead to receptor desensitization (decreased affinity)."
+      },
+      {
+        "id": 4,
+        "q": "In Section 4.6, what does the term 'receptor desensitization' specifically refer to?",
+        "opts": [
+          "Increased synthesis of hormone-binding proteins in the liver",
+          "Decreased affinity of a receptor for a hormone",
+          "Accelerated passive diffusion across the sarcolemma",
+          "Complete destruction of the cell nucleus"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 defines receptor desensitization parenthetically as decreased affinity to a hormone, developing when resting hormone levels are chronically elevated due to disease or exogenous drug use."
+      },
+      {
+        "id": 5,
+        "q": "What is the current scientific status regarding how and when reduced receptor sensitivity to hormonal increases occurs in human skeletal muscle?",
+        "opts": [
+          "It occurs at exactly 12 weeks in all lifters",
+          "It has not been fully established",
+          "It is solely caused by aerobic endurance training",
+          "It only happens in cardiac muscle, not skeletal muscle"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 explicitly notes that how and when this reduction in receptor sensitivity to hormonal increases occurs in human muscle has not been fully established."
+      },
+      {
+        "id": 6,
+        "q": "According to Section 4.6, what ultimately limits increases in skeletal muscle size?",
+        "opts": [
+          "Resting heart rate",
+          "Genetic predisposition",
+          "Dietary sodium intake",
+          "Circulating SHBG concentration alone"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 states directly that genetic predisposition ultimately limits increases in muscle size."
+      },
+      {
+        "id": 7,
+        "q": "Because adaptations to heavy resistance exercise are typically anabolic, what are the associated recovery mechanisms related to?",
+        "opts": [
+          "Reductions in muscle fiber cross-sectional area",
+          "Increases in the size of muscle cells",
+          "Elimination of all inflammatory cells",
+          "Permanent suppression of protein synthesis"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 explains that because adaptations to heavy resistance exercise typically are anabolic, the recovery mechanisms involved are related to increases in the size of muscle cells."
+      },
+      {
+        "id": 8,
+        "q": "What can errors in exercise prescriptions produce regarding hormonal mechanisms?",
+        "opts": [
+          "Unlimited hypertrophy beyond genetic predisposition",
+          "A greater catabolic effect or a lack of an anabolic effect",
+          "Permanent immunity to receptor desensitization",
+          "Conversion of type 2 diabetes mellitus into an anabolic state"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 states that errors in exercise prescriptions can result in a greater catabolic effect or a lack of an anabolic effect (an ineffective exercise program), adversely affecting cellular development or minimally activating hypertrophy mechanisms."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following can cause chronically elevated resting hormone levels that lead to receptor desensitization (decreased affinity)? (Select all that apply)",
+        "opts": [
+          "Disease such as type 2 diabetes mellitus",
+          "Exogenous drug use",
+          "A single 5-minute dynamic warm-up",
+          "Normal post-exercise hydration",
+          "Passive stretching of the hamstring"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Section 4.6 specifies that receptor desensitization (decreased affinity) can develop when resting hormone levels are chronically elevated due to disease (e.g., type 2 diabetes mellitus) or exogenous drug use."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe hormonal responses when a muscle cell approaches its genetic maximum? (Select all that apply)",
+        "opts": [
+          "Very little adaptive potential remains",
+          "The receptor is not as sensitive to increased hormonal exposure",
+          "The muscle cell may not be sensitive to endogenous hormonal signals for further protein accretion",
+          "Receptor affinity automatically doubles to overcome the genetic ceiling",
+          "Endogenous hormones bypass receptors entirely"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Near a genetic maximum, little adaptive potential is left, receptors are less sensitive to increased hormonal exposure, and a maximally sized muscle cell may not respond to endogenous signals to stimulate further protein accretion."
+      },
+      {
+        "id": 3,
+        "q": "What are the potential consequences of errors in exercise prescriptions according to Section 4.6? (Select all that apply)",
+        "opts": [
+          "A greater catabolic effect",
+          "A lack of an anabolic effect (ineffective exercise program)",
+          "Adverse effects on cellular development",
+          "Minimal activation of mechanisms that augment hypertrophy",
+          "Immediate restoration of maximal receptor sensitivity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.6 notes that exercise prescription errors can cause a greater catabolic effect or lack of an anabolic effect, resulting in hormonal mechanisms adversely affecting cellular development or minimally activating hypertrophy-augmenting mechanisms."
+      },
+      {
+        "id": 4,
+        "q": "Which factors govern hormonal interactions with skeletal muscle tissue in Part 1 of Section 4.6? (Select all that apply)",
+        "opts": [
+          "Acute exercise-induced increases in blood hormone concentrations",
+          "Proximity of the physiological function to a genetic maximum",
+          "Typically anabolic recovery mechanisms supporting muscle cell size",
+          "Absence of errors in exercise prescription",
+          "Exclusive reliance on aerobic endurance training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four of the first options represent the core factors in the first paragraph of Section 4.6; aerobic endurance training is not listed as a driver of these anabolic resistance-exercise mechanisms."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "When exercise acutely increases blood hormone concentrations, a muscle cell near its genetic maximum becomes more sensitive to endogenous hormonal exposure.",
+        "ans": false,
+        "feedback": "False. When the physiological function is already close to a genetic maximum (with little adaptive potential left), the receptor is not as sensitive to increased hormonal exposure."
+      },
+      {
+        "id": 2,
+        "q": "Receptor desensitization (decreased affinity) can develop when resting hormone levels are chronically elevated due to type 2 diabetes mellitus or exogenous drug use.",
+        "ans": true,
+        "feedback": "True. Section 4.6 explicitly cites both disease (e.g., type 2 diabetes mellitus) and exogenous drug use as causes of chronically elevated resting hormone levels leading to receptor desensitization."
+      },
+      {
+        "id": 3,
+        "q": "Scientists have already fully established the exact mechanism and timing of reduced receptor sensitivity in human muscle.",
+        "ans": false,
+        "feedback": "False. Section 4.6 states that how and when this reduction in receptor sensitivity to hormonal increases occurs in human muscle has not been fully established."
+      },
+      {
+        "id": 4,
+        "q": "Errors in exercise prescriptions can lead to hormonal mechanisms that either adversely affect cellular development or minimally activate hypertrophy-augmenting mechanisms.",
+        "ans": true,
+        "feedback": "True. Exercise prescription errors can produce a greater catabolic effect or an ineffective program lacking an anabolic effect."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "If a physiological function is already close to a **genetic maximum** with little adaptive potential left, the **receptor** is not as sensitive to increased hormonal exposure.",
+        "targets": [
+          "genetic maximum",
+          "receptor"
+        ],
+        "optionsBank": [
+          "genetic maximum",
+          "receptor",
+          "sarcomere",
+          "exogenous drug",
+          "motor unit"
+        ],
+        "hint": "Think about the biological ceiling that limits adaptive potential and the cellular structure that senses hormones."
+      },
+      {
+        "id": 2,
+        "statement": "Chronically elevated resting hormone levels due to **type 2 diabetes mellitus** or **exogenous drug use** can cause receptor desensitization, defined as decreased affinity.",
+        "targets": [
+          "type 2 diabetes mellitus",
+          "exogenous drug use"
+        ],
+        "optionsBank": [
+          "type 2 diabetes mellitus",
+          "exogenous drug use",
+          "neural activation",
+          "anabolic recovery",
+          "training level"
+        ],
+        "hint": "Identify the two causes of chronically elevated resting hormone levels named in Section 4.6."
+      },
+      {
+        "id": 3,
+        "statement": "Errors in **exercise prescriptions** can result in a greater **catabolic** effect or a lack of an anabolic effect, producing an ineffective exercise program.",
+        "targets": [
+          "exercise prescriptions",
+          "catabolic"
+        ],
+        "optionsBank": [
+          "exercise prescriptions",
+          "catabolic",
+          "genetic predisposition",
+          "intracrine",
+          "permissive"
+        ],
+        "hint": "Consider what programming mistakes do to the balance between tissue building and breakdown."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A veteran powerlifter with 12 years of consistent heavy resistance training notices minimal additional muscle hypertrophy despite normal acute post-workout hormone elevations. Using Section 4.6, explain why this occurs.",
+        "model": "When a muscle cell has already reached its maximum size through long-term training, it is operating close to its genetic maximum with little adaptive potential remaining. Even though acute exercise increases blood hormone concentrations—which normally raises the probability of receptor interaction—the receptors become less sensitive to increased hormonal exposure. Consequently, the muscle cell is less responsive to endogenous hormonal signals for further protein accretion, and genetic predisposition ultimately limits additional increases in muscle size.",
+        "criteria": [
+          "Explains that acute hormone elevations normally raise receptor interaction probability",
+          "Identifies proximity to a genetic maximum and reduced adaptive potential",
+          "States that receptors become less sensitive to endogenous hormonal signals for further protein accretion",
+          "Notes that genetic predisposition ultimately limits increases in muscle size"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the hormonal outcomes of properly prescribed heavy resistance training versus an exercise prescription containing programming errors.",
+        "model": "Because adaptations to heavy resistance exercise are typically anabolic, a properly designed program engages recovery mechanisms that support increases in the size of muscle cells. By contrast, errors in exercise prescriptions can produce a greater catabolic effect or a lack of an anabolic effect (an ineffective exercise program). As a result, hormonal mechanisms can adversely affect cellular development or only minimally activate the mechanisms that augment hypertrophy.",
+        "criteria": [
+          "States that heavy resistance training adaptations are typically anabolic and support increased muscle cell size",
+          "Identifies that exercise prescription errors can cause a greater catabolic effect or lack of an anabolic effect",
+          "Explains that cellular development is adversely affected or hypertrophy mechanisms are minimally activated"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 4.6, what stimulates exercise-induced skeletal muscle hypertrophy?",
+        "opts": [
+          "A single isolated endocrine gland secretion",
+          "The combination of many different mechanisms, including molecular signaling and hormones",
+          "Complete absence of neural drive to muscle fibers",
+          "Exclusively passive mechanical stretching without contraction"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 states that the combination of many different mechanisms is thought to stimulate exercise-induced hypertrophy, and molecular signaling including hormones is involved with this process."
+      },
+      {
+        "id": 2,
+        "q": "How does neural activation of muscle fibers directly affect hormonal signaling in skeletal muscle?",
+        "opts": [
+          "It destroys cytosolic hormone receptors",
+          "It increases the hormone binding affinity of receptors in muscle",
+          "It prevents hormones from leaving the bloodstream",
+          "It eliminates the need for target-cell receptors"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 states explicitly that neural activation of muscle fibers increases hormone binding affinity of receptors in muscle, thereby augmenting anabolic processes."
+      },
+      {
+        "id": 3,
+        "q": "How does the integration of the nervous system and hormonal mechanisms compare across training statuses?",
+        "opts": [
+          "It is identical in trained and untrained people",
+          "It is different in trained and untrained people",
+          "It exists only in untrained people",
+          "It disappears completely after 4 weeks of training"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 notes that the integration of the nervous system and the various hormonal mechanisms is different in trained and untrained people."
+      },
+      {
+        "id": 4,
+        "q": "Which hormone is specifically cited in Section 4.6 as mediating hypertrophy mechanisms that are not fully operational in both sexes or at all ages?",
+        "opts": [
+          "Insulin",
+          "Testosterone",
+          "Calcitonin",
+          "Oxytocin"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 states that certain hormonal mechanisms for exercise-induced hypertrophy, such as those mediated by testosterone, are not fully operational in both sexes or at all ages."
+      },
+      {
+        "id": 5,
+        "q": "What overall effect do neural factors have on hormonal and molecular signaling in skeletal muscle?",
+        "opts": [
+          "They block all anabolic pathways",
+          "They provide important signals to skeletal muscle and can augment anabolic processes",
+          "They operate only in smooth muscle",
+          "They convert testosterone into cortisol"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 explains that hormonal/molecular signaling is influenced by neural factors that provide important signals to skeletal muscle and thus can augment anabolic processes."
+      },
+      {
+        "id": 6,
+        "q": "Which set of variables accounts for the differential effects of hormonal mechanisms described in Section 4.6?",
+        "opts": [
+          "Only hydration status and ambient temperature",
+          "Program design, training level, sex, age, genetic predisposition, and adaptation potential",
+          "Only height and shoe size",
+          "Exclusively resting blood pressure and lung volume"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 lists all six modifiers: program design, training level, sex, age, genetic predisposition, and adaptation potential."
+      },
+      {
+        "id": 7,
+        "q": "What does the wide array of hormonal mechanisms with differential effects provide for skeletal muscle?",
+        "opts": [
+          "A single rigid pathway that works identically for everyone",
+          "Myriad possible adaptation strategies for the maintenance or improvement of muscle size and strength",
+          "Guaranteed hypertrophy regardless of training stimulus",
+          "Complete independence from program design"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 concludes that this wide array of hormonal mechanisms provides myriad possible adaptation strategies for the maintenance or improvement of muscle size and strength."
+      },
+      {
+        "id": 8,
+        "q": "If a hormonal mechanism mediated by testosterone is not fully operational in a given population (due to sex or age), what does Section 4.6 imply?",
+        "opts": [
+          "That population cannot maintain or improve muscle size or strength",
+          "Other hormonal and non-hormonal mechanisms provide alternative adaptation strategies",
+          "Neural activation no longer affects receptor binding affinity",
+          "Program design has no effect on adaptation"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.6 emphasizes that a combination of many different mechanisms stimulates hypertrophy and that a wide array of hormonal mechanisms with differential effects provides myriad possible adaptation strategies for maintaining or improving muscle size and strength."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are listed in Section 4.6 as factors that create differential effects across hormonal mechanisms? (Select all that apply)",
+        "opts": [
+          "Program design",
+          "Training level",
+          "Sex and age",
+          "Genetic predisposition and adaptation potential",
+          "Shoe brand and gym lighting"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.6 explicitly lists program design, training level, sex, age, genetic predisposition, and adaptation potential as the factors driving differential hormonal effects."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe neural–hormonal interactions in Section 4.6? (Select all that apply)",
+        "opts": [
+          "Neural factors provide important signals to skeletal muscle that can augment anabolic processes",
+          "Neural activation of muscle fibers increases hormone binding affinity of receptors in muscle",
+          "The integration of the nervous system and hormonal mechanisms differs in trained and untrained people",
+          "Neural activation eliminates the role of molecular signaling in hypertrophy",
+          "Nervous system integration is identical across all training levels"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Neural factors augment anabolic processes, neural activation increases muscle receptor hormone binding affinity, and nervous system–hormonal integration differs between trained and untrained individuals."
+      },
+      {
+        "id": 3,
+        "q": "Which statements are true regarding testosterone-mediated hypertrophy mechanisms in Section 4.6? (Select all that apply)",
+        "opts": [
+          "They represent one of several hormonal mechanisms involved in exercise-induced hypertrophy",
+          "They are not fully operational in both sexes",
+          "They are not fully operational at all ages",
+          "They are the sole mechanism capable of producing muscle strength gains",
+          "They operate identically in prepubertal children, young men, and older women"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.6 states that certain hormonal mechanisms for exercise-induced hypertrophy, such as those mediated by testosterone, are not fully operational in both sexes or at all ages, while other adaptation strategies exist."
+      },
+      {
+        "id": 4,
+        "q": "What outcomes are supported by the myriad adaptation strategies arising from differential hormonal mechanisms? (Select all that apply)",
+        "opts": [
+          "Maintenance of muscle size",
+          "Improvement of muscle size",
+          "Maintenance of muscle strength",
+          "Improvement of muscle strength",
+          "Elimination of genetic predisposition limits"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.6 concludes that the wide array of hormonal mechanisms provides myriad possible adaptation strategies for the maintenance or improvement of muscle size and strength."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Neural activation of muscle fibers increases the hormone binding affinity of receptors in skeletal muscle.",
+        "ans": true,
+        "feedback": "True. Section 4.6 states that neural activation of muscle fibers increases hormone binding affinity of receptors in muscle, augmenting anabolic processes."
+      },
+      {
+        "id": 2,
+        "q": "The integration of the nervous system and hormonal mechanisms is identical in trained and untrained individuals.",
+        "ans": false,
+        "feedback": "False. Section 4.6 explicitly notes that the integration of the nervous system and the various hormonal mechanisms is different in trained and untrained people."
+      },
+      {
+        "id": 3,
+        "q": "Testosterone-mediated mechanisms for exercise-induced hypertrophy are fully operational in both sexes and at all ages.",
+        "ans": false,
+        "feedback": "False. Section 4.6 states that certain hormonal mechanisms for exercise-induced hypertrophy, such as those mediated by testosterone, are not fully operational in both sexes or at all ages."
+      },
+      {
+        "id": 4,
+        "q": "A combination of many different mechanisms—including molecular signaling and hormones—stimulates exercise-induced hypertrophy.",
+        "ans": true,
+        "feedback": "True. Section 4.6 emphasizes that the combination of many different mechanisms is thought to stimulate exercise-induced hypertrophy, with molecular signaling including hormones involved."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Neural activation of muscle fibers increases the **hormone binding affinity** of **receptors** in skeletal muscle, augmenting anabolic processes.",
+        "targets": [
+          "hormone binding affinity",
+          "receptors"
+        ],
+        "optionsBank": [
+          "hormone binding affinity",
+          "receptors",
+          "catabolic breakdown",
+          "exogenous drugs",
+          "type 2 diabetes mellitus"
+        ],
+        "hint": "Recall what neural activation changes at the muscle receptor level."
+      },
+      {
+        "id": 2,
+        "statement": "The integration of the **nervous system** and various **hormonal mechanisms** is different in trained and untrained people.",
+        "targets": [
+          "nervous system",
+          "hormonal mechanisms"
+        ],
+        "optionsBank": [
+          "nervous system",
+          "hormonal mechanisms",
+          "immune cells",
+          "skeletal levers",
+          "binding proteins"
+        ],
+        "hint": "Identify the two integrated systems compared between trained and untrained people."
+      },
+      {
+        "id": 3,
+        "statement": "Certain hormonal mechanisms for exercise-induced hypertrophy, such as those mediated by **testosterone**, are not fully operational in both **sexes** or at all ages.",
+        "targets": [
+          "testosterone",
+          "sexes"
+        ],
+        "optionsBank": [
+          "testosterone",
+          "sexes",
+          "insulin",
+          "muscle fibers",
+          "sarcomeres"
+        ],
+        "hint": "Think of the anabolic hormone cited in Section 4.6 whose hypertrophy pathway varies across demographic groups."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how neural factors interact with hormonal signaling in skeletal muscle during resistance training, and how this differs by training status.",
+        "model": "Exercise-induced hypertrophy is stimulated by a combination of many mechanisms, including molecular and hormonal signaling that is directly influenced by neural factors. Neural factors deliver signals to skeletal muscle that augment anabolic processes; specifically, neural activation of muscle fibers increases the hormone binding affinity of receptors in muscle. Furthermore, the integration between the nervous system and various hormonal mechanisms differs between trained and untrained individuals.",
+        "criteria": [
+          "Notes that neural factors provide signals to skeletal muscle that augment anabolic processes",
+          "Identifies that neural activation of muscle fibers increases hormone binding affinity of muscle receptors",
+          "States that nervous system and hormonal integration differs between trained and untrained people"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why can athletes of different sexes, ages, and training levels still achieve meaningful improvements in muscle size and strength even when specific hormonal pathways like testosterone are not fully operational?",
+        "model": "Although certain hormonal mechanisms for exercise-induced hypertrophy (such as those mediated by testosterone) are not fully operational in both sexes or at all ages, hypertrophy is driven by a combination of many different mechanisms. A wide array of hormonal mechanisms—producing differential effects based on program design, training level, sex, age, genetic predisposition, and adaptation potential—provides myriad possible adaptation strategies for maintaining or improving muscle size and strength.",
+        "criteria": [
+          "Acknowledges that testosterone-mediated hypertrophy mechanisms are not fully operational in both sexes or at all ages",
+          "Explains that hypertrophy relies on a combination of many different mechanisms",
+          "Lists key differential modifiers (program design, training level, sex, age, genetic predisposition, adaptation potential) providing myriad adaptation strategies"
+        ]
+      }
+    ]
+  }
+}

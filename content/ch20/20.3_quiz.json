@@ -1,0 +1,1344 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Table 20.4, what is the recommended intensity for long, slow distance (LSD) training?",
+        "opts": [
+          "Approximately 70% of VO2max (about 80% of maximum heart rate)",
+          "At the lactate threshold (at or slightly above race pace)",
+          "Close to 100% of VO2max",
+          "Greater than 100% of VO2max"
+        ],
+        "correct": 0,
+        "rationale": "LSD training is prescribed at approximately 70% of VO2max (about 80% of MHR). Lactate threshold corresponds to pace/tempo, close to VO2max corresponds to interval training, and greater than VO2max corresponds to HIIT."
+      },
+      {
+        "id": 2,
+        "q": "In the context of LSD training, what does the term 'slow' specifically indicate?",
+        "opts": [
+          "A walking pace below 50% of resting heart rate",
+          "A training pace slower than typical competition race pace",
+          "A cadence that produces anaerobic glycolytic fatigue",
+          "A recovery jog strictly under 15 minutes"
+        ],
+        "correct": 1,
+        "rationale": "The textbook notes that 'slow' in LSD refers to a pace slower than typical race pace, performed at ~70% VO2max where the athlete can converse without undue respiratory distress."
+      },
+      {
+        "id": 3,
+        "q": "What is the typical duration and distance guideline for a single LSD training session?",
+        "opts": [
+          "10 to 15 minutes at race distance",
+          "20 to 30 minutes at or above race pace",
+          "Greater than race distance, or 30 minutes to 2 hours",
+          "3 to 5 minutes with a 1:1 work-to-rest ratio"
+        ],
+        "correct": 2,
+        "rationale": "In an LSD session, training distance should exceed race distance or last approximately 30 minutes to 2 hours. Twenty to 30 minutes describes steady pace/tempo, and 3 to 5 minutes describes interval training."
+      },
+      {
+        "id": 4,
+        "q": "Which subjective cue best characterizes the exercise intensity of an LSD training session?",
+        "opts": [
+          "Maximal breathlessness preventing speech",
+          "'Conversation' exercise without undue respiratory distress",
+          "Acute burning sensation from rapid lactate accumulation",
+          "Inability to sustain effort beyond 90 seconds"
+        ],
+        "correct": 1,
+        "rationale": "LSD intensity (~70% VO2max) is characterized as 'conversation' exercise, allowing the athlete to talk without undue respiratory distress."
+      },
+      {
+        "id": 5,
+        "q": "Which chronic muscle fiber type transition is associated with long-term use of LSD training?",
+        "opts": [
+          "Type I fibers shifting to Type IIx fibers",
+          "Type IIa fibers shifting to Type IIx fibers",
+          "Type IIx fibers shifting toward Type I fibers",
+          "Complete elimination of slow-twitch oxidative fibers"
+        ],
+        "correct": 2,
+        "rationale": "Chronic LSD training alters muscle metabolic characteristics and promotes an eventual shift of fast-twitch Type IIx fibers to oxidative Type I fibers."
+      },
+      {
+        "id": 6,
+        "q": "How does increased fat utilization during LSD training affect carbohydrate stores?",
+        "opts": [
+          "It accelerates muscle glycogen depletion",
+          "It spares muscle glycogen",
+          "It blocks mitochondrial oxidative capacity",
+          "It converts muscle glycogen into free fatty acids"
+        ],
+        "correct": 1,
+        "rationale": "LSD training increases the utilization of fat as a fuel, which causes a sparing of muscle glycogen stores."
+      },
+      {
+        "id": 7,
+        "q": "What is a primary physiological disadvantage of performing too much LSD training?",
+        "opts": [
+          "It excessively elevates anaerobic glycolytic enzyme activity",
+          "It fails to stimulate the neurological patterns of muscle fiber recruitment required during a race",
+          "It prevents any improvement in cardiovascular or thermoregulatory function",
+          "It reduces mitochondrial energy production"
+        ],
+        "correct": 1,
+        "rationale": "Because LSD intensity is lower than competition intensity, over-reliance on LSD fails to stimulate the neurological muscle fiber recruitment patterns needed in a race and may adapt fibers not prioritized during competition."
+      },
+      {
+        "id": 8,
+        "q": "According to Table 20.4, what is the typical weekly frequency for LSD training?",
+        "opts": [
+          "1–2 sessions per week",
+          "5–6 sessions per week",
+          "Daily double sessions",
+          "Once per month"
+        ],
+        "correct": 0,
+        "rationale": "Table 20.4 lists a frequency of 1–2 sessions per week for LSD training, as well as for pace/tempo and interval training."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are primary physiological benefits derived from LSD training? (Select all that apply)",
+        "opts": [
+          "Enhanced cardiovascular and thermoregulatory function",
+          "Improved mitochondrial energy production and skeletal muscle oxidative capacity",
+          "Increased utilization of fat as a fuel",
+          "Maximal recruitment of high-threshold Type IIx fibers at supramaximal speeds",
+          "Enhanced ability to clear lactate, improving lactate threshold intensity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "LSD enhances cardiovascular/thermoregulatory function, mitochondrial energy production, oxidative capacity, fat utilization, and lactate clearance. It does not recruit high-threshold Type IIx fibers at supramaximal speeds."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are listed in Table 20.4 as the five types of aerobic endurance training? (Select all that apply)",
+        "opts": [
+          "Long, slow distance (LSD)",
+          "Pace/tempo",
+          "Interval",
+          "High-intensity interval training (HIIT)",
+          "Fartlek"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "Table 20.4 summarizes all five aerobic endurance training types: LSD, Pace/tempo, Interval, High-intensity interval training, and Fartlek."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe the potential drawbacks of excessive LSD training? (Select all that apply)",
+        "opts": [
+          "The training intensity is lower than actual competition intensity",
+          "It does not stimulate the neurological fiber recruitment patterns required during a race",
+          "It may produce adaptations in muscle fibers not used during competition",
+          "It causes immediate severe metabolic acidosis within 30 seconds"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Excessive LSD is performed below race intensity, fails to stimulate race-specific neurological recruitment patterns, and can adapt non-competition muscle fibers. It does not cause rapid acidosis."
+      },
+      {
+        "id": 4,
+        "q": "In the sample LSD training program for a beginning marathon runner, which workouts appear alongside LSD runs during the week? (Select all that apply)",
+        "opts": [
+          "45-min Fartlek run",
+          "45-min interval run",
+          "60-min run at race pace over hills and flats",
+          "120-min LSD run",
+          "8 reps of 2-min HIIT swim"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The beginning marathon runner's sample program includes a 45-min Fartlek run, 45-min interval run, 60-min LSD run, 45-min repetition run, 60-min race-pace run over hills/flats, and 120-min LSD run. The HIIT swim belongs to the triathlete sample."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "LSD training is typically performed at an intensity of approximately 70% of VO2max, or about 80% of maximum heart rate.",
+        "ans": true,
+        "feedback": "True. The textbook defines LSD intensity as ~70% of VO2max (~80% MHR), allowing conversation without undue respiratory distress."
+      },
+      {
+        "id": 2,
+        "q": "Chronic LSD training causes Type I muscle fibers to shift into Type IIx muscle fibers.",
+        "ans": false,
+        "feedback": "False. Chronic LSD training promotes an eventual shift of fast-twitch Type IIx fibers toward oxidative Type I fibers, not the reverse."
+      },
+      {
+        "id": 3,
+        "q": "Increased fat utilization from LSD training helps spare muscle glycogen.",
+        "ans": true,
+        "feedback": "True. Enhanced fat oxidation reduces reliance on intramuscular glycogen during prolonged submaximal exercise, sparing glycogen."
+      },
+      {
+        "id": 4,
+        "q": "LSD training stimulates the exact neurological patterns of muscle fiber recruitment required during competitive racing.",
+        "ans": false,
+        "feedback": "False. Because LSD intensity is slower than race pace, it does not stimulate the specific neurological fiber recruitment patterns required during competition."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Long, slow distance (LSD) training is performed at approximately **70%** of VO2max and is characterized as **conversation** exercise.",
+        "targets": [
+          "70%",
+          "conversation"
+        ],
+        "optionsBank": [
+          "70%",
+          "conversation",
+          "95%",
+          "supramaximal",
+          "anaerobic"
+        ],
+        "hint": "Recall the intensity percentage of VO2max and the breathing cue used in LSD."
+      },
+      {
+        "id": 2,
+        "statement": "LSD training increases the utilization of **fat** as a fuel, which may cause a sparing of **muscle glycogen**.",
+        "targets": [
+          "fat",
+          "muscle glycogen"
+        ],
+        "optionsBank": [
+          "fat",
+          "muscle glycogen",
+          "creatine phosphate",
+          "lactate",
+          "protein"
+        ],
+        "hint": "Think about the substrate shift during prolonged aerobic exercise."
+      },
+      {
+        "id": 3,
+        "statement": "Chronic LSD training can lead to an eventual shift of **Type IIx** muscle fibers to **Type I** fibers.",
+        "targets": [
+          "Type IIx",
+          "Type I"
+        ],
+        "optionsBank": [
+          "Type IIx",
+          "Type I",
+          "cardiac",
+          "smooth",
+          "Type IIb"
+        ],
+        "hint": "Endurance training shifts fast glycolytic fibers toward slow oxidative fibers."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the primary physiological benefits of long, slow distance (LSD) training and why an endurance athlete should avoid relying exclusively on LSD.",
+        "model": "LSD training (~70% VO2max, 30 min to 2 hours) enhances cardiovascular and thermoregulatory function, mitochondrial energy production, skeletal muscle oxidative capacity, fat utilization (sparing muscle glycogen), and lactate clearance (improving lactate threshold), while shifting Type IIx fibers toward Type I fibers. However, because LSD pace is slower than competition pace, excessive LSD fails to stimulate the neurological muscle fiber recruitment patterns required in a race and may adapt muscle fibers not prioritized during competition.",
+        "criteria": [
+          "Identifies cardiovascular/thermoregulatory, mitochondrial, and fat-oxidation/glycogen-sparing benefits",
+          "Notes improved lactate clearance and Type IIx-to-Type I fiber shift",
+          "Explains the neurological recruitment mismatch when intensity is below race pace"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A beginning marathon runner wants to run 60 to 120 minutes at conversation pace every training day. Using the Section 20.3 guidelines, evaluate this plan.",
+        "model": "Performing only LSD every day ignores the principle that each training type induces distinct physiological responses. Table 20.4 recommends 1–2 LSD sessions per week (~30 min to 2 hours at ~70% VO2max). As shown in the sample beginning marathon program, LSD runs (60-min and 120-min) should be balanced with Fartlek, interval, repetition, and race-pace runs plus a rest day to develop race-specific neuromuscular recruitment and economy.",
+        "criteria": [
+          "Cites the 1–2 sessions/week guideline for LSD in Table 20.4",
+          "Identifies the need to incorporate other modalities (Fartlek, interval, race-pace, rest)",
+          "Explains why variety is needed for complete physiological and neuromuscular adaptation"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What physiological marker does the intensity of pace/tempo training directly correspond to?",
+        "opts": [
+          "50% of maximum heart rate",
+          "The lactate threshold",
+          "Supramaximal anaerobic capacity",
+          "Resting metabolic rate"
+        ],
+        "correct": 1,
+        "rationale": "Pace/tempo training employs an intensity at or slightly above race competition intensity, corresponding directly to the lactate threshold."
+      },
+      {
+        "id": 2,
+        "q": "Which alternative names are used in the textbook for pace/tempo training?",
+        "opts": [
+          "Speed play or Fartlek",
+          "Threshold training or aerobic–anaerobic interval training",
+          "Long, slow distance or conversation exercise",
+          "Plyometric or ballistic conditioning"
+        ],
+        "correct": 1,
+        "rationale": "Because pace/tempo intensity corresponds to the lactate threshold, it is also called threshold training or aerobic–anaerobic interval training."
+      },
+      {
+        "id": 3,
+        "q": "What is the standard duration for a steady (continuous) pace/tempo training session?",
+        "opts": [
+          "30 to 90 seconds",
+          "3 to 5 minutes",
+          "Approximately 20 to 30 minutes",
+          "90 to 120 minutes"
+        ],
+        "correct": 2,
+        "rationale": "Steady pace/tempo training is continuous exercise conducted at lactate threshold intensity for approximately 20 to 30 minutes (Table 20.4)."
+      },
+      {
+        "id": 4,
+        "q": "How is intermittent pace/tempo training (cruise intervals) structured compared to steady pace/tempo training?",
+        "opts": [
+          "Performed at a much slower pace for 2 hours",
+          "Performed at the same threshold intensity, broken into shorter intervals with brief recovery periods",
+          "Performed above VO2max with a 1:5 work-to-rest ratio",
+          "Performed exclusively uphill at maximal sprint speed"
+        ],
+        "correct": 1,
+        "rationale": "Intermittent pace/tempo training (cruise intervals or tempo intervals) uses the same lactate-threshold intensity as steady training, divided into shorter intervals with brief recovery periods."
+      },
+      {
+        "id": 5,
+        "q": "If a pace/tempo workout seems relatively easy to the athlete, what adjustment does the textbook recommend?",
+        "opts": [
+          "Increase the exercise intensity above race pace",
+          "Increase the distance rather than increasing the intensity",
+          "Eliminate recovery periods and sprint the final kilometer",
+          "Switch immediately to supramaximal HIIT"
+        ],
+        "correct": 1,
+        "rationale": "During pace/tempo training, athletes must avoid exceeding the prescribed pace; if the workout feels easy, it is better to increase the distance than to increase the intensity."
+      },
+      {
+        "id": 6,
+        "q": "What are the primary performance benefits derived from pace/tempo training?",
+        "opts": [
+          "Decreased mitochondrial density and lower capillary count",
+          "Improved running economy and increased lactate threshold",
+          "Exclusive hypertrophy of Type IIx muscle fibers",
+          "Complete reliance on fat oxidation during sprints"
+        ],
+        "correct": 1,
+        "rationale": "Pace/tempo training develops a sense of race pace, recruits competition-specific muscle fibers, improves running economy, and increases the lactate threshold."
+      },
+      {
+        "id": 7,
+        "q": "How does muscle fiber recruitment during pace/tempo training compare to competition?",
+        "opts": [
+          "It recruits completely different motor units than competition",
+          "It involves the same pattern of muscle fiber recruitment as required in competition",
+          "It recruits only Type I fibers regardless of race speed",
+          "It suppresses motor unit recruitment"
+        ],
+        "correct": 1,
+        "rationale": "Unlike LSD training, pace/tempo training involves the same pattern of muscle fiber recruitment required during actual competition."
+      },
+      {
+        "id": 8,
+        "q": "In the sample program for a beginning 50 km cyclist, how many pace/tempo rides are scheduled per week?",
+        "opts": [
+          "One 10-minute ride",
+          "Two 30-minute pace/tempo rides",
+          "Four 90-minute pace/tempo rides",
+          "Zero pace/tempo rides"
+        ],
+        "correct": 1,
+        "rationale": "The sample beginning 50 km cyclist program includes two 30-min pace/tempo rides per week (Wednesday and Saturday), matching the 1–2/week guideline in Table 20.4."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which terms are used synonymously with intermittent pace/tempo training in Section 20.3? (Select all that apply)",
+        "opts": [
+          "Tempo intervals",
+          "Cruise intervals",
+          "Threshold training",
+          "Long, slow distance",
+          "Speed play"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Intermittent pace/tempo training is also referred to as tempo intervals, cruise intervals, or threshold training. Speed play refers to Fartlek."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are key objectives and benefits of pace/tempo training? (Select all that apply)",
+        "opts": [
+          "Developing a sense of race pace",
+          "Improving energy production from both aerobic and anaerobic metabolism",
+          "Improving running economy",
+          "Increasing the lactate threshold",
+          "Recruiting the same muscle fiber pattern used in competition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five statements are explicitly identified as objectives or benefits of pace/tempo training in Section 20.3."
+      },
+      {
+        "id": 3,
+        "q": "Which rules govern the execution of pace/tempo training? (Select all that apply)",
+        "opts": [
+          "Intensity is set at or slightly above race competition intensity",
+          "Steady format lasts approximately 20 to 30 minutes continuously",
+          "Athletes should avoid exercising at a higher intensity than the prescribed pace",
+          "If the workout feels easy, increase intensity rather than distance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Intensity is at or slightly above race pace (lactate threshold), steady sessions last ~20–30 min, and athletes should avoid exceeding the prescribed pace (increase distance instead of intensity if it feels easy)."
+      },
+      {
+        "id": 4,
+        "q": "In the sample program for a beginning 50 km cyclist, which training sessions are included alongside pace/tempo rides? (Select all that apply)",
+        "opts": [
+          "60-min LSD ride",
+          "45-min Fartlek ride",
+          "45-min easy ride",
+          "90-min LSD ride"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The sample 50 km cyclist program includes a rest day, 60-min LSD ride, 45-min Fartlek ride, 30-min pace/tempo ride, 45-min easy ride, 90-min LSD ride, and 30-min pace/tempo ride."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Pace/tempo training aims to improve energy production from both aerobic and anaerobic metabolism.",
+        "ans": true,
+        "feedback": "True. Because it stresses the athlete at the lactate threshold, pace/tempo training improves energy production from both aerobic and anaerobic metabolism."
+      },
+      {
+        "id": 2,
+        "q": "If a pace/tempo workout feels relatively easy, the athlete should increase the running speed well above race pace.",
+        "ans": false,
+        "feedback": "False. The textbook specifically advises avoiding higher-than-prescribed intensity and instead increasing the distance if the workout feels easy."
+      },
+      {
+        "id": 3,
+        "q": "Intermittent pace/tempo training uses a much higher intensity than steady pace/tempo training.",
+        "ans": false,
+        "feedback": "False. Intermittent pace/tempo (cruise intervals) uses the same lactate-threshold intensity as steady pace/tempo, broken into shorter intervals with brief recovery."
+      },
+      {
+        "id": 4,
+        "q": "Pace/tempo training recruits the same pattern of muscle fiber recruitment required during competition.",
+        "ans": true,
+        "feedback": "True. Unlike LSD, pace/tempo training matches competition intensity closely enough to recruit race-specific muscle fiber patterns."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Pace/tempo training corresponds to the **lactate threshold** and is also called **threshold training** or aerobic–anaerobic interval training.",
+        "targets": [
+          "lactate threshold",
+          "threshold training"
+        ],
+        "optionsBank": [
+          "lactate threshold",
+          "threshold training",
+          "VO2max",
+          "speed play",
+          "conversation exercise"
+        ],
+        "hint": "Identify the physiological inflection point targeted by pace/tempo work."
+      },
+      {
+        "id": 2,
+        "statement": "Steady pace/tempo training is continuous exercise lasting approximately **20 to 30 minutes**, whereas intermittent pace/tempo training is also called **cruise intervals**.",
+        "targets": [
+          "20 to 30 minutes",
+          "cruise intervals"
+        ],
+        "optionsBank": [
+          "20 to 30 minutes",
+          "cruise intervals",
+          "2 hours",
+          "HIIT bouts",
+          "Fartlek"
+        ],
+        "hint": "Recall the duration of steady threshold runs and the alternate name for intermittent tempo."
+      },
+      {
+        "id": 3,
+        "statement": "During pace/tempo training, if the workout seems relatively easy, it is better to increase the **distance** than to increase the **intensity**.",
+        "targets": [
+          "distance",
+          "intensity"
+        ],
+        "optionsBank": [
+          "distance",
+          "intensity",
+          "rest interval",
+          "heart rate",
+          "velocity"
+        ],
+        "hint": "Protect the prescribed threshold pace by extending volume rather than speed."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare steady pace/tempo training and intermittent pace/tempo training (cruise intervals) in terms of structure, intensity, and primary objectives.",
+        "model": "Both formats are performed at lactate threshold intensity (at or slightly above race pace) to develop race-pace awareness, recruit competition-specific muscle fibers, improve running economy, and elevate the lactate threshold. Steady pace/tempo is continuous for ~20 to 30 minutes, whereas intermittent pace/tempo (cruise or tempo intervals) breaks that same threshold intensity into shorter work intervals separated by brief recovery periods.",
+        "criteria": [
+          "States that both operate at lactate threshold intensity",
+          "Contrasts continuous 20–30 min bouts (steady) with shorter bouts plus brief rest (intermittent/cruise intervals)",
+          "Lists benefits: race pace sense, running economy, elevated lactate threshold, specific fiber recruitment"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A collegiate distance runner reports that her 25-minute pace/tempo run felt unusually easy today and asks if she should run faster next week. How should you advise her?",
+        "model": "Advise her not to increase the intensity above her prescribed pace/tempo (lactate threshold) speed. According to Section 20.3, if a pace/tempo workout feels relatively easy, it is better to increase the distance rather than the intensity so the workout continues to target the intended aerobic-anaerobic threshold stimulus.",
+        "criteria": [
+          "Advises against increasing intensity above the prescribed threshold pace",
+          "Recommends increasing distance instead",
+          "Explains the goal of maintaining the specific lactate-threshold stimulus"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "At what exercise intensity is traditional interval training performed?",
+        "opts": [
+          "Approximately 70% of VO2max",
+          "At the lactate threshold",
+          "Close to VO2max",
+          "Strictly at 50% of maximum heart rate"
+        ],
+        "correct": 2,
+        "rationale": "Table 20.4 and the Interval Training section specify that interval training involves exercise at intensities close to VO2max."
+      },
+      {
+        "id": 2,
+        "q": "What is the standard duration of work intervals in traditional interval training?",
+        "opts": [
+          "3 to 5 minutes (though as short as 30 seconds)",
+          "20 to 30 minutes",
+          "60 to 120 minutes",
+          "5 to 10 seconds"
+        ],
+        "correct": 0,
+        "rationale": "Interval training work bouts typically last between 3 and 5 minutes, although they can be as short as 30 seconds."
+      },
+      {
+        "id": 3,
+        "q": "What work-to-rest (W:R) ratio is prescribed for 3- to 5-minute interval training bouts?",
+        "opts": [
+          "1:5",
+          "1:1",
+          "2:1",
+          "1:10"
+        ],
+        "correct": 1,
+        "rationale": "For 3- to 5-minute work intervals, the rest interval should equal the work interval, maintaining a 1:1 work:rest ratio."
+      },
+      {
+        "id": 4,
+        "q": "What is the primary mechanical/physiological advantage of structuring near-VO2max work into intervals rather than one continuous bout?",
+        "opts": [
+          "It allows the athlete to train at intensities close to VO2max for a greater total amount of time",
+          "It eliminates all reliance on anaerobic metabolism",
+          "It reduces total cardiovascular demand below resting levels",
+          "It converts Type I fibers into Type IIx fibers"
+        ],
+        "correct": 0,
+        "rationale": "Interval training permits the athlete to accumulate more total time at intensities close to VO2max than would be possible in a single continuous high-intensity session."
+      },
+      {
+        "id": 5,
+        "q": "What prerequisite must an athlete meet before performing interval training?",
+        "opts": [
+          "Zero prior endurance training",
+          "A firm base of aerobic endurance training",
+          "Exclusive completion of 1RM strength testing",
+          "A resting heart rate above 90 bpm"
+        ],
+        "correct": 1,
+        "rationale": "Because interval training is very stressful, the textbook states it should not be performed until a firm base of aerobic endurance training has been attained."
+      },
+      {
+        "id": 6,
+        "q": "What are the primary physiological benefits derived from interval training?",
+        "opts": [
+          "Decreased lactate threshold and reduced glycogen stores",
+          "Increased VO2max and enhanced anaerobic metabolism",
+          "Increased body fat storage",
+          "Lowered maximal cardiac output"
+        ],
+        "correct": 1,
+        "rationale": "The primary benefits of interval training are an increased VO2max and enhanced anaerobic metabolism."
+      },
+      {
+        "id": 7,
+        "q": "According to Table 20.4, how frequently should interval training be performed per week?",
+        "opts": [
+          "1–2 sessions per week",
+          "5–7 sessions per week",
+          "Twice daily every day",
+          "Only once every 6 weeks"
+        ],
+        "correct": 0,
+        "rationale": "Table 20.4 prescribes 1–2 sessions per week for interval training because it imposes high physiological stress and must be used sparingly."
+      },
+      {
+        "id": 8,
+        "q": "In the sample interval training program for an intermediate 10 km runner, what is the specific interval workout?",
+        "opts": [
+          "10 reps of 0.5 km intervals at race pace with a 1:1 W:R ratio",
+          "120-min LSD run at conversation pace",
+          "8 reps of 2-min swim at 95% VO2max",
+          "25-min steady pace/tempo run"
+        ],
+        "correct": 0,
+        "rationale": "Wednesday's key interval session for the intermediate 10 km runner is 10 reps of 0.5 km intervals at race pace with a 1:1 work-to-rest ratio."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which characteristics accurately describe traditional interval training? (Select all that apply)",
+        "opts": [
+          "Performed at intensities close to VO2max",
+          "Work bouts typically last 3 to 5 minutes (or as short as 30 seconds)",
+          "Uses a 1:1 work-to-rest ratio for 3- to 5-minute bouts",
+          "Recommended frequency is 1–2 times per week",
+          "Should be used daily by untrained beginners"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Interval training is performed near VO2max for 3–5 min (as short as 30 s) at a 1:1 W:R ratio, 1–2 times/week. It is stressful and requires a firm aerobic base first."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological adaptations are primary benefits of interval training? (Select all that apply)",
+        "opts": [
+          "Increased VO2max",
+          "Enhanced anaerobic metabolism",
+          "Greater total training time accumulated near VO2max",
+          "Decreased mitochondrial density"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Interval training increases VO2max and enhances anaerobic metabolism by allowing greater cumulative time near VO2max."
+      },
+      {
+        "id": 3,
+        "q": "Why does the textbook caution that interval training should be used sparingly? (Select all that apply)",
+        "opts": [
+          "It is very stressful on the athlete",
+          "It requires a firm base of aerobic endurance training beforehand",
+          "Performing it too frequently increases risk of excessive stress/fatigue",
+          "It produces no physiological adaptations"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Interval training is very stressful and requires an established aerobic base; therefore it is prescribed sparingly (1–2/week)."
+      },
+      {
+        "id": 4,
+        "q": "In the sample intermediate 10 km runner program, which workouts are included during the week? (Select all that apply)",
+        "opts": [
+          "10 km easy run",
+          "45-min LSD runs",
+          "10 reps of 0.5 km intervals at race pace (1:1 W:R)",
+          "HIIT 3 min @ 90% VO2max / 2 min passive recovery x 6 reps",
+          "45-min Fartlek run on flat course"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five sessions appear in the sample intermediate 10 km runner weekly schedule alongside one rest day."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Interval training uses a 1:1 work-to-rest ratio when work bouts last 3 to 5 minutes.",
+        "ans": true,
+        "feedback": "True. The rest interval for 3- to 5-minute work bouts equals the work interval, keeping the W:R ratio at 1:1."
+      },
+      {
+        "id": 2,
+        "q": "Interval training should be introduced immediately on day one for a completely deconditioned novice before building an aerobic base.",
+        "ans": false,
+        "feedback": "False. Interval training is very stressful and should not be performed until a firm base of aerobic endurance training has been attained."
+      },
+      {
+        "id": 3,
+        "q": "Interval training allows an athlete to spend more total time near VO2max than a single continuous high-intensity effort.",
+        "ans": true,
+        "feedback": "True. Equal rest intervals allow recovery between bouts so the athlete accumulates greater total time near VO2max."
+      },
+      {
+        "id": 4,
+        "q": "The primary benefits of interval training are increased VO2max and enhanced anaerobic metabolism.",
+        "ans": true,
+        "feedback": "True. Section 20.3 explicitly lists increased VO2max and enhanced anaerobic metabolism as the key benefits."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Interval training involves exercise at intensities close to **VO2max** with work intervals typically lasting **3 to 5 minutes**.",
+        "targets": [
+          "VO2max",
+          "3 to 5 minutes"
+        ],
+        "optionsBank": [
+          "VO2max",
+          "3 to 5 minutes",
+          "70% VO2max",
+          "20 to 30 minutes",
+          "2 hours"
+        ],
+        "hint": "Recall the intensity and standard bout duration for interval training."
+      },
+      {
+        "id": 2,
+        "statement": "For 3- to 5-minute work bouts, the rest interval should equal the work interval, keeping the work:rest ratio at **1:1**.",
+        "targets": [
+          "1:1"
+        ],
+        "optionsBank": [
+          "1:1",
+          "1:5",
+          "1:10",
+          "3:1"
+        ],
+        "hint": "Equal work and rest durations define this ratio."
+      },
+      {
+        "id": 3,
+        "statement": "Because interval training is very stressful, it should not be performed until a firm base of **aerobic endurance training** is attained, and it yields increased VO2max and enhanced **anaerobic metabolism**.",
+        "targets": [
+          "aerobic endurance training",
+          "anaerobic metabolism"
+        ],
+        "optionsBank": [
+          "aerobic endurance training",
+          "anaerobic metabolism",
+          "flexibility",
+          "glycogen depletion",
+          "thermogenesis"
+        ],
+        "hint": "Think about the prerequisite fitness base and the secondary metabolic benefit."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Why does interval training (3–5 minutes near VO2max with a 1:1 W:R ratio) allow greater physiological stimulus than a single continuous high-intensity bout?",
+        "model": "Continuous exercise near VO2max causes rapid fatigue and premature termination. By alternating 3- to 5-minute work bouts with equal 1:1 rest intervals, the athlete partially recovers between efforts and accumulates substantially more total training time at intensities close to VO2max, stimulating greater increases in VO2max and anaerobic metabolism.",
+        "criteria": [
+          "Explains that continuous near-VO2max work cannot be sustained long",
+          "Notes the 1:1 W:R structure enables greater cumulative time near VO2max",
+          "Identifies increased VO2max and enhanced anaerobic metabolism as outcomes"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "What prerequisite and frequency precautions must a coach observe before prescribing interval training?",
+        "model": "Interval training is highly stressful on the athlete and should be used sparingly—typically 1 to 2 sessions per week (Table 20.4). Furthermore, it should not be prescribed until the athlete has first developed a firm base of aerobic endurance training.",
+        "criteria": [
+          "States the requirement for a firm base of aerobic endurance training",
+          "Notes the 1–2 sessions/week frequency and sparing use due to high stress"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Buchheit and Laursen, what is required for an optimal physiological stimulus during a HIIT session?",
+        "opts": [
+          "Spending several minutes above 90% of VO2max",
+          "Maintaining heart rate below 60% of MHR",
+          "Exercising continuously for 2 hours at conversation pace",
+          "Eliminating all rest intervals between bouts"
+        ],
+        "correct": 0,
+        "rationale": "Buchheit and Laursen state that for an optimal stimulus, athletes must spend several minutes within the HIIT session above 90% of VO2max."
+      },
+      {
+        "id": 2,
+        "q": "According to Table 20.4, what are the standard work-bout duration, work:rest ratio, and intensity for HIIT?",
+        "opts": [
+          "30–90 seconds, 1:5 W:R ratio, intensity greater than VO2max",
+          "3–5 minutes, 1:1 W:R ratio, intensity at 70% VO2max",
+          "20–30 minutes, continuous, at lactate threshold",
+          "20–60 minutes, variable, between LSD and tempo"
+        ],
+        "correct": 0,
+        "rationale": "Table 20.4 specifies 1 session/week of HIIT with 30–90 second work bouts at a 1:5 work:rest ratio and intensity greater than VO2max."
+      },
+      {
+        "id": 3,
+        "q": "How does increasing the duration of a single HIIT work bout (e.g., from <45 s to 2–4 min) affect energy system contribution?",
+        "opts": [
+          "Anaerobic glycolysis contribution and blood lactate levels likely increase",
+          "Fat oxidation becomes the sole energy source",
+          "Blood lactate drops to resting levels",
+          "ATP hydrolysis stops completely"
+        ],
+        "correct": 0,
+        "rationale": "As the work duration for a single HIIT exercise bout increases, the energy contribution from anaerobic glycolysis increases along with blood lactate levels."
+      },
+      {
+        "id": 4,
+        "q": "What occurs if relief (rest) intervals between HIIT repetitions are too short?",
+        "opts": [
+          "The athlete cannot put forth a quality effort on subsequent bouts and faces a greater risk for injury",
+          "The anaerobic glycolytic stimulus is maximized safely",
+          "Running economy improves instantaneously without fatigue",
+          "The session becomes an LSD workout"
+        ],
+        "correct": 0,
+        "rationale": "If HIIT relief intervals are too short, the athlete cannot produce a quality effort on subsequent bouts and is at greater risk for injury."
+      },
+      {
+        "id": 5,
+        "q": "What occurs if relief (rest) intervals between HIIT repetitions are too long?",
+        "opts": [
+          "Risk of acute tendon rupture doubles",
+          "Many benefits from challenging the anaerobic glycolytic energy system will likely diminish",
+          "Intensity automatically rises above 120% VO2max",
+          "Glycogen sparing is prevented"
+        ],
+        "correct": 1,
+        "rationale": "If HIIT rest periods are too long, many of the benefits gained from challenging the anaerobic glycolytic energy system diminish."
+      },
+      {
+        "id": 6,
+        "q": "Which work-to-rest guideline does the textbook give for long-interval HIIT training?",
+        "opts": [
+          ">=2 to 3 minutes at or above 90% VO2max with relief bouts of <=2 minutes",
+          "30 minutes at 70% VO2max with 10 minutes rest",
+          "10 seconds at 50% VO2max with 5 minutes rest",
+          "5 minutes at lactate threshold with 5 minutes rest"
+        ],
+        "correct": 0,
+        "rationale": "An appropriate example for long-interval HIIT is >=2 to 3 minutes at or above 90% VO2max, paired with relief bouts of <=2 minutes."
+      },
+      {
+        "id": 7,
+        "q": "During an aerobic endurance race, when are the running speed and economy benefits of HIIT particularly decisive?",
+        "opts": [
+          "During the pre-race static warm-up",
+          "Toward the later stages of a race when a 'final kick' or 'push' is needed",
+          "Only during the first 10 seconds after the starting gun",
+          "During post-race cool-down"
+        ],
+        "correct": 1,
+        "rationale": "HIIT improves running speed and economy, which is particularly important in the later stages of an endurance race for the 'final kick' or 'push' to pass a competitor or set a personal best."
+      },
+      {
+        "id": 8,
+        "q": "In the sample HIIT swim program for an intermediate 140.6 triathlete, what is the prescribed HIIT set?",
+        "opts": [
+          "2 min @ 95% VO2max / 2 min passive recovery x 8 reps",
+          "10 reps of 0.5 km at 1:1 W:R",
+          "45-min Fartlek swim",
+          "120-min continuous LSD swim"
+        ],
+        "correct": 0,
+        "rationale": "Wednesday's HIIT swim session for the intermediate 140.6 triathlete is 8 reps of 2 minutes at 95% VO2max with 2 minutes of passive recovery."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately characterize High-Intensity Interval Training (HIIT)? (Select all that apply)",
+        "opts": [
+          "Uses repeated high-intensity exercise bouts interspersed with brief recovery periods",
+          "Optimal stimulus requires spending several minutes above 90% of VO2max",
+          "Can utilize both short (<45 s) and long (2–4 min) work intervals",
+          "Improves running speed and economy, aiding the 'final kick' in races",
+          "Should be performed 5 to 6 days per week"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "HIIT uses repeated intense bouts with brief rest, aims for several minutes >90% VO2max, uses short (<45 s) or long (2–4 min) intervals, and improves speed/economy for the final kick. Table 20.4 lists 1 session/week."
+      },
+      {
+        "id": 2,
+        "q": "Which consequences result from poorly timed HIIT relief intervals? (Select all that apply)",
+        "opts": [
+          "Too short: inability to put forth a quality effort on subsequent bouts",
+          "Too short: greater risk for injury",
+          "Too long: diminished benefits from challenging the anaerobic glycolytic system",
+          "Too long: guaranteed improvement in VO2max"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Too-short relief impairs subsequent bout quality and increases injury risk; too-long relief diminishes anaerobic glycolytic training benefits."
+      },
+      {
+        "id": 3,
+        "q": "Which parameters appear in Table 20.4 or the text for HIIT prescription? (Select all that apply)",
+        "opts": [
+          "Frequency: 1 session per week (Table 20.4)",
+          "Duration (Table 20.4): 30–90 seconds with a 1:5 work:rest ratio",
+          "Long-interval HIIT example: >=2 to 3 minutes at >=90% VO2max with <=2 min relief",
+          "Intensity (Table 20.4): Greater than VO2max"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four parameters are directly stated in Table 20.4 and the HIIT section of Text 20.3."
+      },
+      {
+        "id": 4,
+        "q": "In the sample 140.6 triathlete swim program, which workouts accompany the Wednesday HIIT swim? (Select all that apply)",
+        "opts": [
+          "45-min LSD swim",
+          "60-min LSD swims (Tuesday and Saturday)",
+          "1-mile swim at race pace",
+          "Two rest days (Monday and Thursday)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The weekly swim schedule includes a 45-min LSD swim, rest day, 60-min LSD swim, HIIT swim, rest day, 1-mile race-pace swim, and 60-min LSD swim."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "For an optimal HIIT stimulus, athletes should spend several minutes within the session above 90% of VO2max.",
+        "ans": true,
+        "feedback": "True. Buchheit and Laursen indicate that accumulating several minutes above 90% VO2max provides an optimal HIIT stimulus."
+      },
+      {
+        "id": 2,
+        "q": "As single-bout HIIT work duration increases, the contribution from anaerobic glycolysis decreases.",
+        "ans": false,
+        "feedback": "False. As single-bout work duration increases (e.g., from <45 s to 2–4 min), anaerobic glycolysis contribution and blood lactate levels likely increase."
+      },
+      {
+        "id": 3,
+        "q": "Making HIIT relief intervals too short can prevent quality efforts on subsequent bouts and raise injury risk.",
+        "ans": true,
+        "feedback": "True. Insufficient rest impairs subsequent bout quality and increases injury risk."
+      },
+      {
+        "id": 4,
+        "q": "HIIT is beneficial for improving running speed and economy needed for a 'final kick' at the end of a race.",
+        "ans": true,
+        "feedback": "True. Section 20.3 highlights HIIT's role in improving speed and economy for the late-race push."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "For an optimal HIIT stimulus, athletes must spend several minutes within the session above **90%** of **VO2max**.",
+        "targets": [
+          "90%",
+          "VO2max"
+        ],
+        "optionsBank": [
+          "90%",
+          "VO2max",
+          "50%",
+          "lactate threshold",
+          "resting HR"
+        ],
+        "hint": "Recall the Buchheit and Laursen threshold for optimal HIIT stimulus."
+      },
+      {
+        "id": 2,
+        "statement": "In HIIT, if relief intervals are **too short**, injury risk rises; if rest periods are **too long**, anaerobic glycolytic benefits diminish.",
+        "targets": [
+          "too short",
+          "too long"
+        ],
+        "optionsBank": [
+          "too short",
+          "too long",
+          "passive",
+          "active",
+          "equal"
+        ],
+        "hint": "Compare the two relief-interval errors in HIIT."
+      },
+      {
+        "id": 3,
+        "statement": "Long-interval HIIT pairs work bouts of **>=2 to 3 minutes** at or above 90% VO2max with relief bouts of **<=2 minutes**.",
+        "targets": [
+          ">=2 to 3 minutes",
+          "<=2 minutes"
+        ],
+        "optionsBank": [
+          ">=2 to 3 minutes",
+          "<=2 minutes",
+          "30 seconds",
+          "10 minutes",
+          "20 minutes"
+        ],
+        "hint": "Recall the textbook's specific long-interval HIIT example."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why controlling the relief interval duration is critical during High-Intensity Interval Training (HIIT).",
+        "model": "Relief interval duration determines both workout quality and metabolic specificity. If relief intervals are too short, the athlete cannot sustain quality effort on subsequent bouts and faces a higher risk of injury. Conversely, if rest periods are too long, the benefits of challenging the anaerobic glycolytic energy system diminish. For long-interval HIIT (>=2–3 min at >=90% VO2max), relief bouts of <=2 minutes balance recovery and metabolic stress.",
+        "criteria": [
+          "Explains consequences of too-short relief (poor quality effort, increased injury risk)",
+          "Explains consequences of too-long relief (diminished anaerobic glycolytic stimulus)",
+          "Cites the >=2–3 min work / <=2 min relief or 1:5 W:R guideline"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "How do short (<45 s) and long (2–4 min) HIIT intervals differ metabolically, and how does HIIT support late-race performance?",
+        "model": "Both short (<45 s) and long (2–4 min) HIIT bouts aim to accumulate several minutes above 90% VO2max, but as single-bout work duration increases, anaerobic glycolysis contributes more energy and blood lactate rises. Practically, HIIT improves running speed and exercise economy, which becomes decisive in the later stages of an endurance race when a 'final kick' is required to pass competitors or set a personal best.",
+        "criteria": [
+          "Notes increased anaerobic glycolysis and blood lactate with longer single-bout durations",
+          "Identifies improved running speed and economy",
+          "Connects these adaptations to the late-race 'final kick'"
+        ]
+      }
+    ]
+  },
+  "p5": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the literal origin and meaning of the Swedish term 'Fartlek'?",
+        "opts": [
+          "Slow distance",
+          "Speed play",
+          "Threshold pace",
+          "Aerobic base"
+        ],
+        "correct": 1,
+        "rationale": "The word Fartlek originates from the Swedish term for 'speed play.'"
+      },
+      {
+        "id": 2,
+        "q": "Which training types are combined within a Fartlek training workout?",
+        "opts": [
+          "Only maximal isometric holds",
+          "Long, slow distance, pace/tempo, and interval training",
+          "Exclusively 1RM resistance training",
+          "Passive stretching and meditation"
+        ],
+        "correct": 1,
+        "rationale": "Fartlek combines elements of LSD, pace/tempo, and interval training (e.g., easy ~70% VO2max running mixed with hill work or fast 85–90% VO2max bursts)."
+      },
+      {
+        "id": 3,
+        "q": "According to Table 20.4, what is the typical duration and weekly frequency for Fartlek training?",
+        "opts": [
+          "~20–60 minutes, 1 session per week",
+          "3–5 minutes, 5 sessions per week",
+          "120 minutes, 4 sessions per week",
+          "30–90 seconds, 3 sessions per week"
+        ],
+        "correct": 0,
+        "rationale": "Table 20.4 lists Fartlek training at 1 session per week for ~20–60 minutes, varying between LSD and pace/tempo intensities."
+      },
+      {
+        "id": 4,
+        "q": "In a sample Fartlek run, what intensities are typically alternated?",
+        "opts": [
+          "Easy running (~70% VO2max) combined with hill work or short, fast bursts (~85–90% VO2max)",
+          "Walking (~20% VO2max) combined with static stretching",
+          "100% VO2max sprints for 60 minutes straight",
+          "50% MHR cycling with 10-minute passive rest"
+        ],
+        "correct": 0,
+        "rationale": "A sample Fartlek run combines easy running (~70% VO2max) with hill work or short, fast bursts (~85–90% VO2max) for short time periods."
+      },
+      {
+        "id": 5,
+        "q": "Which psychological benefit is specifically associated with Fartlek training?",
+        "opts": [
+          "Eliminating all need for rest days",
+          "Reducing the boredom and monotony associated with daily training",
+          "Guaranteeing zero perceived exertion",
+          "Replacing all competition events"
+        ],
+        "correct": 1,
+        "rationale": "Fartlek training challenges all systems of the body and helps reduce the boredom and monotony associated with daily training."
+      },
+      {
+        "id": 6,
+        "q": "To which endurance sports can Fartlek training principles be applied?",
+        "opts": [
+          "Strictly running only",
+          "Running, cycling, and swimming",
+          "Exclusively powerlifting",
+          "Only downhill skiing"
+        ],
+        "correct": 1,
+        "rationale": "Although generally associated with running, Fartlek can also be applied to cycling and swimming by combining LSD, pace/tempo, and interval intensities."
+      },
+      {
+        "id": 7,
+        "q": "What are the physiological benefits of Fartlek training?",
+        "opts": [
+          "Enhancing VO2max, increasing lactate threshold, and improving running economy and fuel utilization",
+          "Decreasing mitochondrial density and lowering stroke volume",
+          "Eliminating fat oxidation",
+          "Inducing Type I to Type IIx fiber conversion"
+        ],
+        "correct": 0,
+        "rationale": "Fartlek training is likely to enhance VO2max, increase the lactate threshold, and improve running economy and fuel utilization."
+      },
+      {
+        "id": 8,
+        "q": "What is the overarching Key Point conclusion of Section 20.3 regarding the five types of aerobic endurance training?",
+        "opts": [
+          "Athletes should select only one training type for the entire year",
+          "Ideally, a sound program incorporates all types of training into the weekly, monthly, or yearly schedule",
+          "LSD training alone is sufficient for elite performance in all events",
+          "HIIT should replace all LSD and pace/tempo sessions"
+        ],
+        "correct": 1,
+        "rationale": "The Key Point states that the various types of training induce different physiological responses, and ideally a sound program incorporates all types into the weekly, monthly, or yearly schedule."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological and psychological benefits are associated with Fartlek training? (Select all that apply)",
+        "opts": [
+          "Enhances VO2max",
+          "Increases lactate threshold",
+          "Improves running economy and fuel utilization",
+          "Reduces boredom and monotony of daily training",
+          "Challenges all energy systems of the body"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five benefits are explicitly stated in the Fartlek Training section of Text 20.3."
+      },
+      {
+        "id": 2,
+        "q": "Which elements are combined in a typical Fartlek run? (Select all that apply)",
+        "opts": [
+          "Easy running (~70% VO2max)",
+          "Hill work",
+          "Short, fast bursts (~85–90% VO2max)",
+          "Complete 30-minute passive rest stops every 5 minutes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "A sample Fartlek run combines easy running (~70% VO2max) with hill work or short, fast bursts (~85–90% VO2max)."
+      },
+      {
+        "id": 3,
+        "q": "In the sample Fartlek training program for a female 5 km collegiate cross-country runner, which sessions appear in the weekly schedule? (Select all that apply)",
+        "opts": [
+          "25-min pace/tempo run",
+          "45-min Fartlek run of hard/easy work on hills and flats",
+          "60-min, 45-min, and 25-min LSD runs",
+          "Rest or easy run and Saturday competition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The female 5 km collegiate cross-country runner's week integrates pace/tempo (Sun), rest/easy (Mon), 60-min LSD (Tue), 45-min Fartlek (Wed), 45-min LSD (Thu), 25-min LSD (Fri), and competition (Sat)."
+      },
+      {
+        "id": 4,
+        "q": "Which sports can effectively utilize Fartlek training by blending LSD, pace/tempo, and interval intensities? (Select all that apply)",
+        "opts": [
+          "Running",
+          "Cycling",
+          "Swimming",
+          "Olympic shot put"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook explicitly notes that while generally associated with running, Fartlek can also be used for cycling and swimming."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The term Fartlek originates from the Swedish term for 'speed play.'",
+        "ans": true,
+        "feedback": "True. Fartlek translates from Swedish as 'speed play' and combines multiple training intensities."
+      },
+      {
+        "id": 2,
+        "q": "Fartlek training can only be performed by runners and cannot be adapted to cycling or swimming.",
+        "ans": false,
+        "feedback": "False. Athletes can apply Fartlek to cycling and swimming by combining LSD, pace/tempo, and interval training."
+      },
+      {
+        "id": 3,
+        "q": "Fartlek training helps reduce the boredom and monotony associated with daily endurance training.",
+        "ans": true,
+        "feedback": "True. Varying intensities and terrain (such as hills and fast bursts) reduces daily training monotony while challenging all systems."
+      },
+      {
+        "id": 4,
+        "q": "A sound aerobic endurance program should incorporate all types of training into the athlete's weekly, monthly, or yearly schedule.",
+        "ans": true,
+        "feedback": "True. Different training types induce distinct physiological responses, so integrating all types optimizes overall endurance performance."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The word **Fartlek** originates from the Swedish term for **speed play** and combines LSD, pace/tempo, and interval training.",
+        "targets": [
+          "Fartlek",
+          "speed play"
+        ],
+        "optionsBank": [
+          "Fartlek",
+          "speed play",
+          "cruise interval",
+          "threshold",
+          "VO2max"
+        ],
+        "hint": "Recall the Swedish translation of Fartlek."
+      },
+      {
+        "id": 2,
+        "statement": "A sample Fartlek run combines easy running at **~70% VO2max** with hill work or short, fast bursts at **~85–90% VO2max**.",
+        "targets": [
+          "~70% VO2max",
+          "~85–90% VO2max"
+        ],
+        "optionsBank": [
+          "~70% VO2max",
+          "~85–90% VO2max",
+          "~40% VO2max",
+          ">110% VO2max",
+          "~50% MHR"
+        ],
+        "hint": "Match the easy LSD intensity and the fast burst intensity in Fartlek."
+      },
+      {
+        "id": 3,
+        "statement": "Because different training types induce distinct **physiological responses**, a sound program incorporates **all types of training** across the weekly, monthly, or yearly schedule.",
+        "targets": [
+          "physiological responses",
+          "all types of training"
+        ],
+        "optionsBank": [
+          "physiological responses",
+          "all types of training",
+          "only LSD",
+          "only HIIT",
+          "anaerobic glycolysis"
+        ],
+        "hint": "Recall the final Key Point of Section 20.3."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe how a coach can structure a Fartlek workout for a cyclist or swimmer and explain its physiological and psychological benefits.",
+        "model": "Although often associated with running, Fartlek ('speed play') can be applied to cycling or swimming by blending LSD (~70% VO2max), pace/tempo, and interval bursts (~85–90% VO2max) within a ~20- to 60-minute session. Physiologically, it challenges all body systems, enhances VO2max, increases lactate threshold, and improves economy and fuel utilization. Psychologically, varying pace reduces the boredom and monotony of daily training.",
+        "criteria": [
+          "Explains combining LSD, pace/tempo, and fast bursts in cycling or swimming",
+          "Lists physiological benefits (VO2max, lactate threshold, economy, fuel utilization)",
+          "Notes reduced boredom and monotony"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does Section 20.3 conclude that an ideal aerobic endurance program incorporates all five training types across weekly, monthly, or yearly schedules?",
+        "model": "Each training type—LSD, pace/tempo, interval, HIIT, and Fartlek—manipulates frequency, intensity, and duration to elicit distinct physiological and neuromuscular responses (e.g., LSD improves fat oxidation and mitochondrial capacity; pace/tempo improves race-pace economy and lactate threshold; interval and HIIT elevate VO2max and anaerobic glycolytic power; Fartlek integrates multiple systems). Combining all types ensures balanced, sport-specific adaptation without over-reliance on one stimulus.",
+        "criteria": [
+          "Recognizes that each training type produces distinct physiological/neuromuscular responses",
+          "Contrasts adaptations across at least three modalities (e.g., LSD, pace/tempo, interval/HIIT)",
+          "Concludes that integrating all types optimizes weekly, monthly, and yearly development"
+        ]
+      }
+    ]
+  }
+}

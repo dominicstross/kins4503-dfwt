@@ -1,0 +1,802 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which of the following is one of the two major limitations of evaluating a training program's effectiveness solely by the degree of improvement (difference score or percent change)?",
+        "opts": [
+          "Athletes who begin at a higher training status have a smaller window of adaptation and improve less than untrained athletes",
+          "Difference scores cannot be calculated unless a test has at least 100 participants",
+          "Percent change only applies to anaerobic power tests and cannot be used for strength tests",
+          "Descriptive statistics prohibit comparing pretraining and posttraining scores"
+        ],
+        "correct": 0,
+        "rationale": "Athletes with a higher initial training status have a narrower window of adaptation and therefore improve less than initially untrained athletes. The second major limitation is that athletes may deliberately give submaximal effort on pretraining tests to inflate improvement scores."
+      },
+      {
+        "id": 2,
+        "q": "When all members of a sports team are tested and the practitioner wants to summarize the group's data without generalizing beyond that team, which branch of statistics is used?",
+        "opts": [
+          "Inferential statistics",
+          "Descriptive statistics",
+          "Effect size estimation",
+          "Predictive modeling"
+        ],
+        "correct": 1,
+        "rationale": "Descriptive statistics summarizes or describes a large group of data when all information about the population (such as an entire tested team) is known."
+      },
+      {
+        "id": 3,
+        "q": "Which measure of central tendency is generally preferred over the mean when one or a few extremely high or low scores skew the group distribution?",
+        "opts": [
+          "Mode",
+          "Range",
+          "Median",
+          "Standard deviation"
+        ],
+        "correct": 2,
+        "rationale": "The median is the middlemost score in an ordered set and is unaffected by extreme outliers that can pull the mean away from the typical ability of most group members."
+      },
+      {
+        "id": 4,
+        "q": "Which measure of central tendency is regarded as the least useful and may not even exist if every numerical score in a data set appears only once?",
+        "opts": [
+          "Mean",
+          "Median",
+          "Mode",
+          "Percentile rank"
+        ],
+        "correct": 2,
+        "rationale": "The mode is the most frequently occurring score. If every score appears once, there is no mode; if multiple scores tie, all are modes. It is generally regarded as the least useful measure of central tendency."
+      },
+      {
+        "id": 5,
+        "q": "What is the primary disadvantage of using the range as a measure of variability?",
+        "opts": [
+          "It requires calculating a square root and summation",
+          "It uses only the two extreme scores and may misrepresent how scores are dispersed between them",
+          "It can only be computed when the distribution is skewed",
+          "It expresses distance in standard deviation units rather than raw units"
+        ],
+        "correct": 1,
+        "rationale": "While the range (lowest to highest score) is easy to understand, it relies solely on the two extreme values, meaning a tightly clustered group with one deviant score can have the same range as a widely dispersed group."
+      },
+      {
+        "id": 6,
+        "q": "An athlete runs the 40-yard (37 m) sprint in 4.6 seconds. The group mean is 5.00 seconds and the standard deviation is 0.33 seconds. What is the athlete's z score?",
+        "opts": [
+          "+1.2",
+          "-0.4",
+          "-1.2",
+          "+0.33"
+        ],
+        "correct": 2,
+        "rationale": "Using z = (x - mean) / SD, we get (4.6 - 5.00) / 0.33 = -0.40 / 0.33 = -1.2, meaning the athlete's sprint time is 1.2 standard deviation units below (faster than) the group mean."
+      },
+      {
+        "id": 7,
+        "q": "In the example z-score column chart (Figure 13.22), how can a strength and conditioning practitioner use a visual z-score profile across multiple fitness tests?",
+        "opts": [
+          "To replace pretraining tests so athletes do not need to give maximal effort",
+          "To compare different physical capacities on a standardized scale and identify weaknesses to target in training",
+          "To convert ordinal percentile ranks into raw kilogram loads",
+          "To eliminate the need for calculating standard deviation"
+        ],
+        "correct": 1,
+        "rationale": "Graphing z scores allows practitioners to visually compare diverse physical capacities against the team average (zero) on a common standard deviation scale, highlighting weaknesses such as endurance, flexibility, and body composition."
+      },
+      {
+        "id": 8,
+        "q": "If an athlete's test score places them at the 75th percentile, what does this indicate?",
+        "opts": [
+          "The athlete scored 75% of the maximum possible points on the test",
+          "75% of the group produced scores below that athlete's score",
+          "The athlete's score is 0.75 standard deviations above the mean",
+          "75% of the group scored higher than that athlete"
+        ],
+        "correct": 1,
+        "rationale": "Percentile rank represents the percentage of test takers scoring below a given individual after arranging scores ordinally from lowest to highest."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are included among the four primary analyses performed after test scores are collected? (Select all that apply)",
+        "opts": [
+          "Determining the change in individual or group performance over the training period",
+          "Comparing performance relative to similar individuals or groups tested in the past",
+          "Analyzing the relationship of each athlete's scores to those of the group",
+          "Comparing individual scores to local, state, national, or international norms",
+          "Eliminating baseline measurements to avoid athlete comparison"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The four post-testing analyses are tracking change over time, comparing to similar past groups, analyzing each athlete's relationship to the group, and comparing individual scores to local, state, national, or international norms."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are the three categories of numerical measurement within descriptive statistics? (Select all that apply)",
+        "opts": [
+          "Central tendency",
+          "Variability",
+          "Percentile rank",
+          "Effect size",
+          "Smallest worthwhile change"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Descriptive statistics consists of three numerical measurement categories: central tendency, variability, and percentile rank. Effect size and smallest worthwhile change are magnitude-based statistics."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe the standard deviation (SD)? (Select all that apply)",
+        "opts": [
+          "It measures the variability of a set of scores about the mean",
+          "A small SD indicates scores are closely clustered around the mean",
+          "A large SD indicates wider dispersion of scores about the mean",
+          "It is most useful when the group of scores is normally distributed (bell-shaped curve)",
+          "It is calculated solely from the highest and lowest scores in the data set"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Standard deviation quantifies dispersion around the mean, with smaller values reflecting tight clustering and larger values reflecting wide dispersion, and is most useful for normal bell-shaped distributions. Using only the two extreme scores describes the range."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following statements about the median and percentile rank are true? (Select all that apply)",
+        "opts": [
+          "Both require arranging scores in order of magnitude (lowest to highest)",
+          "Half of a group's scores fall above the median and half fall below",
+          "With an even number of scores, the median is the average of the two middlemost scores",
+          "Percentile rank indicates the percentage of test takers scoring above the individual"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Both median and percentile rank require ordinal arrangement of scores, half of scores fall above and below the median, and an even count averages the two middle scores. Percentile rank is the percentage scoring below (not above) the individual."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A difference score is the difference between an athlete's score at the beginning and end of a training period or between any two separate testing times.",
+        "ans": true,
+        "feedback": "True. A difference score tracks the numerical change between pretraining and posttraining testing or any two separate testing occasions."
+      },
+      {
+        "id": 2,
+        "q": "Athletes who deliberately give submaximal effort on pretraining tests artificially deflate their pre-to-posttraining improvement scores.",
+        "ans": false,
+        "feedback": "False. Deliberately withholding maximal effort on pretraining tests artificially inflates pre-to-posttraining improvement scores, which is why coaches must encourage maximal effort on both pre- and posttraining tests."
+      },
+      {
+        "id": 3,
+        "q": "The mode is the most commonly used measure of central tendency in strength and conditioning.",
+        "ans": false,
+        "feedback": "False. The mean is the most commonly used measure of central tendency, whereas the mode is generally regarded as the least useful."
+      },
+      {
+        "id": 4,
+        "q": "Standard deviation is most useful when a group of scores follows a normal, bell-shaped distribution.",
+        "ans": true,
+        "feedback": "True. The standard deviation is most informative when scores are normally distributed along a bell-shaped curve (Figure 13.21)."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Athletes who begin a training period at a higher training status have a smaller **window of adaptation** and will not improve as much as initially **untrained** athletes.",
+        "targets": [
+          "window of adaptation",
+          "untrained"
+        ],
+        "optionsBank": [
+          "window of adaptation",
+          "untrained",
+          "percentile rank",
+          "deliberately fasted",
+          "normal bell curve"
+        ],
+        "hint": "Think about why baseline training status limits the magnitude of difference scores."
+      },
+      {
+        "id": 2,
+        "statement": "The **median** is the middlemost score in an ordered data set, whereas the **mean** is the sum of the scores divided by the number of scores.",
+        "targets": [
+          "median",
+          "mean"
+        ],
+        "optionsBank": [
+          "median",
+          "mean",
+          "mode",
+          "range",
+          "z score"
+        ],
+        "hint": "Distinguish the outlier-resistant middle score from the arithmetic average."
+      },
+      {
+        "id": 3,
+        "statement": "A **z score** expresses the distance of an individual score from the group mean in **standard deviation** units.",
+        "targets": [
+          "z score",
+          "standard deviation"
+        ],
+        "optionsBank": [
+          "z score",
+          "standard deviation",
+          "percentile rank",
+          "effect size",
+          "range"
+        ],
+        "hint": "Recall Equation 13.2: z = (x - mean) / SD."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the two major limitations of evaluating a conditioning program's effectiveness solely by an athlete's degree of improvement (difference score or percent change), and state how coaches should address effort.",
+        "model": "First, athletes who enter a training program at a higher training status have a smaller window of adaptation and will not improve as much as initially untrained athletes who start with lower baseline scores. Second, athletes may deliberately fail to give maximal effort on pretraining tests to artificially inflate their pre-to-posttraining improvement scores. Coaches should encourage athletes to give maximal effort on both pretraining and posttraining tests.",
+        "criteria": [
+          "Identifies higher initial training status / smaller window of adaptation limiting improvement",
+          "Identifies deliberate submaximal pretraining effort inflating improvement scores",
+          "States that coaches must encourage maximal effort on both pre- and posttraining tests"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An athlete runs a 40-yard (37 m) sprint in 4.6 seconds while the team mean is 5.00 seconds and the standard deviation is 0.33 seconds. Calculate and interpret the athlete's z score.",
+        "model": "Using the formula z = (x - mean) / SD, the calculation is z = (4.6 - 5.00) / 0.33 = -1.2. This indicates that the athlete's sprint time is 1.2 standard deviation units below (i.e., faster than) the group mean.",
+        "criteria": [
+          "Applies the correct formula z = (x - mean) / SD",
+          "Computes z = -1.2 accurately",
+          "Correctly interprets -1.2 as 1.2 standard deviation units below (faster than) the group mean"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary purpose of inferential statistics?",
+        "opts": [
+          "To describe data when every member of a population has been measured",
+          "To draw general conclusions about a population from information collected in a population sample",
+          "To calculate the smallest worthwhile change of a single athlete",
+          "To rank individual scores ordinally from lowest to highest"
+        ],
+        "correct": 1,
+        "rationale": "Inferential statistics allows practitioners to draw general conclusions about a larger population (e.g., all 9th-grade boys in a school) from data collected on a representative sample (e.g., one 9th-grade gym class)."
+      },
+      {
+        "id": 2,
+        "q": "What is the basic assumption required for inferential statistics to be valid?",
+        "opts": [
+          "The sample size must exceed 500 participants",
+          "The sample is truly representative of the population",
+          "All scores must have a z score between -1 and +1",
+          "The pretest and posttest means must be identical"
+        ],
+        "correct": 1,
+        "rationale": "A basic assumption of inferential statistics is that the sample tested is truly representative of the broader population."
+      },
+      {
+        "id": 3,
+        "q": "Why have strength and conditioning scientists and practitioners increasingly adopted magnitude-based approaches?",
+        "opts": [
+          "They eliminate the need for valid and reliable tests",
+          "They provide information on the clinical and practical magnitude of change that matters to the athlete",
+          "They replace standard deviation with the mode",
+          "They only require testing one athlete per team"
+        ],
+        "correct": 1,
+        "rationale": "Magnitude statistics allows practitioners to interpret the clinical and practical significance of fitness testing changes that matter to the athlete in a given sport."
+      },
+      {
+        "id": 4,
+        "q": "How is the smallest worthwhile change (SWC) typically calculated?",
+        "opts": [
+          "0.5 of the pretest mean",
+          "0.2 of the between-subjects standard deviation",
+          "1.2 of the posttest standard deviation",
+          "The difference between the highest and lowest scores"
+        ],
+        "correct": 1,
+        "rationale": "Although SWC can be determined in several ways, it is typically calculated as 0.2 of the between-subjects standard deviation."
+      },
+      {
+        "id": 5,
+        "q": "If the between-subjects standard deviation for a vertical jump test in female athletes is 10 cm, what is the smallest worthwhile change (SWC)?",
+        "opts": [
+          "0.2 cm",
+          "2 cm",
+          "5 cm",
+          "10 cm"
+        ],
+        "correct": 1,
+        "rationale": "SWC = 0.2 x between-subjects SD = 0.2 x 10 cm = 2 cm."
+      },
+      {
+        "id": 6,
+        "q": "Which formula correctly calculates effect size (ES) for a training intervention?",
+        "opts": [
+          "ES = (x posttest - x pretest) / SD pretest",
+          "ES = (x pretest - x posttest) / n",
+          "ES = 0.2 x SD posttest",
+          "ES = (x - mean) / SD posttest"
+        ],
+        "correct": 0,
+        "rationale": "Equation 13.3 defines effect size as ES = (x posttest - x pretest) / SD pretest, expressing the change in the group mean as a proportion of the pretest standard deviation."
+      },
+      {
+        "id": 7,
+        "q": "A group of athletes improves their mean bench press 1RM from 104.5 kg (SD = 5.7 kg) to 111.7 kg after 12 weeks of training. What is the calculated effect size?",
+        "opts": [
+          "0.20",
+          "0.60",
+          "1.26",
+          "2.00"
+        ],
+        "correct": 2,
+        "rationale": "ES = (111.7 - 104.5) / 5.7 = 7.2 / 5.7 = 1.26."
+      },
+      {
+        "id": 8,
+        "q": "Using the textbook's reference values for effect size (0.2 small, 0.6 moderate, 1.2 large, 2.0 very large), how should an effect size of 1.26 be interpreted?",
+        "opts": [
+          "Small effect",
+          "Moderate effect",
+          "Large effect",
+          "Very large effect"
+        ],
+        "correct": 2,
+        "rationale": "Because 1.26 exceeds the large threshold (1.2) and is below the very large threshold (2.0), the practitioner interprets it as a large training effect."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements about smallest worthwhile change (SWC) are accurate? (Select all that apply)",
+        "opts": [
+          "It refers to the ability of a test to detect the smallest practically important change in performance",
+          "Its ability to track changes depends on the validity and reliability of the test",
+          "It is typically calculated as 0.2 of the between-subjects standard deviation",
+          "It is calculated by dividing the posttest mean by the pretest standard deviation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "SWC detects the smallest practically important performance change, depends on test validity and reliability, and is typically calculated as 0.2 x between-subjects SD."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are uses of effect size (ES) in strength and conditioning? (Select all that apply)",
+        "opts": [
+          "Calculating group performance changes following a training program",
+          "Comparing performance between groups of athletes",
+          "Interpreting the magnitude of change relative to pretest variability",
+          "Determining whether a sample is representative of a school-wide population"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Effect size is used to quantify group performance changes after a training program or compare between groups of athletes relative to pretest standard deviation. Representativeness is an assumption of inferential statistics."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following match the textbook's reference values for interpreting effect size magnitude? (Select all that apply)",
+        "opts": [
+          "Small = 0.2",
+          "Moderate = 0.6",
+          "Large = 1.2",
+          "Very large = 2.0",
+          "Trivial = 0.8"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The textbook lists reference values of 0.2 (small), 0.6 (moderate), 1.2 (large), and 2.0 (very large)."
+      },
+      {
+        "id": 4,
+        "q": "Which statements distinguish descriptive statistics from inferential statistics? (Select all that apply)",
+        "opts": [
+          "Descriptive statistics is used when all information about a population is known",
+          "Inferential statistics draws general conclusions about a population from a sample",
+          "Inferential statistics assumes the sample is truly representative of the population",
+          "Descriptive statistics requires estimating population parameters from a subset"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Descriptive statistics summarizes known population data, whereas inferential statistics draws conclusions about a population from a representative sample."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In inferential statistics, it is assumed that the sample tested is truly representative of the population.",
+        "ans": true,
+        "feedback": "True. Inferential statistics relies on the basic assumption that the sample represents the target population."
+      },
+      {
+        "id": 2,
+        "q": "A test's ability to track smallest worthwhile change is independent of its validity and reliability.",
+        "ans": false,
+        "feedback": "False. The ability to track changes with a fitness test using smallest worthwhile change depends directly on the test's validity and reliability."
+      },
+      {
+        "id": 3,
+        "q": "Effect size expresses the change in the group mean score as a proportion of the pretest standard deviation.",
+        "ans": true,
+        "feedback": "True. Equation 13.3 defines effect size as (x posttest - x pretest) / SD pretest."
+      },
+      {
+        "id": 4,
+        "q": "According to the textbook's reference scale, an effect size of 0.6 represents a very large effect.",
+        "ans": false,
+        "feedback": "False. On the textbook's reference scale, 0.6 represents a moderate effect, whereas 2.0 represents a very large effect."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Inferential statistics** allows a practitioner to draw general conclusions about a **population** from data collected in a representative sample.",
+        "targets": [
+          "Inferential statistics",
+          "population"
+        ],
+        "optionsBank": [
+          "Inferential statistics",
+          "population",
+          "Descriptive statistics",
+          "percentile rank",
+          "mode"
+        ],
+        "hint": "Recall the 9th-grade gym class example generalizing to the entire 9th-grade boys' group."
+      },
+      {
+        "id": 2,
+        "statement": "The **smallest worthwhile change** is typically calculated as **0.2** of the between-subjects standard deviation.",
+        "targets": [
+          "smallest worthwhile change",
+          "0.2"
+        ],
+        "optionsBank": [
+          "smallest worthwhile change",
+          "0.2",
+          "effect size",
+          "0.6",
+          "1.2"
+        ],
+        "hint": "Recall the vertical jump example where 10 cm SD yielded a 2 cm threshold."
+      },
+      {
+        "id": 3,
+        "statement": "In the **effect size** equation, the difference between the posttest mean and pretest mean is divided by the **pretest standard deviation**.",
+        "targets": [
+          "effect size",
+          "pretest standard deviation"
+        ],
+        "optionsBank": [
+          "effect size",
+          "pretest standard deviation",
+          "z score",
+          "sample size",
+          "median"
+        ],
+        "hint": "Recall Equation 13.3: ES = (x posttest - x pretest) / SD pretest."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Distinguish between inferential statistics and magnitude-based statistics, and explain why magnitude-based approaches are useful to strength and conditioning practitioners.",
+        "model": "Inferential statistics uses data from a representative sample to draw general conclusions about a broader population. Magnitude-based statistics evaluates the clinical and practical significance of performance changes—using metrics such as smallest worthwhile change and effect size—to determine whether a change actually matters to the athlete in their sport.",
+        "criteria": [
+          "Defines inferential statistics as generalizing from a representative sample to a population",
+          "Defines magnitude statistics as evaluating clinical/practical significance of change",
+          "References smallest worthwhile change and/or effect size"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A team increases its mean bench press 1RM from 104.5 kg (SD = 5.7 kg) to 111.7 kg after a 12-week program. Calculate the effect size and classify its magnitude using the textbook reference scale.",
+        "model": "Using ES = (x posttest - x pretest) / SD pretest, ES = (111.7 - 104.5) / 5.7 = 1.26. Because the textbook reference values are 0.2 (small), 0.6 (moderate), 1.2 (large), and 2.0 (very large), an effect size of 1.26 indicates that the training program produced a large effect.",
+        "criteria": [
+          "Applies ES = (111.7 - 104.5) / 5.7",
+          "Computes ES = 1.26",
+          "Correctly classifies 1.26 as a large effect using the textbook scale (0.2, 0.6, 1.2, 2.0)"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is an athletic profile?",
+        "opts": [
+          "A single 1RM test score compared against national norms",
+          "A group of test results related to sport-specific abilities that are important for quality performance in a sport or sport position",
+          "A list of all injuries sustained by an athlete during a season",
+          "An inferential statistical formula used to estimate sample size"
+        ],
+        "correct": 1,
+        "rationale": "An athletic profile combines the results of selected tests related to sport-specific abilities that are important for quality performance in a sport or sport position."
+      },
+      {
+        "id": 2,
+        "q": "In Step 1 of developing an athletic profile, what types of tests should be included in a testing battery for wrestlers?",
+        "opts": [
+          "Long-distance aerobic runs and vertical jump tests only",
+          "Tests for pulling strength, pushing strength, and local muscular endurance",
+          "Only flexibility and skinfold measurements",
+          "Non-sport-specific tests chosen for convenience"
+        ],
+        "correct": 1,
+        "rationale": "Step 1 requires selecting tests that measure physical characteristics most closely related to the sport; for wrestlers, this includes pulling strength, pushing strength, and local muscular endurance."
+      },
+      {
+        "id": 3,
+        "q": "In Step 2 of developing an athletic profile, how much rest should separate maximal-repetition push-up and sit-up tests for wrestlers?",
+        "opts": [
+          "At least 1 minute",
+          "At least 3 minutes",
+          "At least 5 minutes",
+          "At least 10 minutes"
+        ],
+        "correct": 3,
+        "rationale": "Step 2 specifies that push-up and sit-up tests for maximum repetitions in a given time interval should be separated by at least 10 minutes of rest to allow recovery from fatigue and promote accurate scores."
+      },
+      {
+        "id": 4,
+        "q": "Why does Step 3 recommend administering the test battery with as many athletes as possible?",
+        "opts": [
+          "To eliminate the need for standardized testing procedures",
+          "To gather broad group data for meaningful comparison and normative development",
+          "To reduce rest intervals between tests",
+          "To replace repeat testing later in the season"
+        ],
+        "correct": 1,
+        "rationale": "Testing as many athletes as possible provides a comprehensive data set for evaluating individuals against the group and building reliable team norms."
+      },
+      {
+        "id": 5,
+        "q": "In Step 4 of developing an athletic profile, what is recommended for coaches regarding test norms?",
+        "opts": [
+          "Rely exclusively on international norms and discard team data",
+          "Determine the smallest worthwhile change and store standardized testing results to develop their own norms",
+          "Avoid comparing scores to normative data",
+          "Calculate norms using only the mode of each test"
+        ],
+        "correct": 1,
+        "rationale": "Step 4 advises determining the smallest worthwhile change, comparing scores to norms where appropriate, and storing standardized results so coaches can develop their own internal norms."
+      },
+      {
+        "id": 6,
+        "q": "What is the primary purpose of Step 5 in developing an athletic profile?",
+        "opts": [
+          "Conduct repeat testing (e.g., pre- and posttraining) and present a visual profile with figures",
+          "Eliminate pretraining testing to save time",
+          "Select new, unrelated tests at posttraining",
+          "Use inferential statistics without a representative sample"
+        ],
+        "correct": 0,
+        "rationale": "Step 5 calls for repeat testing (such as pre- and posttraining assessments) and using the results to present a clear visual profile with figures."
+      },
+      {
+        "id": 7,
+        "q": "What is the ultimate goal of Step 6 in the athletic profiling process?",
+        "opts": [
+          "To publish individual athletes' raw scores publicly",
+          "To identify athletes' strengths and weaknesses and design the training program with them in mind",
+          "To rank athletes solely by body weight",
+          "To discontinue testing once baseline data are collected"
+        ],
+        "correct": 1,
+        "rationale": "Step 6 emphasizes using test results meaningfully to identify each athlete's strengths and weaknesses and design targeted training programs."
+      },
+      {
+        "id": 8,
+        "q": "Which sequence correctly reflects the progression of the six steps for developing an athletic profile?",
+        "opts": [
+          "Administer battery -> Select tests -> Visual profile -> Program design",
+          "Select sport-specific tests -> Choose valid/reliable tests & order with rest -> Administer to many athletes -> Determine SWC & norms -> Repeat test & visualize -> Design training program",
+          "Determine SWC -> Select tests -> Repeat test -> Rest 10 minutes",
+          "Design training program -> Administer battery -> Select sport-specific tests"
+        ],
+        "correct": 1,
+        "rationale": "The six steps progress logically from selecting sport-specific parameters, ensuring validity/reliability/order/rest, administering broadly, determining SWC and norms, conducting repeat visual profiling, and applying findings to program design."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following actions belong to Step 2 of developing an athletic profile? (Select all that apply)",
+        "opts": [
+          "Choose valid and reliable tests",
+          "Arrange the testing battery in an appropriate order",
+          "Provide sufficient rest between tests (e.g., at least 10 minutes between push-ups and sit-ups)",
+          "Use the results to design the next training macrocycle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Step 2 focuses on choosing valid and reliable tests, sequencing them properly, and ensuring sufficient rest (such as at least 10 minutes between push-up and sit-up tests). Applying results to program design is Step 6."
+      },
+      {
+        "id": 2,
+        "q": "Which elements are part of Step 4 in developing an athletic profile? (Select all that apply)",
+        "opts": [
+          "Determining the smallest worthwhile change for the tests",
+          "Comparing results to normative data where appropriate",
+          "Storing testing results to develop team-specific norms when standardized procedures are used",
+          "Eliminating rest periods between muscular endurance tests"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Step 4 involves calculating smallest worthwhile change, comparing to normative data, and archiving standardized results so coaches can build their own norms."
+      },
+      {
+        "id": 3,
+        "q": "Which outcomes are achieved by completing Steps 5 and 6 of the athletic profiling process? (Select all that apply)",
+        "opts": [
+          "Tracking pre- to posttraining changes through repeat testing",
+          "Presenting a visual profile with figures",
+          "Identifying individual strengths and weaknesses",
+          "Designing the training program around those identified needs"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Step 5 covers repeat testing and visual profiles with figures, and Step 6 uses those results to identify strengths/weaknesses and guide training program design."
+      },
+      {
+        "id": 4,
+        "q": "Which physical parameters are specifically recommended for a wrestling testing battery in Step 1? (Select all that apply)",
+        "opts": [
+          "Pulling strength",
+          "Pushing strength",
+          "Local muscular endurance",
+          "400-meter freestyle swimming speed"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook specifically recommends pulling strength, pushing strength, and local muscular endurance for a wrestling testing battery."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An athletic profile is tailored to sport-specific and position-specific abilities important for quality performance.",
+        "ans": true,
+        "feedback": "True. An athletic profile combines test results related to sport-specific abilities important for quality performance in a sport or sport position."
+      },
+      {
+        "id": 2,
+        "q": "In a wrestling testing battery, maximal-repetition push-up and sit-up tests should be performed back-to-back with no rest.",
+        "ans": false,
+        "feedback": "False. Step 2 states that push-up and sit-up tests for maximum repetitions should be separated by at least 10 minutes of rest to allow recovery from fatigue."
+      },
+      {
+        "id": 3,
+        "q": "Coaches are encouraged to store standardized testing results so they can develop their own internal norms.",
+        "ans": true,
+        "feedback": "True. Step 4 recommends storing testing results and developing internal norms when standardized procedures are used."
+      },
+      {
+        "id": 4,
+        "q": "Repeat testing is unnecessary once an athlete's baseline profile has been visualized.",
+        "ans": false,
+        "feedback": "False. Step 5 explicitly requires conducting repeat testing (e.g., pre- and posttraining) to track changes and update visual profiles."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "An **athletic profile** is a group of test results related to **sport-specific** abilities important for quality performance in a sport or sport position.",
+        "targets": [
+          "athletic profile",
+          "sport-specific"
+        ],
+        "optionsBank": [
+          "athletic profile",
+          "sport-specific",
+          "difference score",
+          "inferential",
+          "mode"
+        ],
+        "hint": "Think about how coaches combine multiple relevant test scores to summarize training status."
+      },
+      {
+        "id": 2,
+        "statement": "In Step 2 of athletic profiling, maximal-repetition push-up and sit-up tests for wrestlers should be separated by at least **10 minutes** of rest to prevent **fatigue** from confounding scores.",
+        "targets": [
+          "10 minutes",
+          "fatigue"
+        ],
+        "optionsBank": [
+          "10 minutes",
+          "fatigue",
+          "2 minutes",
+          "hyponatremia",
+          "percentile rank"
+        ],
+        "hint": "Recall the exact rest interval cited in Step 2 for local muscular endurance tests."
+      },
+      {
+        "id": 3,
+        "statement": "In Step 6, practitioners use profile results to identify each athlete's **strengths and weaknesses** and design the **training program** accordingly.",
+        "targets": [
+          "strengths and weaknesses",
+          "training program"
+        ],
+        "optionsBank": [
+          "strengths and weaknesses",
+          "training program",
+          "window of adaptation",
+          "standard deviation",
+          "range"
+        ],
+        "hint": "Focus on the final actionable step of athletic profiling."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Outline the six steps for developing an athletic profile and explain why test order and rest intervals matter in Step 2.",
+        "model": "The six steps are: (1) select tests measuring sport-specific physical characteristics; (2) choose valid and reliable tests, sequence them properly, and provide adequate rest; (3) administer the battery to as many athletes as possible; (4) determine the smallest worthwhile change, compare to norms, and store standardized results to build internal norms; (5) conduct repeat testing and present visual profiles with figures; and (6) use the results to identify strengths and weaknesses and design training programs. Test order and rest intervals (such as at least 10 minutes between push-up and sit-up tests) prevent fatigue from confounding subsequent test scores and preserve reliability.",
+        "criteria": [
+          "Lists all six steps in logical sequence",
+          "Explains that proper order and rest prevent fatigue from confounding subsequent scores",
+          "Includes a concrete example such as >=10 minutes between push-ups and sit-ups"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why should strength and conditioning coaches store standardized testing results across seasons rather than relying solely on published external norms?",
+        "model": "Storing standardized testing results allows coaches to build their own team- or program-specific norms. When paired with smallest worthwhile change calculations and visual pre-to-post profiles, internal norms provide highly relevant benchmarks for evaluating athletes within their specific sport, position, and competitive level.",
+        "criteria": [
+          "Identifies developing internal/team-specific norms under standardized procedures",
+          "Connects archived results with SWC and pre-to-post visual profiling",
+          "Explains the practical benefit of sport- and level-specific benchmarking"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,809 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which of the following best defines macrotrauma according to the textbook?",
+        "opts": [
+          "A specific, sudden episode of overload injury to a given tissue, resulting in disrupted tissue integrity",
+          "A cumulative degenerative condition caused by repeated submaximal loading with insufficient recovery",
+          "A chronic inflammatory response in a tendon characterized by neovascularization",
+          "A gradual loss of joint laxity caused by prolonged immobilization"
+        ],
+        "correct": 0,
+        "rationale": "Macrotrauma is defined as a specific, sudden episode of overload injury to a given tissue, resulting in disrupted tissue integrity. The remaining options describe microtrauma (overuse injury), tendinopathy, or immobilization effects rather than acute macrotrauma."
+      },
+      {
+        "id": 2,
+        "q": "Trauma to a bone from an acute episode can result in which two primary outcomes?",
+        "opts": [
+          "A sprain or a strain",
+          "A contusion or a fracture",
+          "A subluxation or a dislocation",
+          "Tendinitis or tendinopathy"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that trauma to the bone can lead to either a contusion or a fracture. Sprains apply to ligaments, strains to muscles, subluxation/dislocation to joints, and tendinitis/tendinopathy to tendons."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following is listed in the textbook as a classification of skeletal fractures resulting from a direct blow to a bone?",
+        "opts": [
+          "First-degree fracture",
+          "Avulsed fracture",
+          "Neovascular fracture",
+          "Subluxated fracture"
+        ],
+        "correct": 1,
+        "rationale": "Skeletal fractures from a direct blow can be classified as closed, open, avulsed, or incomplete. First-degree refers to sprains/strains, neovascularization refers to tendinopathy, and subluxation refers to partial joint displacement."
+      },
+      {
+        "id": 4,
+        "q": "How does a joint dislocation differ from a joint subluxation?",
+        "opts": [
+          "A dislocation is a partial displacement of joint surfaces, whereas a subluxation is a complete displacement",
+          "A dislocation is a complete displacement of joint surfaces, whereas a subluxation is a partial displacement",
+          "A dislocation involves ligament tearing, whereas a subluxation involves only bone contusion",
+          "A dislocation heals without joint laxity, whereas a subluxation always causes full joint instability"
+        ],
+        "correct": 1,
+        "rationale": "Joint trauma manifests as either a dislocation (complete displacement of the joint surfaces) or a subluxation (partial displacement of the joint surfaces), and either may result in joint laxity or instability."
+      },
+      {
+        "id": 5,
+        "q": "What type of tissue is injured in a sprain?",
+        "opts": [
+          "Muscle belly",
+          "Tendon attachment",
+          "Ligament",
+          "Articular cartilage"
+        ],
+        "correct": 2,
+        "rationale": "The textbook explicitly defines ligamentous trauma as a sprain. Muscle and tendon injuries are classified as contusions, strains, or ruptures."
+      },
+      {
+        "id": 6,
+        "q": "An athlete sustains a partial tear of a ligament with no increased joint instability. How is this sprain classified?",
+        "opts": [
+          "First-degree sprain",
+          "Second-degree sprain",
+          "Third-degree sprain",
+          "Subluxation sprain"
+        ],
+        "correct": 0,
+        "rationale": "A first-degree sprain is a partial tear of the ligament without increased joint instability. Second-degree involves minor instability, and third-degree is a complete tear with full instability."
+      },
+      {
+        "id": 7,
+        "q": "Which sprain classification is characterized by a partial tear of the ligament accompanied by minor joint instability?",
+        "opts": [
+          "First-degree sprain",
+          "Second-degree sprain",
+          "Third-degree sprain",
+          "Incomplete avulsion"
+        ],
+        "correct": 1,
+        "rationale": "A second-degree sprain is defined as a partial tear of the ligament with minor joint instability, placing it between first-degree (no instability) and third-degree (complete tear with full instability)."
+      },
+      {
+        "id": 8,
+        "q": "What defines a third-degree ligamentous sprain?",
+        "opts": [
+          "Partial tear of individual fibers with strong, painful movement",
+          "Partial tear of the ligament with minor joint instability",
+          "Complete tear of the ligament with full joint instability",
+          "Partial displacement of the joint surfaces without ligament damage"
+        ],
+        "correct": 2,
+        "rationale": "A third-degree sprain is a complete tear of the ligament resulting in full joint instability. Option A describes a first-degree muscle strain, option B describes a second-degree sprain, and option D describes a subluxation."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are textbook classifications of skeletal fractures resulting from a direct blow to a bone? (Select all that apply)",
+        "opts": [
+          "Closed",
+          "Open",
+          "Avulsed",
+          "Incomplete",
+          "Degenerative"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The textbook specifically lists closed, open, avulsed, and incomplete as classifications of skeletal fractures. Degenerative is associated with chronic tendinopathy rather than acute fracture classification."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe joint macrotrauma? (Select all that apply)",
+        "opts": [
+          "It is manifested as either a dislocation or a subluxation",
+          "A dislocation involves complete displacement of the joint surfaces",
+          "A subluxation involves partial displacement of the joint surfaces",
+          "It may result in joint laxity or instability",
+          "It is always classified as a first-degree sprain"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Joint trauma manifests as a dislocation (complete displacement) or subluxation (partial displacement) and may result in joint laxity or instability. Sprains refer specifically to ligamentous trauma."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following correctly match a sprain grade to its structural and stability characteristics? (Select all that apply)",
+        "opts": [
+          "First degree: partial tear without increased joint instability",
+          "Second degree: partial tear with minor joint instability",
+          "Third degree: complete tear with full joint instability",
+          "Third degree: partial tear with painless muscle activity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "First-, second-, and third-degree sprains correspond to partial tear/no instability, partial tear/minor instability, and complete tear/full instability, respectively. Painless muscle activity describes a third-degree muscle strain, not a sprain."
+      },
+      {
+        "id": 4,
+        "q": "Which injuries are categorized under acute macrotrauma in Section 22.2? (Select all that apply)",
+        "opts": [
+          "Skeletal fracture",
+          "Joint dislocation",
+          "Ligament sprain",
+          "Stress fracture"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Skeletal fractures, joint dislocations, and ligament sprains are all acute macrotrauma injuries. Stress fractures are the most common overuse injury (microtrauma) to bone."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Macrotrauma is a specific, sudden episode of overload injury to a given tissue that results in disrupted tissue integrity.",
+        "ans": true,
+        "feedback": "True. Macrotrauma is defined by a sudden, specific overload episode that disrupts tissue integrity, in contrast to cumulative microtrauma."
+      },
+      {
+        "id": 2,
+        "q": "A joint subluxation is defined as a complete displacement of the joint surfaces.",
+        "ans": false,
+        "feedback": "False. A subluxation is a partial displacement of the joint surfaces, whereas a dislocation is a complete displacement of the joint surfaces."
+      },
+      {
+        "id": 3,
+        "q": "A second-degree ligament sprain involves a partial tear of the ligament with minor joint instability.",
+        "ans": true,
+        "feedback": "True. Second-degree sprains involve partial ligament tearing paired with minor joint instability."
+      },
+      {
+        "id": 4,
+        "q": "A first-degree sprain results in full joint instability due to a complete ligament tear.",
+        "ans": false,
+        "feedback": "False. A first-degree sprain is a partial tear without increased joint instability; a third-degree sprain is a complete tear with full joint instability."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Macrotrauma** is a specific, sudden episode of overload injury to a given tissue, resulting in disrupted tissue **integrity**.",
+        "targets": [
+          "Macrotrauma",
+          "integrity"
+        ],
+        "optionsBank": [
+          "Macrotrauma",
+          "integrity",
+          "Microtrauma",
+          "laxity",
+          "neovascularization"
+        ],
+        "hint": "Think of the sudden overload category of injury and what happens to the tissue's structure."
+      },
+      {
+        "id": 2,
+        "statement": "Joint trauma is manifested as either a **dislocation** (complete displacement of joint surfaces) or a **subluxation** (partial displacement of joint surfaces).",
+        "targets": [
+          "dislocation",
+          "subluxation"
+        ],
+        "optionsBank": [
+          "dislocation",
+          "subluxation",
+          "sprain",
+          "contusion",
+          "avulsion"
+        ],
+        "hint": "Distinguish complete versus partial displacement of articulating surfaces."
+      },
+      {
+        "id": 3,
+        "statement": "Ligamentous trauma is termed a **sprain**, with a **third-degree** classification indicating a complete tear with full joint instability.",
+        "targets": [
+          "sprain",
+          "third-degree"
+        ],
+        "optionsBank": [
+          "sprain",
+          "third-degree",
+          "strain",
+          "first-degree",
+          "second-degree"
+        ],
+        "hint": "Identify the ligament injury term and the most severe grade on the three-degree scale."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare and contrast a joint dislocation and a joint subluxation, and explain their potential consequence on joint stability.",
+        "model": "Both dislocation and subluxation are forms of acute joint macrotrauma. A dislocation is a complete displacement of the joint surfaces, whereas a subluxation is a partial displacement of the joint surfaces. Both types of joint displacement may result in joint laxity or instability.",
+        "criteria": [
+          "Identifies both as forms of acute joint macrotrauma.",
+          "Defines dislocation as complete displacement of joint surfaces.",
+          "Defines subluxation as partial displacement of joint surfaces.",
+          "Notes that either injury may result in joint laxity or instability."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the three-degree classification system for ligamentous sprains, specifying both structural damage and joint stability at each grade.",
+        "model": "Ligamentous trauma is termed a sprain and is graded across three degrees: (1) a first-degree sprain is a partial tear of the ligament without increased joint instability; (2) a second-degree sprain is a partial tear with minor joint instability; and (3) a third-degree sprain is a complete tear of the ligament with full joint instability.",
+        "criteria": [
+          "Defines first-degree sprain as a partial tear without increased joint instability.",
+          "Defines second-degree sprain as a partial tear with minor joint instability.",
+          "Defines third-degree sprain as a complete tear with full joint instability."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How is musculotendinous trauma classified when the trauma is direct versus indirect?",
+        "opts": [
+          "Direct trauma is a strain; indirect trauma is a contusion",
+          "Direct trauma is a contusion; indirect trauma is a strain",
+          "Direct trauma is a sprain; indirect trauma is a subluxation",
+          "Direct trauma is tendinitis; indirect trauma is tendinopathy"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that musculotendinous trauma is classified as a contusion if the trauma was direct, or a strain if the trauma was indirect."
+      },
+      {
+        "id": 2,
+        "q": "What characterizes a muscle contusion?",
+        "opts": [
+          "A complete tear of muscle fibers resulting in painless activity",
+          "An area of excess accumulation of blood and fluid in the tissues surrounding the injured muscle",
+          "Degeneration of tendon collagen with minimal inflammation",
+          "Partial displacement of joint surfaces causing laxity"
+        ],
+        "correct": 1,
+        "rationale": "A muscle contusion is an area of excess accumulation of blood and fluid in the tissues surrounding the injured muscle, which may severely limit the function of the injured muscle."
+      },
+      {
+        "id": 3,
+        "q": "How does a first-degree muscle strain present clinically during muscle activity?",
+        "opts": [
+          "Weak and painless",
+          "Very weak and painless",
+          "Weak and painful",
+          "Strong but painful"
+        ],
+        "correct": 3,
+        "rationale": "A first-degree strain is a partial tear of individual fibers characterized by strong but painful muscle activity. Second-degree is weak and painful, and third-degree is very weak and painless."
+      },
+      {
+        "id": 4,
+        "q": "Which clinical presentation corresponds to a third-degree muscle strain?",
+        "opts": [
+          "Partial tear of individual fibers; strong, painful muscle activity",
+          "Partial tear; weak, painful muscle activity",
+          "Complete tear of the fibers; very weak, painless muscle activity",
+          "Excess blood and fluid accumulation; strong, painless muscle activity"
+        ],
+        "correct": 2,
+        "rationale": "A third-degree muscle strain is a complete tear of the fibers and is manifested by very weak, painless muscle activity."
+      },
+      {
+        "id": 5,
+        "q": "Why is tensile failure in a musculotendinous unit LESS likely to occur within the mid-substance of the tendon itself?",
+        "opts": [
+          "Tendon collagen fibers are significantly stronger than the muscle fibers to which they attach",
+          "Tendons have higher blood flow than muscle bellies",
+          "Muscle fibers are encased in bone rather than connective tissue",
+          "Tendons cannot experience tensile overload during eccentric actions"
+        ],
+        "correct": 0,
+        "rationale": "Tendon collagen fibers are typically significantly stronger than the muscle fibers to which they attach, so failure is more likely within the muscle belly, at the musculotendinous junction, or at the tendon attachment to bone."
+      },
+      {
+        "id": 6,
+        "q": "In the sample Rehabilitation Referral form for a volleyball setter with left ACL reconstruction, which exercise is explicitly INDICATED?",
+        "opts": [
+          "Leg extension exercise",
+          "Full squats",
+          "Stationary bicycle progressing gradually up to 60 minutes",
+          "Plyometrics"
+        ],
+        "correct": 2,
+        "rationale": "On the sample Rehabilitation Referral form (signed by Jonah Grey, ATC), stationary bicycle (progress gradually up to 60 minutes, no running) is indicated, whereas leg extension, full squats, plyometrics, and running are contraindicated."
+      },
+      {
+        "id": 7,
+        "q": "In the same Rehabilitation Referral form (left ACL reconstruction), what specific constraint is placed on the indicated single-leg hip sled?",
+        "opts": [
+          "Perform at full knee flexion with maximal load",
+          "Perform at less than 90 degrees left knee flexion and begin without resistance",
+          "Perform only after 60 minutes of running",
+          "Perform with explosive plyometric rebounds"
+        ],
+        "correct": 1,
+        "rationale": "The Rehabilitation Referral specifies single-leg hip sled at less than 90 degrees left knee flexion, beginning without resistance, and progressing only after consultation with athletic training staff."
+      },
+      {
+        "id": 8,
+        "q": "In the sample Strength and Conditioning Summary form for a soccer midfielder with a Grade II right MCL sprain, what progression was recommended after observing no difficulty with 1/2 squats?",
+        "opts": [
+          "Stop all lower-body squats and switch to upper-body only",
+          "Increase squat depth to 3/4 and increase jogging speed and time",
+          "Begin maximal depth jumps and 1RM testing",
+          "Eliminate stationary cycling and stair stepper"
+        ],
+        "correct": 1,
+        "rationale": "Jill Michaels, CSCS noted no difficulty with 1/2 squats and recommended increasing squat depth to 3/4 as well as increasing jogging speed and time."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Where is tensile failure MORE likely to occur than within the substance of the tendon itself? (Select all that apply)",
+        "opts": [
+          "Within the muscle belly",
+          "At the musculotendinous junction",
+          "At the tendon attachment to the bone",
+          "Within the articular cartilage"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Because tendon collagen fibers are significantly stronger than muscle fibers, failure is more likely within the muscle belly, at the musculotendinous junction, or at the tendon attachment to the bone."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are listed as CONTRAINDICATIONS on the sample Rehabilitation Referral form for left ACL reconstruction? (Select all that apply)",
+        "opts": [
+          "Leg extension exercise",
+          "Full squats",
+          "Plyometrics",
+          "Running",
+          "Upper extremity resistance exercises"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The sample Rehabilitation Referral lists leg extension exercise, full squats, plyometrics, and running as contraindications, while upper extremity resistance exercises are indicated."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately match muscle strain grades to their clinical presentations? (Select all that apply)",
+        "opts": [
+          "First-degree strain: partial tear of individual fibers; strong, painful muscle activity",
+          "Second-degree strain: partial tear; weak, painful muscle activity",
+          "Third-degree strain: complete tear of fibers; very weak, painless muscle activity",
+          "Third-degree strain: partial tear; strong, painless muscle activity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "First-degree (strong, painful), second-degree (weak, painful), and third-degree (very weak, painless) accurately reflect the three strain grades."
+      },
+      {
+        "id": 4,
+        "q": "Which components are recorded on the sample Strength and Conditioning Summary form? (Select all that apply)",
+        "opts": [
+          "Current resistance activities with sets, reps, and resistance",
+          "Aerobic conditioning time and speed",
+          "Assessment of athlete performance",
+          "Suggestions for program progression",
+          "Surgical operative notes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The Strength and Conditioning Summary form logs current resistance and aerobic activities, an assessment, and progression suggestions. Surgical operative notes are not part of this form."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Musculotendinous trauma is classified as a contusion if the trauma was direct and a strain if the trauma was indirect.",
+        "ans": true,
+        "feedback": "True. Direct trauma produces a contusion (blood and fluid accumulation), while indirect trauma produces a strain (muscle fiber tear)."
+      },
+      {
+        "id": 2,
+        "q": "A second-degree muscle strain is characterized by very weak, painless muscle activity.",
+        "ans": false,
+        "feedback": "False. A second-degree muscle strain is characterized by weak, painful muscle activity; very weak, painless muscle activity characterizes a third-degree strain (complete tear)."
+      },
+      {
+        "id": 3,
+        "q": "Tendon collagen fibers are typically significantly stronger than the muscle fibers to which they attach.",
+        "ans": true,
+        "feedback": "True. Because tendon collagen fibers are significantly stronger than muscle fibers, tensile failure is less likely within the substance of the tendon."
+      },
+      {
+        "id": 4,
+        "q": "On the sample Rehabilitation Referral form for left ACL reconstruction, full squats and leg extension exercises are indicated for immediate progression.",
+        "ans": false,
+        "feedback": "False. Both leg extension exercises and full squats are explicitly listed under Contraindications on the sample Rehabilitation Referral form."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Musculotendinous trauma is classified as either a **contusion** if the trauma was direct or a **strain** if the trauma was indirect.",
+        "targets": [
+          "contusion",
+          "strain"
+        ],
+        "optionsBank": [
+          "contusion",
+          "strain",
+          "sprain",
+          "subluxation",
+          "tendinitis"
+        ],
+        "hint": "Distinguish direct impact trauma from indirect tensile tearing in muscle."
+      },
+      {
+        "id": 2,
+        "statement": "A **first-degree** muscle strain presents with strong, painful muscle activity, whereas a **third-degree** strain presents with very weak, painless muscle activity.",
+        "targets": [
+          "first-degree",
+          "third-degree"
+        ],
+        "optionsBank": [
+          "first-degree",
+          "third-degree",
+          "second-degree",
+          "avulsed",
+          "incomplete"
+        ],
+        "hint": "Compare the mildest and most severe grades of muscle fiber tears."
+      },
+      {
+        "id": 3,
+        "statement": "Because tendon **collagen** fibers are significantly stronger than muscle fibers, failure is more likely at the **musculotendinous** junction, muscle belly, or bone attachment.",
+        "targets": [
+          "collagen",
+          "musculotendinous"
+        ],
+        "optionsBank": [
+          "collagen",
+          "musculotendinous",
+          "elastic",
+          "synovial",
+          "epiphyseal"
+        ],
+        "hint": "Identify the structural protein of tendon and the junction between muscle and tendon."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the three grades of muscle strains and why tendon ruptures are less likely to occur within the mid-substance of the tendon.",
+        "model": "Muscle strains are tears of muscle fibers graded as first degree (partial tear of individual fibers; strong, painful activity), second degree (partial tear; weak, painful activity), and third degree (complete tear; very weak, painless activity). Although tendons can rupture if tensile load exceeds their limit, tendon collagen fibers are significantly stronger than muscle fibers, so failure is more likely within the muscle belly, at the musculotendinous junction, or at the tendon attachment to bone than within the substance of the tendon.",
+        "criteria": [
+          "Accurately describes first-, second-, and third-degree strain presentations.",
+          "Notes that tendon collagen fibers are significantly stronger than muscle fibers.",
+          "Identifies the three more likely failure sites: muscle belly, musculotendinous junction, and bone attachment."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Using the sample Rehabilitation Referral and Strength and Conditioning Summary forms in Section 22.2, explain how indications, contraindications, and session summaries guide safe return-to-play conditioning.",
+        "model": "The Rehabilitation Referral form (signed by the ATC) communicates specific indications (e.g., stationary cycling up to 60 min, single-leg hip sled <90 degrees without initial resistance, upper-extremity lifting for a post-ACL athlete) and contraindications (leg extensions, full squats, plyometrics, running) so healing tissues are protected. Reciprocally, the Strength and Conditioning Summary form (signed by the CSCS) documents exact sets, reps, loads, aerobic parameters, assessment of tolerance, and progression suggestions (e.g., increasing squat depth from 1/2 to 3/4 for a Grade II MCL sprain) to keep the sports medicine team aligned.",
+        "criteria": [
+          "Explains the role of the Rehabilitation Referral in defining indications and contraindications.",
+          "Explains the role of the Strength and Conditioning Summary in logging loads, assessments, and progression suggestions.",
+          "Cites accurate examples from the sample forms in the text."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is microtrauma (overuse injury)?",
+        "opts": [
+          "A single sudden overload event that immediately ruptures a ligament",
+          "Injury resulting from repeated, abnormal stress applied to a tissue by continuous training or training with too little recovery time",
+          "A direct blow to a muscle causing localized blood and fluid accumulation",
+          "Complete displacement of articulating joint surfaces"
+        ],
+        "correct": 1,
+        "rationale": "Microtrauma, or overuse injury, results from repeated, abnormal stress applied to a tissue by continuous training or training with too little recovery time."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is NOT listed in Section 22.2 as a cause of overuse injuries?",
+        "opts": [
+          "Training errors such as poor program design or excessive volume",
+          "Suboptimal training surfaces that are too hard or uneven",
+          "Faulty biomechanics or technique during performance",
+          "Direct blunt-force impact from a collision"
+        ],
+        "correct": 3,
+        "rationale": "Direct blunt-force collision causes macrotrauma (e.g., bone fracture or muscle contusion), whereas training errors, suboptimal surfaces, faulty biomechanics, insufficient motor control, decreased flexibility, and skeletal malalignment cause microtrauma."
+      },
+      {
+        "id": 3,
+        "q": "What is the most common overuse injury to bone?",
+        "opts": [
+          "Avulsed fracture",
+          "Open fracture",
+          "Stress fracture",
+          "Bone contusion"
+        ],
+        "correct": 2,
+        "rationale": "The textbook explicitly states that the most common overuse injury to bone is a stress fracture. Avulsed, open fractures, and contusions are acute macrotrauma outcomes."
+      },
+      {
+        "id": 4,
+        "q": "Which training factors most commonly trigger a stress fracture?",
+        "opts": [
+          "A rapid increase in training volume or excessive training volume on hard training surfaces",
+          "A single maximal 1RM attempt on a soft grass field",
+          "Extended postseason active rest exceeding four weeks",
+          "Performing upper-extremity resistance exercises during lower-body rehab"
+        ],
+        "correct": 0,
+        "rationale": "While body type, structure, nutrition, and metabolic factors play a large role, stress fractures are often the result of a rapid increase in training volume or excessive training volume on hard training surfaces."
+      },
+      {
+        "id": 5,
+        "q": "What does the medical suffix '-itis' indicate, as in tendinitis or arthritis?",
+        "opts": [
+          "A degenerative condition with no cellular activity",
+          "An inflammatory condition",
+          "A complete tendon rupture",
+          "A partial joint displacement"
+        ],
+        "correct": 1,
+        "rationale": "The textbook specifies that a term with the suffix -itis refers to an inflammatory condition (e.g., tendinitis, arthritis)."
+      },
+      {
+        "id": 6,
+        "q": "How is tendinitis defined in Section 22.2?",
+        "opts": [
+          "A complete tear of muscle fibers",
+          "An inflammation of a tendon",
+          "A degenerative condition with minimal inflammation",
+          "A stress-induced crack in cortical bone"
+        ],
+        "correct": 1,
+        "rationale": "Tendinitis is defined simply and directly as an inflammation of a tendon."
+      },
+      {
+        "id": 7,
+        "q": "If the cause of tendon inflammation (tendinitis) is left uncorrected, what condition may develop?",
+        "opts": [
+          "Subluxation",
+          "Muscle contusion",
+          "Chronic tendinitis or tendinopathy",
+          "First-degree sprain"
+        ],
+        "correct": 2,
+        "rationale": "If the cause of the inflammation is left uncorrected, chronic tendinitis or tendinopathy may develop."
+      },
+      {
+        "id": 8,
+        "q": "Which two histological/pathological features characterize tendinopathy?",
+        "opts": [
+          "Severe acute inflammation and complete fiber rupture",
+          "Minimal inflammation and neovascularization",
+          "Excess blood accumulation and joint laxity",
+          "Bone avulsion and cartilaginous ossification"
+        ],
+        "correct": 1,
+        "rationale": "The textbook defines tendinopathy as a degenerative condition characterized by minimal inflammation and neovascularization."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are listed in the textbook as causes of overuse (microtrauma) injuries? (Select all that apply)",
+        "opts": [
+          "Training errors (poor program design, excessive volume)",
+          "Suboptimal training surfaces (too hard or uneven)",
+          "Faulty biomechanics or technique during performance",
+          "Insufficient motor control and decreased flexibility",
+          "Skeletal malalignment and predisposition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five factors are explicitly listed in Section 22.2 as contributors to microtrauma/overuse injuries."
+      },
+      {
+        "id": 2,
+        "q": "Which factors contribute to the development of a stress fracture? (Select all that apply)",
+        "opts": [
+          "Rapid increase in training volume",
+          "Excessive training volume on hard training surfaces",
+          "Body type and structure",
+          "Nutrition and metabolic factors",
+          "Single direct collision to the shin"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Body type and structure, nutrition, metabolic factors, rapid increases in training volume, and excessive volume on hard surfaces all contribute to stress fractures. A single direct collision causes an acute fracture rather than a stress fracture."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately distinguish tendinitis from tendinopathy? (Select all that apply)",
+        "opts": [
+          "Tendinitis is an inflammation of a tendon",
+          "Tendinopathy may develop if the cause of tendinitis is left uncorrected",
+          "Tendinopathy is a degenerative condition",
+          "Tendinopathy is characterized by minimal inflammation and neovascularization",
+          "Tendinopathy is characterized by severe acute inflammation without degeneration"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Tendinitis is acute inflammation (-itis), whereas tendinopathy is a chronic degenerative condition with minimal inflammation and neovascularization that develops when the underlying cause is uncorrected."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following are the two common tissues highlighted in Section 22.2 for overuse injuries? (Select all that apply)",
+        "opts": [
+          "Bone (stress fracture)",
+          "Tendon (tendinitis / tendinopathy)",
+          "Ligament (third-degree sprain)",
+          "Joint surface (dislocation)"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Section 22.2 specifically highlights bone (stress fracture) and tendon (tendinitis and tendinopathy) as the two common sites of overuse injury."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Microtrauma can result from continuous training or training with too little recovery time.",
+        "ans": true,
+        "feedback": "True. Repeated, abnormal stress from continuous training or insufficient recovery time is the defining mechanism of microtrauma (overuse injury)."
+      },
+      {
+        "id": 2,
+        "q": "Stress fractures are influenced exclusively by training surfaces, with nutrition and metabolic factors playing no role.",
+        "ans": false,
+        "feedback": "False. The textbook notes that body type and structure, nutrition, and metabolic factors play a large role alongside rapid increases or excessive volume on hard surfaces."
+      },
+      {
+        "id": 3,
+        "q": "The suffix '-itis' refers to a degenerative condition characterized by minimal inflammation.",
+        "ans": false,
+        "feedback": "False. The suffix -itis refers to an inflammatory condition (e.g., tendinitis, arthritis), whereas tendinopathy is the degenerative condition with minimal inflammation."
+      },
+      {
+        "id": 4,
+        "q": "Tendinopathy is a degenerative tendon condition characterized by minimal inflammation and neovascularization.",
+        "ans": true,
+        "feedback": "True. If the cause of tendinitis is left uncorrected, it can progress to tendinopathy, marked by degeneration, minimal inflammation, and neovascularization."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Microtrauma**, or **overuse** injury, results from repeated, abnormal stress applied to a tissue by continuous training or training with too little recovery time.",
+        "targets": [
+          "Microtrauma",
+          "overuse"
+        ],
+        "optionsBank": [
+          "Microtrauma",
+          "overuse",
+          "Macrotrauma",
+          "avulsion",
+          "dislocation"
+        ],
+        "hint": "Name the cumulative category of injury and its common synonym."
+      },
+      {
+        "id": 2,
+        "statement": "The most common overuse injury to bone is a **stress** fracture, often triggered by a rapid increase in training **volume** or excessive loading on hard surfaces.",
+        "targets": [
+          "stress",
+          "volume"
+        ],
+        "optionsBank": [
+          "stress",
+          "volume",
+          "avulsed",
+          "flexibility",
+          "laxity"
+        ],
+        "hint": "Identify the bone overuse injury and the primary training load variable."
+      },
+      {
+        "id": 3,
+        "statement": "**Tendinitis** is an inflammation of a tendon, whereas **tendinopathy** is a degenerative condition characterized by minimal inflammation and neovascularization.",
+        "targets": [
+          "Tendinitis",
+          "tendinopathy"
+        ],
+        "optionsBank": [
+          "Tendinitis",
+          "tendinopathy",
+          "Subluxation",
+          "Contusion",
+          "Arthritis"
+        ],
+        "hint": "Contrast the acute inflammatory tendon condition with the chronic degenerative tendon condition."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Identify at least four causes of microtrauma (overuse injuries) listed in Section 22.2 and explain how they contribute to a bone stress fracture.",
+        "model": "Overuse injuries may be caused by training errors (poor program design, excessive volume), suboptimal training surfaces (too hard or uneven), faulty biomechanics or technique, insufficient motor control, decreased flexibility, or skeletal malalignment and predisposition. Specifically, stress fractures—the most common overuse injury to bone—often result from a rapid increase in training volume or excessive training volume on hard surfaces, interacting with body type/structure, nutrition, and metabolic factors.",
+        "criteria": [
+          "Lists at least four textbook causes of overuse injuries.",
+          "Identifies stress fracture as the most common overuse injury to bone.",
+          "Connects rapid volume increases or excessive volume on hard surfaces (plus structural/nutritional/metabolic factors) to stress fractures."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Distinguish between tendinitis and tendinopathy in terms of pathophysiology, terminology, and progression.",
+        "model": "Tendinitis is an inflammation of a tendon, as indicated by the suffix '-itis' (which refers to an inflammatory condition). If the underlying cause of the inflammation is left uncorrected, chronic tendinitis or tendinopathy may develop. Unlike tendinitis, tendinopathy is a degenerative condition characterized by minimal inflammation and neovascularization.",
+        "criteria": [
+          "Defines tendinitis as tendon inflammation and explains the '-itis' suffix.",
+          "Explains that tendinopathy develops when the cause of inflammation is left uncorrected.",
+          "Describes tendinopathy as a degenerative condition with minimal inflammation and neovascularization."
+        ]
+      }
+    ]
+  }
+}

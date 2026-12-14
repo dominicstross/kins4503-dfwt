@@ -1,0 +1,79 @@
+[
+  {
+    "index": 1,
+    "heading": "Energy Expenditure: BMR, RMR, Activity, and TEF",
+    "bullets": [
+      "Daily kilocalories depend on genetics, weight, body comp, training, age, and youth growth",
+      "BMR (65%–70%): 12–14 h overnight fast, supine; RMR is 10%–20% higher (no fast needed)",
+      "Fat-free mass explains 70%–80% of RMR variance; thyroid and age also contribute",
+      "Physical activity (20%–30%+, most variable) and thermic effect of food (10%–15%)"
+    ],
+    "transcript": "Welcome, class. Today we examine Section 10.2: Nutrition Strategies for Altering Body Composition. Whether an athlete needs to gain muscle, lose body fat, or both, the first step is estimating daily calorie needs—technically kilocalories—based on genetics, body weight, body composition, training program, age, and growth in youth. Total daily energy expenditure has three main components. First, basal metabolic rate, or BMR, is the largest at 65 to 70 percent of daily expenditure, sustaining respiration, circulation, and gastrointestinal and renal processing after a 12- to 14-hour overnight fast while resting supine and awake. In practice, resting metabolic rate, or RMR, is used more often because it skips the overnight fast, running 10 to 20 percent higher due to recent food or activity; notably, fat-free mass explains 70 to 80 percent of inter-individual RMR differences. Second, physical activity is the most variable component at 20 to 30 percent—and higher in athletes—peaking in large aerobic athletes and lowest in small skill or power athletes. Third, the thermic effect of food, or diet-induced thermogenesis, burns 10 to 15 percent of daily calories for digestion, absorption, metabolism, and storage. Next, let's see how we calculate those calorie needs."
+  },
+  {
+    "index": 2,
+    "heading": "Estimating Calorie Needs: Equations, METs, and Table 10.4",
+    "bullets": [
+      "Harris-Benedict (sex, weight, height, age x 1.2–1.9) ignores muscle mass",
+      "Cunningham equation adds lean body mass: RMR = 550 + 22(LBM)",
+      "Apply activity factors or MET values (1 MET = sitting quietly) for total TDEE",
+      "Table 10.4 quick guide: 38/41/50 kcal/kg (male) and 35/37/44 kcal/kg (female)"
+    ],
+    "transcript": "How do strength and conditioning professionals estimate an athlete's daily calorie target? Traditional prediction formulas like the Harris-Benedict equation use sex, body weight, height, and age multiplied by an activity factor from 1.2 for sedentary to 1.9 for heavy physical activity—but Harris-Benedict ignores muscle mass. That is why the Cunningham equation is far better suited to athletes: it incorporates fat-free mass, or lean body mass, using the formula RMR equals 550 plus 22 times LBM. From there, coaches can multiply by an activity factor or apply metabolic equivalents, or MET values, where 1 MET equals sitting quietly and higher intensities carry higher METs. Motivated athletes can also log dietary intake for at least three consecutive representative days during stable body weight, though food recording often alters normal habits and suffers from underreporting. For a quick field estimate, Table 10.4 gives daily needs by light, moderate, and heavy activity: 38, 41, and 50 kilocalories per kilogram for males, and 35, 37, and 44 for females. Next, let's apply these targets to lean weight gain."
+  },
+  {
+    "index": 3,
+    "heading": "Lean Weight Gain: Surplus, Protein Overfeeding, and Counseling",
+    "bullets": [
+      "Target the off-season with ~500 additional kcal/day to limit excess fat gain",
+      "Eat 1.5–2.0 g/kg/day protein; consider creatine monohydrate for lean body weight",
+      "8-wk overfeeding study: 15%–25% protein stored ~45% as LBM vs. 95% as fat on 5%",
+      "21-athlete trial: sports dietitian counseling boosted LBM gains through 12 months"
+    ],
+    "transcript": "When an athlete needs to gain muscle, schedule the dietary push during the off-season, free from competitive pressures. Rather than an aggressive surplus that adds unwanted fat, start with roughly 500 additional calories per day using larger portions, higher meal frequency, and calorie-dense foods. Simultaneously, target 1.5 to 2.0 grams of protein per kilogram per day to maximize lean body mass accretion, and consider creatine monohydrate to safely and effectively increase lean body weight. Even though protein's strong satiety and thermic effect make eating a surplus harder, an 8-week metabolic ward overfeeding study proved its payoff: adults overfed 15 or 25 percent protein stored about 45 percent of excess calories as lean body mass, whereas those on a 5 percent low-protein diet stored 95 percent of excess calories as body fat. Finally, in a randomized trial of 21 elite athletes over 8 to 12 weeks, regular counseling by a sports dietitian or advanced-degree nutritionist produced greater total and lean mass gains—benefits that persisted 12 months later. Next, let's examine evidence-based fat loss."
+  },
+  {
+    "index": 4,
+    "heading": "Weight (Fat) Loss: Adherence, Protein Sparing, and Support",
+    "bullets": [
+      "No single ideal diet: low-carb and low-fat yield equal loss at matched deficits",
+      "Total calorie intake and dietary adherence are the top two predictors of success",
+      "Moderate ~500 kcal/day deficit + 1.8–2.7 g/kg/day protein (2.3–3.1 g/kg FFM) spares muscle",
+      "Individualize to lifestyle, medical/diet history, preferences, and behavior therapy"
+    ],
+    "transcript": "Athletes often need to lose body fat to improve speed or endurance, gain a mental edge, or compete in weight-class and judged sports such as wrestling, boxing, weightlifting, lightweight crew, and gymnastics. Despite bestselling diet books, there is no single ideal diet: low-carbohydrate and low-fat diets produce equivalent weight loss when total calories match, making total calorie intake and dietary adherence—sticking with the plan over time—the two strongest predictors of success. Because muscle protein synthesis is energy-expensive, dieting can cause lean muscle loss unless protein intake is elevated. To spare muscle while losing fat, prescribe a moderate deficit of roughly 500 calories per day paired with 1.8 to 2.7 grams of protein per kilogram body weight per day—or about 2.3 to 3.1 grams per kilogram of fat-free mass. Above all, sustainable fat loss must be individualized to the athlete's lifestyle, medical history, and food preferences, reinforced by ongoing behavior therapy. Next, let's unpack how low-carbohydrate diets actually work."
+  },
+  {
+    "index": 5,
+    "heading": "Low-Carbohydrate Diets: Glycogen Water Loss and Clinical Uses",
+    "bullets": [
+      "Early drop reflects glycogen depletion (stored with 3–4 parts water) and rebounds fast",
+      "Long-term results come from lower total calories and higher dietary protein",
+      "Protein drives dose-dependent satiety, higher thermic effect, and LBM sparing",
+      "Hurts precompetition/competition athletes, but aids insulin resistance & type 2 diabetes"
+    ],
+    "transcript": "Why do low-carbohydrate diets seem so dramatic at first? In healthy individuals, the rapid initial weight drop has less to do with burning fat and more to do with depleting glycogen—which is stored with three to four parts water—meaning pounds return rapidly once carbohydrates are reintroduced. Over the longer term, low-carbohydrate diets work when they reduce total calories and raise protein intake. Higher protein increases fullness in a dose-dependent manner, burns more calories via the thermic effect of feeding, and spares metabolically active lean muscle tissue, which supports resting expenditure and harder training. For competitive athletes, cutting carbohydrates during precompetition and competition phases is generally detrimental to performance. However, low-carbohydrate approaches are very effective clinically for individuals with insulin resistance, type 2 diabetes, or overweight and obesity. Next, let's examine BMI screening, obesity risks, and athlete-specific limitations."
+  },
+  {
+    "index": 6,
+    "heading": "Overweight, Obesity, BMI Screening, and Athlete Limits",
+    "bullets": [
+      "Overweight (25–29.9) & obesity (>=30 kg/m2) affect 34.9% U.S. adults, 17% youth; goal 10% in 6 mo",
+      "BMI measures excess weight, not fat: overestimates muscular athletes, underestimates muscle loss",
+      "Use BMI for screening only; pair with waist (>40 in. men, >35 in. women) & skinfolds/DEXA",
+      "Children use age/sex percentiles (Table 10.7); screen externally mandated athletes for psych/medical risk"
+    ],
+    "transcript": "Overweight—defined as a BMI of 25 to 29.9 kilograms per meter squared—and obesity—30 or higher—affect 34.9 percent of U.S. adults and 17 percent of U.S. children, elevating risk for hypertension, dyslipidemia, coronary heart disease, stroke, type 2 diabetes, sleep apnea, osteoarthritis, and several cancers, with an initial treatment goal of 10 percent weight loss within six months. Calculated as weight in kilograms over height in meters squared, or pounds over inches squared times 703, BMI is strictly an initial screening tool, never a diagnostic tool. Because BMI measures excess weight rather than excess fat, it overestimates body fat in muscular athletes and underestimates it in older adults or those who have lost muscle. Always pair Table 10.5 BMI categories with waist circumference cutoffs—above 40 inches for men and 35 inches for women—and use skinfolds or DEXA for muscular athletes, while interpreting children via Table 10.7 age- and sex-specific percentiles. Also remember that obese athletes mandated by a physician to lose weight need medical and psychological screening and support from an RD or mental health professional. Let's close with rapid weight loss."
+  },
+  {
+    "index": 7,
+    "heading": "Rapid Weight Loss: Dangers and S&C Professional Duties",
+    "bullets": [
+      "Dangerous methods: fasting, diuretics, saunas, water/salt tricks, vomiting, laxatives, thermogenics",
+      "Severe risks: LBM loss, hyperthermia, low plasma volume/BP, electrolyte imbalance, kidney failure, death",
+      "Recognize signs, refer to MD/RD, alert coaches, and document actions for liability",
+      "Work with MD/RD on safe weight goals or reconsidering the athlete's weight class"
+    ],
+    "transcript": "To close Section 10.2, let's address rapid weight loss—losing weight faster than moderate calorie restriction and exercise allow, typically to make a weight class or coach target. Potentially dangerous practices include fasting, fad diets, voluntary dehydration through diuretics, saunas, water and salt manipulation, or wearing multiple clothing layers, as well as excessive spitting, self-induced vomiting, laxative abuse, and excessive thermogenic aids. The physiological consequences are severe: lean body mass loss, dehydration, heat illness, hyperthermia, muscle cramping, dizziness, suppressed immunity, hormone imbalances, reduced muscle strength, decreased plasma and blood volume, low blood pressure, electrolyte imbalances, kidney failure from diuretic abuse, fainting, and even death. As strength and conditioning professionals, we must recognize these warning signs, immediately refer the athlete to a medical doctor or registered dietitian, communicate concerns to the coaching staff, document every step taken to protect against liability, and collaborate with the MD or RD to set safe goals—or help the athlete move to a healthier weight class. Thank you, class!"
+  }
+]

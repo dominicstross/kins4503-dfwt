@@ -1,0 +1,90 @@
+{
+  "chapterId": "21.5",
+  "title": "21.5 Undulating Versus Linear Periodization Models",
+  "cards": [
+    {
+      "id": "21.5-01",
+      "tag": "Periodization Principles",
+      "reference": "Section 21.5",
+      "front": "What is a <b>central tenet of periodization</b> regarding training linearity?",
+      "back": "A central tenet of periodization is the <b>removal of linearity from training</b>. Even though contemporary literature uses the terms <i>linear</i> and <i>nonlinear</i>, properly periodized programs incorporate variation rather than strict linearity."
+    },
+    {
+      "id": "21.5-02",
+      "tag": "Terminology & Misnomers",
+      "reference": "Section 21.5",
+      "front": "Why is the <b>traditional resistance training model</b> often falsely referred to as <b>linear</b>?",
+      "back": "It is falsely labeled linear because of its <b>gradual and progressive mesocycle increases in intensity</b> over time, which obscures the nonlinear variations occurring within each microcycle and throughout the mesocycle."
+    },
+    {
+      "id": "21.5-03",
+      "tag": "Traditional Periodization",
+      "reference": "Section 21.5",
+      "front": "According to Stone, O'Bryant, and Garhammer, why is the <b>traditional model</b> actually <b>nonlinear</b>?",
+      "back": "The traditional model contains <b>nonlinear variation in training intensity and volume-load</b> at the microcycle level and throughout the mesocycle, producing undulations in workload and training volume."
+    },
+    {
+      "id": "21.5-04",
+      "tag": "Traditional Microcycle Structure",
+      "reference": "Section 21.5",
+      "front": "How are sets, repetitions, and load structured across a week in the <b>traditional heavy-to-light model</b>?",
+      "back": "The athlete performs the <b>same number of sets and repetitions</b> across training days while varying the relative load in a heavy-to-light sequence—for example, <b>4 sets of 6</b> at:<ul><li>Day 1: <b>85% of 1RM</b></li><li>Day 2: <b>75% of 1RM</b></li><li>Day 3: <b>65% of 1RM</b></li></ul>"
+    },
+    {
+      "id": "21.5-05",
+      "tag": "Volume-Load Dynamics",
+      "reference": "Section 21.5",
+      "front": "In the traditional model, if sets and repetitions stay constant across training days, what causes <b>workload and training volume</b> to undulate?",
+      "back": "Varying the assigned percentage of 1RM directly alters the <b>volume-load</b> (sets &times; repetitions &times; load), which creates undulations in total workload and training volume."
+    },
+    {
+      "id": "21.5-06",
+      "tag": "Undulating Periodization",
+      "reference": "Section 21.5",
+      "front": "Why is the <b>nonlinear periodization model</b> better described as <b>undulating</b> or <b>daily undulating periodization (DUP)</b>?",
+      "back": "Because it involves <b>large daily (within-microcycle) fluctuations</b> in both training load and training volume (repetitions and volume-load) for assigned core resistance training exercises."
+    },
+    {
+      "id": "21.5-07",
+      "tag": "Daily Undulating Example",
+      "reference": "Section 21.5",
+      "front": "Give the textbook's Tuesday–Thursday–Saturday <b>daily undulating periodization</b> weekly example and each day's training focus.",
+      "back": "<ul><li><b>Tuesday (Day 1):</b> 4 sets with a <b>6RM</b> load (<i>strength focus</i>)</li><li><b>Thursday (Day 2):</b> 3 sets with a <b>10RM</b> load (<i>hypertrophic focus</i>)</li><li><b>Saturday (Day 3):</b> 5 sets with a <b>3RM</b> load (<i>power focus</i>)</li></ul>"
+    },
+    {
+      "id": "21.5-08",
+      "tag": "Model Comparison",
+      "reference": "Section 21.5",
+      "front": "Which variables are modified within a single microcycle in the <b>undulating model</b> compared to the <b>traditional model</b>?",
+      "back": "<ul><li><b>Undulating model:</b> Load, volume (repetitions and volume-load), and training focus are <i>all</i> modified within the microcycle.</li><li><b>Traditional model:</b> Sets and repetitions stay constant across training days while training load (% of 1RM) and volume-load vary.</li></ul>"
+    },
+    {
+      "id": "21.5-09",
+      "tag": "Research Evidence",
+      "reference": "Section 21.5",
+      "front": "What does the research literature conclude when comparing the effectiveness of <b>undulating vs. traditional periodization</b>?",
+      "back": "The evidence is <b>mixed</b>: some studies suggest the undulating model is more effective, other studies show <b>no difference</b> between the models, and still other evidence indicates the <b>traditional model is superior</b>."
+    },
+    {
+      "id": "21.5-10",
+      "tag": "Neural Fatigue Argument",
+      "reference": "Section 21.5",
+      "front": "What is the primary physiological strength cited by <b>proponents of the undulating model</b>?",
+      "back": "The <b>absence of accumulated neural fatigue</b> caused by the extended, ever-increasing training intensities common to the traditional model."
+    },
+    {
+      "id": "21.5-11",
+      "tag": "Peripheral & Metabolic Fatigue",
+      "reference": "Section 21.5",
+      "front": "What primary fatigue and injury concern do <b>proponents of the traditional model</b> raise against undulating periodization?",
+      "back": "They argue that the <b>high overall volume-loads</b> of undulating training result in <b>greater peripheral fatigue</b> and an <b>increased risk of injury</b> due to high levels of <b>metabolic fatigue</b>."
+    },
+    {
+      "id": "21.5-12",
+      "tag": "Preparedness & Overtraining",
+      "reference": "Section 21.5",
+      "front": "What do the <b>fitness&ndash;fatigue paradigm</b>, <b>SFRA theory</b>, and <b>GAS</b> suggest about undulating training in higher-level athletes?",
+      "back": "Higher volume-load sessions can cause accumulated fatigue that <b>decreases athlete preparedness</b> (fitness&ndash;fatigue and SFRA). Based on the <b>GAS</b>, this may increase <b>overtraining potential</b> in higher-level athletes and raise <b>injury risk</b> when combined with sport-based training."
+    }
+  ]
+}

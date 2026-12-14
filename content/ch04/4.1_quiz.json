@@ -1,0 +1,823 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which field specifically studies the interactions between the nervous system and the endocrine system?",
+        "opts": [
+          "Neuroendocrinology",
+          "Histology",
+          "Bioenergetics",
+          "Pharmacokinetics"
+        ],
+        "correct": 0,
+        "rationale": "Text 4.1 defines neuroendocrinology as the relatively new term referring to the study of the interactions between the nervous system and the endocrine system."
+      },
+      {
+        "id": 2,
+        "q": "How is the adrenal medulla stimulated to release epinephrine?",
+        "opts": [
+          "By adrenocorticotropic hormone from the anterior pituitary",
+          "By direct neural stimulation from the brain",
+          "By parathyroid hormone from the parathyroid glands",
+          "By insulin secretion from the pancreas"
+        ],
+        "correct": 1,
+        "rationale": "The adrenal medulla (the internal part of the adrenal gland) releases epinephrine upon direct neural stimulation from the brain, whereas the adrenal cortex is stimulated hormonally by ACTH."
+      },
+      {
+        "id": 3,
+        "q": "Which hormone released from the pituitary gland stimulates the adrenal cortex to synthesize and secrete cortisol?",
+        "opts": [
+          "Thyroid-stimulating hormone",
+          "Growth hormone",
+          "Adrenocorticotropic hormone",
+          "Follicle-stimulating hormone"
+        ],
+        "correct": 2,
+        "rationale": "The adrenal cortex (outer part of the adrenal gland) synthesizes and secretes cortisol after stimulation by adrenocorticotropic hormone (ACTH) released from the pituitary gland."
+      },
+      {
+        "id": 4,
+        "q": "Where are the hormone-specific receptors for peptide hormones located on target tissue cells?",
+        "opts": [
+          "In the cytosol",
+          "Inside the mitochondrial matrix",
+          "On the cell surface",
+          "Within the nuclear envelope"
+        ],
+        "correct": 2,
+        "rationale": "Blood carries hormones to hormone-specific receptors located on the surface of target tissue cells for peptide hormones, whereas steroid and thyroid hormone receptors are located in the cytosol."
+      },
+      {
+        "id": 5,
+        "q": "Which pair of hormone classes bind to receptors located in the cytosol of target tissue cells?",
+        "opts": [
+          "Peptide hormones and catecholamines",
+          "Steroid hormones and thyroid hormones",
+          "Neurotransmitters and atrial peptides",
+          "Proenkephalin fragments and insulin"
+        ],
+        "correct": 1,
+        "rationale": "Text 4.1 states that hormone-specific receptors are located in the cytosol for steroid hormones and thyroid hormones, and on the cell surface for peptide hormones."
+      },
+      {
+        "id": 6,
+        "q": "According to Table 4.1, which anterior pituitary hormone stimulates insulin-like growth factor I secretion from the liver, protein synthesis, growth, and metabolism?",
+        "opts": [
+          "Prolactin",
+          "Luteinizing hormone",
+          "Growth hormone(s)",
+          "Beta-endorphin"
+        ],
+        "correct": 2,
+        "rationale": "Table 4.1 lists growth hormone(s) from the anterior pituitary gland as stimulating insulin-like growth factor I secretion from the liver, protein synthesis, growth, and metabolism."
+      },
+      {
+        "id": 7,
+        "q": "Which posterior pituitary hormone increases smooth muscle contraction and water reabsorption by the kidneys?",
+        "opts": [
+          "Oxytocin",
+          "Antidiuretic hormone",
+          "Aldosterone",
+          "Atrial peptide"
+        ],
+        "correct": 1,
+        "rationale": "Table 4.1 identifies antidiuretic hormone (from the posterior pituitary gland) as increasing contraction of smooth muscle and reabsorption of water by the kidneys."
+      },
+      {
+        "id": 8,
+        "q": "According to Table 4.1, which hormone reduces blood glucose concentrations by promoting glucose uptake by cells, promoting glycogen storage, and suppressing fat oxidation and gluconeogenesis?",
+        "opts": [
+          "Glucagon",
+          "Cortisol",
+          "Insulin",
+          "Thyroxine"
+        ],
+        "correct": 2,
+        "rationale": "Table 4.1 states that pancreatic insulin reduces blood glucose concentrations via promotion of glucose uptake by cells, promotes glycogen storage, suppresses fat oxidation and gluconeogenesis, and is involved in protein synthesis."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately describe hormones and neurotransmitters in Section 4.1? (Select all that apply)",
+        "opts": [
+          "Hormones are synthesized, stored, and released into the blood by endocrine glands",
+          "Neurons synthesize, store, and secrete neurotransmitters that may have hormonal functions",
+          "Endocrine glands are stimulated only by chemical signals and never by neural signals",
+          "Neuroendocrinology studies interactions between the nervous and endocrine systems"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Hormones are released into the blood by endocrine glands and certain other cells; neurons secrete neurotransmitters that may have hormonal functions; neuroendocrinology studies nervous-endocrine interactions. Endocrine glands can be stimulated by chemical signals or direct neural stimulation."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following hormones are listed in Table 4.1 as being secreted by the anterior pituitary gland? (Select all that apply)",
+        "opts": [
+          "Adrenocorticotropic hormone",
+          "Beta-endorphin",
+          "Thyroid-stimulating hormone",
+          "Oxytocin",
+          "Follicle-stimulating hormone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Table 4.1 lists growth hormone(s), adrenocorticotropic hormone, beta-endorphin, thyroid-stimulating hormone, follicle-stimulating hormone, luteinizing hormone, and prolactin under the anterior pituitary gland. Oxytocin is secreted by the posterior pituitary gland."
+      },
+      {
+        "id": 3,
+        "q": "According to Table 4.1, which physiological actions are attributed to glucocorticoids (e.g., cortisol, cortisone) from the adrenal cortex? (Select all that apply)",
+        "opts": [
+          "Promote protein breakdown and inhibit amino acid incorporation into proteins",
+          "Conserve blood glucose via stimulation of gluconeogenesis",
+          "Suppress immune cell function",
+          "Promote fat oxidation",
+          "Stimulate amino acid incorporation into proteins as an anabolic hormone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Table 4.1 describes glucocorticoids as catabolic and anti-anabolic: they promote protein breakdown, inhibit amino acid incorporation into proteins, conserve blood glucose via gluconeogenesis, suppress immune cell function, and promote fat oxidation."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following are secreted by the adrenal medulla according to Table 4.1? (Select all that apply)",
+        "opts": [
+          "Epinephrine",
+          "Norepinephrine",
+          "Proenkephalin fragments (e.g., peptide F)",
+          "Mineralocorticoids (aldosterone)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Table 4.1 lists epinephrine, norepinephrine, and proenkephalin fragments (e.g., peptide F) under the adrenal medulla. Mineralocorticoids are secreted by the adrenal cortex."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The adrenal cortex is the internal part of the adrenal gland and releases epinephrine upon direct neural stimulation from the brain.",
+        "ans": false,
+        "feedback": "False. The adrenal medulla is the internal part of the adrenal gland that releases epinephrine upon neural stimulation from the brain; the adrenal cortex is the outer part and secretes cortisol after stimulation by ACTH."
+      },
+      {
+        "id": 2,
+        "q": "Target-cell receptors for steroid hormones and thyroid hormones are located in the cytosol.",
+        "ans": true,
+        "feedback": "True. Text 4.1 specifies that blood carries hormones to hormone-specific receptors located on the surface (peptide hormones) or in the cytosol (steroid hormones and thyroid hormones) of target tissue cells."
+      },
+      {
+        "id": 3,
+        "q": "According to Table 4.1, calcitonin from the thyroid gland increases blood calcium and stimulates bone formation.",
+        "ans": false,
+        "feedback": "False. Calcitonin reduces calcium phosphate levels in blood; parathyroid hormone from the parathyroid glands increases blood calcium, decreases blood phosphate, and stimulates bone formation."
+      },
+      {
+        "id": 4,
+        "q": "According to Table 4.1, testosterone is both anabolic and anticatabolic because it promotes amino acid incorporation into proteins and inhibits protein breakdown.",
+        "ans": true,
+        "feedback": "True. Table 4.1 defines testosterone's actions as anabolic and anticatabolic: promoting amino acid incorporation into proteins, inhibiting protein breakdown, and stimulating male sex characteristic growth, development, and maintenance."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The **adrenal medulla** is the internal part of the adrenal gland and releases **epinephrine** upon direct neural stimulation from the brain.",
+        "targets": [
+          "adrenal medulla",
+          "epinephrine"
+        ],
+        "optionsBank": [
+          "adrenal medulla",
+          "epinephrine",
+          "adrenal cortex",
+          "cortisol",
+          "ACTH",
+          "insulin"
+        ],
+        "hint": "Contrast the inner adrenal region's neural control with the outer region's hormonal control."
+      },
+      {
+        "id": 2,
+        "statement": "Hormone-specific receptors are located on the **surface** of target cells for **peptide** hormones and in the cytosol for steroid and thyroid hormones.",
+        "targets": [
+          "surface",
+          "peptide"
+        ],
+        "optionsBank": [
+          "surface",
+          "peptide",
+          "nucleus",
+          "steroid",
+          "thyroid",
+          "mitochondria"
+        ],
+        "hint": "Consider where water-soluble peptide messengers bind compared with lipid-soluble hormones."
+      },
+      {
+        "id": 3,
+        "statement": "The outer **adrenal cortex** synthesizes and secretes **cortisol** after stimulation by **adrenocorticotropic hormone** released from the pituitary gland.",
+        "targets": [
+          "adrenal cortex",
+          "cortisol",
+          "adrenocorticotropic hormone"
+        ],
+        "optionsBank": [
+          "adrenal cortex",
+          "cortisol",
+          "adrenocorticotropic hormone",
+          "adrenal medulla",
+          "epinephrine",
+          "glucagon"
+        ],
+        "hint": "Identify the outer adrenal layer, its glucocorticoid product, and its pituitary trophic stimulus."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the anatomical regions, triggering stimuli, and primary hormones released by the adrenal medulla versus the adrenal cortex as described in Section 4.1.",
+        "model": "The adrenal medulla is the internal part of the adrenal gland and is triggered by direct neural stimulation from the brain to release epinephrine (as well as norepinephrine and proenkephalin fragments such as peptide F). In contrast, the adrenal cortex is the outer part of the adrenal gland and is triggered by a chemical/hormonal signal—adrenocorticotropic hormone (ACTH) released from the pituitary gland—to synthesize and secrete glucocorticoids such as cortisol (as well as mineralocorticoids such as aldosterone).",
+        "criteria": [
+          "Identifies the adrenal medulla as the internal region stimulated directly by neural signals from the brain",
+          "Identifies epinephrine (and/or norepinephrine, proenkephalin fragments) as adrenal medulla hormones",
+          "Identifies the adrenal cortex as the outer region stimulated hormonally by pituitary ACTH",
+          "Identifies cortisol/glucocorticoids (and/or mineralocorticoids) as adrenal cortex secretions"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the catabolic/anti-anabolic actions of adrenal cortex glucocorticoids with the anabolic/anticatabolic actions of testicular testosterone using Table 4.1.",
+        "model": "According to Table 4.1, glucocorticoids (cortisol, cortisone) are catabolic and anti-anabolic: they promote protein breakdown, inhibit amino acid incorporation into proteins, conserve blood glucose by stimulating conversion of proteins into carbohydrates (gluconeogenesis), suppress immune cell function, and promote fat oxidation. Conversely, testosterone from the testes is anabolic and anticatabolic: it promotes amino acid incorporation into proteins, inhibits protein breakdown, and stimulates the growth, development, and maintenance of male sex characteristics.",
+        "criteria": [
+          "States that glucocorticoids are catabolic/anti-anabolic (promote protein breakdown, inhibit amino acid incorporation)",
+          "Notes glucocorticoid roles in gluconeogenesis, immune suppression, and fat oxidation",
+          "States that testosterone is anabolic/anticatabolic (promotes amino acid incorporation, inhibits protein breakdown)",
+          "Mentions testosterone's role in male sex characteristics"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which local secretion mechanism involves a cell releasing a hormone that acts upon the cell itself by binding to intracellular receptors without entering the blood circulation?",
+        "opts": [
+          "Intracrine secretion",
+          "Autocrine secretion",
+          "Paracrine secretion",
+          "Endocrine secretion"
+        ],
+        "correct": 0,
+        "rationale": "Text 4.1 distinguishes intracrine secretion (acting upon the cell itself via intracellular receptors) from autocrine secretion (acting upon the cell itself via membrane receptors); neither enters the blood circulation."
+      },
+      {
+        "id": 2,
+        "q": "Which local secretion mechanism involves a cell releasing a hormone that acts upon the cell itself via membrane receptors without entering the blood?",
+        "opts": [
+          "Paracrine secretion",
+          "Autocrine secretion",
+          "Intracrine secretion",
+          "Endocrine secretion"
+        ],
+        "correct": 1,
+        "rationale": "Autocrine secretion occurs when a cell releases a hormone to act upon itself by binding to membrane receptors, without entering the blood circulation."
+      },
+      {
+        "id": 3,
+        "q": "What defines paracrine secretion of hormones?",
+        "opts": [
+          "Release into the blood to reach distant target organs",
+          "Binding strictly to intracellular receptors within the secreting cell",
+          "Release of a hormone to interact with adjacent cells without moving into the blood circulation",
+          "Transport on circulating binding proteins to extend half-life"
+        ],
+        "correct": 2,
+        "rationale": "Paracrine secretion involves the release of a hormone to interact with adjacent cells, without moving into the blood circulation."
+      },
+      {
+        "id": 4,
+        "q": "In Section 4.1, which hormone is given as an example that can be produced inside a muscle fiber when stimulated by mechanical force production or growth hormone(s)?",
+        "opts": [
+          "Insulin-like growth factor I (IGF-I)",
+          "Adrenocorticotropic hormone (ACTH)",
+          "Aldosterone",
+          "Calcitonin"
+        ],
+        "correct": 0,
+        "rationale": "Text 4.1 states that insulin-like growth factor I (IGF-I) can be produced inside the muscle fiber when stimulated by mechanical force production or growth hormone(s) interactions with the muscle cell, without entering blood circulation."
+      },
+      {
+        "id": 5,
+        "q": "Which types of hormones are carried by binding proteins in the blood?",
+        "opts": [
+          "Steroid hormones only",
+          "Peptide hormones only",
+          "Both peptide hormones and steroid hormones",
+          "Neurotransmitters only"
+        ],
+        "correct": 2,
+        "rationale": "Text 4.1 explicitly notes that a variety of binding proteins found in the blood carry both peptide hormones and steroid hormones."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is NOT listed in Section 4.1 as a circulatory function of hormone-binding proteins?",
+        "opts": [
+          "Acting as storage sites within the circulation",
+          "Helping fight degradation of the hormone",
+          "Extending the hormone's half-life",
+          "Directly catalyzing glycogenolysis inside muscle fibers"
+        ],
+        "correct": 3,
+        "rationale": "Binding proteins act as storage sites within the circulation, help fight degradation of the hormone, and extend its half-life. They do not directly catalyze glycogenolysis."
+      },
+      {
+        "id": 7,
+        "q": "When are most hormones biologically active in relation to their specific binding proteins?",
+        "opts": [
+          "Only while tightly bound to their binding protein",
+          "Not active unless separated (free) from their specific binding protein",
+          "Only after degradation by hepatic enzymes",
+          "Only when transported via paracrine diffusion"
+        ],
+        "correct": 1,
+        "rationale": "Most hormones are not active unless they are separated (free) from their specific binding protein, although some binding proteins themselves can have direct biological actions."
+      },
+      {
+        "id": 8,
+        "q": "How can sex hormone–binding globulin (SHBG) exert a direct biological action of its own?",
+        "opts": [
+          "By entering the nucleus to directly transcribe actin genes",
+          "By binding to specific membrane receptors and initiating activation of a cyclic adenosine monophosphate (cAMP) pathway",
+          "By converting cortisol into testosterone in the bloodstream",
+          "By blocking all peptide hormone receptors on the cell surface"
+        ],
+        "correct": 1,
+        "rationale": "Sex hormone–binding globulin (SHBG), the binding protein for testosterone and estrogen, can bind to specific membrane receptors and initiate activation of a cyclic adenosine monophosphate (cAMP) pathway."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately characterize intracrine, autocrine, and paracrine hormone secretion? (Select all that apply)",
+        "opts": [
+          "None of these three mechanisms require the secreted hormone to enter the blood circulation",
+          "Intracrine secretion acts upon the secreting cell itself via intracellular receptors",
+          "Autocrine secretion acts upon the secreting cell itself via membrane receptors",
+          "Paracrine secretion interacts with adjacent cells without entering the bloodstream",
+          "All three mechanisms require binding to circulating SHBG before acting"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Intracrine (intracellular receptors on the same cell), autocrine (membrane receptors on the same cell), and paracrine (adjacent cells) all occur without the hormone moving into the blood circulation."
+      },
+      {
+        "id": 2,
+        "q": "What stimuli can trigger insulin-like growth factor I (IGF-I) production inside a muscle fiber according to Section 4.1? (Select all that apply)",
+        "opts": [
+          "Mechanical force production",
+          "Growth hormone(s) interactions with the muscle cell",
+          "Atrial peptide release from the heart",
+          "Calcitonin inhibition in the thyroid"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Text 4.1 states that IGF-I can be produced inside the muscle fiber when stimulated by mechanical force production or growth hormone(s) interactions with the muscle cell."
+      },
+      {
+        "id": 3,
+        "q": "Which circulatory roles do hormone-binding proteins perform in the blood? (Select all that apply)",
+        "opts": [
+          "Act as storage sites within the circulation",
+          "Help fight degradation of the hormone",
+          "Extend the hormone's half-life",
+          "Carry both peptide hormones and steroid hormones"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements are directly supported by Section 4.1: binding proteins carry both peptide and steroid hormones, serve as storage sites in circulation, help fight degradation, and extend half-life."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe sex hormone–binding globulin (SHBG) in Section 4.1? (Select all that apply)",
+        "opts": [
+          "It is the binding protein for testosterone and estrogen",
+          "It can bind to specific membrane receptors",
+          "It can initiate activation of a cyclic adenosine monophosphate (cAMP) pathway",
+          "It is exclusively found inside muscle fiber sarcoplasm and never in blood"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "SHBG is the circulating binding protein for testosterone and estrogen, and it can bind to specific membrane receptors to initiate activation of a cAMP pathway."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Intracrine and autocrine secreted hormones must first enter the blood circulation before binding to receptors on the secreting cell.",
+        "ans": false,
+        "feedback": "False. Text 4.1 explicitly states that in intracrine and autocrine secretion, the secreted hormone never enters the blood circulation."
+      },
+      {
+        "id": 2,
+        "q": "Paracrine secretion involves the release of a hormone to interact with adjacent cells without moving into the blood circulation.",
+        "ans": true,
+        "feedback": "True. Paracrine signaling acts locally on adjacent cells without entering the systemic blood circulation."
+      },
+      {
+        "id": 3,
+        "q": "Most hormones are biologically active even while bound to their specific binding proteins in the blood.",
+        "ans": false,
+        "feedback": "False. Most hormones are not active unless they are separated (free) from their specific binding protein."
+      },
+      {
+        "id": 4,
+        "q": "Some hormone-binding proteins, such as sex hormone–binding globulin (SHBG), may have biological actions themselves by binding membrane receptors and activating a cAMP pathway.",
+        "ans": true,
+        "feedback": "True. Section 4.1 highlights SHBG as an example of a binding protein that can bind specific membrane receptors and initiate activation of a cyclic adenosine monophosphate (cAMP) pathway."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Intracrine** and **autocrine** secretion act upon the cell itself via **intracellular** and membrane receptors, respectively, without entering the blood circulation.",
+        "targets": [
+          "Intracrine",
+          "autocrine",
+          "intracellular"
+        ],
+        "optionsBank": [
+          "Intracrine",
+          "autocrine",
+          "intracellular",
+          "Paracrine",
+          "Endocrine",
+          "nuclear"
+        ],
+        "hint": "Match the two self-targeting local pathways with their respective receptor locations."
+      },
+      {
+        "id": 2,
+        "statement": "Binding proteins act as **storage** sites within the circulation, help fight **degradation** of the hormone, and extend its **half-life**.",
+        "targets": [
+          "storage",
+          "degradation",
+          "half-life"
+        ],
+        "optionsBank": [
+          "storage",
+          "degradation",
+          "half-life",
+          "excretion",
+          "synthesis",
+          "clearance"
+        ],
+        "hint": "Recall the three protective circulatory functions of binding proteins."
+      },
+      {
+        "id": 3,
+        "statement": "**Sex hormone–binding globulin (SHBG)**, the binding protein for testosterone and estrogen, can bind to membrane receptors and initiate activation of a **cAMP** pathway.",
+        "targets": [
+          "Sex hormone–binding globulin (SHBG)",
+          "cAMP"
+        ],
+        "optionsBank": [
+          "Sex hormone–binding globulin (SHBG)",
+          "cAMP",
+          "IGF-I",
+          "ACTH",
+          "ATPase",
+          "thyroxine"
+        ],
+        "hint": "Identify the binding protein for sex hormones and the second-messenger pathway it activates."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Distinguish among intracrine, autocrine, and paracrine hormone secretion, and explain how muscle fiber IGF-I illustrates non-circulatory signaling.",
+        "model": "Intracrine secretion occurs when a cell releases a hormone that acts upon the cell itself via intracellular receptors, whereas autocrine secretion acts upon the secreting cell itself via membrane receptors. Paracrine secretion involves releasing a hormone to interact with adjacent cells. In all three cases, the secreted hormone never enters the blood circulation. For example, insulin-like growth factor I (IGF-I) can be produced inside a muscle fiber when stimulated by mechanical force production or growth hormone interactions with the muscle cell, acting locally without entering the bloodstream.",
+        "criteria": [
+          "Defines intracrine as acting on the same cell via intracellular receptors",
+          "Defines autocrine as acting on the same cell via membrane receptors",
+          "Defines paracrine as acting on adjacent cells, noting none enter blood circulation",
+          "Uses muscle fiber IGF-I stimulated by mechanical force or GH as the textbook example"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the functional roles of circulating hormone-binding proteins and why bound versus free hormone status matters—including an exception where the binding protein itself signals.",
+        "model": "Circulating binding proteins carry both peptide and steroid hormones in the blood, where they act as storage sites, help protect the hormone from degradation, and extend its half-life. Generally, hormones are inactive until they separate (become free) from their specific binding protein. However, some binding proteins possess direct biological actions themselves—for instance, sex hormone–binding globulin (SHBG), which carries testosterone and estrogen, can bind to specific membrane receptors and initiate activation of a cyclic adenosine monophosphate (cAMP) pathway.",
+        "criteria": [
+          "Notes binding proteins carry both peptide and steroid hormones",
+          "Lists the three circulatory functions: storage sites, fighting degradation, extending half-life",
+          "Explains that most hormones must become free (separated) to be active",
+          "Describes SHBG binding membrane receptors to activate a cAMP pathway"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which statement best describes tissue targeting by hormones such as testosterone?",
+        "opts": [
+          "Testosterone interacts exclusively with skeletal muscle tissue",
+          "Testosterone or its derivatives interact with almost every tissue in the body",
+          "Testosterone interacts only with bone and liver",
+          "Testosterone cannot affect non-reproductive tissues"
+        ],
+        "correct": 1,
+        "rationale": "Text 4.1 notes that many hormones affect multiple tissues—for example, testosterone or one of its derivatives interacts with almost every tissue in the body."
+      },
+      {
+        "id": 2,
+        "q": "Besides skeletal muscle, which group of tissues does Section 4.1 specifically identify as equally important to adaptive changes observed with resistance training?",
+        "opts": [
+          "Bone, connective tissue, kidney, and liver",
+          "Spleen, pancreas, and salivary glands only",
+          "Retina, cochlea, and epidermis",
+          "Pituitary gland and pineal gland only"
+        ],
+        "correct": 0,
+        "rationale": "While skeletal muscle is the primary focus, Section 4.1 states that bone, connective tissue, kidney, and liver are just as important to adaptive changes with resistance training."
+      },
+      {
+        "id": 3,
+        "q": "According to Section 4.1, what initiates the entire cascade of physiological events, including hormonal signaling, during resistance exercise?",
+        "opts": [
+          "Passive stretching of connective tissue",
+          "Activation of motor units to create movement (the size principle)",
+          "Circulating SHBG binding to liver cells",
+          "Resting heart rate elevation prior to warm-up"
+        ],
+        "correct": 1,
+        "rationale": "Text 4.1 states that the whole cascade of physiological events, including hormonal signaling, is a result of the activation of motor units to create movement (i.e., the size principle)."
+      },
+      {
+        "id": 4,
+        "q": "What dictates which physiological system is needed and how involved it is during an exercise session and recovery?",
+        "opts": [
+          "The ambient temperature of the weight room",
+          "The amount of muscle tissue activated by the exercise",
+          "The athlete's chronological age alone",
+          "Whether the exercise uses free weights or machines exclusively"
+        ],
+        "correct": 1,
+        "rationale": "The amount of muscle tissue activated by the exercise dictates which physiological system is needed and how involved it is to meet homeostatic demands of force/power production and recovery."
+      },
+      {
+        "id": 5,
+        "q": "Why is heart rate much higher during 3 sets of 10 repetitions at 80% of 1 RM squats (2 minutes rest) than during the exact same protocol for bicep curls?",
+        "opts": [
+          "Bicep curls recruit more motor units than squats",
+          "Squats activate a much larger amount of muscle tissue mass than bicep curls",
+          "Squats are performed without neural recruitment",
+          "Bicep curls suppress sympathetic nervous system activity"
+        ],
+        "correct": 1,
+        "rationale": "While similar systems are involved, exercise protocol differences exist based on the amount of muscle tissue mass affected; squats activate far more muscle mass than bicep curls."
+      },
+      {
+        "id": 6,
+        "q": "Why does a 5-set 5RM workout create different physiological and hormonal demands than a 1-set 25-RM workout?",
+        "opts": [
+          "They differ in motor unit activation and their need for physiological support and recovery",
+          "A 1-set 25-RM workout does not activate any motor units",
+          "A 5-set 5RM workout bypasses the size principle",
+          "Hormonal systems only respond to single-set protocols"
+        ],
+        "correct": 0,
+        "rationale": "Text 4.1 explains that a five-set 5RM workout has different demands than a one-set 25-RM workout in its motor unit activation and its need for physiological support and recovery."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is one of the four major physiological roles played by most hormones in Section 4.1?",
+        "opts": [
+          "Maintenance of the internal environment (homeostasis)",
+          "Voluntary somatic motor unit recruitment",
+          "Direct mechanical lever amplification",
+          "Exclusively bone mineral demineralization"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.1 lists four broad physiological roles: regulation of reproduction; maintenance of the internal environment (homeostasis); energy production, utilization, and storage; and growth and development."
+      },
+      {
+        "id": 8,
+        "q": "How do hormones interact with each other to respond in the proper magnitude to a physiological challenge?",
+        "opts": [
+          "Strictly independently, never affecting another hormone's action",
+          "In either an independent or a dependent manner depending on the physiological mechanism",
+          "Strictly through negative feedback from skeletal muscle alone",
+          "Only during post-exercise sleep"
+        ],
+        "correct": 1,
+        "rationale": "A particular hormone may function in either an independent or a dependent manner depending on its role in a given physiological mechanism, providing complexity and flexibility."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which tissues—beyond skeletal muscle—are identified in Section 4.1 as important to adaptive changes observed with resistance training? (Select all that apply)",
+        "opts": [
+          "Bone",
+          "Connective tissue",
+          "Kidney",
+          "Liver"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Text 4.1 explicitly names bone, connective tissue, kidney, and liver as being just as important as skeletal muscle to adaptive changes observed with resistance training."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are listed in Section 4.1 as major physiological roles of hormones? (Select all that apply)",
+        "opts": [
+          "Regulation of reproduction",
+          "Maintenance of the internal environment (homeostasis)",
+          "Energy production, utilization, and storage",
+          "Growth and development"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four are explicitly listed in the final paragraph of Section 4.1 as the multiple physiological roles played by most hormones."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately reflect the relationship between motor unit activation and hormonal responses? (Select all that apply)",
+        "opts": [
+          "The physiological and hormonal cascade results from motor unit activation via the size principle",
+          "The amount of muscle tissue activated dictates physiological system involvement",
+          "80% 1RM squats (3x10, 2 min rest) elicit a higher heart rate than identical bicep curls due to greater muscle mass",
+          "A 5-set 5RM workout and a 1-set 25-RM workout impose identical motor unit and recovery demands"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Motor unit activation (size principle) and total activated muscle mass drive physiological/hormonal demands; squats exceed bicep curls in heart rate, and 5-set 5RM differs from 1-set 25-RM in motor unit activation and recovery needs."
+      },
+      {
+        "id": 4,
+        "q": "Why does the endocrine system possess complexity and flexibility in responding to physiological challenges? (Select all that apply)",
+        "opts": [
+          "Most hormones play multiple physiological roles",
+          "Hormones interact with each other in complex ways",
+          "A hormone may function independently or dependently depending on the mechanism",
+          "Hormones can interact differently with various physiological systems or target tissues simultaneously"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four points are stated in the concluding paragraph of Section 4.1 to explain how the endocrine system scales responses appropriately across multiple systems and tissues."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Hormonal signaling during resistance exercise occurs independently of motor unit activation.",
+        "ans": false,
+        "feedback": "False. Text 4.1 emphasizes that the whole cascade of physiological events, including hormonal signaling, is a result of the activation of motor units to create movement (the size principle)."
+      },
+      {
+        "id": 2,
+        "q": "Performing 3 sets of 10 repetitions at 80% 1RM with 2 minutes of rest elicits a much higher heart rate during squats than during bicep curls because of the greater muscle tissue mass activated.",
+        "ans": true,
+        "feedback": "True. Exercise protocol differences in physiological demand reflect the amount of muscle tissue mass affected by the protocol."
+      },
+      {
+        "id": 3,
+        "q": "Bone, connective tissue, kidney, and liver are all important to the adaptive changes observed with resistance training alongside skeletal muscle.",
+        "ans": true,
+        "feedback": "True. Although skeletal muscle is the primary focus in Chapter 4, Section 4.1 highlights bone, connective tissue, kidney, and liver as equally important for adaptive remodeling."
+      },
+      {
+        "id": 4,
+        "q": "Every hormone must always function in a dependent manner with another hormone and can never act independently.",
+        "ans": false,
+        "feedback": "False. A particular hormone may function in either an independent or a dependent manner, depending on its role in a given physiological mechanism."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The cascade of physiological events, including hormonal signaling, results from the activation of **motor units** to create movement according to the **size principle**.",
+        "targets": [
+          "motor units",
+          "size principle"
+        ],
+        "optionsBank": [
+          "motor units",
+          "size principle",
+          "binding proteins",
+          "paracrine loop",
+          "SHBG",
+          "gluconeogenesis"
+        ],
+        "hint": "Identify the neuromuscular unit and recruitment rule that initiate exercise responses."
+      },
+      {
+        "id": 2,
+        "statement": "Beyond skeletal muscle, tissues such as **bone**, **connective tissue**, **kidney**, and **liver** are equally important to adaptive changes with resistance training.",
+        "targets": [
+          "bone",
+          "connective tissue",
+          "kidney",
+          "liver"
+        ],
+        "optionsBank": [
+          "bone",
+          "connective tissue",
+          "kidney",
+          "liver",
+          "spleen",
+          "retina"
+        ],
+        "hint": "Recall the four non-muscle tissues named in Section 4.1."
+      },
+      {
+        "id": 3,
+        "statement": "Hormones regulate reproduction, maintain **homeostasis**, manage **energy** production/utilization/storage, and support **growth and development**.",
+        "targets": [
+          "homeostasis",
+          "energy",
+          "growth and development"
+        ],
+        "optionsBank": [
+          "homeostasis",
+          "energy",
+          "growth and development",
+          "degradation",
+          "vasoconstriction",
+          "analgesia"
+        ],
+        "hint": "Complete the four broad physiological roles of hormones."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how the size principle and activated muscle tissue mass determine the physiological and hormonal response to different resistance training protocols, using the textbook's squat vs. bicep curl and 5x5RM vs. 1x25RM comparisons.",
+        "model": "The entire cascade of physiological events—including hormonal signaling—is initiated by activating motor units to produce movement according to the size principle. The total amount of muscle tissue activated dictates which physiological systems are recruited and the magnitude of their involvement during exercise and recovery. Consequently, 3 sets of 10 repetitions at 80% 1RM with 2 minutes of rest produces a much higher heart rate and systemic demand for squats than for bicep curls because squats recruit far more muscle mass. Similarly, a 5-set 5RM protocol differs from a 1-set 25-RM protocol in motor unit activation patterns and its demands for physiological support, target gland involvement, and recovery.",
+        "criteria": [
+          "Links physiological and hormonal cascades to motor unit activation via the size principle",
+          "Explains that activated muscle tissue mass dictates system involvement and response magnitude",
+          "Contrasts 80% 1RM squats vs. bicep curls (3x10, 2 min rest) based on muscle mass recruited",
+          "Notes that 5-set 5RM vs. 1-set 25-RM differ in motor unit activation and recovery/support demands"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Summarize the four major physiological roles of hormones and explain how independent versus dependent hormonal interactions provide flexibility.",
+        "model": "Most hormones perform multiple roles across four domains: (1) regulation of reproduction, (2) maintenance of the internal environment (homeostasis), (3) energy production, utilization, and storage, and (4) growth and development. Hormones also interact with each other in complex ways, functioning either independently or dependently depending on the specific physiological mechanism. This complexity and flexibility allow the endocrine system to respond in the proper magnitude to a physiological challenge and interact differently with multiple physiological systems or target tissues simultaneously.",
+        "criteria": [
+          "Lists all four physiological roles: reproduction, homeostasis, energy production/utilization/storage, growth and development",
+          "Explains that hormones can function either independently or dependently",
+          "Connects this complexity and flexibility to scaling response magnitude and multi-tissue coordination"
+        ]
+      }
+    ]
+  }
+}

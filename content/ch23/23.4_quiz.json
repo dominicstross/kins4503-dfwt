@@ -1,0 +1,1069 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Where should a strength and conditioning facility ideally be located within a building?",
+        "opts": [
+          "On the top floor to maximize natural sunlight",
+          "On the ground floor away from offices and classrooms",
+          "Directly adjacent to administrative offices for quick access",
+          "Directly above classrooms to conserve ground-level parking"
+        ],
+        "correct": 1,
+        "rationale": "Text 23.4 states that the strength and conditioning facility should ideally be located on the ground floor away from offices and classrooms to prevent interruptions elsewhere in the building caused by dropped weights, music, or other training noises."
+      },
+      {
+        "id": 2,
+        "q": "If a strength and conditioning facility is NOT located on the ground floor, what is the minimum required load-bearing capacity of the floor?",
+        "opts": [
+          "50 pounds per square foot (244 kg/m)",
+          "75 pounds per square foot (366 kg/m)",
+          "100 pounds per square foot (488 kg/m)",
+          "150 pounds per square foot (732 kg/m)"
+        ],
+        "correct": 2,
+        "rationale": "When not located on the ground floor, the floor must be stable enough to support heavy equipment and dropped weights, with a load-bearing capacity of at least 100 pounds per square foot (488 kg/m)."
+      },
+      {
+        "id": 3,
+        "q": "Which placement best describes the recommended location for the facility supervisor's station or office?",
+        "opts": [
+          "At the rear corner of the facility behind tall storage racks",
+          "In a central location with a clear line of sight and mirrors",
+          "In an enclosed room outside the double doors",
+          "Next to the drinking fountains and locker room entrance"
+        ],
+        "correct": 1,
+        "rationale": "Text 23.4 specifies that the supervisor's station or office should be in a central location with a clear line of sight and mirrors providing the opportunity to look out and see everyone; placing the office at an elevation over the floor is another option."
+      },
+      {
+        "id": 4,
+        "q": "A ramp or wheelchair lift is required for any change in floor height exceeding what threshold?",
+        "opts": [
+          "0.25 inches (6 mm)",
+          "0.5 inches (13 mm)",
+          "1.0 inch (25 mm)",
+          "2.0 inches (51 mm)"
+        ],
+        "correct": 1,
+        "rationale": "To ensure accessibility for people with disabilities, either a ramp or a wheelchair lift is required for any change in height exceeding 0.5 inches (13 mm)."
+      },
+      {
+        "id": 5,
+        "q": "What is the required ramp run-to-rise ratio for disability access in a strength and conditioning facility?",
+        "opts": [
+          "6 inches run for every 1-inch rise (15.2 cm per 2.5 cm)",
+          "8 inches run for every 1-inch rise (20.3 cm per 2.5 cm)",
+          "12 inches run for every 1-inch rise (30.5 cm per 2.5 cm)",
+          "20 inches run for every 1-inch rise (50.8 cm per 2.5 cm)"
+        ],
+        "correct": 2,
+        "rationale": "Text 23.4 specifies that a ramp should run 12 inches for every 1-inch rise (30.5 cm run for every 2.5 cm rise)."
+      },
+      {
+        "id": 6,
+        "q": "What safety feature should be placed on the edge of steps in a strength and conditioning facility?",
+        "opts": [
+          "A reflective mirror strip",
+          "A rough strip on the edge",
+          "A bumper rail on the riser",
+          "An elevated electrical outlet"
+        ],
+        "correct": 1,
+        "rationale": "Steps should have a rough strip on the edge to help prevent anyone from slipping and falling."
+      },
+      {
+        "id": 7,
+        "q": "Why might double doors on a weight room still fail to allow large equipment to be moved in and out?",
+        "opts": [
+          "If the ceiling height is below 14 feet",
+          "If the connecting hallway is too narrow",
+          "If the floor load capacity is 100 pounds per square foot",
+          "If the mirrors are mounted 20 inches above the floor"
+        ],
+        "correct": 1,
+        "rationale": "Text 23.4 notes that if the hallway is too narrow, the size of the double doors will not make a difference, requiring temporary removal of an outside wall or opening a garage door to move equipment."
+      },
+      {
+        "id": 8,
+        "q": "Which architectural option can improve a supervisor's view over the weight room floor?",
+        "opts": [
+          "Placing the supervisor's office at an elevation over the floor",
+          "Installing antifungal carpet in the supervisor's station",
+          "Mounting speakers in the center of the ceiling",
+          "Locating the office down a narrow side hallway"
+        ],
+        "correct": 0,
+        "rationale": "One recommended option for supervision location is placing the supervisor's office at an elevation over the floor of the weight room for better viewing."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are broad design categories that the strength and conditioning professional must consider before arranging equipment? (Select all that apply)",
+        "opts": [
+          "Facility location and access",
+          "Structural and functional considerations",
+          "Environmental factors",
+          "Safety and supervision",
+          "Athlete scholarship allocation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Text 23.4 explicitly lists facility location and access, structural and functional considerations, environmental factors, and safety and supervision as the four areas to consider before arranging equipment."
+      },
+      {
+        "id": 2,
+        "q": "Which disruptions are minimized by locating the strength and conditioning facility on the ground floor away from offices and classrooms? (Select all that apply)",
+        "opts": [
+          "Noise from dropped weights",
+          "Music from the facility sound system",
+          "Other noises common to strength and conditioning facilities",
+          "Excessive natural sunlight through windows"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Ground-floor placement away from offices and classrooms prevents interruptions elsewhere in the building caused by dropped weights, music, and other noises common to strength and conditioning facilities."
+      },
+      {
+        "id": 3,
+        "q": "Which options can provide accessibility for persons with disabilities across elevation changes in a facility? (Select all that apply)",
+        "opts": [
+          "A ramp running 12 inches per 1-inch rise",
+          "A wheelchair lift",
+          "A mechanical lift",
+          "An elevator",
+          "A 6-inch step without edge strips"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Text 23.4 identifies a ramp (12 inches run per 1-inch rise), wheelchair lift, mechanical lift, and elevator as accessibility options for persons with disabilities."
+      },
+      {
+        "id": 4,
+        "q": "If a hallway leading to a weight room's double doors is too narrow for large equipment, what solutions are described in the textbook? (Select all that apply)",
+        "opts": [
+          "Temporarily removing an outside wall",
+          "Opening a garage door",
+          "Reducing the floor's load-bearing capacity",
+          "Removing mirrors from the weight room"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "When a narrow hallway prevents moving large equipment through double doors, an outside wall will have to be temporarily removed, or a garage door opened."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Ideally, a strength and conditioning facility should be located on the ground floor away from offices and classrooms.",
+        "ans": true,
+        "feedback": "True. Ground-floor placement away from offices and classrooms prevents interruptions elsewhere in the building caused by dropped weights, music, and training noise."
+      },
+      {
+        "id": 2,
+        "q": "An upper-floor weight room only needs a load-bearing capacity of 50 pounds per square foot because weights are distributed across racks.",
+        "ans": false,
+        "feedback": "False. If not located on the ground floor, the floor must have a load-bearing capacity of at least 100 pounds per square foot (488 kg/m) to support heavy and dropped equipment."
+      },
+      {
+        "id": 3,
+        "q": "A ramp or wheelchair lift is only required when a change in height exceeds 2.0 inches.",
+        "ans": false,
+        "feedback": "False. Either a ramp or a wheelchair lift is required for any change in height exceeding 0.5 inches (13 mm)."
+      },
+      {
+        "id": 4,
+        "q": "Double doors alone guarantee that large equipment and machines can be moved into a weight room.",
+        "ans": false,
+        "feedback": "False. If the connecting hallway is too narrow, double doors will not make a difference; an outside wall must be temporarily removed or a garage door opened."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "If a facility is not located on the ground floor, its floor load-bearing capacity must be at least **100 pounds per square foot** (488 kg/m) to support heavy and **dropped** equipment.",
+        "targets": [
+          "100 pounds per square foot",
+          "dropped"
+        ],
+        "optionsBank": [
+          "100 pounds per square foot",
+          "dropped",
+          "50 pounds per square foot",
+          "antifungal",
+          "elevated"
+        ],
+        "hint": "Recall the minimum structural floor rating for upper-level weight rooms."
+      },
+      {
+        "id": 2,
+        "statement": "The supervisor's station should be in a **central** location with a clear **line of sight** and mirrors to observe everyone on the floor.",
+        "targets": [
+          "central",
+          "line of sight"
+        ],
+        "optionsBank": [
+          "central",
+          "line of sight",
+          "corner",
+          "acoustic barrier",
+          "narrow hallway"
+        ],
+        "hint": "Think about visibility and positioning for athlete supervision."
+      },
+      {
+        "id": 3,
+        "statement": "For disability access, a ramp or wheelchair lift is required for height changes exceeding **0.5 inches**, and ramps should run **12 inches** for every 1-inch rise.",
+        "targets": [
+          "0.5 inches",
+          "12 inches"
+        ],
+        "optionsBank": [
+          "0.5 inches",
+          "12 inches",
+          "2.0 inches",
+          "6 inches",
+          "20 inches"
+        ],
+        "hint": "Review the ADA-aligned height threshold and ramp slope ratio."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athletic department is considering placing a new weight room on the third floor directly above faculty offices, accessed through a narrow corridor with double doors. Identify the design flaws and explain the textbook-recommended corrections.",
+        "model": "Placing the weight room on the third floor above offices violates the recommendation to locate the facility on the ground floor away from offices and classrooms to prevent noise and vibration disruptions from dropped weights and music. If an upper floor must be used, the floor must have a load-bearing capacity of at least 100 pounds per square foot (488 kg/m). Additionally, although double doors are present, a narrow corridor prevents moving large machines in and out, requiring either a garage door or temporary removal of an outside wall.",
+        "criteria": [
+          "Identifies ground-floor placement away from offices/classrooms to prevent noise disruption",
+          "States the minimum 100 lb/ft^2 (488 kg/m) load-bearing capacity for non-ground-floor sites",
+          "Explains that a narrow hallway negates double doors and requires a garage door or temporary exterior wall removal"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how a facility supervisor's station should be positioned and what accessibility features must be included for athletes or staff with disabilities.",
+        "model": "The supervisor's station or office should be placed in a central location—optionally elevated over the weight room floor—with a clear line of sight and mirrors so staff can observe everyone. For disability accessibility, any floor height change exceeding 0.5 inches (13 mm) requires a ramp (12-inch run per 1-inch rise, or 30.5 cm per 2.5 cm) or a wheelchair lift, while mechanical lifts or elevators are also options and steps must have a rough strip on the edge.",
+        "criteria": [
+          "Specifies central location (or elevated office) with clear line of sight and mirrors",
+          "Cites the >0.5 inch (13 mm) height-change threshold and 12:1 ramp ratio",
+          "Mentions wheelchair lift/mechanical lift/elevator options and rough strips on step edges"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the recommended ceiling height for a strength and conditioning facility?",
+        "opts": [
+          "8 to 10 feet (2.44 m to 3.05 m)",
+          "10 to 11 feet (3.05 m to 3.35 m)",
+          "12 to 14 feet (3.66 m to 4.27 m)",
+          "16 to 20 feet (4.88 m to 6.10 m)"
+        ],
+        "correct": 2,
+        "rationale": "Text 23.4 recommends a ceiling height of 12 to 14 feet (3.66 m to 4.27 m) to accommodate the athlete's height plus clearance for box jumps, vertical jumps, and Olympic lifting exercises."
+      },
+      {
+        "id": 2,
+        "q": "Which activities specifically require overhead clearance when determining facility ceiling height?",
+        "opts": [
+          "Seated machine rows and leg extensions",
+          "Box jumps, vertical jumps, and Olympic lifting exercises",
+          "Sled pushes and ground-based stretching only",
+          "Treadmill walking and stationary cycling"
+        ],
+        "correct": 1,
+        "rationale": "Ceiling height must account for the athlete's height plus the space required for box jumps, vertical jumps, and Olympic lifting exercises."
+      },
+      {
+        "id": 3,
+        "q": "Which two flooring options are identified as the most common choices in a strength and conditioning facility?",
+        "opts": [
+          "Hardwood parquet and ceramic tile",
+          "Rubber flooring and antifungal carpet",
+          "Bare concrete and artificial grass",
+          "Vinyl planking and cork tiles"
+        ],
+        "correct": 1,
+        "rationale": "Text 23.4 states that the most common flooring options are some type of rubber flooring and an antifungal carpet."
+      },
+      {
+        "id": 4,
+        "q": "How does rubber flooring compare operationally with carpet in a strength and conditioning facility?",
+        "opts": [
+          "Rubber flooring is cheaper and harder to clean than carpet",
+          "Rubber flooring is usually more expensive but easier to clean than carpet",
+          "Carpet is more expensive and easier to clean than rubber flooring",
+          "Carpet is required underneath all Olympic lifting platforms"
+        ],
+        "correct": 1,
+        "rationale": "Although rubber flooring is usually more expensive, it can be easier to clean than carpet."
+      },
+      {
+        "id": 5,
+        "q": "Which three installation forms are typical for rubber flooring in a strength and conditioning facility?",
+        "opts": [
+          "Rolls, insert tiles, and a poured surface",
+          "Hardwood planks, rolls, and gravel",
+          "Insert tiles, turf strips, and concrete slabs",
+          "Poured surface, woven rugs, and foam mats"
+        ],
+        "correct": 0,
+        "rationale": "Text 23.4 states that rubber flooring is typically available in the form of rolls, insert tiles, and a poured surface."
+      },
+      {
+        "id": 6,
+        "q": "For which training activities is indoor turf particularly useful?",
+        "opts": [
+          "Maximal 1RM barbell deadlifts",
+          "Plyometric, agility, conditioning, ground-based movements, and sled pushes",
+          "Wall-mounted mirror installation",
+          "High-voltage treadmill placement"
+        ],
+        "correct": 1,
+        "rationale": "Indoor turf is useful for plyometric, agility, or conditioning exercises, as well as ground-based movements and sled pushes."
+      },
+      {
+        "id": 7,
+        "q": "How should an ideal weightlifting platform be constructed?",
+        "opts": [
+          "Entirely of rubber to maximize cushioning",
+          "Entirely of wood to maximize rigidity",
+          "Middle portion made of wood and outer sections made of rubber",
+          "Middle portion made of indoor turf and outer sections made of wood"
+        ],
+        "correct": 2,
+        "rationale": "Ideally, weightlifting platforms should have a middle portion made of wood and outer sections made of rubber."
+      },
+      {
+        "id": 8,
+        "q": "Why is wood preferred for the middle portion of a weightlifting platform?",
+        "opts": [
+          "Wood absorbs barbell drop impact better than rubber",
+          "Wood does not allow shoes to get caught or slide, creating a safe lifting surface",
+          "Wood is softer than antifungal carpet",
+          "Wood eliminates the need for 12-to-14-foot ceilings"
+        ],
+        "correct": 1,
+        "rationale": "Wood does not allow shoes to get caught or slide, so the wood middle portion creates a safe lifting surface for weightlifting movements."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors must be accommodated when determining the 12-to-14-foot ceiling height of a strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "The athlete's standing height",
+          "Space required for box jumps",
+          "Space required for vertical jumps",
+          "Space required for Olympic lifting exercises",
+          "Space for basement drainage pipes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Ceiling height must accommodate the athlete's height plus the vertical space required for box jumps, vertical jumps, and Olympic lifting exercises."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are typical formats in which rubber flooring is available? (Select all that apply)",
+        "opts": [
+          "Rolls",
+          "Insert tiles",
+          "A poured surface",
+          "Sprung hardwood strips"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Rubber flooring is typically available in the form of rolls, insert tiles, and a poured surface."
+      },
+      {
+        "id": 3,
+        "q": "Which training activities are well suited for an indoor turf zone? (Select all that apply)",
+        "opts": [
+          "Plyometric exercises",
+          "Agility drills",
+          "Conditioning exercises",
+          "Ground-based movements and sled pushes",
+          "Dropping bare steel plates from overhead"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Text 23.4 identifies indoor turf as useful for plyometric, agility, or conditioning exercises, as well as ground-based movements and sled pushes."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe weightlifting platforms in Text 23.4? (Select all that apply)",
+        "opts": [
+          "They should have a middle portion made of wood",
+          "They should have outer sections made of rubber",
+          "Wood prevents shoes from getting caught or sliding",
+          "The middle portion should be made of antifungal carpet"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Ideal weightlifting platforms feature a wood middle portion (preventing shoes from catching or sliding) and rubber outer sections."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A ceiling height of 12 to 14 feet (3.66 m to 4.27 m) is recommended to provide enough clearance for jumping and Olympic lifting activities.",
+        "ans": true,
+        "feedback": "True. A 12-to-14-foot ceiling accommodates the athlete's height plus vertical space for box jumps, vertical jumps, and Olympic lifting exercises."
+      },
+      {
+        "id": 2,
+        "q": "Antifungal carpet is easier to clean than rubber flooring.",
+        "ans": false,
+        "feedback": "False. Although rubber flooring is usually more expensive, it can be easier to clean than carpet."
+      },
+      {
+        "id": 3,
+        "q": "Indoor turf is a good surface for ground-based movements and sled pushes.",
+        "ans": true,
+        "feedback": "True. Indoor turf is useful for plyometrics, agility, conditioning, ground-based movements, and sled pushes."
+      },
+      {
+        "id": 4,
+        "q": "The middle portion of a weightlifting platform should be made of soft rubber so athletic shoes sink into the surface.",
+        "ans": false,
+        "feedback": "False. The middle portion should be made of wood because wood does not allow shoes to get caught or slide, creating a safe lifting surface."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The recommended ceiling height is **12 to 14 feet** (3.66 m to 4.27 m) to accommodate the athlete's height plus box jumps, vertical jumps, and **Olympic lifting** exercises.",
+        "targets": [
+          "12 to 14 feet",
+          "Olympic lifting"
+        ],
+        "optionsBank": [
+          "12 to 14 feet",
+          "Olympic lifting",
+          "8 to 10 feet",
+          "sled pushing",
+          "antifungal"
+        ],
+        "hint": "Recall the vertical clearance standard for explosive overhead and jumping movements."
+      },
+      {
+        "id": 2,
+        "statement": "Rubber flooring is typically available in **rolls**, **insert tiles**, and a **poured surface**.",
+        "targets": [
+          "rolls",
+          "insert tiles",
+          "poured surface"
+        ],
+        "optionsBank": [
+          "rolls",
+          "insert tiles",
+          "poured surface",
+          "hardwood planks",
+          "antifungal carpet"
+        ],
+        "hint": "Identify the three installation formats of rubber flooring."
+      },
+      {
+        "id": 3,
+        "statement": "Ideally, weightlifting platforms have a middle portion made of **wood**—which prevents shoes from catching or sliding—and outer sections made of **rubber**.",
+        "targets": [
+          "wood",
+          "rubber"
+        ],
+        "optionsBank": [
+          "wood",
+          "rubber",
+          "indoor turf",
+          "carpet",
+          "concrete"
+        ],
+        "hint": "Contrast the central footing material with the outer impact-absorbing material."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A coach wants to design a facility that includes Olympic weightlifting, sled pushes, and plyometric box jumps. Specify the ceiling height and three flooring/surface zones needed to support these activities safely.",
+        "model": "The ceiling height should be 12 to 14 feet (3.66 m to 4.27 m) to clear the athlete's height plus box jumps and Olympic lifts. Flooring should include: (1) weightlifting platforms with a wood middle portion (so shoes do not catch or slide) and rubber outer sections; (2) indoor turf for plyometrics, agility, conditioning, ground-based movements, and sled pushes; and (3) rubber flooring (rolls, insert tiles, or poured surface) in general lifting areas because it is easier to clean than carpet.",
+        "criteria": [
+          "Specifies 12 to 14 feet (3.66 m to 4.27 m) ceiling height",
+          "Describes wood-center and rubber-outer weightlifting platforms and why wood is used",
+          "Includes indoor turf for sled pushes/plyometrics and rubber flooring for general areas"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare rubber flooring and antifungal carpet in terms of cost, cleanability, and installation formats.",
+        "model": "Both rubber flooring and antifungal carpet are common facility choices. Rubber flooring is usually more expensive than carpet, but it can be easier to clean. Rubber flooring is typically available as rolls, insert tiles, or a poured surface.",
+        "criteria": [
+          "Notes both are common strength and conditioning flooring options",
+          "Contrasts higher cost vs. easier cleanability of rubber flooring relative to carpet",
+          "Lists the three rubber flooring formats: rolls, insert tiles, and poured surface"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the recommended artificial lighting intensity for a strength and conditioning facility?",
+        "opts": [
+          "10 to 25 lumens",
+          "50 to 100 lumens",
+          "150 to 200 lumens",
+          "250 to 300 lumens"
+        ],
+        "correct": 1,
+        "rationale": "Text 23.4 states that lights should be between 50 and 100 lumens, depending on ceiling height and the amount of natural light."
+      },
+      {
+        "id": 2,
+        "q": "What is the optimal temperature range for operating a strength and conditioning facility?",
+        "opts": [
+          "60 °F to 66 °F (15–19 °C)",
+          "68 °F to 71 °F (20–21 °C)",
+          "72 °F to 78 °F (22–25 °C)",
+          "80 °F to 85 °F (27–29 °C)"
+        ],
+        "correct": 2,
+        "rationale": "While 68 °F to 78 °F (20–25 °C) is a good general range, Text 23.4 notes that many sources suggest operation is optimal in the 72 °F to 78 °F (22–25 °C) range."
+      },
+      {
+        "id": 3,
+        "q": "Relative humidity in any physical activity space should NOT exceed what percentage?",
+        "opts": [
+          "40%",
+          "50%",
+          "60%",
+          "75%"
+        ],
+        "correct": 2,
+        "rationale": "Relative humidity should not exceed 60% in any space with physical activity to prevent bacterial and microbial growth and avoid the spread of infections and disease."
+      },
+      {
+        "id": 4,
+        "q": "How many times per hour should the air in a strength and conditioning facility be exchanged to prevent odors from stagnant air?",
+        "opts": [
+          "2 to 4 times per hour",
+          "4 to 6 times per hour",
+          "8 to 12 times per hour",
+          "15 to 20 times per hour"
+        ],
+        "correct": 2,
+        "rationale": "Text 23.4 specifies that air should be exchanged anywhere from 8 to 12 times per hour to prevent odors caused by stagnant air."
+      },
+      {
+        "id": 5,
+        "q": "If fans are used to supplement air circulation, what is the general guideline for fan quantity?",
+        "opts": [
+          "1 fan per 2,000 square feet",
+          "2 to 4 fans for every 1,200 square feet (111.5 m)",
+          "6 to 8 fans for every 1,200 square feet (111.5 m)",
+          "1 fan per weightlifting platform"
+        ],
+        "correct": 1,
+        "rationale": "A general guideline is two to four fans for every 1,200 square feet (111.5 m) to keep the air from feeling stagnant and muggy."
+      },
+      {
+        "id": 6,
+        "q": "What is the maximum recommended sound system volume in a strength and conditioning facility?",
+        "opts": [
+          "Less than 70 decibels",
+          "Less than 80 decibels",
+          "Less than 90 decibels",
+          "Less than 110 decibels"
+        ],
+        "correct": 2,
+        "rationale": "The sound should be less than 90 decibels so that athletes can hear coaching instructions and cues."
+      },
+      {
+        "id": 7,
+        "q": "Where should sound system speakers be mounted in the facility?",
+        "opts": [
+          "At floor level along the central walkway",
+          "Elevated and in a corner, projecting sound toward the middle of the room",
+          "Inside the supervisor's enclosed office",
+          "Directly behind weightlifting mirrors at 20 inches height"
+        ],
+        "correct": 1,
+        "rationale": "Speakers should be elevated and in a corner to prevent damage and to project sound toward the middle of the room for more even distribution."
+      },
+      {
+        "id": 8,
+        "q": "How can a facility with yoga or dance classes prevent excess noise from reaching other areas?",
+        "opts": [
+          "Use sound-absorbing material in the floors and walls",
+          "Increase HVAC air exchange to 20 times per hour",
+          "Remove all windows and mirrors from the room",
+          "Increase speaker volume above 90 decibels"
+        ],
+        "correct": 0,
+        "rationale": "In a facility with yoga or dance classes, sound-absorbing material should be used in the floors and walls to prevent excess noise from reaching others, while absorbent rubber flooring mutes jumping, running, and dropping noises."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which strategies help illuminate a strength and conditioning facility effectively? (Select all that apply)",
+        "opts": [
+          "Combining artificial and natural lighting",
+          "Maintaining lights between 50 and 100 lumens",
+          "Using windows to bring in natural sunlight",
+          "Using mirrors to reflect natural light into darker spots"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Text 23.4 recommends combining artificial (50–100 lumens) and natural lighting through windows, and using mirrors to reflect natural light into spots where direct light is absent."
+      },
+      {
+        "id": 2,
+        "q": "Why should relative humidity in a physical activity space be kept at or below 60%? (Select all that apply)",
+        "opts": [
+          "To prevent bacterial growth",
+          "To prevent microbial growth",
+          "To avoid the spread of infections and disease",
+          "To increase speaker decibel output"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Keeping relative humidity at or below 60% helps prevent bacterial and microbial growth, thereby avoiding the spread of infections and disease."
+      },
+      {
+        "id": 3,
+        "q": "Which systems or devices can provide necessary air circulation in a facility? (Select all that apply)",
+        "opts": [
+          "An HVAC system (ideally zoned by section)",
+          "A fresh air exchange system (8 to 12 exchanges/hour)",
+          "Ceiling or box fans (2 to 4 per 1,200 square feet)",
+          "Bumper rails mounted on drywall"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "An HVAC system, a fresh air exchange system, and ceiling or box fans provide the necessary circulation."
+      },
+      {
+        "id": 4,
+        "q": "Which practices help control sound and noise in a strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "Keeping sound system volume under 90 decibels",
+          "Mounting speakers elevated and in a corner",
+          "Using sound-absorbing material in walls and floors near yoga/dance rooms",
+          "Using absorbent rubber flooring to mute jumping, running, and dropped objects"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four practices are explicitly recommended in Text 23.4 for sound system performance and noise mitigation."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Mirrors can enhance facility lighting by reflecting natural light to areas of the room where direct sunlight is not present.",
+        "ans": true,
+        "feedback": "True. Mirrors reflect natural light from windows into spots where natural light is otherwise absent."
+      },
+      {
+        "id": 2,
+        "q": "A relative humidity of 75% is acceptable in a weight room as long as fans are running.",
+        "ans": false,
+        "feedback": "False. Relative humidity should not exceed 60% in any space with physical activity in order to prevent bacterial and microbial growth and the spread of infections and disease."
+      },
+      {
+        "id": 3,
+        "q": "Sound system volume should remain below 90 decibels so athletes can hear instructions and cues.",
+        "ans": true,
+        "feedback": "True. Keeping sound below 90 decibels ensures coaching instructions and safety cues remain audible."
+      },
+      {
+        "id": 4,
+        "q": "Air in a strength and conditioning facility should be exchanged 8 to 12 times per hour to prevent odors caused by stagnant air.",
+        "ans": true,
+        "feedback": "True. Fresh air exchange of 8 to 12 times per hour prevents odors from stagnant air."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Facility lighting should be between **50 and 100 lumens**, and optimal temperature operation is typically between **72 °F and 78 °F** (22–25 °C).",
+        "targets": [
+          "50 and 100 lumens",
+          "72 °F and 78 °F"
+        ],
+        "optionsBank": [
+          "50 and 100 lumens",
+          "72 °F and 78 °F",
+          "10 and 20 lumens",
+          "60 °F and 65 °F",
+          "90 decibels"
+        ],
+        "hint": "Recall the lighting lumen range and the optimal HVAC temperature window."
+      },
+      {
+        "id": 2,
+        "statement": "Relative humidity should not exceed **60%** to prevent bacterial and microbial growth, and air should be exchanged **8 to 12 times** per hour.",
+        "targets": [
+          "60%",
+          "8 to 12 times"
+        ],
+        "optionsBank": [
+          "60%",
+          "8 to 12 times",
+          "80%",
+          "2 to 4 times",
+          "90 decibels"
+        ],
+        "hint": "Review the humidity cap and hourly air-exchange rate."
+      },
+      {
+        "id": 3,
+        "statement": "Sound system volume should stay below **90 decibels** so athletes hear cues, with speakers mounted **elevated** and in a **corner**.",
+        "targets": [
+          "90 decibels",
+          "elevated",
+          "corner"
+        ],
+        "optionsBank": [
+          "90 decibels",
+          "elevated",
+          "corner",
+          "120 decibels",
+          "floor-level"
+        ],
+        "hint": "Consider both the decibel limit and the protective speaker placement."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A 2,400-square-foot weight room feels muggy, smells stagnant, and athletes complain they cannot hear coaching cues over the music. Provide specific environmental adjustments based on Text 23.4.",
+        "model": "To resolve muggy, stagnant air, ensure the HVAC system maintains 68–78 °F (20–25 °C; optimal 72–78 °F / 22–25 °C) and keeps relative humidity at or below 60% to prevent bacterial and microbial growth. Exchange the air 8 to 12 times per hour and install 4 to 8 ceiling or box fans (following the guideline of 2 to 4 fans per 1,200 square feet). For acoustics, lower sound system volume to less than 90 decibels so athletes hear instructions and cues, and mount speakers elevated in corners projecting toward the center of the room.",
+        "criteria": [
+          "Specifies temperature (68–78 °F; optimal 72–78 °F) and relative humidity <=60%",
+          "Calculates 4–8 fans for 2,400 sq ft (2–4 per 1,200 sq ft) and 8–12 air exchanges/hour",
+          "Specifies <90 decibels and elevated corner speaker placement"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how windows, mirrors, and flooring work together to improve both lighting and noise control in a multi-use facility.",
+        "model": "Windows admit natural sunlight, making the facility feel open and modern, while mirrors reflect that natural light (along with 50–100 lumen artificial lighting) into darker areas of the room. For noise control, absorbent rubber flooring mutes impact sounds from jumping, running, and dropped weights, and sound-absorbing material in walls and floors prevents excess noise from reaching adjacent quiet spaces like yoga or dance classes.",
+        "criteria": [
+          "Explains natural light from windows plus mirror reflection and 50–100 lumen artificial light",
+          "Identifies absorbent rubber flooring for muting impact noise",
+          "Mentions sound-absorbing wall/floor material for adjacent yoga or dance spaces"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why do strength and conditioning facilities require some outlets with relatively higher voltage?",
+        "opts": [
+          "To power wall-mounted mirrors",
+          "To operate powerful equipment such as stair climbers, elliptical machines, and treadmills",
+          "To boost speaker output above 100 decibels",
+          "To heat drinking fountain water"
+        ],
+        "correct": 1,
+        "rationale": "Text 23.4 notes that some outlets require relatively higher voltage for more powerful equipment, such as stair climbers, elliptical machines, and treadmills."
+      },
+      {
+        "id": 2,
+        "q": "Which electrical safety features are required to protect the facility from lightning/power surges and protect athletes from electrical shorts?",
+        "opts": [
+          "Extension cords and rubber floor mats only",
+          "Proper grounding and ground-fault circuits",
+          "Elevated corner outlets and antifungal carpet",
+          "Bumper rails and higher voltage adapters"
+        ],
+        "correct": 1,
+        "rationale": "Electrical service must be properly grounded to protect against lightning strikes or power surges, and ground-fault circuits are necessary to ensure athlete safety during an electrical short."
+      },
+      {
+        "id": 3,
+        "q": "What is the minimum required distance between mirrors and any equipment?",
+        "opts": [
+          "2 inches (5 cm)",
+          "6 inches (15 cm)",
+          "12 inches (30.5 cm)",
+          "20 inches (51 cm)"
+        ],
+        "correct": 1,
+        "rationale": "Mirrors should be placed at least 6 inches (15 cm) away from any equipment."
+      },
+      {
+        "id": 4,
+        "q": "What is the minimum height above the floor for mounting mirrors in a weight room, and why?",
+        "opts": [
+          "12 inches (30.5 cm) to match ramp run ratios",
+          "18 inches (46 cm) to match the exact diameter of a weight plate",
+          "20 inches (51 cm) to provide a 2-inch (5 cm) clearance over an 18-inch (46 cm) weight plate",
+          "36 inches (91 cm) to keep mirrors above waist height"
+        ],
+        "correct": 2,
+        "rationale": "Mirrors must be at least 20 inches (51 cm) above the floor so that a standard 18-inch (46 cm) weight plate has a 2-inch (5 cm) clearance if it rolls, bounces, slides, or leans against the wall."
+      },
+      {
+        "id": 5,
+        "q": "Where should drinking fountains be located in a strength and conditioning facility?",
+        "opts": [
+          "Between lifting platforms for immediate hydration",
+          "Away from the training area, such as next to the entrance or bathrooms and lockers",
+          "Directly inside the supervisor's elevated office",
+          "Next to high-voltage treadmill outlets"
+        ],
+        "correct": 1,
+        "rationale": "Drinking fountains should be located away from the training area so they do not interrupt traffic flow—often next to the entrance or next to the bathrooms and lockers."
+      },
+      {
+        "id": 6,
+        "q": "Why should every facility have at least one wheelchair-accessible phone?",
+        "opts": [
+          "To comply with the ADA and ensure emergency help can be called if the only available responder uses a wheelchair",
+          "To allow athletes to order post-workout nutrition",
+          "To replace the facility sound system",
+          "To monitor HVAC humidity levels remotely"
+        ],
+        "correct": 0,
+        "rationale": "Having at least one wheelchair-accessible phone complies with the Americans with Disabilities Act (ADA) and ensures emergency services can be called even if the only person able to help uses a wheelchair."
+      },
+      {
+        "id": 7,
+        "q": "Where is the ideal location for the facility's wheelchair-accessible emergency phone?",
+        "opts": [
+          "In the back storage room behind unused equipment",
+          "At the front of the facility in or outside of an office",
+          "Mounted 20 inches above the floor behind a squat rack",
+          "Inside the locker room shower area"
+        ],
+        "correct": 1,
+        "rationale": "Ideally, the phone should be at the front of the facility in or outside of an office so a supervisor can call emergency services as soon as possible following an accident."
+      },
+      {
+        "id": 8,
+        "q": "What item is most likely to occupy the largest amount of space in a facility's storage room?",
+        "opts": [
+          "Cleaning supplies",
+          "Maintenance tools",
+          "Unused equipment",
+          "Spare electrical cords"
+        ],
+        "correct": 2,
+        "rationale": "Text 23.4 notes that the largest amount of space in the storage room is more than likely occupied by unused equipment."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which pieces of equipment are cited as needing relatively higher-voltage outlets? (Select all that apply)",
+        "opts": [
+          "Stair climbers",
+          "Elliptical machines",
+          "Treadmills",
+          "Wood-center weightlifting platforms"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Stair climbers, elliptical machines, and treadmills are specifically cited as powerful equipment that may require higher-voltage outlets."
+      },
+      {
+        "id": 2,
+        "q": "Which functions do mirrors serve in a strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "A coaching tool providing immediate visual feedback to the athlete",
+          "Enhancing room aesthetics by making the room feel larger",
+          "Reflecting natural and artificial light",
+          "Supporting heavy upper-floor structural loads"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Mirrors provide immediate visual feedback for coaching, enhance aesthetics, make the room feel larger, and reflect natural and artificial light."
+      },
+      {
+        "id": 3,
+        "q": "Which statements about locker rooms and showers in a facility are supported by Text 23.4? (Select all that apply)",
+        "opts": [
+          "Having a shower ensures convenient post-workout cleanup",
+          "Good hygiene helps prevent the spread of infections and disease",
+          "Availability for on-the-go athletes may boost morale",
+          "Showers replace the need for HVAC humidity control"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Text 23.4 notes that showers make cleanup convenient, support hygiene to prevent infections/disease, and may boost morale for on-the-go athletes."
+      },
+      {
+        "id": 4,
+        "q": "What purposes do bumper rails or padding serve in a facility? (Select all that apply)",
+        "opts": [
+          "Protecting mirrors and drywall from falling or bumping people or objects",
+          "Providing balance support in dance or yoga studios",
+          "Replacing ground-fault electrical circuits",
+          "Reducing required ceiling height below 12 feet"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Bumper rails or padding protect surfaces such as mirrors and drywall from damage and can also be held onto for balance in dance or yoga studios."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Ground-fault circuits are necessary in a strength and conditioning facility to ensure athlete safety in the event of an electrical short.",
+        "ans": true,
+        "feedback": "True. Both proper grounding (for lightning/power surges) and ground-fault circuits (for electrical shorts) are required."
+      },
+      {
+        "id": 2,
+        "q": "Mirrors should be mounted flush with the floor so athletes can see their feet during squats.",
+        "ans": false,
+        "feedback": "False. Mirrors should be placed a minimum of 20 inches (51 cm) above the floor to provide a 2-inch clearance above standard 18-inch weight plates."
+      },
+      {
+        "id": 3,
+        "q": "Drinking fountains should be placed inside the main lifting zone so athletes do not have to walk far between sets.",
+        "ans": false,
+        "feedback": "False. Drinking fountains should be located away from the training area so they do not interrupt traffic flow."
+      },
+      {
+        "id": 4,
+        "q": "Unused equipment is more than likely to occupy the largest amount of space in a facility's storage room.",
+        "ans": true,
+        "feedback": "True. While storage rooms hold extra equipment, cleaning supplies, tools, and broken equipment, unused equipment typically takes up the most space."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Facility electrical service must be properly **grounded** against lightning strikes and power surges, and include **ground-fault circuits** to protect athletes during an electrical short.",
+        "targets": [
+          "grounded",
+          "ground-fault circuits"
+        ],
+        "optionsBank": [
+          "grounded",
+          "ground-fault circuits",
+          "insulated with carpet",
+          "20 inches high",
+          "90 decibels"
+        ],
+        "hint": "Recall the two core electrical safety mechanisms."
+      },
+      {
+        "id": 2,
+        "statement": "Mirrors must be at least **6 inches** (15 cm) from equipment and **20 inches** (51 cm) above the floor to give a 2-inch clearance above an **18-inch** standard weight plate.",
+        "targets": [
+          "6 inches",
+          "20 inches",
+          "18-inch"
+        ],
+        "optionsBank": [
+          "6 inches",
+          "20 inches",
+          "18-inch",
+          "12 inches",
+          "24-inch"
+        ],
+        "hint": "Review the mirror clearance dimensions and standard plate diameter."
+      },
+      {
+        "id": 3,
+        "statement": "To comply with the **ADA**, every facility needs at least one **wheelchair-accessible** phone, ideally at the front in or outside an office.",
+        "targets": [
+          "ADA",
+          "wheelchair-accessible"
+        ],
+        "optionsBank": [
+          "ADA",
+          "wheelchair-accessible",
+          "HVAC",
+          "ground-fault",
+          "turf-mounted"
+        ],
+        "hint": "Consider emergency communication accessibility requirements."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the exact mirror placement guidelines in Text 23.4 and the biomechanical/equipment rationale behind the 20-inch floor clearance.",
+        "model": "Mirrors should be placed at least 6 inches (15 cm) away from any equipment and at least 20 inches (51 cm) above the floor. Because a standard weight plate is 18 inches (46 cm) in diameter, mounting mirrors 20 inches off the floor provides a 2-inch (5 cm) safety clearance so plates that roll, bounce, slide, or lean against the wall do not strike and break the glass.",
+        "criteria": [
+          "States >=6 inches (15 cm) distance from equipment",
+          "States >=20 inches (51 cm) height above the floor",
+          "Explains the 2-inch (5 cm) clearance above a standard 18-inch (46 cm) weight plate"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "List and explain the purpose of four ancillary facility considerations discussed at the end of Section 23.4 (drinking fountains, showers/lockers, ADA phone, and storage/bumper rails).",
+        "model": "Drinking fountains should sit away from the training area (near entrances, bathrooms, or lockers) to avoid disrupting traffic flow. Locker rooms and showers support post-workout hygiene to prevent infections/disease and boost morale. An ADA-compliant wheelchair-accessible phone at the front in or outside an office enables rapid emergency calls by any responder. Bumper rails/padding protect mirrors and drywall and provide balance support in yoga/dance rooms, while a storage room houses cleaning supplies, tools, broken items, and unused equipment (which takes up the most space).",
+        "criteria": [
+          "Places drinking fountains away from training traffic flow",
+          "Connects showers/lockers to hygiene/infection prevention and athlete morale",
+          "Describes ADA phone placement at front/office and bumper rails/storage room roles"
+        ]
+      }
+    ]
+  }
+}

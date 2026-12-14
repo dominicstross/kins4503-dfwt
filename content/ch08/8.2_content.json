@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "8",
+    "section": "8.2",
+    "ch": "8",
+    "mod": "8.2",
+    "moduleTitle": "8.2 Energy Management: Arousal, Anxiety, and Stress"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Mental and Physical Energy Management and Emotions",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Managing Mental and Physical Energy Levels</h2><p>In order for athletes to perform effectively, they must learn how to best manage both their <strong>mental</strong> and <strong>physical energy</strong> levels. When athletes deplete energy through negative affective states—specifically <strong>worry</strong>, <strong>anger</strong>, <strong>frustration</strong>, or <strong>anxiety</strong>—they experience two interconnected performance costs: a greater likelihood of <strong>distraction</strong> and <strong>decreased self-confidence</strong>, alongside having <strong>less physical energy</strong> available for when they truly need to perform. Consequently, the ability to maintain <strong>self-control</strong> and manage energy within a performance environment represents a critical skill for any performer.</p><h2>Emotions as the Driver of Mental Energy</h2><p>Mental energy is <strong>generated</strong>, <strong>maintained</strong>, <strong>depleted</strong>, and <strong>refreshed</strong> via our <strong>emotions</strong>. <strong>Emotions</strong> are defined as temporary feeling states that occur in response to events and that possess both <strong>physiological</strong> and <strong>psychological</strong> components. Because emotions directly influence both mental and physical energy, they can exert either beneficial or detrimental effects on human performance—often depending on how those feeling states are interpreted by the athlete.</p><table class=\"data-table\"><thead><tr><th>Construct</th><th>Textbook Definition / Mechanism</th><th>Performance Consequence</th></tr></thead><tbody><tr><td><strong>Energy Depletion</strong></td><td>Loss of mental and physical energy via worry, anger, frustration, or anxiety</td><td>Increased distraction, decreased self-confidence, and less physical energy when needed</td></tr><tr><td><strong>Emotions</strong></td><td>Temporary feeling states occurring in response to events with physiological and psychological components</td><td>Generates, maintains, depletes, and refreshes mental energy; impact depends on interpretation</td></tr><tr><td><strong>Self-Control</strong></td><td>Regulating energy and emotional responses within a performance environment</td><td>Critical skill required for consistent, effective athletic execution</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Help athletes recognize early signs of energy-depleting states—such as worry, anger, frustration, or anxiety—before competition or heavy training sets. Preserving mental energy directly preserves physical energy for peak execution, reduces distraction, and protects self-confidence.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Beneficial vs. Detrimental Emotions, Ideal Performance State, and Composure",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Beneficial Versus Detrimental Emotional Effects</h2><p>Emotions are <strong>beneficial</strong> to athletic performance when they get the athlete <strong>excited</strong>, cause them to feel <strong>motivated</strong>, <strong>elevate confidence</strong> in themselves, and <strong>reinforce commitment levels</strong>. Conversely, emotion becomes <strong>detrimental</strong> under two distinct conditions: first, when there is either <strong>too much</strong> or <strong>too little</strong> emotion—described as a performer being <strong>too &ldquo;amped up&rdquo;</strong> or <strong>&ldquo;too flat&rdquo;</strong>; and second, when the athlete <strong>loses control</strong> of their emotions and ceases to function effectively in a performance environment (for example, an athlete who cannot control his or her anger or frustration).</p><h2>Generating the Ideal Performance State and Composure</h2><p>Training athletes to tap into their emotions to <strong>generate or elevate energy</strong>, while simultaneously maintaining a <strong>sense of control</strong> over those emotions so they do not interfere with performance, is a key pathway toward generating the <strong>ideal performance state</strong>. Furthermore, by arming athletes with the mental tools to <strong>combat inappropriate thoughts</strong>, <strong>enhance confidence</strong>, and <strong>reinforce motivation and commitment</strong>, coaches provide many of the essential skills necessary for athletes to maintain <strong>composure</strong> under competitive demands.</p><table class=\"data-table\"><thead><tr><th>Emotional Condition</th><th>Key Characteristics</th><th>Effect on Performance</th></tr></thead><tbody><tr><td><strong>Beneficial Emotion</strong></td><td>Excitement, motivation, elevated self-confidence, and reinforced commitment levels</td><td>Supports effective energy generation and the ideal performance state</td></tr><tr><td><strong>Magnitude Imbalance</strong></td><td>Too much emotion (&ldquo;too amped up&rdquo;) or too little emotion (&ldquo;too flat&rdquo;)</td><td>Detrimental to optimal mental and physical energy regulation</td></tr><tr><td><strong>Loss of Emotional Control</strong></td><td>Uncontrolled anger or frustration during competition</td><td>Performer ceases to function effectively in the performance environment</td></tr><tr><td><strong>Composure Training</strong></td><td>Mental tools to combat inappropriate thoughts, enhance confidence, and reinforce motivation/commitment</td><td>Enables athletes to maintain composure and control emotions without interference</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>The coaching objective is not to eliminate emotion, because athletes need emotion to generate and elevate energy. Instead, pair emotional activation with mental tools that combat inappropriate thoughts, build confidence, and reinforce commitment so athletes stay in the ideal performance state rather than becoming too flat, too amped up, or losing composure.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Emotions",
+      "def": "Temporary feeling states that occur in response to events and that have both physiological and psychological components; they generate, maintain, deplete, and refresh mental energy."
+    },
+    {
+      "term": "Energy Depletion",
+      "def": "The loss of mental and physical energy through worry, anger, frustration, or anxiety, resulting in greater distraction, decreased self-confidence, and less physical energy when needed."
+    },
+    {
+      "term": "Ideal Performance State",
+      "def": "An optimal performance condition generated by tapping into emotions to produce or elevate energy while maintaining control over those emotions so they do not interfere with performance."
+    },
+    {
+      "term": "Composure",
+      "def": "The ability of an athlete to remain controlled and effective in a performance environment, supported by mental tools that combat inappropriate thoughts, enhance confidence, and reinforce motivation and commitment."
+    }
+  ]
+}

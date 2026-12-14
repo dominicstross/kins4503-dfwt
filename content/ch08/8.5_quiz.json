@@ -1,0 +1,1062 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How is motivation formally defined in Section 8.5?",
+        "opts": [
+          "The intensity and direction of effort",
+          "The physiological arousal level prior to competition",
+          "The ratio of intrinsic to extrinsic rewards earned in a season",
+          "The ability to suppress negative self-talk during maximal lifts"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.5 defines motivation as the intensity and direction of effort, serving as a primary psychological factor in acquiring and performing motor skills."
+      },
+      {
+        "id": 2,
+        "q": "According to Deci (7), intrinsic motivation is defined as a desire to be:",
+        "opts": [
+          "Recognized and rewarded by coaches",
+          "Competent and self-determining",
+          "Fearless and emotionally detached",
+          "Superior to teammates in social comparison"
+        ],
+        "correct": 1,
+        "rationale": "Deci defined intrinsic motivation as a desire to be competent and self-determining, driven by love of the game and inherent participation rewards."
+      },
+      {
+        "id": 3,
+        "q": "Which factor drives an intrinsically motivated athlete regardless of whether material rewards or punishments exist?",
+        "opts": [
+          "Fear of losing playing time",
+          "Trophies and championship rings",
+          "Love of the game and inherent reward from participation",
+          "Public praise from teammates and spectators"
+        ],
+        "correct": 2,
+        "rationale": "Intrinsically motivated athletes focus on enjoyment and fun and are driven by love of the game and inherent participation rewards independent of material rewards or punishments."
+      },
+      {
+        "id": 4,
+        "q": "Which type of goals does Section 8.5 specifically highlight for increasing an athlete's perceived competence?",
+        "opts": [
+          "Outcome or ranking goals",
+          "Process or performance goals",
+          "Punishment-avoidance goals",
+          "Material-reward goals"
+        ],
+        "correct": 1,
+        "rationale": "Appropriate goals, especially process or performance goals, increase perceived competence, supporting intrinsic motivation."
+      },
+      {
+        "id": 5,
+        "q": "How can a coach directly increase an athlete's perceived self-determination ('pulling one's own strings')?",
+        "opts": [
+          "By eliminating all rules and structure during stressful games",
+          "By giving the athlete some latitude in decision making",
+          "By relying exclusively on authoritarian directives in every session",
+          "By offering trophies for every completed drill"
+        ],
+        "correct": 1,
+        "rationale": "Giving the athlete some latitude in decision making increases perceived self-determination, one of the two core pillars of Deci's definition of intrinsic motivation."
+      },
+      {
+        "id": 6,
+        "q": "What negative outcome can occur when a coach exhibits a total lack of delegated responsibilities?",
+        "opts": [
+          "A loss of initiative and drive in athletes",
+          "Excessive self-determination during competition",
+          "Immediate elimination of extrinsic motivation",
+          "Improved intrinsic enjoyment of repetitive drills"
+        ],
+        "correct": 0,
+        "rationale": "Although authoritarian behavior is sometimes warranted when clear directives are needed in stressful environments, a total lack of delegated responsibilities can result in a loss of initiative and drive."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is an example of extrinsic motivation in a sport setting?",
+        "opts": [
+          "Enjoying the physical sensation of sprinting",
+          "Learning a new lifting technique purely out of curiosity",
+          "Competing for awards, trophies, social approval, or out of fear of punishment",
+          "Experiencing personal satisfaction from mastering a skill with no audience"
+        ],
+        "correct": 2,
+        "rationale": "Extrinsic motivation comes from an external source founded on an individualized reward construct, such as awards, trophies, praise from coaches/teammates, social approval, and fear of punishment."
+      },
+      {
+        "id": 8,
+        "q": "Which statement best describes how athletes experience intrinsic and extrinsic motivation?",
+        "opts": [
+          "Elite athletes are 100% intrinsically motivated at all times",
+          "Athletes are rarely completely intrinsic or extrinsic, instead varying along a continuum",
+          "Extrinsic motivation permanently replaces intrinsic motivation after youth sport",
+          "Intrinsic and extrinsic motivation are mutually exclusive traits that cannot coexist"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.5 notes that athletes are rarely completely intrinsically or extrinsically motivated; they exhibit varying degrees along a motivation continuum depending on the activity, perceived competence, and importance."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are core characteristics of an intrinsically motivated athlete? (Select all that apply)",
+        "opts": [
+          "Focuses on enjoyment or fun experienced in the activity",
+          "Desires to learn and improve out of love for the behavior itself",
+          "Requires material awards or trophies to sustain effort",
+          "Exhibits drive regardless of material reward or punishment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Intrinsically motivated athletes focus on enjoyment/fun, desire to learn and improve for the behavior itself, and show drive regardless of material reward or punishment."
+      },
+      {
+        "id": 2,
+        "q": "Which examples represent extrinsic motivation in sport settings? (Select all that apply)",
+        "opts": [
+          "Awards and trophies",
+          "Praise from coaches and teammates",
+          "Social approval",
+          "Fear of punishment",
+          "Inherent love of the game"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Awards, trophies, praise from coaches and teammates, social approval, and fear of punishment are all textbook examples of external/extrinsic motivators."
+      },
+      {
+        "id": 3,
+        "q": "Which factors influence where an athlete falls along the intrinsic–extrinsic motivation continuum? (Select all that apply)",
+        "opts": [
+          "The specific activity",
+          "Perceptions of competence",
+          "The level of importance the activity has",
+          "Whether the athlete has never received coaching feedback"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Athletes vary along the motivation continuum depending on the activity, their perceptions of competence, the level of importance the activity has, and other variables."
+      },
+      {
+        "id": 4,
+        "q": "Which coaching practices help maintain or encourage intrinsic motivation according to Section 8.5? (Select all that apply)",
+        "opts": [
+          "Setting appropriate process or performance goals to build perceived competence",
+          "Giving athletes some latitude in decision making to build self-determination",
+          "Withholding all delegated responsibilities across every practice",
+          "Recognizing when clear directives are needed in stressful environments without eliminating autonomy"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Process/performance goals build competence and decision-making latitude builds self-determination, whereas a total lack of delegated responsibilities erodes initiative and drive."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Motivation is defined in Section 8.5 as the intensity and direction of effort.",
+        "ans": true,
+        "feedback": "True. Section 8.5 defines motivation as the intensity and direction of effort and identifies it as a primary psychological factor in acquiring and performing motor skills."
+      },
+      {
+        "id": 2,
+        "q": "Authoritarian coaching behavior is never warranted in sport under any circumstances.",
+        "ans": false,
+        "feedback": "False. Authoritarian behavior is sometimes warranted in sport because clear directives are needed in a stressful and competitive environment, though a total lack of delegated responsibilities can cause a loss of initiative and drive."
+      },
+      {
+        "id": 3,
+        "q": "Most athletes are either 100% intrinsically motivated or 100% extrinsically motivated.",
+        "ans": false,
+        "feedback": "False. Athletes are rarely completely intrinsically or extrinsically motivated; instead, they exhibit varying degrees along a motivation continuum."
+      },
+      {
+        "id": 4,
+        "q": "Extrinsic motivation is founded on an individualized reward construct originating from an external source.",
+        "ans": true,
+        "feedback": "True. Extrinsic motivation comes from an external source and includes rewards such as trophies, praise, social approval, and fear of punishment."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Deci defined **intrinsic motivation** as a desire to be **competent** and self-determining.",
+        "targets": [
+          "intrinsic motivation",
+          "competent"
+        ],
+        "optionsBank": [
+          "intrinsic motivation",
+          "competent",
+          "extrinsic motivation",
+          "authoritarian",
+          "complacent"
+        ],
+        "hint": "Recall Deci's two-part definition of internal drive."
+      },
+      {
+        "id": 2,
+        "statement": "Appropriate **process** or **performance** goals can increase an athlete's perceived competence.",
+        "targets": [
+          "process",
+          "performance"
+        ],
+        "optionsBank": [
+          "process",
+          "performance",
+          "punishment",
+          "outcome-only",
+          "extrinsic"
+        ],
+        "hint": "These goals focus on execution rather than external trophies."
+      },
+      {
+        "id": 3,
+        "statement": "A total lack of **delegated** responsibilities can result in a loss of **initiative** and drive in athletes.",
+        "targets": [
+          "delegated",
+          "initiative"
+        ],
+        "optionsBank": [
+          "delegated",
+          "initiative",
+          "extrinsic",
+          "anxiety",
+          "punitive"
+        ],
+        "hint": "Think about what happens when athletes have zero decision-making latitude."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Using Deci's definition of intrinsic motivation, explain how a strength and conditioning coach can balance clear directives with athlete autonomy to preserve initiative and drive.",
+        "model": "Deci defines intrinsic motivation as the desire to be competent and self-determining ('pulling one's own strings'). A coach can foster competence by setting appropriate process or performance goals and can foster self-determination by giving athletes latitude in decision making. While authoritarian directives are sometimes necessary in stressful, competitive environments, totally eliminating delegated responsibilities leads to a loss of initiative and drive.",
+        "criteria": [
+          "Defines intrinsic motivation via competence and self-determination (Deci)",
+          "Identifies process/performance goals for competence and decision-making latitude for self-determination",
+          "Explains why total lack of delegated responsibilities reduces initiative and drive despite occasional need for clear directives"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why athletes should be viewed along a motivation continuum rather than labeled purely intrinsic or purely extrinsic, and list three variables that shift an athlete along this continuum.",
+        "model": "Athletes are rarely completely intrinsically or extrinsically motivated; instead, they exhibit varying degrees of both along a motivation continuum. Their position on this continuum shifts depending on the specific activity, their perceptions of competence, and the level of importance the activity has (along with other situational variables).",
+        "criteria": [
+          "States that athletes are rarely purely intrinsic or extrinsic and fall along a continuum",
+          "Identifies the activity, perceptions of competence, and level of importance of the activity",
+          "Includes accurate examples of internal vs. external motivators"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What does achievement motivation specifically refer to in Section 8.5?",
+        "opts": [
+          "Avoiding physical fatigue during conditioning drills",
+          "A person's efforts to master a task, achieve excellence, overcome obstacles, and engage in competition or social comparison",
+          "Exercising solely for external trophies and social approval",
+          "Eliminating all emotional arousal before a contest"
+        ],
+        "correct": 1,
+        "rationale": "Achievement motivation refers to a person's efforts to master a task, achieve excellence, overcome obstacles, and engage in competition or social comparison."
+      },
+      {
+        "id": 2,
+        "q": "All things being equal between two athletes, why will the athlete higher in achievement motivation be the better athlete?",
+        "opts": [
+          "They require fewer hours of physical practice",
+          "They have a greater appetite for competition",
+          "They experience zero somatic arousal",
+          "They avoid challenging situations with uncertain outcomes"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.5 states that all things being equal between two athletes, whoever is higher in achievement motivation will be the better athlete because he or she has a greater appetite for competition."
+      },
+      {
+        "id": 3,
+        "q": "According to McClelland and colleagues (23), what two opposing personality traits exist within all people?",
+        "opts": [
+          "Intrinsic motivation and extrinsic motivation",
+          "Motive to achieve success (MAS) and motive to avoid failure (MAF)",
+          "State anxiety and trait anxiety",
+          "Positive reinforcement and negative punishment"
+        ],
+        "correct": 1,
+        "rationale": "McClelland and colleagues theorized that all people have two opposing personality traits: the motive to achieve success (MAS) and the motive to avoid failure (MAF)."
+      },
+      {
+        "id": 4,
+        "q": "Despite its name, what is the motive to avoid failure (MAF) actually most concerned with avoiding?",
+        "opts": [
+          "Physical injury during maximal lifting",
+          "The perception of shame that accompanies failure",
+          "Receiving praise from a strength coach",
+          "Practicing basic motor skills"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.5 emphasizes that MAF relates to protecting ego and self-esteem and is not really about avoiding failure itself, but about avoiding the perception of shame that accompanies failure."
+      },
+      {
+        "id": 5,
+        "q": "Which probability of success most intrigues MAS-dominated athletes?",
+        "opts": [
+          "Approximately 5% probability of success",
+          "Approximately 50% probability of success",
+          "Approximately 95% probability of success",
+          "100% guaranteed success"
+        ],
+        "correct": 1,
+        "rationale": "MAS-dominated athletes are most intrigued by uncertain or challenging situations with an approximate 50% probability of success because this creates opportunities to assess their abilities."
+      },
+      {
+        "id": 6,
+        "q": "Why are MAF-dominated athletes comfortable in situations that are either very easy or extremely difficult?",
+        "opts": [
+          "Both extremes maximize aerobic conditioning",
+          "Both extremes eliminate or minimize the likelihood of feeling shame",
+          "Both extremes provide an exact 50% test of ability",
+          "Both extremes guarantee coach praise"
+        ],
+        "correct": 1,
+        "rationale": "Very easy situations guarantee success (avoiding shame), and extremely difficult situations carry no expectation of winning (eliminating the likelihood of feeling shame)."
+      },
+      {
+        "id": 7,
+        "q": "In the textbook's hypertrophy-phase example, how does an MAF-dominated athlete typically respond to the challenging goal of gaining significant lean muscle weight?",
+        "opts": [
+          "Heightens effort and perceives no threat to self-esteem",
+          "May reduce effort out of fear of failure and claim the goal is unrealistic",
+          "Requests a 50% probability benchmark test",
+          "Increases training frequency without consulting the coach"
+        ],
+        "correct": 1,
+        "rationale": "Confronted by a very challenging goal like gaining significant lean muscle weight during hypertrophy, an MAF-dominated individual might reduce effort due to fear of failure and threat to self-esteem (and claim the goal is unrealistic)."
+      },
+      {
+        "id": 8,
+        "q": "What is true about MAF dominance at higher levels of sport involvement?",
+        "opts": [
+          "Most elite athletes are completely dominated by MAF",
+          "It is unlikely that athletes at higher levels would be dominated by MAF, though they show degrees of competitiveness",
+          "MAF disappears entirely after high school",
+          "MAF is required to win national championships"
+        ],
+        "correct": 1,
+        "rationale": "At higher levels of sport involvement, it is unlikely that athletes would be dominated by MAF, though they certainly show degrees or a range of competitiveness."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which characteristics describe the motive to achieve success (MAS)? (Select all that apply)",
+        "opts": [
+          "Relates to the capacity to experience pride in accomplishments",
+          "Characterized by a desire to challenge oneself and evaluate abilities",
+          "Prefers uncertain, challenging situations (~50% probability of success)",
+          "Avoids intermediate challenges to protect ego from shame"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "MAS reflects pride in accomplishments, a desire to challenge oneself and evaluate abilities, and preference for ~50% probability challenges."
+      },
+      {
+        "id": 2,
+        "q": "Which behaviors or preferences characterize an MAF-dominated athlete? (Select all that apply)",
+        "opts": [
+          "Comfortable with very easy tasks that avoid shame",
+          "Comfortable with extremely difficult tasks where there is no expectation of winning",
+          "Driven primarily to avoid the perception of shame accompanying failure",
+          "Seeks out 50/50 toss-up challenges to evaluate personal ability"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "MAF-dominated athletes seek to avoid the perception of shame and therefore prefer very easy or extremely difficult tasks rather than 50% challenges."
+      },
+      {
+        "id": 3,
+        "q": "Which actions are included in the textbook definition of achievement motivation? (Select all that apply)",
+        "opts": [
+          "Efforts to master a task",
+          "Achieving excellence",
+          "Overcoming obstacles",
+          "Engaging in competition or social comparison"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four elements—mastering a task, achieving excellence, overcoming obstacles, and engaging in competition or social comparison—define achievement motivation."
+      },
+      {
+        "id": 4,
+        "q": "When confronted with a challenging hypertrophy-phase lean muscle gain goal, how do MAS- and MAF-dominated individuals differ? (Select all that apply)",
+        "opts": [
+          "The MAF-dominated individual may reduce effort due to fear of failure and threat to self-esteem",
+          "The MAF-dominated individual may claim that the goal is unrealistic",
+          "The MAS-dominated individual may heighten effort in response to the challenge",
+          "The MAS-dominated individual perceives a severe threat to ego"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The MAF-dominated athlete may reduce effort and claim the goal is unrealistic, whereas the MAS-dominated athlete heightens effort and does not perceive a threat."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "All people possess both the motive to achieve success (MAS) and the motive to avoid failure (MAF) as opposing personality traits.",
+        "ans": true,
+        "feedback": "True. McClelland and colleagues theorized that all people have both opposing traits—MAS and MAF—within themselves."
+      },
+      {
+        "id": 2,
+        "q": "MAF is primarily about avoiding failure itself rather than avoiding the perception of shame.",
+        "ans": false,
+        "feedback": "False. Despite its name, MAF is not really about avoiding failure itself; it is more about avoiding the perception of shame that accompanies failure."
+      },
+      {
+        "id": 3,
+        "q": "MAS-dominated athletes prefer situations with approximately a 50% probability of success because they allow ability evaluation.",
+        "ans": true,
+        "feedback": "True. Intermediate (~50%) challenges are uncertain and challenging, giving MAS-dominated athletes an opportunity to assess their abilities."
+      },
+      {
+        "id": 4,
+        "q": "At higher levels of sport involvement, most athletes are dominated by MAF.",
+        "ans": false,
+        "feedback": "False. At higher levels of sport involvement, it is unlikely that athletes would be dominated by MAF, though they show varying degrees of competitiveness."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "McClelland and colleagues theorized two opposing personality traits: the **motive to achieve success** and the **motive to avoid failure**.",
+        "targets": [
+          "motive to achieve success",
+          "motive to avoid failure"
+        ],
+        "optionsBank": [
+          "motive to achieve success",
+          "motive to avoid failure",
+          "intrinsic motivation",
+          "negative reinforcement",
+          "self-controlled practice"
+        ],
+        "hint": "Abbreviated MAS and MAF in Section 8.5."
+      },
+      {
+        "id": 2,
+        "statement": "MAS-dominated athletes are most intrigued by uncertain or challenging situations with an approximate **50%** probability of **success**.",
+        "targets": [
+          "50%",
+          "success"
+        ],
+        "optionsBank": [
+          "50%",
+          "success",
+          "95%",
+          "10%",
+          "shame"
+        ],
+        "hint": "Intermediate odds allow genuine ability assessment."
+      },
+      {
+        "id": 3,
+        "statement": "MAF is less about avoiding failure itself and more about avoiding the perception of **shame** that protects **ego** and self-esteem.",
+        "targets": [
+          "shame",
+          "ego"
+        ],
+        "optionsBank": [
+          "shame",
+          "ego",
+          "pride",
+          "autonomy",
+          "hypertrophy"
+        ],
+        "hint": "Think about the emotional consequence of failing publicly."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Contrast how an MAS-dominated athlete and an MAF-dominated athlete select task difficulty, and explain the underlying psychological reason for each preference.",
+        "model": "MAS-dominated athletes seek uncertain, challenging tasks with roughly a 50% probability of success because these tasks allow them to evaluate their abilities and experience pride in accomplishment. In contrast, MAF-dominated athletes prefer either very easy tasks (guaranteeing success) or extremely difficult tasks (where no one expects them to win) because both extremes protect their ego and self-esteem by eliminating the perception of shame.",
+        "criteria": [
+          "Identifies MAS preference for ~50% probability of success to assess abilities and feel pride",
+          "Identifies MAF preference for very easy or extremely difficult tasks",
+          "Explains that MAF seeks to avoid the perception of shame and protect ego/self-esteem"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Apply MAS and MAF theory to explain two different athlete reactions to a demanding hypertrophy-phase goal of gaining significant lean muscle weight.",
+        "model": "An MAS-dominated athlete views the demanding hypertrophy goal as a welcome challenge, does not perceive a threat to self-esteem, and heightens training effort. Conversely, an MAF-dominated athlete fears failure and the accompanying threat to self-esteem, which can cause them to reduce effort and claim that the lean-mass goal is unrealistic.",
+        "criteria": [
+          "Explains MAS response: heightened effort, no perceived threat",
+          "Explains MAF response: reduced effort due to fear of failure/ego threat",
+          "Notes the MAF rationalization that the goal is unrealistic"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In addition to providing information for skill acquisition, what additional role do practice schedules, instructions, and feedback serve?",
+        "opts": [
+          "They act solely as physiological warm-up tools",
+          "They act as motivational factors for enhancing performance",
+          "They replace the need for strength and conditioning",
+          "They eliminate extrinsic rewards from competition"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.5 states that in addition to providing information for skill acquisition, practice, instructions, and feedback can act as motivational factors for enhancing performance."
+      },
+      {
+        "id": 2,
+        "q": "Which three fundamental psychological needs can practice schedules address to influence motivation?",
+        "opts": [
+          "Autonomy, competence, and social relatedness",
+          "Ego, shame, and aggression",
+          "Arousal, anxiety, and distress",
+          "Hypertrophy, strength, and power"
+        ],
+        "correct": 0,
+        "rationale": "Practice schedules that address the fundamental psychological needs of autonomy, competence, and social relatedness can influence motivation (47)."
+      },
+      {
+        "id": 3,
+        "q": "What is self-controlled practice in the motor learning literature?",
+        "opts": [
+          "Practicing alone without any coach present",
+          "Involving the athlete in decisions related to the practice structure",
+          "Restricting feedback until the end of the competitive season",
+          "Assigning identical drills to all athletes regardless of skill"
+        ],
+        "correct": 1,
+        "rationale": "Self-controlled practice involves the athlete in decisions related to the practice structure, such as when to receive feedback, which skill to practice, and self-evaluating performance."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following is a concrete example of self-controlled practice described in Section 8.5?",
+        "opts": [
+          "Letting the athlete decide when to receive feedback or which skill to practice",
+          "Having the coach assign wind sprints after every missed shot",
+          "Removing all video and verbal feedback for an entire mesocycle",
+          "Requiring athletes to memorize textbook chapters before lifting"
+        ],
+        "correct": 0,
+        "rationale": "Examples of self-controlled practice include letting athletes decide when to receive feedback, which skill to practice, and simply asking athletes how they believe they are doing."
+      },
+      {
+        "id": 5,
+        "q": "Which two psychological feelings are directly enhanced by self-controlled practice?",
+        "opts": [
+          "Fear and apprehension",
+          "Competence and autonomy",
+          "Shame and ego threat",
+          "Somatic anxiety and distress"
+        ],
+        "correct": 1,
+        "rationale": "Self-controlled practice promotes more active involvement in the practice session and enhances feelings of competence and autonomy."
+      },
+      {
+        "id": 6,
+        "q": "What are the downstream effects of the heightened motivation produced by self-controlled practice?",
+        "opts": [
+          "Performance and skill learning both improve",
+          "Performance improves briefly, but skill learning declines",
+          "Athletes lose respect for coaching authority",
+          "Only physical conditioning improves"
+        ],
+        "correct": 0,
+        "rationale": "As a result of the heightened motivation from enhanced competence and autonomy, both performance and learning improve."
+      },
+      {
+        "id": 7,
+        "q": "Why is asking athletes how they believe they are doing considered part of self-controlled practice?",
+        "opts": [
+          "It shifts responsibility for injury rehabilitation to the athlete",
+          "It involves the athlete in evaluating their practice and promotes active involvement",
+          "It eliminates the need for coach observation",
+          "It acts as a form of negative punishment"
+        ],
+        "correct": 1,
+        "rationale": "Asking athletes how they believe they are doing involves them in the practice structure and promotes active involvement, enhancing competence and autonomy."
+      },
+      {
+        "id": 8,
+        "q": "How does Section 8.5 characterize engaging athletes in selected decisions about the practice schedule?",
+        "opts": [
+          "An overly complex method reserved only for Olympic champions",
+          "An easy yet effective way to have athletes assist themselves in reaching sport performance goals",
+          "A risky approach that undermines motor learning",
+          "A replacement for progressive overload"
+        ],
+        "correct": 1,
+        "rationale": "Engaging athletes in some decisions related to the practice schedule is described as an easy yet effective way to have them assist themselves in reaching sport performance goals."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which are the three fundamental psychological needs addressed by effective practice schedules? (Select all that apply)",
+        "opts": [
+          "Autonomy",
+          "Competence",
+          "Social relatedness",
+          "Ego protection"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Practice schedules that address autonomy, competence, and social relatedness influence motivation (47)."
+      },
+      {
+        "id": 2,
+        "q": "Which athlete involvements are examples of self-controlled practice? (Select all that apply)",
+        "opts": [
+          "Deciding when to receive feedback",
+          "Choosing which skill to practice",
+          "Being asked how they believe they are doing",
+          "Receiving unannounced punitive sprints"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Self-controlled practice includes decisions on when to receive feedback, which skill to practice, and asking athletes how they believe they are doing."
+      },
+      {
+        "id": 3,
+        "q": "What outcomes result from implementing self-controlled practice? (Select all that apply)",
+        "opts": [
+          "More active involvement in the practice session",
+          "Enhanced feelings of competence and autonomy",
+          "Heightened motivation",
+          "Improved performance and skill learning"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Self-controlled practice promotes active involvement, enhances competence and autonomy, heightens motivation, and improves performance and learning."
+      },
+      {
+        "id": 4,
+        "q": "Which coaching elements serve as motivational factors in addition to providing skill-acquisition information? (Select all that apply)",
+        "opts": [
+          "Practice schedules",
+          "Instructions",
+          "Feedback",
+          "Trophies alone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 8.5 explicitly notes that practice, instructions, and feedback act as motivational factors for enhancing performance."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Practice schedules, instructions, and feedback only provide technical information and have no motivational effect.",
+        "ans": false,
+        "feedback": "False. Practice, instructions, and feedback also act as motivational factors for enhancing performance."
+      },
+      {
+        "id": 2,
+        "q": "Autonomy, competence, and social relatedness are the three fundamental psychological needs addressed by motivating practice schedules.",
+        "ans": true,
+        "feedback": "True. Practice schedules addressing autonomy, competence, and social relatedness influence motivation."
+      },
+      {
+        "id": 3,
+        "q": "Asking athletes how they believe they are doing is one way to implement self-controlled practice.",
+        "ans": true,
+        "feedback": "True. Self-controlled practice includes asking athletes how they believe they are doing, alongside decisions on feedback timing and skill selection."
+      },
+      {
+        "id": 4,
+        "q": "Self-controlled practice improves short-term motivation but impairs actual motor skill learning.",
+        "ans": false,
+        "feedback": "False. Heightened motivation from self-controlled practice improves both performance and skill learning."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Practice schedules that address the fundamental psychological needs of **autonomy**, **competence**, and social relatedness can influence motivation.",
+        "targets": [
+          "autonomy",
+          "competence"
+        ],
+        "optionsBank": [
+          "autonomy",
+          "competence",
+          "punishment",
+          "shame",
+          "authoritarianism"
+        ],
+        "hint": "Think of the self-determination needs paired with social relatedness."
+      },
+      {
+        "id": 2,
+        "statement": "**Self-controlled practice** involves the athlete in decisions related to practice structure, such as when to receive **feedback** or which skill to practice.",
+        "targets": [
+          "Self-controlled practice",
+          "feedback"
+        ],
+        "optionsBank": [
+          "Self-controlled practice",
+          "feedback",
+          "Negative punishment",
+          "wind sprints",
+          "MAF"
+        ],
+        "hint": "This motor learning approach promotes active involvement."
+      },
+      {
+        "id": 3,
+        "statement": "By enhancing feelings of competence and autonomy, self-controlled practice heightens motivation and improves both **performance** and **learning**.",
+        "targets": [
+          "performance",
+          "learning"
+        ],
+        "optionsBank": [
+          "performance",
+          "learning",
+          "anxiety",
+          "catastrophizing",
+          "extrinsic rewards"
+        ],
+        "hint": "Both immediate execution and long-term skill retention benefit."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Define self-controlled practice and give three specific ways a coach can integrate it into a training session.",
+        "model": "Self-controlled practice involves the athlete in decisions related to the practice structure. A coach can integrate it by (1) letting athletes choose when to receive feedback, (2) allowing athletes to select which skill to practice, and (3) asking athletes how they believe they are doing.",
+        "criteria": [
+          "Defines self-controlled practice as athlete involvement in practice-structure decisions",
+          "Lists feedback timing, skill selection, and asking athletes how they believe they are doing",
+          "Connects these to active involvement, competence, and autonomy"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the psychological pathway through which self-controlled practice improves motor skill learning and sport performance.",
+        "model": "Practice schedules that support autonomy, competence, and social relatedness enhance motivation. Involving athletes in practice-structure decisions promotes active involvement and increases feelings of competence and autonomy. This heightened motivation directly improves both immediate performance and long-term skill learning.",
+        "criteria": [
+          "Names the three fundamental psychological needs (autonomy, competence, social relatedness)",
+          "Explains active involvement increasing perceived competence and autonomy",
+          "Links heightened motivation to improved performance and skill learning"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In behavioral coaching terminology, what is an 'operant'?",
+        "opts": [
+          "A coach who uses strictly authoritarian methods",
+          "A target behavior (such as correct basketball footwork) whose probability is being modified",
+          "An external trophy awarded at the end of a season",
+          "A physiological index of arousal"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.5 defines an operant as a given target behavior (such as correct footwork in basketball or enthusiasm and hustle) targeted for reinforcement or punishment."
+      },
+      {
+        "id": 2,
+        "q": "Which coaching action is an example of positive reinforcement?",
+        "opts": [
+          "Canceling end-of-practice wind sprints after great team hustle",
+          "Following correct basketball footwork with praise, helmet decals, or prizes",
+          "Assigning push-ups after a fumble",
+          "Benching a player for missing a defensive assignment"
+        ],
+        "correct": 1,
+        "rationale": "Positive reinforcement increases the probability of a target operant by following it with a positive action, object, or event such as praise, helmet decals, prizes, or awards."
+      },
+      {
+        "id": 3,
+        "q": "How does negative reinforcement increase the probability of a desired behavior?",
+        "opts": [
+          "By presenting an aversive stimulus after a mistake",
+          "By removing a valued privilege such as playing time",
+          "By removing a typically aversive act, object, or event after the desired behavior",
+          "By ignoring the athlete completely"
+        ],
+        "correct": 2,
+        "rationale": "Negative reinforcement increases the probability of a given operant through the removal of an act, object, or event that is typically aversive (e.g., canceling wind sprints after great hustle)."
+      },
+      {
+        "id": 4,
+        "q": "Making an athlete perform push-ups or sprints after a fumble is an example of:",
+        "opts": [
+          "Negative reinforcement",
+          "Positive reinforcement",
+          "Positive punishment",
+          "Negative punishment"
+        ],
+        "correct": 2,
+        "rationale": "Positive punishment is the presentation of an aversive act, object, or event following a behavior (e.g., reprimanding or assigning push-ups/sprints after a fumble) to decrease its occurrence."
+      },
+      {
+        "id": 5,
+        "q": "Revoking privileges or playing time (benching) following a mistake is classified as:",
+        "opts": [
+          "Positive reinforcement",
+          "Negative reinforcement",
+          "Positive punishment",
+          "Negative punishment"
+        ],
+        "correct": 3,
+        "rationale": "Negative punishment decreases a behavior by removing something valued, such as revoking privileges or playing time (benching)."
+      },
+      {
+        "id": 6,
+        "q": "Why is reinforcement (a positive approach) arguably superior to punishment in coaching?",
+        "opts": [
+          "It focuses on what athletes should do and what they did right (specific positive feedback)",
+          "It eliminates the need for practice schedules",
+          "It increases worry focus to heighten adrenaline",
+          "It guarantees athletes never make technical errors"
+        ],
+        "correct": 0,
+        "rationale": "Reinforcement is arguably better because it focuses on what athletes should do and what they did right (specific positive feedback) and promotes a task-relevant focus rather than worry."
+      },
+      {
+        "id": 7,
+        "q": "How does reinforcement's promotion of a task-relevant focus (rather than a worry focus) directly benefit athletic execution?",
+        "opts": [
+          "It slows movement cadence to prevent fatigue",
+          "It facilitates reaction time and decision making",
+          "It increases somatic anxiety before competition",
+          "It shifts attention toward critical spectators"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.5 states that reinforcement (both positive and negative) increases task-relevant focus rather than worry focus, and a task-relevant focus facilitates reaction time and decision making."
+      },
+      {
+        "id": 8,
+        "q": "When is punishment considered appropriate versus ineffective according to Section 8.5?",
+        "opts": [
+          "Appropriate for honest technical mistakes; ineffective for lack of effort",
+          "Appropriate for unwarranted lack of effort; ineffective for mistakes made while trying to perform correctly",
+          "Always effective for every error regardless of effort",
+          "Never appropriate even for deliberate lack of effort"
+        ],
+        "correct": 1,
+        "rationale": "Coaches may punish unwarranted lack of effort, but it seems ineffective to punish athletes for mistakes if they are making the effort to perform correctly."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which psychological and cognitive benefits are built through reinforcement in coaching? (Select all that apply)",
+        "opts": [
+          "Task-relevant focus facilitating reaction time and decision making",
+          "Long-term memories of success",
+          "Self-esteem, self-efficacy, and confidence",
+          "Viewing competition as desirable and an opportunity to perform"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Reinforcement promotes task-relevant focus (improving reaction time and decision making) and builds long-term memories of success, self-esteem, self-efficacy, confidence, and a positive view of competition."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following strategies INCREASE the probability of a target operant? (Select all that apply)",
+        "opts": [
+          "Positive reinforcement",
+          "Negative reinforcement",
+          "Positive punishment",
+          "Negative punishment"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Both positive and negative reinforcement increase the probability of a target operant, whereas positive and negative punishment are designed to decrease an undesired operant."
+      },
+      {
+        "id": 3,
+        "q": "Which examples illustrate punishment rather than reinforcement? (Select all that apply)",
+        "opts": [
+          "Reprimanding a player after a mistake",
+          "Assigning push-ups or sprints after a fumble",
+          "Revoking playing time (benching)",
+          "Canceling wind sprints after great team hustle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Reprimands and push-ups/sprints are positive punishment, and benching is negative punishment; canceling wind sprints after hustle is negative reinforcement."
+      },
+      {
+        "id": 4,
+        "q": "What makes specific positive feedback effective in a reinforcement-based coaching approach? (Select all that apply)",
+        "opts": [
+          "It focuses attention on what athletes should do",
+          "It highlights what athletes did right",
+          "It reduces worry focus",
+          "It relies on revoking valued privileges"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Specific positive feedback focuses on what athletes should do and did right, reducing worry focus and strengthening task-relevant attention."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Negative reinforcement is the same thing as punishment because both involve something unpleasant.",
+        "ans": false,
+        "feedback": "False. Negative reinforcement increases a desired behavior by removing an aversive stimulus (e.g., canceling wind sprints after hustle), whereas punishment decreases an undesired behavior."
+      },
+      {
+        "id": 2,
+        "q": "Both positive and negative reinforcement increase task-relevant focus rather than worry focus.",
+        "ans": true,
+        "feedback": "True. Section 8.5 explicitly notes that both positive and negative reinforcement increase task-relevant focus rather than worry focus, facilitating reaction time and decision making."
+      },
+      {
+        "id": 3,
+        "q": "Punishing athletes for technical mistakes is effective even when they are making a genuine effort to perform correctly.",
+        "ans": false,
+        "feedback": "False. While coaches may punish unwarranted lack of effort, it is ineffective to punish athletes for mistakes if they are making the effort to perform correctly."
+      },
+      {
+        "id": 4,
+        "q": "Benching an athlete or revoking privileges is an example of negative punishment.",
+        "ans": true,
+        "feedback": "True. Negative punishment decreases an undesired behavior by removing something valued, such as playing time or privileges."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Positive reinforcement** increases the probability of a target **operant** by following it with a positive action, object, or event.",
+        "targets": [
+          "Positive reinforcement",
+          "operant"
+        ],
+        "optionsBank": [
+          "Positive reinforcement",
+          "operant",
+          "Negative punishment",
+          "stressor",
+          "catastrophizing"
+        ],
+        "hint": "Praise and helmet decals follow a desired behavior."
+      },
+      {
+        "id": 2,
+        "statement": "**Negative reinforcement** increases a desired behavior by removing an **aversive** act, object, or event, such as canceling wind sprints after great hustle.",
+        "targets": [
+          "Negative reinforcement",
+          "aversive"
+        ],
+        "optionsBank": [
+          "Negative reinforcement",
+          "aversive",
+          "Positive punishment",
+          "valued",
+          "extrinsic"
+        ],
+        "hint": "Taking away an unpleasant task rewards the hustle."
+      },
+      {
+        "id": 3,
+        "statement": "A positive coaching approach using **specific positive feedback** builds a **task-relevant** focus that facilitates reaction time and decision making.",
+        "targets": [
+          "specific positive feedback",
+          "task-relevant"
+        ],
+        "optionsBank": [
+          "specific positive feedback",
+          "task-relevant",
+          "negative punishment",
+          "worry",
+          "ego-oriented"
+        ],
+        "hint": "Focuses on what athletes did right rather than worry."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Distinguish negative reinforcement from positive punishment and negative punishment using concrete sport examples from Section 8.5.",
+        "model": "Negative reinforcement increases a desired operant by removing an aversive stimulus—for example, canceling end-of-practice wind sprints after great team hustle. By contrast, punishment decreases an undesired behavior: positive punishment presents an aversive stimulus (e.g., reprimanding a player or assigning push-ups/sprints after a fumble), whereas negative punishment removes something valued (e.g., revoking privileges or benching).",
+        "criteria": [
+          "Defines negative reinforcement as increasing desired behavior by removing an aversive event (canceling wind sprints)",
+          "Defines positive punishment as decreasing undesired behavior by presenting an aversive event (reprimands, push-ups/sprints)",
+          "Defines negative punishment as decreasing undesired behavior by removing something valued (revoking privileges/benching)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why a positive reinforcement approach is superior to punishment for skill learning and competitive performance, and state the one situation where punishment may be warranted.",
+        "model": "Reinforcement focuses on what athletes should do and what they did right (specific positive feedback), promoting a task-relevant focus rather than a worry focus, which facilitates reaction time and decision making. It also builds long-term memories of success, self-esteem, self-efficacy, and confidence, helping athletes view competition as a desirable opportunity. Punishment is ineffective for honest mistakes made during genuine effort, though coaches may punish an unwarranted lack of effort.",
+        "criteria": [
+          "Explains specific positive feedback and task-relevant focus (improving reaction time and decision making)",
+          "Identifies long-term memories of success, self-esteem, self-efficacy, and confidence",
+          "States punishment is ineffective for effortful mistakes but may be used for unwarranted lack of effort"
+        ]
+      }
+    ]
+  }
+}

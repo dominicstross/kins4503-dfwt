@@ -1,0 +1,90 @@
+{
+  "chapterId": "4.3",
+  "title": "Role of Receptors in Mediating Hormonal Changes",
+  "cards": [
+    {
+      "id": "4.3-01",
+      "tag": "Target-Tissue Specificity",
+      "reference": "Section 4.3",
+      "front": "How do circulating hormones ensure their biological effects occur only in <b>target tissues</b> and not in every cell of the body?",
+      "back": "A hormone's signal is relayed <b>only to cells that express the receptor for that specific hormone</b>. Every cell—from muscle fibers to immune cells to brain cells—expresses specific receptors to mediate hormonal messages."
+    },
+    {
+      "id": "4.3-02",
+      "tag": "Cellular Targets",
+      "reference": "Section 4.3",
+      "front": "What two primary intracellular processes does a hormone typically aim to influence inside a target cell?",
+      "back": "<ul><li><b>Cellular metabolism</b></li><li><b>DNA transcription</b> in the nucleus (especially notable in skeletal muscle fibers, which are <i>multinucleated</i>)</li></ul>"
+    },
+    {
+      "id": "4.3-03",
+      "tag": "Signal Transduction",
+      "reference": "Section 4.3",
+      "front": "How do hormones that <b>cannot cross the cell membrane</b> transmit their signal to nuclear DNA?",
+      "back": "Their signal is transmitted throughout the cell via <b>secondary messengers</b>—often operating as a <i>cascade of reactions</i> that ultimately mediate the signal to the DNA machinery in single or multiple nuclei."
+    },
+    {
+      "id": "4.3-04",
+      "tag": "Receptor Localization",
+      "reference": "Section 4.3",
+      "front": "Where are receptors located for <b>polypeptide hormones</b> versus <b>steroid and thyroid hormones</b>?",
+      "back": "<ul><li><b>Polypeptide hormone receptors:</b> Integrated into the <i>cell membrane</i></li><li><b>Steroid and thyroid hormone receptors:</b> Located in the <i>cytosol</i></li></ul>"
+    },
+    {
+      "id": "4.3-05",
+      "tag": "Lock-and-Key Theory",
+      "reference": "Section 4.3",
+      "front": "What is the <b>lock-and-key theory</b> (Figure 4.2) in endocrinology?",
+      "back": "A foundational principle stating that a given hormone interacts with a specific receptor, in which the <b>receptor is the lock</b> and the <b>hormone is the key</b>."
+    },
+    {
+      "id": "4.3-06",
+      "tag": "Receptor Complexity",
+      "reference": "Section 4.3",
+      "front": "What is <b>cross-reactivity</b> in hormone–receptor interactions?",
+      "back": "Although only one hormone has the exact characteristics to bind and fully induce a signal via a specific receptor, <b>cross-reactivity</b> occurs when a given receptor <i>partially interacts with other hormones</i> via allosteric binding or blocking of the primary binding site."
+    },
+    {
+      "id": "4.3-07",
+      "tag": "Allosteric Regulation",
+      "reference": "Section 4.3",
+      "front": "How do <b>allosteric binding sites</b> on a receptor modify hormonal signaling?",
+      "back": "Allosteric binding sites allow <b>substances other than hormones</b> to bind to the receptor and either <i>enhance or reduce</i> the cellular response to the primary hormone."
+    },
+    {
+      "id": "4.3-08",
+      "tag": "Hormone Aggregation",
+      "reference": "Section 4.3",
+      "front": "Why do some hormones require an <b>aggregated form</b>, and what example is given in Section 4.3?",
+      "back": "Some hormones must link together in an <b>aggregated form</b> (several hormones linked together) to produce the optimal signal via a receptor. For <b>growth hormone</b>, high-molecular-weight aggregates lack immune binding yet bind to bioactive receptors in the <i>tibial line assay</i>."
+    },
+    {
+      "id": "4.3-09",
+      "tag": "Receptor Plasticity",
+      "reference": "Section 4.3",
+      "front": "What is <b>downregulation of receptor function</b>, and what triggers it?",
+      "back": "The <b>inability of a hormone to interact with a receptor</b> when receptors become less responsive or nonresponsive, blocking further cellular actions. It occurs when:<ul><li>Adaptation is no longer possible (e.g., maximal protein added to a muscle fiber)</li><li>Hormonal <i>overstimulation</i> occurs (e.g., <b>insulin resistance</b>)</li></ul>"
+    },
+    {
+      "id": "4.3-10",
+      "tag": "Receptor Plasticity",
+      "reference": "Section 4.3",
+      "front": "What two receptor-level properties can be dynamically altered, and how impactful are they?",
+      "back": "Receptors can alter both their <b>binding sensitivity</b> (increase or decrease) and the <b>actual number of receptors</b> present for binding. These alterations can be <i>as dramatic an adaptation as the release of increased amounts of hormone</i> from an endocrine gland."
+    },
+    {
+      "id": "4.3-11",
+      "tag": "Training Adaptations",
+      "reference": "Section 4.3",
+      "front": "What happens to cellular metabolism if a target-cell receptor is <b>nonresponsive</b> to its hormone?",
+      "back": "<b>Little or no alteration in cell metabolism</b> will result from that hormone, regardless of the hormone's presence."
+    },
+    {
+      "id": "4.3-12",
+      "tag": "Testosterone Receptors",
+      "reference": "Section 4.3",
+      "front": "How does exercise training affect <b>testosterone receptors</b>?",
+      "back": "For testosterone, exercise training affects <b>only the maximal number of receptors</b>, <i>not</i> the binding sensitivity of the receptor."
+    }
+  ]
+}

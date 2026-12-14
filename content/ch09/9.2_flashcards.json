@@ -1,0 +1,90 @@
+{
+  "chapterId": "9.2",
+  "title": "9.2 Standard Nutrition Guidelines",
+  "cards": [
+    {
+      "id": "9.2-01",
+      "tag": "MyPlate Overview",
+      "reference": "Section 9.2",
+      "front": "What is <b>MyPlate</b>, which organization created it, and what dietary guidelines is it based on?",
+      "back": "Created by the <b>U.S. Department of Agriculture (USDA)</b> and based on the <b>2010 Dietary Guidelines for Americans</b>, MyPlate is a food guidance system depicted as an icon of <b>five food groups</b> (fruit, vegetables, grains, protein foods, dairy) on a mealtime place setting (Figure 9.1)."
+    },
+    {
+      "id": "9.2-02",
+      "tag": "MyPlate Activity Baseline",
+      "reference": "Section 9.2",
+      "front": "For what physical activity level are the MyPlate calorie and portion recommendations in <b>Tables 9.1 and 9.2</b> calibrated?",
+      "back": "They are calibrated by age and sex for individuals who get <b>less than 30 minutes of moderate physical activity most days</b>. More physically active individuals and athletes must adjust these guidelines upward to meet their specific dietary needs."
+    },
+    {
+      "id": "9.2-03",
+      "tag": "Oils Allowance",
+      "reference": "Section 9.2",
+      "front": "Why does MyPlate include a daily allowance for <b>oils</b> even though oils are not a food group?",
+      "back": "Oils are not classified as a food group, but they supply essential nutrients including <b>essential fatty acids</b> and <b>vitamin E</b>."
+    },
+    {
+      "id": "9.2-04",
+      "tag": "Food Group Exclusions",
+      "reference": "Section 9.2",
+      "front": "What specific nutrient shortfalls occur when an athlete excludes <b>dairy</b> from their diet, and what is the limitation of calcium-fortified nondairy replacements?",
+      "back": "Excluding dairy risks inadequate <b>calcium</b>, <b>potassium</b>, and <b>vitamin D</b> (from fortified milk and fortified yogurts). Calcium-fortified nondairy replacement foods help meet calcium needs, but they are <i>not</i> nutritionally equivalent substitutes for dairy and may lack other nutrients."
+    },
+    {
+      "id": "9.2-05",
+      "tag": "Food Group Exclusions",
+      "reference": "Section 9.2",
+      "front": "Which nutrient is at risk when an individual excludes all <b>animal foods and fish</b>, and which fortified alternatives can supply it?",
+      "back": "<b>Vitamin B</b> (normally found in meat, poultry, fish, eggs, and dairy). Fortified sources include some <b>breakfast cereals</b>, <b>nondairy milk alternatives</b>, <b>meat substitutes</b>, and <b>nutritional yeast</b>; athletes excluding food groups should work with a <b>sports dietitian</b>."
+    },
+    {
+      "id": "9.2-06",
+      "tag": "Food Variety & SuperTracker",
+      "reference": "Section 9.2",
+      "front": "Why should athletes consume a <b>variety of foods within each food group</b>, and what does the MyPlate <b>SuperTracker</b> provide?",
+      "back": "<ul><li><b>Within-group variety:</b> Foods within a group are interchangeable, but eating varied items (e.g., an orange, an apple, and a pear vs. three apples) delivers a broader array of essential nutrients.</li><li><b>SuperTracker:</b> Offers sample food plans by calorie needs, guidance on empty calories and food labels, and tools to track foods, physical activities, and weight.</li></ul>"
+    },
+    {
+      "id": "9.2-07",
+      "tag": "DRIs Overview",
+      "reference": "Section 9.2",
+      "front": "Who created the <b>Dietary Reference Intakes (DRIs)</b>, and how do their scientific basis and assessment time frame work?",
+      "back": "Created by the <b>Food and Nutrition Board, Institute of Medicine, National Academies</b>, DRIs are based on <b>chronic disease reduction</b> (not just deficiency prevention). Because DRIs apply to <b>usual intake</b>, sports dietitians evaluate multiple days of food records (whereas <b>protein</b> requires fewer days because it varies less day to day)."
+    },
+    {
+      "id": "9.2-08",
+      "tag": "DRI Reference Values",
+      "reference": "Section 9.2",
+      "front": "Compare the four <b>DRI</b> categories: <b>RDA</b>, <b>AI</b>, <b>UL</b>, and <b>EAR</b>.",
+      "back": "<ul><li><b>RDA (Recommended Dietary Allowance):</b> Average daily intake adequate for <i>most</i> healthy people by life stage and sex.</li><li><b>AI (Adequate Intake):</b> Recommended average daily intake when an RDA cannot be established.</li><li><b>UL (Tolerable Upper Intake Level):</b> Maximum average daily intake (from food, water, and supplements) not associated with adverse health effects.</li><li><b>EAR (Estimated Average Requirement):</b> Average daily intake sufficient for <i>half (50%)</i> of the healthy population by life stage and sex.</li></ul>"
+    },
+    {
+      "id": "9.2-09",
+      "tag": "Universal Nutrients of Concern",
+      "reference": "Section 9.2",
+      "front": "Which two nutrients have a high prevalence of inadequacy across <b>all age and sex subgroups</b>, and what are their best food sources?",
+      "back": "<ul><li><b>Vitamin E:</b> Oils, nuts, and seeds.</li><li><b>Magnesium:</b> Nuts and seeds (particularly <b>pumpkin seeds, almonds, and cashews</b>) and beans (including <b>mung beans and lima beans</b>).</li></ul>"
+    },
+    {
+      "id": "9.2-10",
+      "tag": "2015 Dietary Guidelines",
+      "reference": "Section 9.2",
+      "front": "Which four nutrients are listed as <b>nutrients of concern</b> by the <i>Scientific Report of the 2015 Dietary Guidelines Advisory Committee</i>?",
+      "back": "<b>Fiber</b>, <b>potassium</b> (both below the DRI in mean usual intakes for all individuals over age 2), <b>calcium</b> (dairy, fortified soy/orange juice, canned sardines), and <b>vitamin D</b> (fatty fish, fortified milk/orange juice/soy beverages, fortified yogurt)."
+    },
+    {
+      "id": "9.2-11",
+      "tag": "Population-Specific Concerns",
+      "reference": "Section 9.2",
+      "front": "Which two nutrients are of particular concern for <b>women and adolescent females capable of becoming pregnant</b>, and what are their best sources?",
+      "back": "<ul><li><b>Iron:</b> Red meat, iron-fortified cereals, and beans.</li><li><b>Dietary folate:</b> Beans, peas, peanuts, and sunflower seeds.</li></ul>"
+    },
+    {
+      "id": "9.2-12",
+      "tag": "Older Adult Absorption",
+      "reference": "Section 9.2",
+      "front": "Why are <b>adults over age 50</b> encouraged to consume synthetic <b>vitamin B</b>–fortified foods or supplements?",
+      "back": "About <b>10–30% of older adults</b> have insufficient stomach <b>hydrochloric acid</b>, which impairs absorption of natural vitamin B; their bodies can typically absorb <b>synthetic vitamin B</b> from fortified foods (e.g., fortified nutritional yeast, fortified cereals) or dietary supplements."
+    }
+  ]
+}

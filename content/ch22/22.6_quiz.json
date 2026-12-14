@@ -1,0 +1,529 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 22.6, what is one of the most substantial risk factors for future injury in active individuals?",
+        "opts": [
+          "Previous injury",
+          "High aerobic capacity",
+          "Excessive upper body strength",
+          "Participation in multiple sports"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.6 explicitly states that previous injury is one of the most substantial risk factors for future injury in active individuals, making structured reinjury-reduction strategies essential."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is identified in Section 22.6 as a risk factor for upper extremity injury?",
+        "opts": [
+          "Increased scapular upward rotation",
+          "Scapular dyskinesis",
+          "Excessive elbow flexion strength",
+          "Increased glenohumeral internal rotation"
+        ],
+        "correct": 1,
+        "rationale": "Upper extremity injury risk factors listed in Section 22.6 are decreased glenohumeral range of motion, scapular dyskinesis, and decreased shoulder strength."
+      },
+      {
+        "id": 3,
+        "q": "Which structured program is commonly used alongside range of motion exercise to reduce upper extremity injury risk?",
+        "opts": [
+          "Sportsmetrics",
+          "PEP (Prevent Injury and Enhance Performance)",
+          "Throwers Ten",
+          "Oxford 10RM Pyramid"
+        ],
+        "correct": 2,
+        "rationale": "Section 22.6 states that range of motion exercise and the Throwers Ten are often used as a structured program to reduce upper extremity injury risk, whereas Sportsmetrics and PEP target lower extremity injury reduction."
+      },
+      {
+        "id": 4,
+        "q": "Which trio accurately represents the lower extremity injury risk factors identified in Section 22.6?",
+        "opts": [
+          "Decreased balance, decreased neuromuscular control during jump landing, and decreased lower extremity muscle strength",
+          "Scapular dyskinesis, decreased glenohumeral ROM, and decreased shoulder strength",
+          "Excessive quadriceps hypertrophy, high ankle dorsiflexion, and increased balance",
+          "Increased vertical jump height, decreased aerobic capacity, and high hamstring flexibility"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.6 specifies that risk factors for lower extremity injury include decreased balance, decreased neuromuscular control during jump landing, and decreased lower extremity muscle strength."
+      },
+      {
+        "id": 5,
+        "q": "Structured lower extremity programs designed to reduce injury risk should be sport specific and focus primarily on neuromuscular control during which activities?",
+        "opts": [
+          "Seated leg extensions and passive stretching",
+          "Landing from a jump and cutting",
+          "Upper body ergometer sprints and bench pressing",
+          "Static supine isometric contractions"
+        ],
+        "correct": 1,
+        "rationale": "The Key Point and main text emphasize that lower extremity injury-reduction programs should be specific to a sport's demands and focus on neuromuscular control during activities such as landing from a jump and cutting."
+      },
+      {
+        "id": 6,
+        "q": "In Figure 22.8, which two exercises are illustrated to reduce the risk of injury to the lower extremities?",
+        "opts": [
+          "Barbell back squat and seated calf raise",
+          "Leg extension and hamstring curl",
+          "Proper jumping and landing technique during plyometric exercise and a single-leg squat",
+          "Depth jump from 48 inches and bilateral leg press"
+        ],
+        "correct": 2,
+        "rationale": "Figure 22.8 illustrates (a) proper jumping and landing technique during plyometric exercise and (b, c) a single-leg squat to emphasize unilateral strength."
+      },
+      {
+        "id": 7,
+        "q": "What is the primary purpose of including the single-leg squat (Figure 22.8b, c) in a lower extremity injury-prevention program?",
+        "opts": [
+          "To maximize bilateral 1RM squat load",
+          "To emphasize unilateral strength",
+          "To eliminate all knee flexion during landing",
+          "To replace upper extremity range of motion exercise"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.6 states that the single-leg squat is used to emphasize unilateral strength as part of reducing lower extremity injury risk."
+      },
+      {
+        "id": 8,
+        "q": "Beyond rehabilitating injured athletes, how can strength and conditioning professionals apply research findings under Section 22.6?",
+        "opts": [
+          "To reduce both the risk for initial injury and the risk of reinjury following injury",
+          "Only to treat acute bone fractures during the inflammatory phase",
+          "To replace the team physician in making return-to-competition decisions",
+          "To eliminate the need for sport-specific program design"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.6 opens by noting that strength and conditioning professionals can implement research findings to reduce both risk for initial injury and risk of reinjury following injury."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are identified in Section 22.6 as risk factors for upper extremity injury? (Select all that apply)",
+        "opts": [
+          "Decreased glenohumeral range of motion",
+          "Scapular dyskinesis",
+          "Decreased shoulder strength",
+          "Decreased balance during jump landing",
+          "Excessive ankle dorsiflexion"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 22.6 lists decreased glenohumeral range of motion, scapular dyskinesis, and decreased shoulder strength as upper extremity injury risk factors; decreased balance during jump landing is a lower extremity risk factor."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following are identified in Section 22.6 as risk factors for lower extremity injury? (Select all that apply)",
+        "opts": [
+          "Decreased balance",
+          "Decreased neuromuscular control during jump landing",
+          "Decreased lower extremity muscle strength",
+          "Scapular dyskinesis"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Lower extremity injury risk factors in Section 22.6 are decreased balance, decreased neuromuscular control during jump landing, and decreased lower extremity muscle strength. Scapular dyskinesis applies to the upper extremity."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe structured injury-prevention programs in Section 22.6? (Select all that apply)",
+        "opts": [
+          "Structured programs have been developed for both the lower and upper extremities",
+          "These programs are often sport specific and address common injury risk factors",
+          "Range of motion exercise and the Throwers Ten are used for upper extremity risk reduction",
+          "Structured lower extremity programs should avoid jump landing and cutting drills"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Structured programs exist for both upper and lower extremities, are often sport specific, and include ROM exercise and the Throwers Ten for the upper extremity. Lower extremity programs specifically focus on neuromuscular control during jump landing and cutting."
+      },
+      {
+        "id": 4,
+        "q": "Which exercises are shown in Figure 22.8 to reduce lower extremity injury risk? (Select all that apply)",
+        "opts": [
+          "Proper jumping and landing technique during plyometric exercise",
+          "Single-leg squat to emphasize unilateral strength",
+          "Throwers Ten external rotation",
+          "Seated open-chain knee extension"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Figure 22.8 specifically depicts (a) proper jumping and landing technique during plyometric exercise and (b, c) a single-leg squat to emphasize unilateral strength."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Previous injury is one of the most substantial risk factors for future injury in active individuals.",
+        "ans": true,
+        "feedback": "Section 22.6 explicitly identifies previous injury as one of the most substantial risk factors for future injury in active individuals."
+      },
+      {
+        "id": 2,
+        "q": "Scapular dyskinesis and decreased glenohumeral range of motion are risk factors for lower extremity injury.",
+        "ans": false,
+        "feedback": "Scapular dyskinesis, decreased glenohumeral range of motion, and decreased shoulder strength are risk factors for upper extremity injury, not lower extremity injury."
+      },
+      {
+        "id": 3,
+        "q": "Lower extremity injury-reduction programs should be sport specific and focus on neuromuscular control during activities such as landing from a jump and cutting.",
+        "ans": true,
+        "feedback": "Both the main text and the Key Point in Section 22.6 emphasize sport specificity and neuromuscular control during jump landing and cutting."
+      },
+      {
+        "id": 4,
+        "q": "Strength and conditioning professionals can apply research findings only to prevent reinjury, not initial injury.",
+        "ans": false,
+        "feedback": "Section 22.6 states that strength and conditioning professionals can implement research findings to reduce both risk for initial injury and risk of reinjury following injury."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Previous injury** is one of the most substantial risk factors for future injury in active individuals, making programs targeting **neuromuscular control** essential.",
+        "targets": [
+          "Previous injury",
+          "neuromuscular control"
+        ],
+        "optionsBank": [
+          "Previous injury",
+          "neuromuscular control",
+          "scapular dyskinesis",
+          "aerobic capacity",
+          "passive rest"
+        ],
+        "hint": "Recall the top predictor of future injury and the primary motor-control target in lower extremity prevention."
+      },
+      {
+        "id": 2,
+        "statement": "Upper extremity injury risk factors include decreased **glenohumeral** range of motion, **scapular dyskinesis**, and decreased shoulder strength.",
+        "targets": [
+          "glenohumeral",
+          "scapular dyskinesis"
+        ],
+        "optionsBank": [
+          "glenohumeral",
+          "scapular dyskinesis",
+          "patellofemoral",
+          "valgus stress",
+          "eccentric strength"
+        ],
+        "hint": "Identify the shoulder joint and the abnormal shoulder-blade movement pattern listed in Section 22.6."
+      },
+      {
+        "id": 3,
+        "statement": "Two exercises used to reduce lower extremity injury risk are proper jumping and landing technique during **plyometric** exercise and a **single-leg squat** to emphasize unilateral strength.",
+        "targets": [
+          "plyometric",
+          "single-leg squat"
+        ],
+        "optionsBank": [
+          "plyometric",
+          "single-leg squat",
+          "Throwers Ten",
+          "isokinetic",
+          "bench press"
+        ],
+        "hint": "Refer to Figure 22.8a and Figure 22.8b, c."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate baseball pitcher has a history of shoulder injury and exhibits limited shoulder mobility and poor scapular control. Based on Section 22.6, identify the three upper extremity injury risk factors and recommend a structured prevention approach.",
+        "model": "According to Section 22.6, previous injury is one of the most substantial risk factors for future injury, and the three specific upper extremity injury risk factors are decreased glenohumeral range of motion, scapular dyskinesis, and decreased shoulder strength. To reduce upper extremity injury risk, the strength and conditioning professional should implement a structured, sport-specific program combining targeted range of motion exercises with the Throwers Ten program.",
+        "criteria": [
+          "Notes that previous injury is a substantial risk factor for future injury.",
+          "Correctly lists all three upper extremity risk factors: decreased glenohumeral range of motion, scapular dyskinesis, and decreased shoulder strength.",
+          "Recommends range of motion exercises and the structured Throwers Ten program."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A women's soccer coach asks how to reduce lower extremity injury risk during preseason conditioning. Using Section 22.6, outline the three lower extremity risk factors, the primary movement focus, and two specific exercises from Figure 22.8.",
+        "model": "Lower extremity injury risk factors include decreased balance, decreased neuromuscular control during jump landing, and decreased lower extremity muscle strength. A structured lower extremity prevention program must be sport specific and focus on neuromuscular control during high-risk activities such as landing from a jump and cutting. Two specific exercises illustrated in Figure 22.8 to reduce this risk are practicing proper jumping and landing technique during plyometric exercise and performing a single-leg squat to emphasize unilateral strength.",
+        "criteria": [
+          "Identifies all three lower extremity risk factors: decreased balance, decreased neuromuscular control during jump landing, and decreased lower extremity muscle strength.",
+          "Specifies sport-specific neuromuscular control during jump landing and cutting.",
+          "Includes both Figure 22.8 exercises: proper plyometric jumping/landing technique and single-leg squat for unilateral strength."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Much of the injury-prevention research cited in Section 22.6 has focused on preventing lower extremity injuries, specifically which two conditions?",
+        "opts": [
+          "Anterior cruciate ligament (ACL) injuries and ankle sprains",
+          "Glenohumeral dislocations and rib fractures",
+          "Carpal tunnel syndrome and lumbar disc herniation",
+          "Medial epicondylitis and clavicle fractures"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.6 notes that much research has focused on preventing lower extremity injuries—specifically anterior cruciate ligament (ACL) injuries and ankle sprains."
+      },
+      {
+        "id": 2,
+        "q": "Which two structured lower extremity programs are cited in Section 22.6 for reducing ACL injuries and ankle sprains?",
+        "opts": [
+          "De Lorme and Oxford",
+          "Sportsmetrics and PEP (Prevent Injury and Enhance Performance)",
+          "Throwers Ten and DAPRE",
+          "LSD and Fartlek"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.6 highlights Sportsmetrics and PEP (Prevent Injury and Enhance Performance) as structured programs shown to address injury risk factors and reduce lower extremity injury rates, especially ACL injuries and ankle sprains."
+      },
+      {
+        "id": 3,
+        "q": "Which type of exercise has been shown in Section 22.6 to dramatically reduce the risk of hamstring injury?",
+        "opts": [
+          "Passive static stretching only",
+          "Eccentric exercise",
+          "Upper body ergometer intervals",
+          "Single-angle isometric holds"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.6 explicitly states that using eccentric exercise has been shown to dramatically reduce the risk of hamstring injury."
+      },
+      {
+        "id": 4,
+        "q": "After return to sport, individuals may continue to demonstrate deficits in which three areas?",
+        "opts": [
+          "Strength, biomechanics, and functional performance",
+          "Aerobic capacity, body fat, and resting heart rate",
+          "Bone density, capillary permeability, and histamine release",
+          "Sleep duration, hydration, and reaction time"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.6 states that after return to sport, individuals may continue to demonstrate deficits in strength, biomechanics, and functional performance."
+      },
+      {
+        "id": 5,
+        "q": "How are post-return deficits in strength and functional performance typically evaluated according to Section 22.6?",
+        "opts": [
+          "Compared to the contralateral limb or established normative values",
+          "Compared only to the athlete's pain rating on a 1–10 scale",
+          "Compared solely to team-wide bench press averages",
+          "Evaluated by calendar weeks elapsed since surgery"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.6 explains that post-return deficits may often be compared to the contralateral limb or established normative values."
+      },
+      {
+        "id": 6,
+        "q": "What side-to-side difference in strength and functional performance may be considered acceptable after return to sport?",
+        "opts": [
+          "Less than 25%",
+          "Less than 20%",
+          "Less than 10%",
+          "Exactly 15%"
+        ],
+        "correct": 2,
+        "rationale": "Section 22.6 states that side-to-side differences in strength and functional performance less than 10% may be considered acceptable."
+      },
+      {
+        "id": 7,
+        "q": "When is communication among members of the sports medicine team especially critical regarding residual deficits in strength and performance?",
+        "opts": [
+          "Only during the postseason active rest period",
+          "During the transition between supervised rehabilitation and unrestricted activity participation",
+          "Only before the athlete's first preseason physical",
+          "Exclusively after a third-degree strain occurs"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.6 identifies the transition between supervised rehabilitation for an injury and unrestricted activity participation as a critical time requiring sports medicine team communication on managing deficits."
+      },
+      {
+        "id": 8,
+        "q": "Which statement best describes the relationship between Sportsmetrics and PEP?",
+        "opts": [
+          "Both are upper extremity throwing programs designed for baseball pitchers",
+          "While using slightly different foci, both introduce exercises and movements that address risk factors and reduce lower extremity injury rates",
+          "Sportsmetrics is for marathon runners only, while PEP is exclusively for Olympic lifters",
+          "Neither program has been shown to reduce ACL injuries or ankle sprains"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.6 notes that while Sportsmetrics and PEP use slightly different foci, each introduces exercises and movements shown to address injury risk factors and reduce lower extremity injury rates, especially ACL injuries and ankle sprains."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are structured lower extremity injury-prevention programs cited in Section 22.6? (Select all that apply)",
+        "opts": [
+          "Sportsmetrics",
+          "PEP (Prevent Injury and Enhance Performance)",
+          "Throwers Ten",
+          "DAPRE"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Sportsmetrics and PEP are the two structured lower extremity prevention programs cited in Section 22.6. Throwers Ten is an upper extremity program, and DAPRE is a resistance progression protocol from Section 22.5."
+      },
+      {
+        "id": 2,
+        "q": "After return to sport, individuals may continue to demonstrate deficits in which of the following? (Select all that apply)",
+        "opts": [
+          "Strength",
+          "Biomechanics",
+          "Functional performance",
+          "Capillary permeability"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 22.6 specifies that individuals returning to sport may continue to demonstrate deficits in strength, biomechanics, and functional performance."
+      },
+      {
+        "id": 3,
+        "q": "Which standards are used to evaluate post-return deficits according to Section 22.6? (Select all that apply)",
+        "opts": [
+          "Comparison to the contralateral limb",
+          "Comparison to established normative values",
+          "Side-to-side differences less than 10% in strength and functional performance",
+          "Side-to-side differences up to 30% in strength"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Post-return deficits are compared to the contralateral limb or established normative values, with side-to-side differences less than 10% considered acceptable."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about injury risk reduction and post-return transition are supported by Section 22.6? (Select all that apply)",
+        "opts": [
+          "Eccentric exercise has been shown to dramatically reduce hamstring injury risk",
+          "Sportsmetrics and PEP reduce lower extremity injury rates, especially ACL injuries and ankle sprains",
+          "Sports medicine team communication is critical between supervised rehab and unrestricted participation",
+          "Once cleared for sport, athletes no longer exhibit biomechanical or strength deficits"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 22.6 confirms that eccentric exercise dramatically reduces hamstring injury risk, Sportsmetrics and PEP reduce ACL and ankle sprain rates, and team communication is critical during the transition to unrestricted play because athletes may still have deficits."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Sportsmetrics and PEP are structured programs shown to reduce lower extremity injury rates, especially ACL injuries and ankle sprains.",
+        "ans": true,
+        "feedback": "Section 22.6 cites both Sportsmetrics and PEP (Prevent Injury and Enhance Performance) as structured programs that address risk factors and reduce ACL injuries and ankle sprains."
+      },
+      {
+        "id": 2,
+        "q": "Using eccentric exercise has been shown to dramatically reduce the risk of hamstring injury.",
+        "ans": true,
+        "feedback": "Section 22.6 explicitly states that using eccentric exercise dramatically reduces the risk of hamstring injury."
+      },
+      {
+        "id": 3,
+        "q": "Side-to-side differences in strength and functional performance of up to 25% are considered acceptable after return to sport.",
+        "ans": false,
+        "feedback": "According to Section 22.6, side-to-side differences in strength and functional performance of less than 10% may be considered acceptable."
+      },
+      {
+        "id": 4,
+        "q": "Once an athlete completes supervised rehabilitation and returns to sport, deficits in strength, biomechanics, and functional performance are completely resolved.",
+        "ans": false,
+        "feedback": "Section 22.6 notes that after return to sport, individuals may continue to demonstrate deficits in strength, biomechanics, and functional performance, requiring ongoing team communication."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Sportsmetrics** and **PEP** are two structured programs shown to reduce lower extremity injury rates, especially ACL injuries and ankle sprains.",
+        "targets": [
+          "Sportsmetrics",
+          "PEP"
+        ],
+        "optionsBank": [
+          "Sportsmetrics",
+          "PEP",
+          "Throwers Ten",
+          "Oxford",
+          "De Lorme"
+        ],
+        "hint": "Recall the two structured lower extremity prevention programs named in Section 22.6."
+      },
+      {
+        "id": 2,
+        "statement": "Using **eccentric** exercise has been shown to dramatically reduce the risk of **hamstring** injury.",
+        "targets": [
+          "eccentric",
+          "hamstring"
+        ],
+        "optionsBank": [
+          "eccentric",
+          "hamstring",
+          "isokinetic",
+          "glenohumeral",
+          "rotator cuff"
+        ],
+        "hint": "Identify the muscle contraction type and posterior thigh muscle group highlighted in Section 22.6."
+      },
+      {
+        "id": 3,
+        "statement": "Post-return deficits may be compared to the **contralateral** limb or established normative values, with side-to-side differences less than **10%** considered acceptable.",
+        "targets": [
+          "contralateral",
+          "10%"
+        ],
+        "optionsBank": [
+          "contralateral",
+          "10%",
+          "ipsilateral",
+          "25%",
+          "50%"
+        ],
+        "hint": "Recall the opposite-limb comparison term and the percentage symmetry threshold."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the targeted outcomes of Sportsmetrics/PEP versus eccentric exercise in injury-risk reduction as described in Section 22.6.",
+        "model": "Sportsmetrics and PEP (Prevent Injury and Enhance Performance) are structured lower extremity programs that—despite slightly different foci—introduce exercises and movements shown to address modifiable risk factors and reduce lower extremity injury rates, especially anterior cruciate ligament (ACL) injuries and ankle sprains. In contrast, eccentric exercise specifically targets muscle-tendon resilience and has been shown to dramatically reduce the risk of hamstring injury.",
+        "criteria": [
+          "Identifies Sportsmetrics and PEP as structured lower extremity programs.",
+          "Notes their effectiveness in reducing ACL injuries and ankle sprains.",
+          "Explains that eccentric exercise dramatically reduces hamstring injury risk."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A collegiate soccer player has just finished supervised rehabilitation for an ACL injury and is transitioning to unrestricted practice. How should the sports medicine team evaluate and manage potential post-return deficits?",
+        "model": "After return to sport, individuals may still demonstrate deficits in strength, biomechanics, and functional performance. The team should evaluate these deficits by comparing the injured limb to the contralateral limb or established normative values, aiming for side-to-side differences in strength and functional performance of less than 10%. Because the transition between supervised rehabilitation and unrestricted activity participation is critical, all members of the sports medicine team must communicate clearly on how lingering strength and performance deficits will be managed.",
+        "criteria": [
+          "Identifies the three post-return deficit domains: strength, biomechanics, and functional performance.",
+          "Describes comparison to the contralateral limb or normative values and the <10% side-to-side threshold.",
+          "Emphasizes sports medicine team communication during the transition from supervised rehab to unrestricted play."
+        ]
+      }
+    ]
+  }
+}

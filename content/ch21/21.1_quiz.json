@@ -1,0 +1,1058 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 21.1, what is the primary risk when training loads are mismanaged in a strength and conditioning program?",
+        "opts": [
+          "Immediate conversion of Type IIx muscle fibers to Type I fibers",
+          "Increased risk of injury and the potential for overtraining",
+          "Permanent elevation of resting heart rate without fatigue",
+          "Elimination of the need for exercise variation"
+        ],
+        "correct": 1,
+        "rationale": "Text - 21.1 states that when training loads are mismanaged, there is an increased risk of injury and the potential for overtraining."
+      },
+      {
+        "id": 2,
+        "q": "As athletes become more trained or accumulate a greater training age, what programming adjustment is often required to facilitate long-term training and performance gains?",
+        "opts": [
+          "Decreasing training variation to lock in a single steady stimulus",
+          "Eliminating resistance training from the yearly schedule",
+          "Increasing variation in the training program",
+          "Maintaining identical volume and intensity year-round"
+        ],
+        "correct": 2,
+        "rationale": "As athletes become more trained or have a greater training age, it becomes harder to stimulate gains, so increased variation is often required to facilitate long-term training and performance gains."
+      },
+      {
+        "id": 3,
+        "q": "Which sport scientist is often considered the father of periodization after proposing its basic underpinning theories in the 1960s?",
+        "opts": [
+          "Hans Selye",
+          "Leonid Matveyev",
+          "Vladimir Zatsiorsky",
+          "Michael H. Stone"
+        ],
+        "correct": 1,
+        "rationale": "Periodization is often attributed to Leonid Matveyev, who proposed the basic theories underpinning periodization in the 1960s and is often considered the father of periodization."
+      },
+      {
+        "id": 4,
+        "q": "Which group of American sport scientists adapted early periodization concepts specifically for strength and power athletes?",
+        "opts": [
+          "Matveyev, Bompa, and Verkoshansky",
+          "Selye, Nádori, and Zatsiorsky",
+          "Michael H. Stone, Harold O'Bryant, and John Garhammer",
+          "Reuter, Dawes, and Hansen"
+        ],
+        "correct": 2,
+        "rationale": "Text - 21.1 notes that American sport scientists Michael H. Stone, Harold O'Bryant, and John Garhammer adapted the concepts of the early periodization theorists specifically for strength and power athletes."
+      },
+      {
+        "id": 5,
+        "q": "For how long can peak performance typically be optimized within a periodized training plan?",
+        "opts": [
+          "1 to 3 days",
+          "7 to 14 days",
+          "4 to 6 weeks",
+          "8 to 12 weeks"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.1 states that peak performance can be optimized only for short periods of time, specifically 7 to 14 days."
+      },
+      {
+        "id": 6,
+        "q": "How is the average duration that peak performance can be maintained related to the average intensity of the training plan?",
+        "opts": [
+          "Directly proportional",
+          "Unrelated",
+          "Inversely related",
+          "Exponentially increasing"
+        ],
+        "correct": 2,
+        "rationale": "The textbook states that the average time peak performance can be maintained is inversely related to the average intensity of the training plan."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is NOT listed in Section 21.1 as one of the three basic mechanistic theories established to explain how periodized training models manage adaptive factors?",
+        "opts": [
+          "General Adaptation Syndrome (GAS)",
+          "Stimulus-fatigue-recovery-adaptation theory",
+          "Fitness–fatigue paradigm",
+          "Sliding-filament crossbridge theory"
+        ],
+        "correct": 3,
+        "rationale": "The three basic mechanistic theories listed in Section 21.1 are the General Adaptation Syndrome (GAS), stimulus-fatigue-recovery-adaptation theory, and the fitness–fatigue paradigm."
+      },
+      {
+        "id": 8,
+        "q": "According to the Key Point in Section 21.1, how is periodization defined?",
+        "opts": [
+          "Performing maximal intensity training every session without rest",
+          "The logical and systematic process of sequencing and integrating training interventions in order to achieve peak performance at appropriate time points",
+          "Randomizing daily workouts to prevent psychological boredom",
+          "Complete cessation of training for 7 to 14 days before every workout"
+        ],
+        "correct": 1,
+        "rationale": "The Key Point defines periodization as the logical and systematic process of sequencing and integrating training interventions in order to achieve peak performance at appropriate time points."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following training variables can be varied in a logically designed, periodized training program? (Select all that apply)",
+        "opts": [
+          "Training volume and intensity",
+          "Frequency and density",
+          "Foci, mode, and exercise selection",
+          "Athlete chronological birth date"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.1 explicitly lists variation of training volume, intensity, frequency, density, foci, mode, and exercise selection in accordance with the athlete's needs and sport's requirements."
+      },
+      {
+        "id": 2,
+        "q": "Which individuals were exploring periodization concepts in the 1960s alongside or in the same era as Leonid Matveyev? (Select all that apply)",
+        "opts": [
+          "László Nádori",
+          "Tudor Bompa",
+          "Yuri Verkoshansky",
+          "Hans Selye"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Matveyev, László Nádori, Tudor Bompa, and Yuri Verkoshansky were exploring periodization concepts in that era, whereas Hans Selye presented the GAS in 1956."
+      },
+      {
+        "id": 3,
+        "q": "What are the primary objectives at the center of a successful periodized training program? (Select all that apply)",
+        "opts": [
+          "Manage the adaptive response",
+          "Handle accumulated fatigue",
+          "Capitalize on aftereffects from training factors",
+          "Eliminate all physiological stress permanently"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.1 identifies managing the adaptive response, handling accumulated fatigue, and capitalizing on training aftereffects to peak performance at appropriate time points."
+      },
+      {
+        "id": 4,
+        "q": "Which aspects of an athlete's overall training schedule are encompassed by a periodized training program in Chapter 21? (Select all that apply)",
+        "opts": [
+          "General conditioning",
+          "Sport-specific activities",
+          "Resistance training",
+          "Exclusively aerobic running"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The introductory text notes that the overall schedule encompasses all aspects of the athletes' training program, including general conditioning, sport-specific activities, and resistance training."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "As athletes accumulate a greater training age, it becomes easier to stimulate performance gains with minimal program variation.",
+        "ans": false,
+        "feedback": "False. As athletes become more trained or have a greater training age, it becomes more difficult to stimulate performance gains, requiring increased program variation."
+      },
+      {
+        "id": 2,
+        "q": "Peak performance can be optimized only for short periods of time, typically 7 to 14 days.",
+        "ans": true,
+        "feedback": "True. Section 21.1 explicitly states that peak performance can be optimized only for short periods of time (7–14 days)."
+      },
+      {
+        "id": 3,
+        "q": "Leonid Matveyev was the only theorist exploring periodization concepts in the 1960s.",
+        "ans": false,
+        "feedback": "False. Several others, including László Nádori, Tudor Bompa, and Yuri Verkoshansky, were exploring the concept at the same time."
+      },
+      {
+        "id": 4,
+        "q": "The average time peak performance can be maintained is inversely related to the average intensity of the training plan.",
+        "ans": true,
+        "feedback": "True. Higher average training intensities are associated with shorter windows during which peak performance can be maintained."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Periodization** is a theoretical and practical construct that allows for the **systematic** , sequential, and integrative programming of training interventions into mutually dependent periods of time.",
+        "targets": [
+          "Periodization",
+          "systematic"
+        ],
+        "optionsBank": [
+          "Periodization",
+          "systematic",
+          "involution",
+          "supercompensation",
+          "randomization"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 1: Foundations and Central Concepts of Periodization."
+      },
+      {
+        "id": 2,
+        "statement": "Peak performance can be optimized only for short periods of **7 to 14 days** , and its maintenance duration is **inversely** related to the average intensity of the training plan.",
+        "targets": [
+          "7 to 14 days",
+          "inversely"
+        ],
+        "optionsBank": [
+          "7 to 14 days",
+          "inversely",
+          "directly",
+          "30 to 60 days",
+          "linearly"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 1: Foundations and Central Concepts of Periodization."
+      },
+      {
+        "id": 3,
+        "statement": "American sport scientists Michael H. **Stone** , Harold O'Bryant, and John **Garhammer** adapted early periodization concepts specifically for strength and power athletes.",
+        "targets": [
+          "Stone",
+          "Garhammer"
+        ],
+        "optionsBank": [
+          "Stone",
+          "Garhammer",
+          "Selye",
+          "Zatsiorsky",
+          "Matveyev"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 1: Foundations and Central Concepts of Periodization."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why advanced athletes with a high training age require greater training variation than novice athletes, and list the training variables that can be varied.",
+        "model": "As athletes become more trained or accumulate a greater training age, their physiological systems adapt and it becomes progressively more difficult to stimulate further performance gains. Therefore, increased variation is required to facilitate long-term training and performance improvements while avoiding plateaus or overtraining. In a logically designed periodized program, coaches can vary training volume, intensity, frequency, density, foci, mode, and exercise selection in accordance with the athlete's needs and sport requirements.",
+        "criteria": [
+          "Explains that higher training age makes stimulating gains more difficult",
+          "Identifies increased variation as necessary for long-term gains and avoiding plateaus/overtraining",
+          "Lists specific variables: volume, intensity, frequency, density, foci, mode, and exercise selection"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the relationship between peak performance duration and average training intensity, and explain how periodization addresses this constraint.",
+        "model": "Peak performance can be optimized only for short windows of 7 to 14 days, and the average duration it can be maintained is inversely related to the average intensity of the training plan. Periodization addresses this constraint by systematically sequencing and integrating training interventions into mutually dependent periods of time so that adaptive responses are managed, accumulated fatigue is controlled, and peak performance aligns with specific competitive time points.",
+        "criteria": [
+          "States the 7–14 day peak performance window",
+          "Identifies the inverse relationship with average training intensity",
+          "Explains how systematic sequencing aligns peaking with competition dates"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Who originally presented the basic concepts of the General Adaptation Syndrome (GAS) in 1956?",
+        "opts": [
+          "Vladimir Zatsiorsky",
+          "Hans Selye",
+          "Tudor Bompa",
+          "Leonid Matveyev"
+        ],
+        "correct": 1,
+        "rationale": "In 1956, Hans Selye presented the basic concepts of the GAS, defining a three-stage biological response to stressful stimuli."
+      },
+      {
+        "id": 2,
+        "q": "What are the three stages of the General Adaptation Syndrome (GAS) in sequential order?",
+        "opts": [
+          "Resistance, exhaustion, supercompensation",
+          "Alarm, resistance, exhaustion",
+          "Stimulus, fatigue, involution",
+          "Overload, tapering, detraining"
+        ],
+        "correct": 1,
+        "rationale": "Hans Selye defined the three-stage response to stress as the alarm phase, resistance phase, and exhaustion phase."
+      },
+      {
+        "id": 3,
+        "q": "Which symptoms characterize the initial alarm phase when the body experiences a novel or more intense training stress?",
+        "opts": [
+          "Supercompensation and elevated peak power",
+          "Accumulation of fatigue, soreness, stiffness, or reduced energetic stores leading to decreased performance capacity",
+          "Complete muscular involution and detraining",
+          "Immediate increase in basal metabolic rate without soreness"
+        ],
+        "correct": 1,
+        "rationale": "During the alarm phase, the body experiences fatigue, soreness, stiffness, or reduction in energetic stores, resulting in a temporary reduction in performance capacity."
+      },
+      {
+        "id": 4,
+        "q": "During which stage of the GAS does the body adapt to the training stimulus and return to a normal functional capacity?",
+        "opts": [
+          "Alarm phase",
+          "Resistance phase",
+          "Exhaustion phase",
+          "Involution phase"
+        ],
+        "correct": 1,
+        "rationale": "After the alarm phase, the body moves into the resistance phase, in which it adapts to the stimulus and returns to a normal functional capacity."
+      },
+      {
+        "id": 5,
+        "q": "What term describes the elevation of an athlete's performance capacity above baseline resulting from appropriately structured biochemical, structural, and mechanical adjustments during the resistance phase?",
+        "opts": [
+          "Overreaching",
+          "Involution",
+          "Supercompensation",
+          "Exhaustion"
+        ],
+        "correct": 2,
+        "rationale": "Section 21.1 defines supercompensation as the elevation of performance capacity above baseline due to biochemical, structural, and mechanical adjustments when training stress is appropriately structured."
+      },
+      {
+        "id": 6,
+        "q": "What occurs if training stress persists for an extended period without adequate recovery, pushing the athlete into the exhaustion phase?",
+        "opts": [
+          "Permanent supercompensation",
+          "Inability to adapt to imposed stressors, with symptoms resembling the alarm phase (overreaching or overtraining)",
+          "Immediate return to normal functional capacity",
+          "Elimination of nontraining stress"
+        ],
+        "correct": 1,
+        "rationale": "In the exhaustion phase, the athlete demonstrates an inability to adapt to imposed stressors, presents symptoms similar to the alarm phase, and likely experiences overreaching or overtraining responses."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following training errors can cause an athlete to enter the exhaustion phase of the GAS?",
+        "opts": [
+          "Excessive loading, monotonous training, or overly varied training",
+          "Properly sequenced light and heavy training days",
+          "Adequate sleep and balanced nutrition",
+          "Taking 1 to 2 recovery days per week"
+        ],
+        "correct": 0,
+        "rationale": "Text - 21.1 states that from a training perspective, excessive loading, monotonous training, and overly varied training can all result in the exhaustion phase."
+      },
+      {
+        "id": 8,
+        "q": "Which statement best describes the dimensions (slope, magnitude, and timing) of the GAS curve shown in Figure 21.1?",
+        "opts": [
+          "They are identical for all athletes regardless of training age",
+          "They are fixed by chronological age alone",
+          "They are highly individualized",
+          "They apply only to aerobic endurance athletes"
+        ],
+        "correct": 2,
+        "rationale": "Section 21.1 notes that the actual dimensions (slope, magnitude, and timing) of the GAS curve are highly individualized."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following nontraining-related stressors can contribute to an athlete's overall stress level and push them toward the exhaustion phase? (Select all that apply)",
+        "opts": [
+          "Occupational issues",
+          "Insufficient sleep",
+          "Relationship stress and poor diet",
+          "Optimal post-workout hydration"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.1 explicitly lists occupational issues, insufficient sleep, relationship issues, and poor diet as nontraining-related stressors that contribute to overall stress."
+      },
+      {
+        "id": 2,
+        "q": "How long can the initial alarm phase reduction in performance capacity last depending on the magnitude of the stress encountered? (Select all that apply)",
+        "opts": [
+          "Several hours",
+          "Several days",
+          "Several weeks",
+          "Permanently for life"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Depending on the magnitude of the stress encountered by the athlete, the alarm phase response may last several hours, days, or weeks."
+      },
+      {
+        "id": 3,
+        "q": "Which types of physiological adjustments occur during the resistance phase to produce supercompensation? (Select all that apply)",
+        "opts": [
+          "Biochemical adjustments",
+          "Structural adjustments",
+          "Mechanical adjustments",
+          "Complete cessation of protein synthesis"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "When training stress is appropriately structured, biochemical, structural, and mechanical adjustments occur during the resistance phase to elevate performance capacity (supercompensation)."
+      },
+      {
+        "id": 4,
+        "q": "Which outcomes are associated with reaching the exhaustion phase of the GAS? (Select all that apply)",
+        "opts": [
+          "Inability to adapt to imposed stressors",
+          "Symptoms similar to those noted in the alarm phase",
+          "Overreaching or overtraining responses",
+          "Enhanced supercompensation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "In the exhaustion phase, the athlete cannot adapt to imposed stressors, shows symptoms similar to the alarm phase, and experiences overreaching or overtraining responses."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Hans Selye originally conceptualized the General Adaptation Syndrome specifically for competitive weightlifters in 1956.",
+        "ans": false,
+        "feedback": "False. While Selye presented the GAS in 1956, it was not originally conceptualized in the context of physical training; it was later adapted to periodization theory."
+      },
+      {
+        "id": 2,
+        "q": "Supercompensation occurs when the body's adaptive responses during the resistance phase elevate performance capacity above the previous baseline.",
+        "ans": true,
+        "feedback": "True. Appropriately structured training stress allows biochemical, structural, and mechanical adjustments in the resistance phase that elevate performance capacity (supercompensation)."
+      },
+      {
+        "id": 3,
+        "q": "Overly varied training cannot cause the exhaustion phase; only monotonous training causes exhaustion.",
+        "ans": false,
+        "feedback": "False. Section 21.1 explicitly notes that excessive loading, monotonous training, and overly varied training can all result in the exhaustion phase."
+      },
+      {
+        "id": 4,
+        "q": "Strength and conditioning professionals should strive to avoid the exhaustion phase of the GAS through proper planning and management of training stressors.",
+        "ans": true,
+        "feedback": "True. Proper planning and periodization of training stressors are used to prevent athletes from entering the exhaustion phase."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In 1956, **Hans Selye** defined the General Adaptation Syndrome as a three-stage response to stress: **alarm** , resistance, and exhaustion.",
+        "targets": [
+          "Hans Selye",
+          "alarm"
+        ],
+        "optionsBank": [
+          "Hans Selye",
+          "alarm",
+          "Vladimir Zatsiorsky",
+          "involution",
+          "taper"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 2: The General Adaptation Syndrome (GAS)."
+      },
+      {
+        "id": 2,
+        "statement": "During the **resistance** phase, appropriately structured training stress can produce biochemical, structural, and mechanical adjustments that elevate performance capacity, termed **supercompensation** .",
+        "targets": [
+          "resistance",
+          "supercompensation"
+        ],
+        "optionsBank": [
+          "resistance",
+          "supercompensation",
+          "exhaustion",
+          "detraining",
+          "alarm"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 2: The General Adaptation Syndrome (GAS)."
+      },
+      {
+        "id": 3,
+        "statement": "When athletes reach the **exhaustion** phase, they demonstrate an inability to adapt to imposed stressors and are most likely experiencing **overreaching** or overtraining responses.",
+        "targets": [
+          "exhaustion",
+          "overreaching"
+        ],
+        "optionsBank": [
+          "exhaustion",
+          "overreaching",
+          "supercompensation",
+          "peaking",
+          "involution"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 2: The General Adaptation Syndrome (GAS)."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Trace the three stages of the General Adaptation Syndrome (GAS) as applied to a heavy resistance training stimulus, including how supercompensation versus exhaustion occurs.",
+        "model": "When an athlete encounters a novel or heavier training load, they enter the alarm phase, marked by fatigue, soreness, stiffness, and reduced energetic stores that temporarily lower performance capacity for hours, days, or weeks. Next, the body enters the resistance phase, adapting to the stimulus and returning to normal functional capacity; if the stress is appropriately structured, biochemical, structural, and mechanical adjustments elevate performance above baseline (supercompensation). However, if excessive, monotonous, or overly varied stress persists without recovery—especially combined with nontraining stressors—the athlete enters the exhaustion phase, losing the ability to adapt and exhibiting overreaching or overtraining.",
+        "criteria": [
+          "Describes the alarm phase symptoms and temporary performance drop",
+          "Explains the resistance phase and supercompensation mechanism",
+          "Explains the exhaustion phase triggers (excessive/monotonous/overly varied + nontraining stress) and overtraining outcome"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Identify at least four nontraining-related stressors mentioned in Section 21.1 and explain why a strength and conditioning professional must account for them.",
+        "model": "Section 21.1 identifies occupational issues, insufficient sleep, relationship problems, and poor diet as nontraining-related stressors. Because these stressors add to the athlete's total biological stress burden, they can reduce the athlete's capacity to adapt to physical training and accelerate progression into the exhaustion phase of the GAS.",
+        "criteria": [
+          "Names occupational issues, insufficient sleep, relationship stress, and poor diet",
+          "Explains that total stress combines training and nontraining loads",
+          "Connects combined stress to increased risk of reaching the exhaustion phase"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to the stimulus-fatigue-recovery-adaptation theory, what determines the amount of fatigue accumulated and the length of delay before complete recovery and adaptation occur?",
+        "opts": [
+          "The athlete's shoe brand",
+          "The overall magnitude of the training workload encountered",
+          "Only the athlete's chronological age",
+          "Exclusively the ambient gym temperature"
+        ],
+        "correct": 1,
+        "rationale": "The stimulus-fatigue-recovery-adaptation theory states that the greater the overall magnitude of the workload encountered, the more fatigue accumulates and the longer the delay before complete recovery and adaptation can occur."
+      },
+      {
+        "id": 2,
+        "q": "What happens if no new training stimulus is introduced after an athlete recovers from and adapts to a prior training bout?",
+        "opts": [
+          "Continuous supercompensation occurs indefinitely",
+          "A state of involution or detraining is observed",
+          "Fatigue increases exponentially",
+          "Peak performance is maintained for 6 months"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.1 states that if no new training stimulus is introduced, a state of involution or detraining (a reduced overall capacity below the current baseline) is observed."
+      },
+      {
+        "id": 3,
+        "q": "How is 'involution' defined in the context of the stimulus-fatigue-recovery-adaptation theory?",
+        "opts": [
+          "Rapid elevation of preparedness before competition",
+          "Detraining, or a reduced overall capacity below the current baseline",
+          "The initial soreness immediately after a heavy squat session",
+          "Alternating heavy and light training days"
+        ],
+        "correct": 1,
+        "rationale": "Involution is explicitly equated with detraining—a reduced overall capacity to below the current baseline when no new training stimulus is introduced."
+      },
+      {
+        "id": 4,
+        "q": "Is it always necessary for an athlete to reach a state of complete recovery before engaging in a new bout or session of training?",
+        "opts": [
+          "Yes, complete recovery is mandatory before any subsequent session",
+          "No, it is not always necessary to reach complete recovery before engaging in a new bout or session",
+          "Yes, unless the athlete is an endurance swimmer",
+          "Only during the postseason active rest phase"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.1 explicitly notes that while recovery is important, it is not always necessary to reach a state of complete recovery before engaging in a new bout or session of training."
+      },
+      {
+        "id": 5,
+        "q": "How can coaches modulate fatigue and recovery responses while allowing fitness to be increased or maintained?",
+        "opts": [
+          "By manipulating workloads and training intensities using light and heavy sessions or days",
+          "By eliminating all light training days",
+          "By keeping every training session at 100% maximal load",
+          "By avoiding any new training stimuli after adaptation"
+        ],
+        "correct": 0,
+        "rationale": "The manipulation of workloads and training intensities through the use of light and heavy sessions or days of training can modulate fatigue and recovery while increasing or maintaining fitness."
+      },
+      {
+        "id": 6,
+        "q": "At which organizational levels is the stimulus-fatigue-recovery-adaptation pattern present?",
+        "opts": [
+          "Only across a 4-year Olympic quadrennial",
+          "Across a single exercise, session, day, or cycle within a periodized training plan",
+          "Only during postseason rehabilitation",
+          "Exclusively during single-repetition maximal tests"
+        ],
+        "correct": 1,
+        "rationale": "Text - 21.1 states that this basic pattern is present whenever an athlete is exposed to a training exercise, session, day, or cycle within a periodized training plan."
+      },
+      {
+        "id": 7,
+        "q": "Which type of periodization models does the stimulus-fatigue-recovery-adaptation theory conceptually serve as the foundation for?",
+        "opts": [
+          "Random unplanned models",
+          "Sequential periodization models",
+          "Single-stimulus static models",
+          "Involution-only models"
+        ],
+        "correct": 1,
+        "rationale": "Conceptually, this theory serves as the foundation for sequential periodization models that manipulate training factors to modulate fatigue, recovery rate, and adaptive response."
+      },
+      {
+        "id": 8,
+        "q": "What occurs as the athlete recovers from and adapts to a training stimulus under the stimulus-fatigue-recovery-adaptation theory?",
+        "opts": [
+          "Fatigue accumulates further while preparedness drops",
+          "Fatigue dissipates, and preparedness and performance increase",
+          "Baseline capacity permanently declines",
+          "The alarm phase repeats indefinitely"
+        ],
+        "correct": 1,
+        "rationale": "As the athlete recovers from and adapts to the training stimuli, fatigue dissipates, and preparedness and performance increase."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the stimulus-fatigue-recovery-adaptation theory? (Select all that apply)",
+        "opts": [
+          "It is an extension of the General Adaptation Syndrome (GAS)",
+          "Greater workload magnitude causes greater fatigue and a longer delay before complete recovery",
+          "Introducing a new training stimulus repeats the cycle",
+          "Complete recovery is strictly required before every training session"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The theory extends the GAS, links greater workload magnitude to longer recovery delays, and repeats when a new stimulus is introduced; however, complete recovery is not always required before a new session."
+      },
+      {
+        "id": 2,
+        "q": "What are the effects of alternating light and heavy training sessions or days according to Section 21.1? (Select all that apply)",
+        "opts": [
+          "Modulates fatigue and recovery responses",
+          "Allows fitness to be increased or maintained",
+          "Eliminates the need for any recovery",
+          "Supports sequential periodization models"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Using light and heavy sessions/days modulates fatigue and recovery while allowing fitness to be increased or maintained, forming the basis for sequential periodization."
+      },
+      {
+        "id": 3,
+        "q": "In Figure 21.2, the stimulus-fatigue-recovery-adaptation cycle applies when an athlete is exposed to which of the following? (Select all that apply)",
+        "opts": [
+          "A single training exercise",
+          "A training session or day",
+          "A training cycle within a periodized plan",
+          "Complete lifelong inactivity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.1 notes this pattern occurs whenever an athlete is exposed to a training exercise, session, day, or cycle."
+      },
+      {
+        "id": 4,
+        "q": "Which outcomes characterize involution (detraining) in this model? (Select all that apply)",
+        "opts": [
+          "Occurs when no new training stimulus is introduced",
+          "Results in reduced overall capacity below the current baseline",
+          "Occurs immediately after a single heavy set",
+          "Represents a loss of prior adaptive gains"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Involution/detraining occurs when no new stimulus is introduced, reducing overall capacity below the current baseline."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The stimulus-fatigue-recovery-adaptation theory is an extension of the General Adaptation Syndrome.",
+        "ans": true,
+        "feedback": "True. Section 21.1 introduces the stimulus-fatigue-recovery-adaptation theory as an extension of the GAS."
+      },
+      {
+        "id": 2,
+        "q": "The smaller the workload encountered, the longer the delay before complete recovery and adaptation can occur.",
+        "ans": false,
+        "feedback": "False. The greater the overall magnitude of the workload encountered, the more fatigue accumulates and the longer the delay before complete recovery and adaptation."
+      },
+      {
+        "id": 3,
+        "q": "An athlete must always reach 100% complete recovery before performing another training bout.",
+        "ans": false,
+        "feedback": "False. It is not always necessary to reach a state of complete recovery before engaging in a new bout or session of training."
+      },
+      {
+        "id": 4,
+        "q": "If no new training stimulus is introduced after adaptation, involution or detraining occurs.",
+        "ans": true,
+        "feedback": "True. Without a new training stimulus, overall capacity falls below the current baseline (involution/detraining)."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Under the stimulus-fatigue-recovery-adaptation theory, the greater the overall **magnitude** of the workload encountered, the longer the **delay** before complete recovery and adaptation can occur.",
+        "targets": [
+          "magnitude",
+          "delay"
+        ],
+        "optionsBank": [
+          "magnitude",
+          "delay",
+          "intensity",
+          "involution",
+          "speed"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 3: Stimulus-Fatigue-Recovery-Adaptation Theory."
+      },
+      {
+        "id": 2,
+        "statement": "If no new training stimulus is introduced after recovery and adaptation, a state of **involution** or **detraining** is observed below the current baseline.",
+        "targets": [
+          "involution",
+          "detraining"
+        ],
+        "optionsBank": [
+          "involution",
+          "detraining",
+          "supercompensation",
+          "peaking",
+          "alarm"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 3: Stimulus-Fatigue-Recovery-Adaptation Theory."
+      },
+      {
+        "id": 3,
+        "statement": "Manipulating workloads through **light** and **heavy** sessions or days modulates fatigue and recovery responses while allowing fitness to be maintained or increased.",
+        "targets": [
+          "light",
+          "heavy"
+        ],
+        "optionsBank": [
+          "light",
+          "heavy",
+          "random",
+          "maximal",
+          "static"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 3: Stimulus-Fatigue-Recovery-Adaptation Theory."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why coaches do not need to wait for complete recovery after every training session, and describe how they can sequence sessions to manage fatigue.",
+        "model": "While recovery is vital, an athlete does not always need to reach complete recovery before engaging in a subsequent training bout. Coaches can manipulate workloads and intensities by alternating light and heavy training sessions or days. This modulates fatigue accumulation and recovery rates while allowing fitness to be maintained or progressively increased within a sequential periodization model.",
+        "criteria": [
+          "States that complete recovery is not always required before a new session",
+          "Describes alternating light and heavy sessions/days",
+          "Explains that this modulates fatigue while maintaining or increasing fitness"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast what happens in the stimulus-fatigue-recovery-adaptation model when a new training stimulus is introduced versus when no new stimulus is introduced.",
+        "model": "When a new training stimulus is introduced after recovery and adaptation, the stimulus-fatigue-recovery-adaptation cycle repeats, enabling continued physiological adaptation. In contrast, if no new training stimulus is introduced, the athlete enters a state of involution (detraining), where overall capacity declines below the current baseline.",
+        "criteria": [
+          "Explains cycle repetition with a new stimulus",
+          "Defines involution/detraining when no new stimulus is introduced",
+          "Notes capacity falls below the current baseline during involution"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Who presented the classic explanation of the fitness–fatigue paradigm illustrated in Figure 21.3?",
+        "opts": [
+          "Hans Selye",
+          "Vladimir Zatsiorsky",
+          "Leonid Matveyev",
+          "Tudor Bompa"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.1 notes that Zatsiorsky presents the classic explanation of the fitness–fatigue paradigm."
+      },
+      {
+        "id": 2,
+        "q": "According to the fitness–fatigue paradigm, which two primary training aftereffects summate to determine an athlete's level of preparedness?",
+        "opts": [
+          "Alarm and exhaustion",
+          "Fitness and fatigue",
+          "Involution and detraining",
+          "Volume and exercise mode"
+        ],
+        "correct": 1,
+        "rationale": "Every training bout, session, or cycle creates both fitness and fatigue aftereffects, which summate to create a state of preparedness."
+      },
+      {
+        "id": 3,
+        "q": "What occurs to preparedness when training loads are at their highest?",
+        "opts": [
+          "Preparedness reaches its all-time peak immediately",
+          "Fitness is elevated, but a concomitant increase in fatigue reduces preparedness",
+          "Both fitness and fatigue drop to zero",
+          "Fatigue disappears faster than it is created"
+        ],
+        "correct": 1,
+        "rationale": "When training loads are highest, fitness becomes elevated, but a concomitant increase in fatigue causes the summed level of preparedness to be reduced."
+      },
+      {
+        "id": 4,
+        "q": "What occurs to preparedness when training workloads are consistently low?",
+        "opts": [
+          "High fitness and high preparedness",
+          "Little fatigue occurs and minimal fitness is developed, resulting in a low level of preparedness",
+          "High fatigue and high fitness",
+          "Immediate supercompensation"
+        ],
+        "correct": 1,
+        "rationale": "When training workloads are low, little fatigue occurs and minimal fitness is developed, resulting in a low level of preparedness."
+      },
+      {
+        "id": 5,
+        "q": "Which key principle regarding decay rates explains why reducing training load before competition elevates preparedness?",
+        "opts": [
+          "Fitness dissipates at a faster rate than fatigue",
+          "Fatigue dissipates at a faster rate than fitness",
+          "Fitness and fatigue dissipate at the exact same rate",
+          "Fatigue never dissipates once accumulated"
+        ],
+        "correct": 1,
+        "rationale": "A critical principle in Section 21.1 is that fatigue dissipates at a faster rate than fitness, allowing preparedness to become elevated when training strategies retain fitness while reducing fatigue."
+      },
+      {
+        "id": 6,
+        "q": "In the modern view of the fitness–fatigue paradigm, what are 'residual training effects'?",
+        "opts": [
+          "Permanent injuries from heavy lifting",
+          "Individual fitness, fatigue, and preparedness aftereffect responses stimulated by each distinct training factor",
+          "Nontraining stressors such as poor diet",
+          "The 10% weekly progression cap in aerobic running"
+        ],
+        "correct": 1,
+        "rationale": "Each training factor likely stimulates its own individual fitness, fatigue, and preparedness aftereffect response, often considered residual training effects."
+      },
+      {
+        "id": 7,
+        "q": "How do residual training effects from one training period impact a sequential periodized training plan?",
+        "opts": [
+          "They have no effect on subsequent periods",
+          "They have the potential to affect the level of preparedness in subsequent training periods",
+          "They erase all adaptations from the prior block",
+          "They prevent fatigue from dissipating"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.1 states that residual training effects of one training period have the potential to affect the level of preparedness in subsequent training periods, depending on the overall structure of the plan."
+      },
+      {
+        "id": 8,
+        "q": "Why is the systematic sequencing of training workloads important in the fitness–fatigue paradigm?",
+        "opts": [
+          "It ensures fatigue always exceeds fitness",
+          "It allows workloads to be varied systematically so fitness can be retained while fatigue dissipates to elevate preparedness",
+          "It prevents any fitness from being developed",
+          "It eliminates the need for recovery"
+        ],
+        "correct": 1,
+        "rationale": "Systematic sequencing allows workloads to be varied so that fatigue dissipates faster than fitness, elevating preparedness at the desired time."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements are true regarding the fitness–fatigue paradigm? (Select all that apply)",
+        "opts": [
+          "Every training bout creates both fitness and fatigue aftereffects",
+          "Preparedness is the summation of fitness and fatigue",
+          "Fatigue dissipates at a faster rate than fitness",
+          "High training loads simultaneously maximize fitness and immediate preparedness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Fitness and fatigue summate to determine preparedness, and fatigue dissipates faster than fitness; however, high loads elevate fatigue and temporarily reduce preparedness."
+      },
+      {
+        "id": 2,
+        "q": "Why is a single combined fitness–fatigue curve considered an oversimplification in modern periodization? (Select all that apply)",
+        "opts": [
+          "Each training factor likely stimulates its own individual fitness, fatigue, and preparedness response",
+          "Factor-specific aftereffects act as residual training effects",
+          "Residual effects can influence preparedness in subsequent training periods",
+          "Fatigue never occurs during resistance training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "While classically represented as one curve, each training factor likely produces its own residual training effects that influence subsequent training periods."
+      },
+      {
+        "id": 3,
+        "q": "Which workload scenarios result in suboptimal preparedness according to Zatsiorsky's model? (Select all that apply)",
+        "opts": [
+          "Highest training loads (elevated fitness masked by high fatigue)",
+          "Chronically low training loads (low fatigue but minimal fitness developed)",
+          "Planned unloading that retains fitness while allowing fatigue to decay",
+          "Both A and B produce reduced or low preparedness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Both excessively high loads (high fatigue) and chronically low loads (minimal fitness) yield low preparedness, whereas unloading retains fitness as fatigue decays."
+      },
+      {
+        "id": 4,
+        "q": "How does the fitness–fatigue paradigm support sequential periodization models? (Select all that apply)",
+        "opts": [
+          "It explains how residual training effects carry over between training periods",
+          "It guides the systematic variation of workloads to elevate preparedness",
+          "It relies on retaining fitness while reducing fatigue prior to competition",
+          "It mandates identical daily workloads year-round"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Residual training effects and differential decay rates of fitness and fatigue are fundamental concepts underlying sequential periodization models."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In the fitness–fatigue paradigm, fitness dissipates at a faster rate than fatigue.",
+        "ans": false,
+        "feedback": "False. Fatigue dissipates at a faster rate than fitness, which is why reducing workload allows preparedness to rise."
+      },
+      {
+        "id": 2,
+        "q": "Every training bout, session, or cycle creates both fitness and fatigue aftereffects.",
+        "ans": true,
+        "feedback": "True. Zatsiorsky's paradigm states that every training intervention produces both fitness and fatigue aftereffects that summate to determine preparedness."
+      },
+      {
+        "id": 3,
+        "q": "When training workloads are chronically low, preparedness is high because fatigue is nearly zero.",
+        "ans": false,
+        "feedback": "False. When workloads are low, minimal fitness is developed, resulting in a low level of preparedness despite low fatigue."
+      },
+      {
+        "id": 4,
+        "q": "Residual training effects from one training period can influence preparedness in subsequent training periods.",
+        "ans": true,
+        "feedback": "True. Depending on the overall structure of the periodized plan, residual training effects carry over to affect subsequent preparedness."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In Zatsiorsky's **fitness–fatigue** paradigm, every training bout creates both fitness and fatigue aftereffects, which summate to create a state of **preparedness** .",
+        "targets": [
+          "fitness–fatigue",
+          "preparedness"
+        ],
+        "optionsBank": [
+          "fitness–fatigue",
+          "preparedness",
+          "involution",
+          "alarm",
+          "supercompensation"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 4: The Fitness–Fatigue Paradigm."
+      },
+      {
+        "id": 2,
+        "statement": "A key principle of the fitness–fatigue paradigm is that **fatigue** dissipates at a **faster** rate than fitness.",
+        "targets": [
+          "fatigue",
+          "faster"
+        ],
+        "optionsBank": [
+          "fatigue",
+          "faster",
+          "fitness",
+          "slower",
+          "equal"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 4: The Fitness–Fatigue Paradigm."
+      },
+      {
+        "id": 3,
+        "statement": "Factor-specific fitness, fatigue, and preparedness aftereffects are known as **residual** training effects and underpin **sequential** periodization models.",
+        "targets": [
+          "residual",
+          "sequential"
+        ],
+        "optionsBank": [
+          "residual",
+          "sequential",
+          "random",
+          "monotonous",
+          "acute"
+        ],
+        "hint": "Recall the key Section 21.1 terminology related to Part 4: The Fitness–Fatigue Paradigm."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how the differential decay rates of fitness and fatigue allow an athlete to achieve peak preparedness before a major competition.",
+        "model": "Every training bout generates both fitness and fatigue, which summate to determine preparedness. During heavy loading, high fatigue masks elevated fitness and depresses preparedness. Because fatigue dissipates at a faster rate than fitness, systematically reducing training workload (while using appropriate strategies to retain fitness) allows fatigue to decay rapidly while fitness remains high, resulting in a sharp elevation in preparedness.",
+        "criteria": [
+          "Defines preparedness as the summation of fitness and fatigue",
+          "States that fatigue dissipates faster than fitness",
+          "Explains how reducing workload clears fatigue while retaining fitness to elevate preparedness"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Define residual training effects and explain their significance in sequential periodization models.",
+        "model": "Residual training effects are the individual fitness, fatigue, and preparedness aftereffect responses stimulated by each specific training factor, rather than a single generic curve. Because these factor-specific aftereffects persist beyond a given training block, the residual training effects of one training period have the potential to influence preparedness in subsequent periods, making them fundamental to structuring sequential periodization models.",
+        "criteria": [
+          "Defines residual training effects as factor-specific fitness/fatigue/preparedness responses",
+          "Contrasts with a single combined curve",
+          "Explains carryover influence on preparedness in subsequent training blocks"
+        ]
+      }
+    ]
+  }
+}

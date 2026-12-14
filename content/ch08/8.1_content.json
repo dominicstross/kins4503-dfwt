@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "8",
+    "section": "8.1",
+    "ch": "8",
+    "mod": "8.1",
+    "moduleTitle": "8.1 Role of Sport Psychology"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: The Athlete, Competition, and Psychological Efficiency",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Defining the Athlete and Competitive Context</h2><p>Within sport psychology, an <strong>athlete</strong> is defined as an individual who engages in a <strong>social comparison</strong> (i.e., competition) involving <strong>psychomotor skill</strong>, <strong>physical prowess</strong>, or both within an <strong>institutionalized setting</strong>, typically under <strong>public scrutiny or evaluation</strong>. Because athletic competition is structured around comparing oneself to others in a setting bound by formal <strong>rules and regulations</strong>, the competitor inherently places both <strong>ego</strong> and <strong>self-esteem</strong> on the line during performance.</p><h2>Efficiency of Thought and Behavior</h2><p>A <strong>psychologically well-prepared athlete</strong> is characterized by <strong>efficiency of thought and behavior</strong>. Just as physical efficiency is associated with skilled movement—where motor actions appear fluid and graceful—efficiency extends directly to psychological activity. An efficient athlete maintains a <strong>task-relevant focus</strong> rather than expending limited attentional capacity on <strong>task-irrelevant processing</strong>, such as worrying, catastrophizing, or thinking about external distractions like a critical audience or coach.</p><table class=\"data-table\"><thead><tr><th>Psychological Dimension</th><th>Task-Relevant Efficiency</th><th>Task-Irrelevant Processing</th></tr></thead><tbody><tr><td><strong>Attentional Allocation</strong></td><td>Directed strictly toward immediate execution cues and movement demands</td><td>Diverted to non-productive cognitive interference</td></tr><tr><td><strong>Behavioral &amp; Motor Expression</strong></td><td>Fluid, graceful, and coordinated skilled performance</td><td>Disrupted execution efficiency under public evaluation</td></tr><tr><td><strong>Common Cognitive Examples</strong></td><td>Constructive focus on physical, technical, and tactical execution</td><td>Worrying, catastrophizing, or dwelling on a critical audience or coach</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Because competitive environments place an athlete's ego and self-esteem under public scrutiny, strength and conditioning professionals should train athletes to recognize when attention drifts toward task-irrelevant thoughts (such as a critical coach or audience) and redirect focus back to task-relevant movement cues.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Sport Psychology Discipline, Goals, and Systematic Integration",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Scope and Scientific Classification</h2><p><strong>Sport psychology</strong> is a multifaceted discipline that integrates constructs from <strong>exercise science</strong> with <strong>psychological principles</strong> to understand how <strong>behavioral processes</strong> and <strong>cognitions</strong> influence human movement. It is classified as a scientific field of study within <strong>sports medicine</strong> and operates around three primary objectives: (1) <strong>measuring psychological phenomena</strong>, (2) <strong>investigating the relationships between psychological variables and performance</strong>, and (3) <strong>applying theoretical knowledge to improve athletic performance</strong>.</p><h2>Resource Management and Systematic Mental Skills Training</h2><p>By applying sport psychology principles, athletes can better manage their <strong>physical resources</strong>, resulting in more effective performances. Although many athletes arrive in the training environment with some effective mental skills already in their repertoire, those abilities frequently appear to &ldquo;just happen&rdquo; without the athlete understanding how the skills developed or how to deploy them intentionally. Consequently, mental skills cannot be left to chance: they are interrelated both with one another and with the <strong>physical, technical, and tactical skills</strong> developed in the weight room and on the practice field.</p><table class=\"data-table\"><thead><tr><th>Core Goal / Training Stage</th><th>Description from Section 8.1</th><th>Performance Implication</th></tr></thead><tbody><tr><td><strong>Goal 1: Measurement</strong></td><td>Measuring psychological phenomena</td><td>Establishes objective assessment of mental variables</td></tr><tr><td><strong>Goal 2: Investigation</strong></td><td>Investigating relationships between psychological variables and performance</td><td>Clarifies how cognitions and behaviors affect movement</td></tr><tr><td><strong>Goal 3: Application</strong></td><td>Applying theoretical knowledge to improve athletic performance</td><td>Helps athletes manage physical resources effectively</td></tr><tr><td><strong>Skill Development Cycle</strong></td><td>Taught, practiced, integrated into performance, and evaluated for effectiveness</td><td>Matches the deliberate progression used for physical, technical, and tactical skills</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Treat mental skills with the same pedagogical rigor as squatting mechanics or tactical plays: explicitly teach them, schedule deliberate practice, integrate them into weight room and field sessions, and evaluate their effectiveness so athletes do not rely on mental skills that merely &ldquo;just happen.&rdquo;</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Athlete",
+      "def": "Someone who engages in a social comparison (i.e., competition) involving psychomotor skill, physical prowess, or both in an institutionalized setting, typically under public scrutiny or evaluation."
+    },
+    {
+      "term": "Sport Psychology",
+      "def": "A multifaceted discipline, drawing on constructs of exercise science and psychological principles, that seeks to understand the influence of behavioral processes and cognitions on movement; classified as a scientific field of study within sports medicine."
+    },
+    {
+      "term": "Efficiency of Thought and Behavior",
+      "def": "A defining characteristic of the psychologically well-prepared athlete, paralleling fluid and graceful physical movement by maintaining task-relevant focus rather than wasting attention on task-irrelevant processing."
+    },
+    {
+      "term": "Task-Relevant Focus",
+      "def": "Attentional focus maintained by an efficient athlete on the demands of performance, avoiding wasted attention on distractions."
+    },
+    {
+      "term": "Task-Irrelevant Processing",
+      "def": "Unproductive attentional processing such as worrying, catastrophizing, or thinking about a critical audience or coach."
+    },
+    {
+      "term": "Mental Skills Training Cycle",
+      "def": "The deliberate process by which mental skills—like physical, technical, and tactical constructs—must be taught, practiced, integrated into performance, and evaluated for effectiveness."
+    }
+  ]
+}

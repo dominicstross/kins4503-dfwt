@@ -1,0 +1,68 @@
+[
+  {
+    "index": 1,
+    "heading": "Target-Tissue Specificity and Cellular Goals",
+    "bullets": [
+      "Hormone signals are relayed only to cells expressing that specific receptor",
+      "Ensures hormones affect target tissues rather than all body cells",
+      "Primary intracellular goals: alter cellular metabolism or DNA transcription",
+      "Every cell—muscle fibers (multinucleated), immune, and brain—has receptors"
+    ],
+    "transcript": "Welcome, class. Today we examine Section 4.3: Role of Receptors in Mediating Hormonal Changes. Even when a hormone circulates throughout the entire bloodstream, its biological effect is relayed only to cells that express the receptor for that specific hormone. This receptor-based specificity ensures that a hormonal signal affects only its intended target tissue rather than every cell in the body. Typically, a hormone acts to influence cellular metabolism or affect DNA transcription in the cell nucleus—an especially important detail in skeletal muscle, because muscle cells are multinucleated. Remember that every cell in the body, from muscle fibers to immune cells to brain cells, expresses receptors to mediate signals from specific hormones. Next, let's look at where those receptors are located and how membrane signals reach the nucleus."
+  },
+  {
+    "index": 2,
+    "heading": "Receptor Localization and Secondary Messengers",
+    "bullets": [
+      "Polypeptide hormone receptors are integrated into the cell membrane",
+      "Steroid and thyroid hormone receptors are located in the cytosol",
+      "Membrane-impermeable hormones rely on secondary messengers",
+      "Secondary messenger cascades relay signals to single or multiple nuclei"
+    ],
+    "transcript": "Where does a hormone actually meet its receptor? Section 4.3 divides hormone receptors into two main locations: receptors integrated into the cell membrane, which bind polypeptide hormones, and receptors located inside the cytosol, which bind steroid hormones and thyroid hormones. Because many hormones—particularly polypeptide hormones—cannot cross the cell membrane, their signal must be transmitted throughout the cell via secondary messengers. These secondary messengers often operate as a cascade of intracellular reactions that ultimately interact with and mediate the signal to the DNA machinery inside the single nucleus of typical cells or the multiple nuclei of a skeletal muscle fiber. Next, let's examine the classic lock-and-key theory and its first complication, cross-reactivity."
+  },
+  {
+    "index": 3,
+    "heading": "Lock-and-Key Theory and Cross-Reactivity",
+    "bullets": [
+      "Lock-and-key theory (Figure 4.2): receptor is the lock, hormone is the key",
+      "Only one hormone has exact traits to bind and fully induce a signal",
+      "Hormone–receptor interaction is more complex than the simple model",
+      "Cross-reactivity: receptor partially interacts with other hormones (allosteric/blocking)"
+    ],
+    "transcript": "A basic principle in endocrinology is that a given hormone interacts with a specific receptor—commonly called the lock-and-key theory, illustrated in Figure 4.2, where the receptor is the lock and the hormone is the key. However, modern endocrinology shows that hormone–receptor interactions are far more complex than a simple lock-and-key model conveys. While only one hormone has the exact structural characteristics to bind to and fully induce a signal through a specific receptor, cases of cross-reactivity occur when a given receptor partially interacts with other hormones—either through allosteric binding or by blocking the primary binding site. Next, let's explore two more layers of receptor complexity: allosteric binding sites and aggregated hormones."
+  },
+  {
+    "index": 4,
+    "heading": "Allosteric Sites and Aggregated Growth Hormone",
+    "bullets": [
+      "Allosteric binding sites let non-hormone substances bind the receptor",
+      "Allosteric binding can enhance or reduce the primary hormone's cellular response",
+      "Some hormones need an aggregated form (linked together) for optimal signaling",
+      "High-MW growth hormone lacks immune binding yet binds tibial line assay receptors"
+    ],
+    "transcript": "Beyond cross-reactivity, receptors can also possess allosteric binding sites where substances other than hormones can bind and either enhance or reduce the cellular response to the primary hormone. In addition, some hormones may need to exist in an aggregated form—several hormone molecules linked together—to produce the optimal signal via the receptor. Section 4.3 highlights growth hormone as a prime example: high-molecular-weight growth hormone molecules do not show immune binding, yet they do bind to bioactive receptors in the tibial line assay. Together, cross-reactivity, allosteric sites, and hormone aggregation explain why endocrine signaling is so finely tuned. Now let's examine what happens when receptors stop responding."
+  },
+  {
+    "index": 5,
+    "heading": "Downregulation of Receptor Function",
+    "bullets": [
+      "Downregulation: inability of a hormone to interact with a receptor",
+      "Occurs when receptors become less responsive or completely nonresponsive",
+      "Trigger 1: adaptation ceiling reached (maximal protein added to muscle fiber)",
+      "Trigger 2: hormonal overstimulation (e.g., insulin resistance)"
+    ],
+    "transcript": "Receptors do not remain equally responsive under all physiological conditions. When an adaptation is no longer possible—for example, when the maximal amount of protein has already been added to a muscle fiber—or when overstimulation by a hormone has occurred, such as in insulin resistance, target-cell receptors can become less responsive or even nonresponsive to that specific hormone. This blocks the hormone from stimulating further actions inside the cell. Section 4.3 defines this inability of a hormone to interact with a receptor as downregulation of receptor function. Let's close by looking at how receptor sensitivity and receptor number adapt to exercise training."
+  },
+  {
+    "index": 6,
+    "heading": "Receptor Plasticity and Testosterone Adaptation",
+    "bullets": [
+      "Receptors can increase/decrease binding sensitivity and total receptor number",
+      "Receptor changes can be as dramatic an adaptation as increased hormone release",
+      "Nonresponsive receptors yield little or no change in cellular metabolism",
+      "Training alters testosterone's maximal receptor number, not binding sensitivity"
+    ],
+    "transcript": "To close Section 4.3, remember that receptors possess remarkable plasticity: they can increase or decrease their binding sensitivity, and the actual number of receptors present for binding can also be altered. Remarkably, changes in a receptor's binding characteristics or receptor number can be just as dramatic an adaptation as an endocrine gland releasing increased amounts of hormone. Conversely, if a receptor is nonresponsive, little or no alteration in cell metabolism will result. A clear exercise example involves testosterone: research shows that exercise training affects only the maximal number of testosterone receptors, not the binding sensitivity of the receptor itself. Overall, scientists are just starting to study and understand how receptor-level changes drive muscle adaptations to training. Thank you, class!"
+  }
+]

@@ -1,0 +1,552 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which statement best defines vitamins and their primary biochemical role in the human body?",
+        "opts": [
+          "Organic substances containing carbon atoms needed in very small amounts that typically act as coenzymes to facilitate metabolic reactions",
+          "Inorganic mineral elements stored in bone that provide direct caloric energy during anaerobic exercise",
+          "Macronutrients required in gram quantities to build myofibrillar contractile proteins",
+          "Lipid-derived hormones that directly stimulate muscle protein synthesis without enzymatic involvement"
+        ],
+        "correct": 0,
+        "rationale": "Vitamins are organic substances (containing carbon atoms) needed in very small amounts to perform specific metabolic functions, typically acting as coenzymes that facilitate reactions such as B vitamins helping make energy from carbohydrate metabolism."
+      },
+      {
+        "id": 2,
+        "q": "Which water-soluble vitamin is stored in the liver for years rather than being rapidly excreted in urine?",
+        "opts": [
+          "Vitamin C",
+          "Thiamin (B)",
+          "Vitamin B (cobalamin)",
+          "Biotin"
+        ],
+        "correct": 2,
+        "rationale": "With the exception of vitamin B (cobalamin), which is stored in the liver for years, water-soluble vitamins are not stored in appreciable amounts; the body uses what is needed and excretes the remaining amounts in urine."
+      },
+      {
+        "id": 3,
+        "q": "What is the physiological outcome when an athlete consumes B vitamins in excess of what the body can use?",
+        "opts": [
+          "The excess is converted into hepatic glycogen for prolonged aerobic endurance",
+          "The excess is excreted in urine and will not increase energy or improve health",
+          "The excess accumulates in adipose tissue and causes pseudotumor cerebri",
+          "The excess acts as an anticoagulant and increases hemorrhagic stroke risk"
+        ],
+        "correct": 1,
+        "rationale": "The body uses what is needed of water-soluble vitamins and excretes the remaining amounts in urine; although there are no known side effects from excess vitamin B consumption, consuming more than the body can use will not increase energy or improve health."
+      },
+      {
+        "id": 4,
+        "q": "Which vitamin converts the inactive form of folic acid to the active form and makes iron available for hemoglobin synthesis?",
+        "opts": [
+          "Vitamin C",
+          "Niacin",
+          "Pantothenic acid",
+          "Riboflavin (B)"
+        ],
+        "correct": 0,
+        "rationale": "Table 9.8 specifies that vitamin C promotes healthy cell development, wound healing, and resistance to infections, serves as an antioxidant, is necessary for converting inactive folic acid to the active form, and makes iron available for hemoglobin synthesis."
+      },
+      {
+        "id": 5,
+        "q": "Which B vitamin is noted in Table 9.8 for its ability to lower elevated cholesterol when consumed at high intakes?",
+        "opts": [
+          "Thiamin (B)",
+          "Niacin",
+          "Pyridoxine (B)",
+          "Biotin"
+        ],
+        "correct": 1,
+        "rationale": "Table 9.8 states that niacin acts as a coenzyme for carbohydrate, protein, and fat metabolism and proper nervous system functioning, and that high intakes can lower elevated cholesterol."
+      },
+      {
+        "id": 6,
+        "q": "Which vitamin functions as a coenzyme in red blood cell formation, nervous system functioning, and macronutrient metabolism, while also supporting vision and potentially protecting against cataracts?",
+        "opts": [
+          "Riboflavin (B)",
+          "Folate",
+          "Pantothenic acid",
+          "Biotin"
+        ],
+        "correct": 0,
+        "rationale": "According to Table 9.8, riboflavin (B) serves as a coenzyme in red blood cell formation, nervous system functioning, and metabolism of carbohydrate, protein, and fat, and is needed for vision and may help protect against cataracts."
+      },
+      {
+        "id": 7,
+        "q": "Which water-soluble vitamin reduces the risk of neural tube birth defects and may reduce the risk of heart disease and cervical dysplasia?",
+        "opts": [
+          "Thiamin (B)",
+          "Folate",
+          "Biotin",
+          "Pantothenic acid"
+        ],
+        "correct": 1,
+        "rationale": "Table 9.8 indicates that folate is needed for normal growth and development and red blood cell formation, reduces the risk of neural tube birth defects, and may reduce the risk of heart disease and cervical dysplasia."
+      },
+      {
+        "id": 8,
+        "q": "What is the daily Tolerable Upper Intake Level (UL) for vitamin C in adult males and females according to Table 9.8?",
+        "opts": [
+          "10-35 mg",
+          "30-100 mg",
+          "400-2,000 mg",
+          "No UL due to lack of data"
+        ],
+        "correct": 2,
+        "rationale": "Table 9.8 lists the daily UL for vitamin C as 400-2,000 mg for both males and females (compared with 10-35 mg for niacin and 30-100 mg for pyridoxine)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately characterize water-soluble vitamins? (Select all that apply)",
+        "opts": [
+          "They include the B vitamins and vitamin C",
+          "They dissolve in water and are transported in the blood",
+          "They are stored in large quantities in adipose tissue",
+          "Excess amounts beyond body needs are generally excreted in urine"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Water-soluble vitamins include the B vitamins and vitamin C, dissolve in water, are transported in the blood, and are generally excreted in urine when consumed beyond tissue needs (with vitamin B stored in the liver for years)."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological roles are attributed to vitamin C in Table 9.8? (Select all that apply)",
+        "opts": [
+          "Promotes healthy cell development, wound healing, and resistance to infections",
+          "Serves as an antioxidant",
+          "Makes iron available for hemoglobin synthesis",
+          "Acts as an anticoagulant that thins the blood"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Vitamin C promotes healthy cell development, wound healing, and infection resistance, serves as an antioxidant, converts inactive folic acid to its active form, and makes iron available for hemoglobin synthesis. Vitamin E, not vitamin C, acts as an anticoagulant."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following vitamins in Table 9.8 have 'No UL due to lack of data'? (Select all that apply)",
+        "opts": [
+          "Thiamin (B)",
+          "Riboflavin (B)",
+          "Pyridoxine (B)",
+          "Biotin",
+          "Pantothenic acid"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "rationale": "Table 9.8 lists 'No UL due to lack of data' for thiamin (B), riboflavin (B), cobalamin (B), biotin, and pantothenic acid, whereas pyridoxine (B) has a UL of 30-100 mg/day."
+      },
+      {
+        "id": 4,
+        "q": "Which functions are associated with pyridoxine (B) in Table 9.8? (Select all that apply)",
+        "opts": [
+          "Coenzyme for protein metabolism",
+          "Nervous and immune system function",
+          "Involved in synthesis of hormones and red blood cells",
+          "Aids calcium absorption and prevents bone loss"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Pyridoxine (B) acts as a coenzyme for protein metabolism, supports nervous and immune system function, and is involved in hormone and red blood cell synthesis. Calcium absorption and bone mass maintenance are roles of vitamin D."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Consuming B vitamins above what the body can use will increase energy production during intense athletic training.",
+        "ans": false,
+        "feedback": "False. Although there are no known side effects from excess vitamin B consumption, consuming more than the body can use will not increase energy or improve health."
+      },
+      {
+        "id": 2,
+        "q": "Thiamin (B) acts as a coenzyme for carbohydrate metabolism and is needed for normal functioning of the nervous system and muscles, including the heart.",
+        "ans": true,
+        "feedback": "True. Table 9.8 explicitly identifies thiamin (B) as a coenzyme for carbohydrate metabolism that is needed for normal functioning of the nervous system and muscles, including the heart."
+      },
+      {
+        "id": 3,
+        "q": "All water-soluble vitamins are completely incapable of being stored in the human body for more than a few hours.",
+        "ans": false,
+        "feedback": "False. While most water-soluble vitamins are not stored in appreciable amounts and are excreted in urine, vitamin B (cobalamin) is an exception that is stored in the liver for years."
+      },
+      {
+        "id": 4,
+        "q": "Biotin assists in the metabolism of fatty acids and the utilization of B vitamins, with an Adequate Intake (AI) of 8-30 mcg/day for males and 8-35 mcg/day for females.",
+        "ans": true,
+        "feedback": "True. Table 9.8 states that biotin assists in fatty acid metabolism and B-vitamin utilization, with daily AI values of 8-30 mcg for males and 8-35 mcg for females."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Vitamins are **organic** substances containing **carbon** atoms that typically act as **coenzymes** to facilitate metabolic reactions.",
+        "targets": [
+          "organic",
+          "carbon",
+          "coenzymes"
+        ],
+        "optionsBank": [
+          "organic",
+          "carbon",
+          "coenzymes",
+          "inorganic",
+          "triglycerides",
+          "neurotransmitters"
+        ],
+        "hint": "Think about the chemical composition and catalytic role of vitamins."
+      },
+      {
+        "id": 2,
+        "statement": "Water-soluble vitamins include the **B vitamins** and **vitamin C**, which dissolve in water, travel in the **blood**, and are excreted in **urine** when consumed in excess.",
+        "targets": [
+          "B vitamins",
+          "vitamin C",
+          "blood",
+          "urine"
+        ],
+        "optionsBank": [
+          "B vitamins",
+          "vitamin C",
+          "blood",
+          "urine",
+          "adipose tissue",
+          "bile"
+        ],
+        "hint": "Recall which classes are water-soluble and how excess amounts leave the body."
+      },
+      {
+        "id": 3,
+        "statement": "In Table 9.8, **vitamin C** converts inactive **folic acid** to its active form and makes **iron** available for **hemoglobin** synthesis.",
+        "targets": [
+          "vitamin C",
+          "folic acid",
+          "iron",
+          "hemoglobin"
+        ],
+        "optionsBank": [
+          "vitamin C",
+          "folic acid",
+          "iron",
+          "hemoglobin",
+          "calcium",
+          "myosin"
+        ],
+        "hint": "Check the hematologic and co-activation functions of vitamin C."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An endurance athlete buys a high-potency B-complex supplement believing it will directly boost energy during marathon training. Using textbook principles, explain how B vitamins function and whether megadosing improves energy.",
+        "model": "Vitamins are organic substances needed in very small amounts that typically act as coenzymes rather than direct energy sources; for example, B vitamins help the body make energy from carbohydrate metabolism (with thiamin supporting carbohydrate metabolism, riboflavin and niacin supporting carbohydrate, protein, and fat metabolism, and pyridoxine supporting protein metabolism). Because water-soluble vitamins dissolve in water and are transported in the blood without appreciable tissue storage (except vitamin B stored in the liver for years), the body uses what is needed and excretes the remainder in urine. Although no side effects are known from excess vitamin B consumption, consuming more than the body can use will not increase energy or improve health.",
+        "criteria": [
+          "Defines vitamins as organic coenzymes needed in small amounts rather than direct fuel sources.",
+          "Explains water-soluble transport in blood and urinary excretion of excess amounts (noting the liver-storage exception).",
+          "States clearly that consuming excess B vitamins will not increase energy or improve health."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how vitamin C, riboflavin (B), pyridoxine (B), folate, and cobalamin (B) collectively support blood formation and oxygen transport.",
+        "model": "According to Table 9.8, riboflavin (B), pyridoxine (B), folate, and cobalamin (B) are all involved in red blood cell or blood formation. Specifically, riboflavin serves as a coenzyme in red blood cell formation, pyridoxine is involved in synthesizing red blood cells and hormones, folate is needed for red blood cell formation and normal growth, and cobalamin is vital for blood formation. Vitamin C complements these B vitamins by converting inactive folic acid into its active form and making iron available for hemoglobin synthesis.",
+        "criteria": [
+          "Identifies riboflavin (B), pyridoxine (B), folate, and cobalamin (B) as contributors to red blood cell or blood formation.",
+          "Explains vitamin C's dual role in activating folic acid and making iron available for hemoglobin synthesis.",
+          "Grounds all roles strictly in Table 9.8 without outside claims."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which group represents the four fat-soluble vitamins carried by fat in the blood and stored in fat tissue?",
+        "opts": [
+          "Vitamins A, B, C, and D",
+          "Vitamins A, D, E, and K",
+          "Vitamins B, C, E, and K",
+          "Vitamins D, E, K, and folate"
+        ],
+        "correct": 1,
+        "rationale": "Vitamins A, D, E, and K are fat soluble and are therefore carried by fat in the blood and stored in fat tissue in the body."
+      },
+      {
+        "id": 2,
+        "q": "Which form of vitamin A is associated with severe toxicity (such as liver damage, pseudotumor cerebri, and even death) when consumed in excess?",
+        "opts": [
+          "Beta-carotene from sweet potatoes and carrots",
+          "Alpha-carotene from leafy green vegetables",
+          "Preformed vitamin A, typically from high-level supplements",
+          "Beta-cryptoxanthin from winter squash"
+        ],
+        "correct": 2,
+        "rationale": "Excess preformed vitamin A—not beta-carotene, alpha-carotene, or beta-cryptoxanthin, which are converted into vitamin A in the body—is toxic and typically results from high levels of vitamin A in supplements."
+      },
+      {
+        "id": 3,
+        "q": "According to Table 9.8, what is the conversion equivalent of 1 IU of beta-carotene from food?",
+        "opts": [
+          "0.05 mcg RAE vitamin A",
+          "0.5 mcg RAE vitamin A",
+          "5.0 mcg RAE vitamin A",
+          "15 mcg RAE vitamin A"
+        ],
+        "correct": 0,
+        "rationale": "Table 9.8 states that beta-carotene has no RDA or AI, but 1 IU beta-carotene from food equals 0.05 mcg RAE vitamin A."
+      },
+      {
+        "id": 4,
+        "q": "What adverse outcomes are associated with toxic levels of vitamin D?",
+        "opts": [
+          "Hemorrhagic stroke and impaired blood clotting",
+          "Heart arrhythmias, elevated blood calcium, and blood vessel, tissue, and kidney calcification/damage",
+          "Pseudotumor cerebri and skin irritation",
+          "Interference with warfarin (Coumadin) and increased clot formation"
+        ],
+        "correct": 1,
+        "rationale": "Toxic levels of vitamin D can lead to heart arrhythmias and increased blood calcium, causing blood vessel and tissue calcification as well as damage to the heart, blood vessels, and kidneys."
+      },
+      {
+        "id": 5,
+        "q": "Why does regular intake of excessive vitamin E pose a danger, particularly for individuals taking blood thinners?",
+        "opts": [
+          "It promotes blood clotting and blocks warfarin",
+          "It causes hypercalcemia and arterial calcification",
+          "It acts as an anticoagulant that thins the blood and increases hemorrhagic stroke risk",
+          "It causes liver failure and increased intracranial pressure"
+        ],
+        "correct": 2,
+        "rationale": "Vitamin E acts as an anticoagulant and thins the blood; regular intake of excessive amounts elevates serum vitamin E levels, which is associated with increased risk of hemorrhagic stroke, particularly in individuals on blood thinners."
+      },
+      {
+        "id": 6,
+        "q": "Excess intake of which vitamin can interfere with anticlotting medications such as warfarin (Coumadin)?",
+        "opts": [
+          "Vitamin A",
+          "Vitamin D",
+          "Vitamin E",
+          "Vitamin K (phylloquinone)"
+        ],
+        "correct": 3,
+        "rationale": "Because vitamin K helps blood clot, excess intake of vitamin K can interfere with the effects of some anticlotting medications such as warfarin (Coumadin)."
+      },
+      {
+        "id": 7,
+        "q": "What is the daily RDA and UL for vitamin D in adult males and females according to Table 9.8?",
+        "opts": [
+          "RDA: 15-20 mcg (600-800 IU); UL: 63-100 mcg (2,500-4,000 IU)",
+          "RDA: 30-90 mcg; UL: 300-1,000 mcg",
+          "RDA: 6-15 mg; UL: 200-1,000 mg",
+          "RDA: 300-900 mcg RAE; UL: 600-3,000 mcg RAE"
+        ],
+        "correct": 0,
+        "rationale": "Table 9.8 lists the vitamin D RDA as 15-20 mcg (600-800 IU)/day and the UL as 63-100 mcg (2,500-4,000 IU)/day for both males and females."
+      },
+      {
+        "id": 8,
+        "q": "Which food group provides the richest dietary sources of vitamin K (phylloquinone) in Table 9.8?",
+        "opts": [
+          "Citrus fruits such as oranges, lemons, and grapefruit",
+          "Dark green leafy vegetables such as kale, Brussels sprouts, spinach, and chard",
+          "Animal liver and shellfish",
+          "Wheat germ and vegetable oils"
+        ],
+        "correct": 1,
+        "rationale": "Table 9.8 lists dark green leafy vegetables (kale, Brussels sprouts, spinach, chard, turnip and mustard greens, beet greens, radicchio), broccoli, asparagus, and lamb quarters as key food sources of vitamin K."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which adverse effects are linked to excess preformed vitamin A toxicity? (Select all that apply)",
+        "opts": [
+          "Liver damage and intracranial pressure (pseudotumor cerebri)",
+          "Dizziness, nausea, and headaches",
+          "Skin irritation and pain in joints and bones",
+          "Coma and even death",
+          "Blood vessel calcification from elevated blood calcium"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Excess preformed vitamin A is associated with liver damage, intracranial pressure (pseudotumor cerebri), dizziness, nausea, headaches, skin irritation, pain in joints and bones, coma, and even death. Blood vessel calcification is linked to toxic levels of vitamin D."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe beta-carotene in Table 9.8 and the text? (Select all that apply)",
+        "opts": [
+          "It acts as an antioxidant and is converted into vitamin A in the body",
+          "1 IU beta-carotene from food equals 0.05 mcg RAE vitamin A",
+          "Its UL is not determinable due to lack of data, and supplementation is advised only for those at risk for vitamin A deficiency",
+          "Excess beta-carotene causes the same liver toxicity as preformed vitamin A"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Beta-carotene is an antioxidant converted to vitamin A (1 IU = 0.05 mcg RAE), has no RDA/AI or determinable UL, and is advised as a supplement only for those at risk of vitamin A deficiency; carotenoids do not cause preformed vitamin A toxicity."
+      },
+      {
+        "id": 3,
+        "q": "Which physiological functions belong to vitamin D according to Table 9.8? (Select all that apply)",
+        "opts": [
+          "Aids calcium absorption",
+          "Helps maintain blood levels of calcium and phosphorus",
+          "Necessary for building bone mass and preventing bone loss",
+          "Required for blood clotting and prothrombin activation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Vitamin D aids calcium absorption, helps maintain blood levels of calcium and phosphorus, and is necessary for building bone mass and preventing bone loss. Blood clotting is the role of vitamin K."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately contrast vitamin E and vitamin K? (Select all that apply)",
+        "opts": [
+          "Vitamin E acts as an anticoagulant that thins the blood",
+          "Excess vitamin E increases the risk of hemorrhagic stroke, especially in individuals on blood thinners",
+          "Vitamin K helps blood clot and supports tissue and bone health",
+          "Excess vitamin K can interfere with anticlotting medications such as warfarin (Coumadin)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements are directly supported by Section 9.4: vitamin E thins the blood and excess raises hemorrhagic stroke risk, whereas vitamin K aids blood clotting and excess can interfere with warfarin (Coumadin)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Fat-soluble vitamins (A, D, E, and K) are carried by fat in the blood and stored in fat tissue in the body.",
+        "ans": true,
+        "feedback": "True. Vitamins A, D, E, and K are fat soluble and therefore carried by fat in the blood and stored in fat tissue."
+      },
+      {
+        "id": 2,
+        "q": "Beta-carotene, alpha-carotene, and beta-cryptoxanthin cause the same liver damage and intracranial pressure as excess preformed vitamin A.",
+        "ans": false,
+        "feedback": "False. Excess preformed vitamin A—not beta-carotene, alpha-carotene, or beta-cryptoxanthin, which are converted into vitamin A in the body—is toxic."
+      },
+      {
+        "id": 3,
+        "q": "Toxic levels of vitamin D can cause heart arrhythmias and elevate blood calcium, leading to calcification and damage to blood vessels, tissues, the heart, and the kidneys.",
+        "ans": true,
+        "feedback": "True. Excess vitamin D induces hypercalcemia and arrhythmias, driving blood vessel and tissue calcification and organ damage."
+      },
+      {
+        "id": 4,
+        "q": "Vitamin K has a Tolerable Upper Intake Level (UL) of 1,000 mcg/day because excess intake causes hemorrhagic stroke.",
+        "ans": false,
+        "feedback": "False. Table 9.8 lists 'No UL due to lack of data' for vitamin K (phylloquinone), and hemorrhagic stroke risk is associated with excessive vitamin E, whereas excess vitamin K interferes with anticlotting drugs like warfarin."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Fat-soluble vitamins—**A, D, E, and K**—are carried by **fat** in the blood and stored in **fat tissue** in the body.",
+        "targets": [
+          "A, D, E, and K",
+          "fat",
+          "fat tissue"
+        ],
+        "optionsBank": [
+          "A, D, E, and K",
+          "fat",
+          "fat tissue",
+          "B and C",
+          "water",
+          "urine"
+        ],
+        "hint": "Recall the four fat-soluble vitamins and their transport and storage medium."
+      },
+      {
+        "id": 2,
+        "statement": "Excess **preformed vitamin A**, typically from high-level **supplements**, can cause liver damage and increased intracranial pressure known as **pseudotumor cerebri**.",
+        "targets": [
+          "preformed vitamin A",
+          "supplements",
+          "pseudotumor cerebri"
+        ],
+        "optionsBank": [
+          "preformed vitamin A",
+          "supplements",
+          "pseudotumor cerebri",
+          "beta-carotene",
+          "warfarin",
+          "hemorrhagic stroke"
+        ],
+        "hint": "Distinguish preformed vitamin A from carotenoids and identify the intracranial condition."
+      },
+      {
+        "id": 3,
+        "statement": "Excess **vitamin E** acts as an **anticoagulant** and increases the risk of **hemorrhagic stroke**, whereas excess **vitamin K** can interfere with **warfarin (Coumadin)**.",
+        "targets": [
+          "vitamin E",
+          "anticoagulant",
+          "hemorrhagic stroke",
+          "vitamin K",
+          "warfarin (Coumadin)"
+        ],
+        "optionsBank": [
+          "vitamin E",
+          "anticoagulant",
+          "hemorrhagic stroke",
+          "vitamin K",
+          "warfarin (Coumadin)",
+          "vitamin D",
+          "arrhythmias"
+        ],
+        "hint": "Match each fat-soluble vitamin to its opposing effect on blood coagulation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the toxicity mechanisms of excess preformed vitamin A versus toxic levels of vitamin D, and explain why fat-soluble vitamins carry greater toxicity risk than most water-soluble vitamins.",
+        "model": "Vitamins A, D, E, and K are fat soluble, meaning they are carried by fat in the blood and stored in fat tissue rather than being readily excreted in urine like most water-soluble vitamins. Excess preformed vitamin A (typically from high-dose supplements, not carotenoids like beta-carotene) is toxic and can cause liver damage, intracranial pressure (pseudotumor cerebri), dizziness, nausea, headaches, skin irritation, joint and bone pain, coma, and even death. By contrast, toxic levels of vitamin D cause heart arrhythmias and elevated blood calcium, leading to blood vessel and tissue calcification as well as damage to the heart, blood vessels, and kidneys.",
+        "criteria": [
+          "Explains that fat-soluble vitamins are carried by fat and stored in fat tissue rather than excreted in urine.",
+          "Details preformed vitamin A toxicity (liver damage, pseudotumor cerebri, neurological/musculoskeletal symptoms, coma/death) and notes carotenoids do not cause this.",
+          "Details vitamin D toxicity (heart arrhythmias, elevated blood calcium, blood vessel/tissue/kidney calcification and damage)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An athlete recovering from surgery is prescribed an anticlotting medication such as warfarin (Coumadin) while taking multiple over-the-counter vitamin supplements. Explain the specific risks posed by excessive vitamin E and excessive vitamin K.",
+        "model": "Vitamin E acts as an anticoagulant and thins the blood; regular intake of excessive amounts elevates serum vitamin E levels and is associated with an increased risk of hemorrhagic stroke, particularly in individuals taking blood thinners. Conversely, vitamin K (phylloquinone) helps blood clot, so excess vitamin K intake can interfere with the effectiveness of anticlotting medications such as warfarin (Coumadin). Both supplements must be carefully monitored against DRI and UL guidelines.",
+        "criteria": [
+          "Identifies vitamin E as an anticoagulant whose excess raises serum levels and hemorrhagic stroke risk, especially with blood thinners.",
+          "Identifies vitamin K's clotting role and its interference with anticlotting medications such as warfarin (Coumadin).",
+          "Connects both mechanisms to clinical supplement screening."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "chapterId": "8.8",
+  "title": "Enhancing Motor Skill Acquisition and Learning",
+  "cards": [
+    {
+      "id": "8.8-01",
+      "tag": "Learning vs. Performance",
+      "reference": "Section 8.8",
+      "front": "What is the <b>learning–performance distinction</b>, and why does it matter during practice?",
+      "back": "<ul><li><b>Learning:</b> A process resulting in a relatively permanent change in the capability for a motor skill.</li><li><b>Performance:</b> Execution of the skill in the current environment, influenced by arousal, motivation, and other acute factors.</li><li><b>Coaching Implication:</b> Techniques that facilitate long-term learning can cause temporary practice performance decrements, so practice execution should not be equated with learning.</li></ul>"
+    },
+    {
+      "id": "8.8-02",
+      "tag": "Whole vs. Part Practice",
+      "reference": "Section 8.8",
+      "front": "When should a coach choose <b>part practice</b> versus <b>whole practice</b>?",
+      "back": "<ul><li><b>Part practice:</b> Favored for challenging tasks with <i>low interrelatedness</i> of subcomponents (e.g., <b>snatch</b>: first pull, transition, second pull, catch) or whenever whole practice is <i>dangerous or costly</i>.</li><li><b>Whole practice:</b> Favored when subcomponents are <i>highly interrelated</i> (e.g., <b>lunge</b>, where front and lead legs cannot be effectively separated).</li></ul>"
+    },
+    {
+      "id": "8.8-03",
+      "tag": "Part-Practice Separation",
+      "reference": "Section 8.8",
+      "front": "Distinguish <b>segmentation</b>, <b>fractionalization</b>, and <b>simplification</b>.",
+      "back": "<ul><li><b>Segmentation:</b> Breaks a task into subcomponents with clear breaks between them (e.g., snatch first pull, transition, second pull, catch).</li><li><b>Fractionalization:</b> Breaks a task into subcomponents that occur simultaneously (e.g., arm press vs. leg push in the <b>push press</b>).</li><li><b>Simplification:</b> Adjusts difficulty by changing speed or equipment (e.g., practicing snatch subcomponents with a <b>PVC pipe</b>).</li></ul>"
+    },
+    {
+      "id": "8.8-04",
+      "tag": "Part Reintegration",
+      "reference": "Section 8.8",
+      "front": "Compare <b>pure-part</b>, <b>progressive-part</b>, and <b>repetitive part training</b>.",
+      "back": "<ul><li><b>Pure-part (part–whole):</b> Practice each subcomponent independently multiple times, then perform the whole skill.</li><li><b>Progressive-part:</b> Practice parts 1 and 2 separately, then 1+2; practice part 3, then 1+2+3, continuing to the whole.</li><li><b>Repetitive part:</b> Practice only part 1 in isolation, then sequentially add each subsequent part (1, 1+2, 1+2+3).</li></ul>"
+    },
+    {
+      "id": "8.8-05",
+      "tag": "Practice Schedule",
+      "reference": "Section 8.8",
+      "front": "How do <b>blocked practice</b> and <b>random practice</b> affect acute performance vs. long-term learning?",
+      "back": "<ul><li><b>Blocked practice:</b> Repeats one skill multiple times before switching (e.g., multiple squat depth jumps).</li><li><b>Random practice:</b> Alternates multiple skills in random order (e.g., squat depth jump, lateral depth jump, split-squat jump, side-to-side push-off); initial performance declines, but <i>long-term learning is facilitated</i>.</li><li><b>Integration:</b> A few repetitive attempts per skill before switching maximizes both schedules.</li></ul>"
+    },
+    {
+      "id": "8.8-06",
+      "tag": "Practice Schedule",
+      "reference": "Section 8.8",
+      "front": "What is <b>variable practice</b>, and how does combining it with <b>specific practice</b> help athletes?",
+      "back": "<ul><li><b>Variable practice:</b> Includes variations of the same skill within one session (e.g., stepping from and jumping to boxes of varying heights).</li><li>Although it may impair practice performance, it enhances performance on <i>novel variations</i>.</li><li>Combining specific and variable practice builds sport-specific skill plus flexibility for unfamiliar contexts (e.g., travel games) and opponent adjustments.</li></ul>"
+    },
+    {
+      "id": "8.8-07",
+      "tag": "Observational Learning",
+      "reference": "Section 8.8",
+      "front": "What is <b>observational practice (action observation)</b>, and what did Sakadjian et al. (29) demonstrate?",
+      "back": "<ul><li>Learning by watching prerecorded videos or live demonstrations by a novice, competent, or expert performer (e.g., partners observing each other during rest periods).</li><li>Sakadjian et al. found that combining <b>observational practice with physical practice</b> improved <b>power clean</b> technique more than physical practice alone, supporting safety and faster progression to heavier loads.</li></ul>"
+    },
+    {
+      "id": "8.8-08",
+      "tag": "Instructional Styles",
+      "reference": "Section 8.8",
+      "front": "What are <b>explicit instructions</b>, and what is their key limitation under stress?",
+      "back": "Prescriptive information giving the athlete the exact <b>rules</b> for executing a task—such as specific body positions and the type (e.g., <i>flexion–extension</i>) and amount of movement at each joint during a squat. Research shows explicit instructions can <b>impair performance in a stressful environment</b>."
+    },
+    {
+      "id": "8.8-09",
+      "tag": "Instructional Styles",
+      "reference": "Section 8.8",
+      "front": "Contrast <b>guided discovery</b> with <b>discovery</b> instructional styles.",
+      "back": "<ul><li><b>Guided discovery:</b> Gives the overall movement goal plus key prompts/safety reminders (e.g., maintaining a <i>neutral spine</i> in a squat depth jump) without dictating every detail.</li><li><b>Discovery:</b> Gives only the overarching goal (e.g., squat to a certain depth) with little to no direction; can slow learning.</li><li>Both lower attentional demands and improve focus on <b>task-relevant cues</b>.</li></ul>"
+    },
+    {
+      "id": "8.8-10",
+      "tag": "Feedback Sources",
+      "reference": "Section 8.8",
+      "front": "Distinguish <b>intrinsic feedback</b> from <b>augmented feedback</b>.",
+      "back": "<ul><li><b>Intrinsic feedback:</b> Provided to the athlete by their own senses (e.g., sensing a missed box during a squat box jump).</li><li><b>Augmented feedback:</b> Provided by an external observer (coach) or technology (video, force plate)—e.g., a coach noting that hip countermovement was too slow.</li></ul>"
+    },
+    {
+      "id": "8.8-11",
+      "tag": "Augmented Feedback",
+      "reference": "Section 8.8",
+      "front": "Compare <b>knowledge of results (KR)</b> and <b>knowledge of performance (KP)</b>, and note when they overlap.",
+      "back": "<ul><li><b>KR:</b> Information about execution of the task goal (e.g., <b>T-drill</b> completion time).</li><li><b>KP:</b> Information about the movement pattern itself (e.g., body position during T-test direction changes via coach, video, or force plate).</li><li><b>Overlap:</b> When the task goal is a movement outcome (e.g., proper form on a <b>power clean</b>), KR and KP become one and the same.</li></ul>"
+    },
+    {
+      "id": "8.8-12",
+      "tag": "Normative Feedback",
+      "reference": "Section 8.8",
+      "front": "How does <b>normative comparison</b> in knowledge of results affect skill learning?",
+      "back": "Both <b>positive normative feedback</b> and feedback <b>without comparison</b> augment skill learning compared with <b>negative normative feedback</b>."
+    },
+    {
+      "id": "8.8-13",
+      "tag": "Feedback Timing",
+      "reference": "Section 8.8",
+      "front": "Contrast <b>concurrent feedback</b> and <b>delayed feedback</b> on performance vs. learning.",
+      "back": "<ul><li><b>Concurrent feedback</b> (during the task): Enhances immediate performance while <i>impairing learning</i>—beneficial in a <b>competition setting</b>.</li><li><b>Delayed feedback</b> (after task execution, after every trial or a series of trials): Facilitates <i>long-term skill learning</i>.</li></ul>"
+    },
+    {
+      "id": "8.8-14",
+      "tag": "Feedback Frequency",
+      "reference": "Section 8.8",
+      "front": "How should <b>feedback frequency</b> be adjusted across skill complexity and athlete progression?",
+      "back": "<ul><li>Although lower frequency impairs immediate practice performance, <b>less frequent feedback</b> enhances skill acquisition compared with every-trial feedback—<i>except when the skill is complex</i>.</li><li>For complex movement patterns, provide <b>more frequent delayed feedback initially</b> and <b>decrease frequency over time</b> as skill level progresses.</li></ul>"
+    }
+  ]
+}

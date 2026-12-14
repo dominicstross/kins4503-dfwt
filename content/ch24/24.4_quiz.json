@@ -1,0 +1,1078 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which term is defined as the employment of strategies to decrease and control the risk of injury from athletic participation and therefore the risk of liability exposure?",
+        "opts": [
+          "Risk management",
+          "Informed consent",
+          "Assumption of risk",
+          "Proximate cause"
+        ],
+        "correct": 0,
+        "rationale": "Risk management is defined in Section 24.4 as employing strategies to decrease and control the risk of injury from athletic participation and thus reduce liability exposure. Informed consent and assumption of risk are specific legal processes/doctrines, and proximate cause is an element of negligence."
+      },
+      {
+        "id": 2,
+        "q": "What does 'standard of care' require of a strength and conditioning professional?",
+        "opts": [
+          "Eliminating all injury risk from athletic training",
+          "Acting as a reasonable and prudent person would under similar circumstances based on education, training, and certification",
+          "Diagnosing musculoskeletal injuries before referring to a physician",
+          "Purchasing personal liability insurance regardless of employer coverage"
+        ],
+        "correct": 1,
+        "rationale": "Standard of care is defined as what a reasonable and prudent person would do under similar circumstances, reflecting the professional's education, level of training, and certification status (e.g., CSCS, NSCA-CPT, EMT, CPR, AED, first aid). Injury risk cannot be totally eliminated."
+      },
+      {
+        "id": 3,
+        "q": "Which four elements must all exist for a strength and conditioning professional to be found negligent?",
+        "opts": [
+          "Duty, informed consent, proximate cause, and damages",
+          "Liability, assumption of risk, breach of duty, and damages",
+          "Duty, breach of duty, proximate cause, and damages",
+          "Standard of care, duty, waiver, and injury"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.4 specifies that four elements must exist for negligence: duty, breach of duty, proximate cause, and damages."
+      },
+      {
+        "id": 4,
+        "q": "In the textbook's negligence example, a strength and conditioning professional notices an excessively worn cable on a machine and notes it, but does not post an 'Out of Order' sign. An athlete is injured using the machine. Why could the professional be found negligent?",
+        "opts": [
+          "The athlete did not sign an assumption-of-risk form",
+          "The professional had a duty to fix the cable or post a sign, breached that duty, and caused reasonably foreseeable injury",
+          "The manufacturer failed to include a warranty",
+          "The athlete lacked medical clearance"
+        ],
+        "correct": 1,
+        "rationale": "Noting a hazard without fixing the cable or posting an 'Out of Order' sign breaches the professional's duty of care, creating a natural and continuous sequence of reasonably foreseeable events (proximate cause) that results in damages."
+      },
+      {
+        "id": 5,
+        "q": "Which legal term describes knowing that an inherent risk exists with participation in an activity and voluntarily deciding to participate anyway?",
+        "opts": [
+          "Standard of care",
+          "Liability",
+          "Assumption of risk",
+          "Proximate cause"
+        ],
+        "correct": 2,
+        "rationale": "Assumption of risk is knowing that an inherent risk exists with participation in an activity and voluntarily deciding to participate anyway; athletes must be thoroughly informed of the risk and sign a statement to that effect."
+      },
+      {
+        "id": 6,
+        "q": "Which legal term refers to the process by which a procedure or activity is described to a participant, with an explanation of inherent risks and benefits, allowing the individual to decide whether to participate?",
+        "opts": [
+          "Informed consent",
+          "Liability insurance",
+          "Scope of practice",
+          "Statute of limitations"
+        ],
+        "correct": 0,
+        "rationale": "Informed consent is the process of describing a procedure or activity with its inherent risks and benefits so the participant can determine whether they desire to participate."
+      },
+      {
+        "id": 7,
+        "q": "What is the scope of a strength and conditioning professional's 'liability' (legal responsibility, duty, or obligation) by virtue of employment?",
+        "opts": [
+          "Only to administer CPR after an injury occurs",
+          "Only to maintain equipment warranties",
+          "Not only to act when an injury occurs, but also to prevent injury",
+          "Only to supervise varsity athletes during in-season competition"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.4 states that strength and conditioning professionals have a duty to the athletes they serve by virtue of their employment not only to act when an injury occurs, but also to prevent injury."
+      },
+      {
+        "id": 8,
+        "q": "Which element of negligence refers to the natural and continuous sequence of reasonably foreseeable events linking a breach of duty to an injury?",
+        "opts": [
+          "Damages",
+          "Proximate cause",
+          "Assumption of risk",
+          "Standard of care"
+        ],
+        "correct": 1,
+        "rationale": "Proximate cause is the natural and continuous sequence of reasonably foreseeable events connecting the breach of duty to the resulting physical or economic damages."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are among the four required elements of negligence? (Select all that apply)",
+        "opts": [
+          "Duty",
+          "Breach of duty",
+          "Proximate cause",
+          "Damages",
+          "Informed consent"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The four elements of negligence are duty, breach of duty, proximate cause, and damages. Informed consent is a separate legal process."
+      },
+      {
+        "id": 2,
+        "q": "Which certifications are specifically listed in Section 24.4 as examples that shape the standard of care expected of a strength and conditioning professional? (Select all that apply)",
+        "opts": [
+          "Certified Strength and Conditioning Specialist (CSCS)",
+          "National Strength and Conditioning Association Certified Personal Trainer (NSCA-CPT)",
+          "Emergency Medical Technician (EMT)",
+          "CPR, AED, and first aid",
+          "Registered Dietitian (RD)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 24.4 explicitly lists CSCS, NSCA-CPT, EMT, CPR, AED, and first aid under standard of care expectations."
+      },
+      {
+        "id": 3,
+        "q": "According to Section 24.4, what are the first steps in risk management? (Select all that apply)",
+        "opts": [
+          "Understanding integral key legal terms",
+          "Identifying areas of potential liability exposure that could cause injuries and litigation",
+          "Eliminating all physical risk from athletic participation",
+          "Developing a facility-specific emergency care plan, reliable record keeping, and liability insurance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Risk of injury cannot be totally eliminated, but risk management begins by understanding key legal terms and identifying potential liability exposure, supported by an emergency care plan, reliable record keeping, and liability insurance."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe informed consent and assumption of risk? (Select all that apply)",
+        "opts": [
+          "Informed consent explains inherent risks and benefits before the individual decides to participate",
+          "Assumption of risk involves knowing an inherent risk exists and voluntarily choosing to participate",
+          "Athletes should be thoroughly informed of risks and sign a statement acknowledging them",
+          "Signing an assumption-of-risk statement eliminates the professional's duty of care"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Informed consent explains risks and benefits; assumption of risk is voluntary participation despite known inherent risks, documented via a signed statement. Neither eliminates the professional's duty of care."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The risk of injury in athletic participation can be totally eliminated through proper risk management.",
+        "ans": false,
+        "feedback": "Section 24.4 explicitly states that the risk of injury cannot be totally eliminated, though it can be effectively managed to decrease and control injury and liability exposure."
+      },
+      {
+        "id": 2,
+        "q": "Strength and conditioning professionals have a legal duty not only to act when an injury occurs, but also to prevent injury.",
+        "ans": true,
+        "feedback": "By virtue of their employment, strength and conditioning professionals have a duty to the athletes they serve both to act when an injury occurs and to prevent injury."
+      },
+      {
+        "id": 3,
+        "q": "Noting a frayed machine cable in a logbook without posting an 'Out of Order' sign fulfills the standard of care.",
+        "ans": false,
+        "feedback": "Failing to fix the worn cable or post an 'Out of Order' sign is a breach of duty that can result in negligence if an athlete is injured using the machine."
+      },
+      {
+        "id": 4,
+        "q": "Negligence requires that the resulting damages be physical or economic injury caused by a reasonably foreseeable sequence of events.",
+        "ans": true,
+        "feedback": "Damages (physical or economic injury) must result from the breach of duty through proximate cause—a natural and continuous sequence of reasonably foreseeable events."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The employment of strategies to decrease and control the risk of injury and liability exposure is called **risk management**, while **standard of care** refers to what a reasonable and prudent person would do under similar circumstances.",
+        "targets": [
+          "risk management",
+          "standard of care"
+        ],
+        "optionsBank": [
+          "risk management",
+          "standard of care",
+          "proximate cause",
+          "informed consent",
+          "assumption of risk"
+        ],
+        "hint": "Pair the overall injury-control strategy with the reasonable-person benchmark."
+      },
+      {
+        "id": 2,
+        "statement": "The four elements of **negligence** are duty, breach of duty, **proximate cause**, and damages.",
+        "targets": [
+          "negligence",
+          "proximate cause"
+        ],
+        "optionsBank": [
+          "negligence",
+          "proximate cause",
+          "liability insurance",
+          "assumption of risk",
+          "scope of practice"
+        ],
+        "hint": "Identify the legal failure to act prudently and the foreseeable causal chain."
+      },
+      {
+        "id": 3,
+        "statement": "Knowing that an inherent risk exists and voluntarily deciding to participate anyway is **assumption of risk**, whereas **informed consent** involves explaining inherent risks and benefits so the individual can decide whether to participate.",
+        "targets": [
+          "assumption of risk",
+          "informed consent"
+        ],
+        "optionsBank": [
+          "assumption of risk",
+          "informed consent",
+          "liability",
+          "standard of care",
+          "breach of duty"
+        ],
+        "hint": "Distinguish voluntary risk acceptance from pre-activity disclosure of risks and benefits."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A strength and conditioning coach notices a frayed cable on a lat pulldown machine, writes a note on a clipboard, and leaves the machine accessible on the weight room floor. An athlete uses it and is injured when the cable snaps. Analyze this scenario using the four elements of negligence.",
+        "model": "The coach had a legal duty by virtue of employment to prevent injury and maintain safe equipment. By failing to repair the cable or post an 'Out of Order' sign, the coach breached the standard of care expected of a reasonable and prudent professional. Because a snapping frayed cable during use is a natural and continuous sequence of reasonably foreseeable events, proximate cause is established, and the athlete's injury constitutes physical damages—satisfying all four elements of negligence.",
+        "criteria": [
+          "Identifies duty to prevent injury and maintain safe equipment",
+          "Identifies breach of duty by failing to fix the cable or post an 'Out of Order' sign",
+          "Explains proximate cause as a reasonably foreseeable sequence of events",
+          "Identifies the athlete's injury as physical damages"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Distinguish between informed consent and assumption of risk, and explain why both are important in a strength and conditioning facility.",
+        "model": "Informed consent is the process of describing a procedure or activity along with its inherent risks and benefits so a participant can decide whether to participate. Assumption of risk occurs when a participant knows an inherent risk exists and voluntarily chooses to participate anyway, typically documented by a signed statement. Together, they ensure athletes are thoroughly informed before training and establish clear documentation of voluntary participation.",
+        "criteria": [
+          "Defines informed consent as explaining risks and benefits prior to deciding to participate",
+          "Defines assumption of risk as voluntarily participating despite known inherent risks",
+          "Notes the need for thorough risk disclosure and a signed statement"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Under Section 1 of Strength and Conditioning Professional Standards and Guidelines, what does Standard 1.1 require before an individual participates?",
+        "opts": [
+          "A signed facility rules acknowledgment only",
+          "Health care provider screening and clearance before participation",
+          "A copy of the athlete's complete physical exam kept on the weight room wall",
+          "Approval from the head sport coach alone"
+        ],
+        "correct": 1,
+        "rationale": "Standard 1.1 requires participants to undergo health care provider screening and clearance before participation. The strength and conditioning professional needs a signed statement of medical clearance, not the actual physical examination."
+      },
+      {
+        "id": 2,
+        "q": "What documentation must the strength and conditioning professional require as proof of preparticipation medical clearance?",
+        "opts": [
+          "The athlete's full medical chart and diagnostic imaging",
+          "A signed statement showing proof of medical clearance to participate",
+          "Verbal confirmation from the athlete's parent or coach",
+          "A copy of the athlete's health insurance card"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.4 states that the strength and conditioning professional does not need an actual copy of the physical examination, but should require a signed statement to show proof of medical clearance to participate."
+      },
+      {
+        "id": 3,
+        "q": "Why can ONLY the sports medicine staff provide medical clearance and answer medical questions about participation?",
+        "opts": [
+          "Because sports medicine staff manage facility budgets",
+          "Because it is not within the strength and conditioning professional's scope of practice to diagnose or evaluate an individual's medical or health condition",
+          "Because NCAA rules prohibit S&C coaches from reading signed clearance forms",
+          "Because athletes are not required to be screened if they feel healthy"
+        ],
+        "correct": 1,
+        "rationale": "It is outside the strength and conditioning professional's scope of practice (proper legal parameters and professional duties) to diagnose or evaluate an individual's medical or health condition; therefore, only the sports medicine staff (e.g., certified athletic trainer, physician, physical therapist) can provide medical clearance."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following athletes must show proof of medical clearance before beginning or returning to a strength and conditioning program?",
+        "opts": [
+          "Only varsity football players",
+          "Only athletes returning from surgery",
+          "New athletes, athletes returning from injury or illness, and athletes with special needs (e.g., diabetes, asthma, epilepsy, hypertension)",
+          "Only external community guests"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.4 requires proof of medical clearance for new athletes, athletes returning from injury or illness, and athletes with special needs such as diabetes, asthma, epilepsy, or hypertension."
+      },
+      {
+        "id": 5,
+        "q": "Where should documentation confirming each athlete's screening and clearance by the sports medicine staff be kept?",
+        "opts": [
+          "In the athlete's locker",
+          "On record in the main office of the strength and conditioning program",
+          "In the city planning department",
+          "Posted publicly on the weight room bulletin board"
+        ],
+        "correct": 1,
+        "rationale": "Procedures should ensure that documentation confirming each athlete was screened and cleared by the sports medicine staff is on record in the main office of the strength and conditioning program before participation."
+      },
+      {
+        "id": 6,
+        "q": "Who must approve newly incoming or just-transferred student-athletes' team status before they are eligible to use the institutional strength and conditioning facility?",
+        "opts": [
+          "The team captain",
+          "The head sport coach (after the athlete has registered for school)",
+          "The equipment manufacturer",
+          "The facility maintenance supervisor"
+        ],
+        "correct": 1,
+        "rationale": "Newly incoming and just-transferred student-athletes are eligible if they have registered for school and have confirmation of team status as designated by the head sport coach."
+      },
+      {
+        "id": 7,
+        "q": "What is required when outside individuals or organizations request access to an institutional strength and conditioning facility?",
+        "opts": [
+          "Drop-in access during varsity lifting hours without paperwork",
+          "Prior approval by the athletic director or director of strength and conditioning, a prearranged schedule for supervision, and a signed release agreement",
+          "Only verbal permission from a student intern",
+          "Waiving all facility rules for paying guests"
+        ],
+        "correct": 1,
+        "rationale": "Outside individuals or groups must receive prior approval from the athletic director or director of strength and conditioning, have a prearranged schedule for proper supervision, sign a release agreement form (Figure 24.5), and follow facility rules."
+      },
+      {
+        "id": 8,
+        "q": "Why is it advantageous to have a written eligibility policy for outside organizations rather than deciding on a case-by-case basis?",
+        "opts": [
+          "It eliminates the need for liability waivers",
+          "It ensures consistency and objectivity, especially regarding facility fees",
+          "It allows the S&C coach to perform medical exams",
+          "It removes the athletic director's authority to limit access"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.4 notes that having a written policy in place—rather than deciding case by case—provides consistency and objectivity, especially regarding facility fees."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which professionals are cited in Section 24.4 as members of the sports medicine staff responsible for medical clearance? (Select all that apply)",
+        "opts": [
+          "Certified athletic trainer",
+          "Physician",
+          "Physical therapist",
+          "Director of strength and conditioning"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 24.4 specifically lists the certified athletic trainer, physician, or physical therapist as sports medicine staff responsible for allowing an athlete to begin formal involvement."
+      },
+      {
+        "id": 2,
+        "q": "Which special-needs medical conditions are explicitly mentioned as requiring proof of medical clearance before beginning or returning to a program? (Select all that apply)",
+        "opts": [
+          "Diabetes",
+          "Asthma",
+          "Epilepsy",
+          "Hypertension",
+          "Color blindness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 24.4 explicitly lists diabetes, asthma, epilepsy, and hypertension as examples of special needs requiring medical clearance."
+      },
+      {
+        "id": 3,
+        "q": "Which groups are typically eligible to use an institutional strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "Full- or part-time student-athletes in an athletic department–sponsored sport",
+          "Students in physical education classes",
+          "All athletic department coaching, administrative, and sports medicine staff",
+          "Alumni athletes who participated in a sponsored sport and completed their eligibility",
+          "Any unapproved community member who pays a walk-in fee"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four first options are listed as eligible institutional groups; outside individuals or groups require prior approval by the athletic director or director of strength and conditioning."
+      },
+      {
+        "id": 4,
+        "q": "Which criteria apply when outside organizations are permitted to use a strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "All participants must sign a release agreement form compliant with local and national laws",
+          "All participants must follow the rules and regulations of the facility",
+          "The athletic director and strength and conditioning director retain the right to limit access if warranted",
+          "Outside groups must have a prearranged schedule so proper supervision can be provided"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four criteria are explicitly required for outside organizations using the strength and conditioning facility."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The strength and conditioning professional must keep a complete copy of every athlete's physical examination on file.",
+        "ans": false,
+        "feedback": "Section 24.4 states the strength and conditioning professional does not need an actual copy of the physical examination, but should require a signed statement showing proof of medical clearance."
+      },
+      {
+        "id": 2,
+        "q": "Diagnosing or evaluating an individual's medical or health condition is outside the strength and conditioning professional's scope of practice.",
+        "ans": true,
+        "feedback": "It is not in the strength and conditioning professional's scope of practice to diagnose or evaluate medical or health conditions; only sports medicine staff can provide medical clearance."
+      },
+      {
+        "id": 3,
+        "q": "Alumni athletes who competed in an athletic department–sponsored sport and completed their eligibility may be included in institutional eligibility criteria.",
+        "ans": true,
+        "feedback": "Alumni athletes who participated in an athletic department–sponsored sport and completed their eligibility are listed among typical eligible users."
+      },
+      {
+        "id": 4,
+        "q": "A sample release of liability form (Figure 24.5) can be used in any jurisdiction without checking local or national laws.",
+        "ans": false,
+        "feedback": "Section 24.4 explicitly instructs professionals to check any release agreement form for compliance with current local and national laws before using it."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Under **Standard 1.1**, participants must undergo health care provider screening and **clearance** before participation, documented by a signed statement kept in the main office.",
+        "targets": [
+          "Standard 1.1",
+          "clearance"
+        ],
+        "optionsBank": [
+          "Standard 1.1",
+          "clearance",
+          "Standard 9.1",
+          "negligence",
+          "liability insurance"
+        ],
+        "hint": "Recall the Section 1 guideline requiring preparticipation medical approval."
+      },
+      {
+        "id": 2,
+        "statement": "Because diagnosing or evaluating a medical condition is outside the strength and conditioning professional's **scope of practice**, only the **sports medicine staff** can provide medical clearance.",
+        "targets": [
+          "scope of practice",
+          "sports medicine staff"
+        ],
+        "optionsBank": [
+          "scope of practice",
+          "sports medicine staff",
+          "head sport coach",
+          "assumption of risk",
+          "product liability"
+        ],
+        "hint": "Connect legal professional boundaries with the clinical team authorized to clear athletes."
+      },
+      {
+        "id": 3,
+        "statement": "Outside organizations requesting facility access must receive prior approval, follow a prearranged **schedule**, and have all participants sign a **release agreement** form.",
+        "targets": [
+          "schedule",
+          "release agreement"
+        ],
+        "optionsBank": [
+          "schedule",
+          "release agreement",
+          "physical exam",
+          "warranty",
+          "statute of limitations"
+        ],
+        "hint": "Ensure proper supervision timing and legal waiver documentation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A transfer student-athlete with asthma arrives for her first summer workout and says her previous university cleared her last year. What steps must the strength and conditioning professional take before allowing her to train?",
+        "model": "The strength and conditioning professional must not allow her to participate until she is registered for school, has confirmation of team status from the head sport coach, and has a signed statement on file in the main office confirming medical screening and clearance by the institutional sports medicine staff (e.g., ATC, physician, or PT). Because she is new to the program and has a special-needs condition (asthma), and because evaluating medical status is outside the S&C professional's scope of practice, only the sports medicine staff can clear her.",
+        "criteria": [
+          "Requires confirmation of school registration and head sport coach team-status verification",
+          "Requires signed proof of medical clearance on file in the main office from the sports medicine staff",
+          "Notes special-needs clearance requirement (asthma) and new-to-program status",
+          "Explains that medical evaluation is outside the S&C professional's scope of practice"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why an institution should establish written eligibility criteria for both internal and external users of the strength and conditioning facility.",
+        "model": "Written eligibility criteria focus staff attention and supervision on the target training population and ensure consistency and objectivity—particularly regarding facility fees—rather than ad hoc case-by-case decisions. For external groups, written policies mandate prior approval from the athletic director or S&C director, prearranged schedules for supervision, signed release agreement forms compliant with local/national laws, adherence to facility rules, and the directors' right to limit access.",
+        "criteria": [
+          "Explains focusing staff efforts on the target training population",
+          "Highlights consistency, objectivity, and fee clarity over case-by-case decisions",
+          "Lists key external-group requirements (prior approval, prearranged schedule, signed release, rule compliance)"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why does Section 24.4 recommend maintaining injury report forms indefinitely (or checking with a legal authority)?",
+        "opts": [
+          "Because equipment warranties expire after 1 year",
+          "Because the statute of limitations for filing a lawsuit varies from state to state and internationally",
+          "Because NCAA rules require 6-month destruction of medical records",
+          "Because insurance premiums decrease every year records are kept"
+        ],
+        "correct": 1,
+        "rationale": "The statute of limitations—the time period during which individuals can file a lawsuit—varies across U.S. states and countries, so keeping injury report files indefinitely or consulting a legal authority is best practice."
+      },
+      {
+        "id": 2,
+        "q": "How does Section 24.4 define 'liability insurance'?",
+        "opts": [
+          "A waiver signed by athletes before using the weight room",
+          "A contractual promise by which the insurer promises to defend and indemnify the insured up to defined limits in exchange for a premium",
+          "A manufacturer's guarantee that a machine will not break",
+          "A written policy governing outside group facility fees"
+        ],
+        "correct": 1,
+        "rationale": "Liability insurance is defined as a contractual promise by which the insurer promises to defend and indemnify the insured, up to the defined limits of liability, from certain defined liability risks at the insurer's cost in exchange for payment of a premium."
+      },
+      {
+        "id": 3,
+        "q": "What two key considerations determine whether a manufacturer or seller remains liable in a product liability suit?",
+        "opts": [
+          "Whether the gym is on the ground floor and whether mirrors are 20 inches above the floor",
+          "Whether the product has been changed from its original sold condition and whether it is used as intended by the manufacturer",
+          "Whether the athlete has a CSCS coach and whether music is under 90 decibels",
+          "Whether the facility charges a fee and whether the athlete is over age 18"
+        ],
+        "correct": 1,
+        "rationale": "The two key considerations in product liability are whether the product has been changed from the condition in which it was originally sold and whether the product is used as intended by the manufacturer."
+      },
+      {
+        "id": 4,
+        "q": "If newly purchased weight room equipment arrives damaged, what should the strength and conditioning professional do?",
+        "opts": [
+          "Use it carefully until the warranty period ends",
+          "Weld a temporary reinforcement onto the frame",
+          "Inspect it before use and immediately notify the manufacturer or seller to have it replaced",
+          "Hide the damage with a bumper rail"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.4 states to always inspect newly purchased equipment before use; if it arrives damaged, immediately notify the manufacturer or seller and have it replaced."
+      },
+      {
+        "id": 5,
+        "q": "If currently owned equipment becomes damaged and is too large to remove or no storage space exists, what action should be taken?",
+        "opts": [
+          "Allow supervised advanced athletes to keep using it",
+          "Affix a sign to the equipment stating that it should not be used",
+          "Remove the warning labels so athletes are not distracted",
+          "Wait until the annual orientation meeting to report it"
+        ],
+        "correct": 1,
+        "rationale": "Damaged equipment should be removed for repair or replacement; if it is too large to remove or no storage space exists, affix a sign stating that it should not be used."
+      },
+      {
+        "id": 6,
+        "q": "In the sample Release Agreement (Figure 24.5), what does the 'hold harmless' clause do?",
+        "opts": [
+          "Requires the school to pay the participant's medical bills",
+          "Indicates the participant agrees to hold harmless the school, coaches, athletic trainers, supervisors, and employees if injured",
+          "Transfers product liability to the equipment manufacturer",
+          "Exempts the participant from following staff workout modifications"
+        ],
+        "correct": 1,
+        "rationale": "In the sample Release Agreement, the participant agrees to hold harmless the school, coaches, athletic trainers, supervisors, or any other employees in the event of injury."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is NOT listed among the secure records that should be kept on file in a strength and conditioning facility?",
+        "opts": [
+          "Cleaning and maintenance records and manufacturer's warranties/guidelines",
+          "Assumption-of-risk, informed consent, and medical clearance forms",
+          "Personnel credentials and injury report forms",
+          "Athletes' personal bank account statements"
+        ],
+        "correct": 3,
+        "rationale": "Section 24.4 specifies keeping cleaning/maintenance logs, safety procedures, warranties/guidelines, assumption-of-risk/informed consent forms, medical waivers/clearance forms, personnel credentials, professional guidelines/recommendations, and injury report forms."
+      },
+      {
+        "id": 8,
+        "q": "Why can failure to apply manufacturer warning labels in plain view create liability for the strength and conditioning professional?",
+        "opts": [
+          "Because warning labels void the facility's fire code occupancy",
+          "Because if an individual is injured and the injury relates to what the warning label addresses, the professional can be held liable",
+          "Because warning labels replace the need for supervision",
+          "Because warning labels are required for NCAA Division I coaching credentials"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.4 warns that if accompanying warning labels are not placed on a machine in plain view and an individual sustains an injury related to what the label addresses, the S&C professional can be held liable."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which items should be maintained as secure records on file in a strength and conditioning facility? (Select all that apply)",
+        "opts": [
+          "Cleaning, maintenance, and safety procedure logs",
+          "Manufacturer's warranties and guidelines",
+          "Assumption-of-risk, informed consent, medical waivers, and clearance forms",
+          "Personnel credentials, professional guidelines, and injury report forms"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four categories are explicitly listed in Section 24.4 as essential facility records."
+      },
+      {
+        "id": 2,
+        "q": "Which actions help strength and conditioning professionals avoid product liability and equipment-related injuries? (Select all that apply)",
+        "opts": [
+          "Applying all manufacturer warning labels in plain view",
+          "Continually inspecting equipment for damage and wear",
+          "Removing damaged gear or affixing a 'do not use' sign if too large to move",
+          "Prohibiting unsupervised athletes from using equipment",
+          "Modifying machines in-house to increase load capacity beyond manufacturer limits"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Applying warning labels, continual inspection, removing/signing damaged gear, and constant supervision protect athletes and preserve manufacturer liability; altering equipment from its original sold condition can void manufacturer liability."
+      },
+      {
+        "id": 3,
+        "q": "Who should strength and conditioning professionals consult regarding professional liability insurance coverage? (Select all that apply)",
+        "opts": [
+          "Human resource manager",
+          "Legal consultant",
+          "Professional organization (e.g., NSCA)",
+          "Equipment delivery driver"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 24.4 recommends consulting the human resource manager, legal consultant, or professional organization (e.g., NSCA) about liability insurance."
+      },
+      {
+        "id": 4,
+        "q": "Which commitments are included in the Figure 24.5 sample Release Agreement? (Select all that apply)",
+        "opts": [
+          "Acknowledgment of advisement and warning of injury risk",
+          "Voluntary assumption of risk",
+          "A 'hold harmless' agreement protecting the institution and staff",
+          "Agreement to modify workouts or leave the facility if asked by staff"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four elements appear verbatim in the Figure 24.5 Release Agreement."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Because strength and conditioning professionals do not manufacture or sell equipment, they can never be named as codefendants in product liability suits.",
+        "ans": false,
+        "feedback": "Section 24.4 explicitly notes that although S&C professionals do not manufacture or sell products, they can be named as codefendants in product liability suits."
+      },
+      {
+        "id": 2,
+        "q": "Altering equipment from its original sold condition or using it in an unintended manner can void manufacturer liability and shift responsibility to the strength and conditioning professional.",
+        "ans": true,
+        "feedback": "The two key product liability considerations are whether the product was changed from its original sold condition and whether it is used as intended by the manufacturer."
+      },
+      {
+        "id": 3,
+        "q": "The statute of limitations for filing a lawsuit is identical across all U.S. states and countries.",
+        "ans": false,
+        "feedback": "The statute of limitations varies from state to state in the United States as well as throughout the world, which is why maintaining injury reports indefinitely is good practice."
+      },
+      {
+        "id": 4,
+        "q": "Constant supervision ensures that equipment is used for its intended purpose and with proper technique.",
+        "ans": true,
+        "feedback": "Prohibiting unsupervised use and maintaining constant supervision ensures equipment is used as intended and with proper technique."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Because the **statute of limitations** varies across states and countries, **injury report forms** should be maintained indefinitely or after consulting a legal authority.",
+        "targets": [
+          "statute of limitations",
+          "injury report forms"
+        ],
+        "optionsBank": [
+          "statute of limitations",
+          "injury report forms",
+          "liability insurance",
+          "warning labels",
+          "scope of practice"
+        ],
+        "hint": "Connect the legal filing window to the specific incident documentation."
+      },
+      {
+        "id": 2,
+        "statement": "A contractual promise in which an insurer defends and indemnifies the insured up to defined limits in exchange for a premium is called **liability insurance**, which staff should purchase especially if not covered under the **facility policy**.",
+        "targets": [
+          "liability insurance",
+          "facility policy"
+        ],
+        "optionsBank": [
+          "liability insurance",
+          "facility policy",
+          "informed consent",
+          "release agreement",
+          "proximate cause"
+        ],
+        "hint": "Identify the insurance contract and the employer coverage gap."
+      },
+      {
+        "id": 3,
+        "statement": "Manufacturer liability in **product liability** cases depends on whether the equipment was altered from its original sold condition and whether it is used as **intended** by the manufacturer.",
+        "targets": [
+          "product liability",
+          "intended"
+        ],
+        "optionsBank": [
+          "product liability",
+          "intended",
+          "negligence",
+          "optional",
+          "supervised"
+        ],
+        "hint": "Recall the legal doctrine governing equipment defects and proper usage."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how a strength and conditioning professional can become a codefendant in a product liability lawsuit and list the three operational steps to prevent equipment-related injuries.",
+        "model": "Even though S&C professionals do not manufacture or sell equipment, altering equipment from its original sold condition or allowing it to be used in an unintended manner can void manufacturer/seller liability and shift legal responsibility to the professional as a codefendant. To prevent injuries and liability: (1) apply all manufacturer warning labels in plain view, (2) continually inspect new and existing equipment—replacing damaged new gear, removing broken gear, or affixing a 'do not use' sign if too large to move, and (3) prohibit unsupervised use through constant supervision.",
+        "criteria": [
+          "Explains the two product liability triggers (altering original condition and unintended use)",
+          "Includes applying warning labels in plain view",
+          "Includes continual inspection, immediate reporting of damaged new gear, and removal or 'do not use' signage",
+          "Includes prohibiting unsupervised equipment use via constant supervision"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Define liability insurance and explain why reliable record keeping—especially of injury report forms—is critical to facility risk management.",
+        "model": "Liability insurance is a contractual promise by which the insurer agrees to defend and indemnify the insured, up to defined limits, from defined liability risks at the insurer's cost in exchange for a premium. Reliable record keeping of maintenance, safety procedures, waivers, medical clearances, credentials, and injury reports provides essential legal documentation. Because the statute of limitations varies across states and countries, injury report forms should be retained indefinitely so records remain available if litigation is filed years later.",
+        "criteria": [
+          "Accurately defines liability insurance (defend, indemnify, limits, premium)",
+          "Lists key facility records (maintenance, waivers, clearances, credentials, injury reports)",
+          "Explains indefinite retention of injury reports due to varying statutes of limitations"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why might a strength and conditioning director require athletes to sign and date a copy of the facility rules and guidelines before using the facility?",
+        "opts": [
+          "To replace preparticipation medical clearance",
+          "To reduce the possibility of claims that athletes did not know the repercussions of aberrant behavior",
+          "To transfer liability insurance premiums to the athletes",
+          "To satisfy Standard 9.1 supplement requirements"
+        ],
+        "correct": 1,
+        "rationale": "Having athletes sign and date a copy of the facility rules and guidelines acknowledges understanding and reduces claims that they did not know the repercussions of aberrant behavior."
+      },
+      {
+        "id": 2,
+        "q": "What does The Inter-Association Task Force for Preventing Sudden Death in Collegiate Conditioning Sessions recommend regarding the use of exercise and conditioning as punishment?",
+        "opts": [
+          "Extra sprints are recommended on the first offense",
+          "Conditioning may be used as punishment if music is below 90 decibels",
+          "No additional physical burden that would increase the physical risk of injury or sudden death should be placed on the athlete under any circumstance",
+          "Punishment drills are permitted only during the preseason"
+        ],
+        "correct": 2,
+        "rationale": "Section 24.4 discourages using exercise/conditioning as punishment and quotes the Inter-Association Task Force: 'no additional physical burden that would increase the physical risk of injury or sudden death should be placed on the athlete under any circumstance.'"
+      },
+      {
+        "id": 3,
+        "q": "In the textbook's progressive five-tier penalty system, what is the disciplinary action for a SECOND offense?",
+        "opts": [
+          "Verbal warning only",
+          "Dismissal from the facility for one day, staff documentation, correspondence with the sport coach, and reminder of third-offense penalty",
+          "Dismissal from the facility for one week",
+          "Permanent dismissal from the facility"
+        ],
+        "correct": 1,
+        "rationale": "In the five-tier penalty system, a second offense results in dismissal from the facility for one day, documentation by the staff member, correspondence with the athlete's sport coach, and a reminder of the third-offense penalty."
+      },
+      {
+        "id": 4,
+        "q": "At which offense level in the five-tier penalty system is correspondence with BOTH the athlete's sport coach AND the athletic director first required?",
+        "opts": [
+          "Second offense",
+          "Third offense",
+          "Fourth offense",
+          "First offense"
+        ],
+        "correct": 2,
+        "rationale": "Second and third offenses involve correspondence with the sport coach; starting at the fourth offense (dismissal for the remainder of the year) and continuing at the fifth offense (permanent dismissal), correspondence includes both the sport coach and the athletic director."
+      },
+      {
+        "id": 5,
+        "q": "According to Standard 9.1 of Strength and Conditioning Professional Standards and Guidelines, which substances may be recommended or provided by an S&C professional?",
+        "opts": [
+          "Any over-the-counter supplement for athletes of any age",
+          "Only substances that are lawful and scientifically proven to be beneficial, or at least not harmful, and only to individuals age 18 or above",
+          "Any ergogenic aid requested by a varsity head coach",
+          "Controlled substances if cleared by an athletic trainer"
+        ],
+        "correct": 1,
+        "rationale": "Standard 9.1 prohibits prescribing, recommending, or providing illegal, prohibited, or harmful drugs, controlled substances, or supplements, and permits recommending/providing only lawful, scientifically proven beneficial (or at least not harmful) substances—and only to individuals age 18 or above."
+      },
+      {
+        "id": 6,
+        "q": "Under Standard 9.1, what is the minimum age of an individual to whom a strength and conditioning professional may recommend or provide a lawful, scientifically supported supplement?",
+        "opts": [
+          "Age 14",
+          "Age 16",
+          "Age 18",
+          "Age 21"
+        ],
+        "correct": 2,
+        "rationale": "Standard 9.1 explicitly restricts recommending or providing lawful, scientifically supported (or at least not harmful) substances to individuals age 18 or above."
+      },
+      {
+        "id": 7,
+        "q": "Who is it recommended that strength and conditioning professionals consult on matters regarding nutritional supplements?",
+        "opts": [
+          "A sports nutritionist or dietitian",
+          "A facility architect",
+          "A supplement sales representative",
+          "A city planning official"
+        ],
+        "correct": 0,
+        "rationale": "Section 24.4 explicitly recommends that strength and conditioning professionals consult with a sports nutritionist or dietitian on matters regarding nutritional supplements."
+      },
+      {
+        "id": 8,
+        "q": "Why must strength and conditioning professionals stay up to date on regulations from organizations such as the NCAA, USOC, MLB, NBA, NFL, and NHL?",
+        "opts": [
+          "Because all sport governing bodies use the exact same banned-substance list",
+          "Because rules and regulations regarding supplements and banned substances differ between sport governing bodies",
+          "Because governing bodies issue facility floor plans",
+          "Because those leagues provide personal liability insurance to all coaches"
+        ],
+        "correct": 1,
+        "rationale": "Section 24.4 notes that rules and regulations may differ between various sport governing bodies (e.g., NCAA, USOC, MLB, NBA, NFL, NHL), making it the professional's responsibility to stay current."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which elements are part of the progressive five-tier penalty system described in Section 24.4? (Select all that apply)",
+        "opts": [
+          "First offense: verbal warning, rule explanation, and reminder of second-offense penalty",
+          "Third offense: dismissal for one week, documentation, and sport coach correspondence",
+          "Fourth offense: dismissal for the remainder of the year with sport coach and athletic director correspondence",
+          "Fifth offense: permanent dismissal with sport coach and athletic director correspondence",
+          "Automatic extra conditioning sprints for every offense"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Tiers 1–5 progress from verbal warning to 1-day, 1-week, remainder-of-year, and permanent dismissal; exercise/conditioning as punishment is explicitly discouraged."
+      },
+      {
+        "id": 2,
+        "q": "Under Standard 9.1, which substances must strength and conditioning professionals NEVER prescribe, recommend, or provide for any purpose? (Select all that apply)",
+        "opts": [
+          "Illegal drugs or controlled substances",
+          "Prohibited substances",
+          "Harmful supplements",
+          "Lawful, scientifically proven beneficial supplements to adults age 18 or older"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Standard 9.1 forbids prescribing, recommending, or providing illegal, prohibited, or harmful drugs, controlled substances, or supplements; lawful, scientifically proven beneficial (or at least not harmful) substances may be recommended/provided only to individuals age 18 or above."
+      },
+      {
+        "id": 3,
+        "q": "Which sport governing bodies are explicitly mentioned in Section 24.4 as having potentially different supplement and banned-substance rules? (Select all that apply)",
+        "opts": [
+          "National Collegiate Athletic Association (NCAA)",
+          "United States Olympic Committee (USOC)",
+          "Major League Baseball (MLB) and National Basketball Association (NBA)",
+          "National Football League (NFL) and National Hockey League (NHL)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All six governing bodies—NCAA, USOC, MLB, NBA, NFL, and NHL—are explicitly listed in Section 24.4."
+      },
+      {
+        "id": 4,
+        "q": "Which best practices apply to enforcing facility discipline? (Select all that apply)",
+        "opts": [
+          "Establishing the penalty policy with full support of the athletic director and sport coaches",
+          "Posting, documenting, and levying disciplinary actions in proportion to the offense",
+          "Having athletes sign and date a copy of facility rules before use",
+          "Placing additional physical conditioning burdens on athletes as punishment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Facility rules should be signed/dated, posted, documented, proportional, and backed by the athletic director and sport coaches; conditioning as punishment is discouraged."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Using exercise and conditioning activities as punishment is encouraged in collegiate strength and conditioning facilities.",
+        "ans": false,
+        "feedback": "Section 24.4 discourages using exercise and conditioning as punishment and cites the Inter-Association Task Force recommendation against placing any additional physical burden that increases risk of injury or sudden death."
+      },
+      {
+        "id": 2,
+        "q": "Strength and conditioning staff typically do not have to pursue disciplinary actions past the first or second offense because most sport coaches want to handle the situation.",
+        "ans": true,
+        "feedback": "Section 24.4 notes that S&C staff typically do not have to pursue penalties past the first or second offense because most sport coaches step in to handle it."
+      },
+      {
+        "id": 3,
+        "q": "Under Standard 9.1, a strength and conditioning professional may recommend a lawful, scientifically proven supplement to a 16-year-old high school athlete.",
+        "ans": false,
+        "feedback": "Standard 9.1 permits recommending or providing lawful, scientifically supported (or at least not harmful) substances ONLY to individuals age 18 or above."
+      },
+      {
+        "id": 4,
+        "q": "Disciplinary policies should be established with the full support and involvement of the athletic director and all sport coaches.",
+        "ans": true,
+        "feedback": "Section 24.4 explicitly states that the tiered penalty policy must be established with the full support and involvement of the athletic director and all sport coaches."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "To prevent claims of ignorance, athletes may be required to **sign and date** facility rules before use, and disciplinary actions must be levied in **proportion** to the offense.",
+        "targets": [
+          "sign and date",
+          "proportion"
+        ],
+        "optionsBank": [
+          "sign and date",
+          "proportion",
+          "conditioning",
+          "isolation",
+          "supplementation"
+        ],
+        "hint": "Recall how rule acknowledgment is documented and how penalties are scaled."
+      },
+      {
+        "id": 2,
+        "statement": "Under **Standard 9.1**, lawful and scientifically proven beneficial substances may only be recommended or provided to individuals age **18** or above.",
+        "targets": [
+          "Standard 9.1",
+          "18"
+        ],
+        "optionsBank": [
+          "Standard 9.1",
+          "18",
+          "Standard 1.1",
+          "16",
+          "21"
+        ],
+        "hint": "Match the NSCA ethical standard on supplements with its minimum age threshold."
+      },
+      {
+        "id": 3,
+        "statement": "Because **governing bodies** have differing banned-substance rules, strength and conditioning professionals are advised to consult with a **sports nutritionist** or dietitian on supplement matters.",
+        "targets": [
+          "governing bodies",
+          "sports nutritionist"
+        ],
+        "optionsBank": [
+          "governing bodies",
+          "sports nutritionist",
+          "architect",
+          "contractor",
+          "athletic director"
+        ],
+        "hint": "Identify who sets league rules and which specialist to consult on nutrition."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A sport coach asks the strength and conditioning director to punish a late athlete with extra high-intensity conditioning sprints. How should the director respond based on Section 24.4?",
+        "model": "The director should decline to use exercise or conditioning as punishment. Per Section 24.4 and the Inter-Association Task Force for Preventing Sudden Death in Collegiate Conditioning Sessions, no additional physical burden that would increase the physical risk of injury or sudden death should be placed on an athlete under any circumstance. Instead, the director should apply the posted, documented, proportional five-tier penalty system (starting with a verbal warning on a first offense, or progressive facility dismissals with coach/AD communication on repeat offenses).",
+        "criteria": [
+          "Refuses conditioning/exercise as punishment",
+          "Cites the Inter-Association Task Force rule against additional physical burdens that increase injury or sudden death risk",
+          "Recommends using the posted, documented, proportional tiered penalty system"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline the ethical and regulatory boundaries established by Standard 9.1 for strength and conditioning professionals regarding supplements and ergogenic aids.",
+        "model": "Under Standard 9.1 of Strength and Conditioning Professional Standards and Guidelines, professionals must never prescribe, recommend, or provide illegal, prohibited, or harmful drugs, controlled substances, or supplements for any purpose (including performance, conditioning, or physique). Only lawful substances scientifically proven to be beneficial—or at least not harmful—may be recommended or provided, and strictly to individuals age 18 or older. Professionals must also stay current on differing governing-body rules (e.g., NCAA, USOC, MLB, NBA, NFL, NHL) and consult a sports nutritionist or dietitian.",
+        "criteria": [
+          "Prohibits illegal, prohibited, or harmful drugs, controlled substances, and supplements",
+          "Requires substances to be lawful and scientifically proven beneficial (or at least not harmful)",
+          "States the age 18 or above restriction",
+          "Notes differing governing-body rules and consulting a sports nutritionist or dietitian"
+        ]
+      }
+    ]
+  }
+}

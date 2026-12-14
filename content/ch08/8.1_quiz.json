@@ -1,0 +1,537 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 8.1, which combination of elements best defines an athlete?",
+        "opts": [
+          "Someone engaging in social comparison involving psychomotor skill or physical prowess in an institutionalized setting under public scrutiny",
+          "Any individual who performs daily aerobic exercise for personal health and cardiovascular conditioning",
+          "A competitor who avoids rule-bound environments in favor of recreational self-paced activity",
+          "A professional performer whose income depends exclusively on endurance competitions"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 defines an athlete as someone who engages in a social comparison (competition) involving psychomotor skill or physical prowess (or both) in an institutionalized setting, typically under public scrutiny or evaluation."
+      },
+      {
+        "id": 2,
+        "q": "What does athletic competition inherently place on the line for a competitor?",
+        "opts": [
+          "Only muscular endurance and aerobic capacity",
+          "Ego and self-esteem in a rule-bound setting",
+          "Strictly financial compensation and contract status",
+          "Long-term joint range of motion"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.1 states that the essence of athletic competition involves comparing oneself to others and putting ego and self-esteem on the line in a setting bound by rules and regulations."
+      },
+      {
+        "id": 3,
+        "q": "Which phrase characterizes the psychologically well-prepared athlete in Section 8.1?",
+        "opts": [
+          "Maximum emotional arousal regardless of task demands",
+          "Efficiency of thought and behavior",
+          "Complete elimination of rules and regulations",
+          "Constant evaluation of audience reactions"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.1 explicitly states that the psychologically well-prepared athlete is characterized by efficiency of thought and behavior."
+      },
+      {
+        "id": 4,
+        "q": "Physical efficiency in skilled performance is described in Section 8.1 as actions that are:",
+        "opts": [
+          "Slow and maximally tense",
+          "Fluid and graceful",
+          "Unpredictable and improvised",
+          "Isolated from cognitive processing"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.1 notes that efficiency is typically associated with skilled performance when actions are fluid and graceful, and extends this concept to psychological activity."
+      },
+      {
+        "id": 5,
+        "q": "Which type of attentional focus does a psychologically efficient athlete adopt?",
+        "opts": [
+          "Task-relevant focus",
+          "Task-irrelevant processing",
+          "Audience-centered evaluation",
+          "Catastrophic outcome projection"
+        ],
+        "correct": 0,
+        "rationale": "An efficient athlete adopts a task-relevant focus, avoiding wasted attention on task-irrelevant processing."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is cited in Section 8.1 as an example of task-irrelevant processing?",
+        "opts": [
+          "Executing fluid psychomotor skills",
+          "Managing physical resources during competition",
+          "Thinking about a critical audience or coach",
+          "Following institutionalized rules and regulations"
+        ],
+        "correct": 2,
+        "rationale": "Section 8.1 lists worrying, catastrophizing, and thinking about other things such as a critical audience or coach as examples of task-irrelevant processing."
+      },
+      {
+        "id": 7,
+        "q": "Why does Section 8.1 compare psychological efficiency to skilled physical movement?",
+        "opts": [
+          "Both depend on avoiding wasted effort—graceful motor actions physically and task-relevant focus mentally",
+          "Both require athletes to ignore all rules and regulations during competition",
+          "Both are innate traits that cannot be practiced or improved",
+          "Both rely exclusively on anaerobic energy pathways"
+        ],
+        "correct": 0,
+        "rationale": "Efficiency in skilled physical performance produces fluid, graceful actions, and extending that concept to psychological activity means maintaining a task-relevant focus without wasting attention on task-irrelevant processing."
+      },
+      {
+        "id": 8,
+        "q": "What is the primary competitive mechanism described by the term 'social comparison' in Section 8.1?",
+        "opts": [
+          "Comparing one's training log against past personal averages in private",
+          "Comparing oneself to others in an institutionalized, rule-bound setting under public evaluation",
+          "Discussing psychological theories with teammates after practice",
+          "Evaluating equipment specifications before a strength test"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.1 defines social comparison as competition—comparing oneself to others in a rule-bound, institutionalized setting typically under public scrutiny or evaluation."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which elements are part of the Section 8.1 definition of an athlete? (Select all that apply)",
+        "opts": [
+          "Engages in social comparison (competition)",
+          "Involves psychomotor skill, physical prowess, or both",
+          "Occurs in an institutionalized setting bound by rules and regulations",
+          "Typically takes place under public scrutiny or evaluation",
+          "Requires complete absence of ego or self-esteem involvement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.1 defines an athlete as someone engaging in social comparison (competition) involving psychomotor skill or physical prowess (or both) in an institutionalized, rule-bound setting under public scrutiny or evaluation, where ego and self-esteem are on the line."
+      },
+      {
+        "id": 2,
+        "q": "Which examples of task-irrelevant processing are explicitly mentioned in Section 8.1? (Select all that apply)",
+        "opts": [
+          "Worrying",
+          "Catastrophizing",
+          "Thinking about a critical audience or coach",
+          "Adopting a task-relevant focus",
+          "Executing fluid and graceful actions"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 8.1 explicitly identifies worrying, catastrophizing, and thinking about other things such as a critical audience or coach as task-irrelevant processing."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe psychological efficiency in Section 8.1? (Select all that apply)",
+        "opts": [
+          "It characterizes the psychologically well-prepared athlete",
+          "It parallels fluid and graceful physical skill efficiency",
+          "It involves adopting a task-relevant focus",
+          "It encourages dividing attention between movement cues and a critical audience"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Psychological efficiency characterizes the well-prepared athlete, parallels fluid and graceful physical efficiency, and relies on a task-relevant focus rather than dividing attention onto distractions."
+      },
+      {
+        "id": 4,
+        "q": "What is placed on the line during rule-bound athletic competition according to Section 8.1? (Select all that apply)",
+        "opts": [
+          "Ego",
+          "Self-esteem",
+          "Performance under public evaluation",
+          "Immunity from social comparison"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 8.1 explains that athletic competition involves comparing oneself to others under public scrutiny or evaluation and putting ego and self-esteem on the line."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An athlete's competition takes place in an institutionalized setting bound by rules and regulations, typically under public scrutiny or evaluation.",
+        "ans": true,
+        "feedback": "Section 8.1 explicitly describes athletic competition as social comparison in an institutionalized, rule-bound setting typically under public scrutiny or evaluation."
+      },
+      {
+        "id": 2,
+        "q": "Efficiency in Section 8.1 applies strictly to physical movement and cannot be extended to psychological activity.",
+        "ans": false,
+        "feedback": "Section 8.1 states that while efficiency is typically associated with fluid and graceful physical performance, the concept can also be extended to psychological activity."
+      },
+      {
+        "id": 3,
+        "q": "Worrying and catastrophizing are examples of task-irrelevant processing that waste an athlete's attention.",
+        "ans": true,
+        "feedback": "Section 8.1 identifies worrying, catastrophizing, and thinking about a critical audience or coach as task-irrelevant processing that an efficient athlete avoids."
+      },
+      {
+        "id": 4,
+        "q": "Athletic competition insulates a competitor's ego and self-esteem from social comparison.",
+        "ans": false,
+        "feedback": "Section 8.1 states that the essence of athletic competition involves comparing oneself to others and putting ego and self-esteem on the line."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "An athlete engages in a **social comparison** involving **psychomotor skill** or physical prowess in an institutionalized setting under public scrutiny.",
+        "targets": [
+          "social comparison",
+          "psychomotor skill"
+        ],
+        "optionsBank": [
+          "social comparison",
+          "psychomotor skill",
+          "catastrophizing",
+          "sports medicine",
+          "physical resources"
+        ],
+        "hint": "Recall the opening definition of an athlete and the nature of competition."
+      },
+      {
+        "id": 2,
+        "statement": "The essence of athletic competition involves putting **ego** and **self-esteem** on the line in a setting bound by rules and regulations.",
+        "targets": [
+          "ego",
+          "self-esteem"
+        ],
+        "optionsBank": [
+          "ego",
+          "self-esteem",
+          "fluidity",
+          "cognitions",
+          "tactical skills"
+        ],
+        "hint": "Identify the two personal psychological stakes mentioned in Section 8.1."
+      },
+      {
+        "id": 3,
+        "statement": "An efficient athlete adopts a **task-relevant** focus rather than wasting attention on **task-irrelevant** processing such as worrying or catastrophizing.",
+        "targets": [
+          "task-relevant",
+          "task-irrelevant"
+        ],
+        "optionsBank": [
+          "task-relevant",
+          "task-irrelevant",
+          "institutionalized",
+          "tactical",
+          "physical"
+        ],
+        "hint": "Contrast productive attentional focus with distracting mental processing."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate sprinter tells you she feels anxious before major meets because she keeps picturing the crowd and her head coach judging her start. Using Section 8.1, explain what is happening psychologically and what defines a psychologically well-prepared athlete.",
+        "model": "According to Section 8.1, athletic competition is a social comparison in an institutionalized, rule-bound setting under public scrutiny, which puts the sprinter's ego and self-esteem on the line. By dwelling on a critical audience or coach, she is engaging in task-irrelevant processing that wastes attention. A psychologically well-prepared athlete demonstrates efficiency of thought and behavior—paralleling fluid, graceful physical skill—by adopting a task-relevant focus instead of worrying, catastrophizing, or attending to external critics.",
+        "criteria": [
+          "Identifies competition as social comparison under public scrutiny putting ego and self-esteem on the line",
+          "Classifies thinking about a critical audience/coach (and worrying/catastrophizing) as task-irrelevant processing",
+          "Defines psychological preparedness as efficiency of thought and behavior using a task-relevant focus"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how Section 8.1 extends the concept of physical efficiency to psychological activity in sport.",
+        "model": "In physical performance, efficiency is associated with skilled movement in which actions are fluid and graceful. Section 8.1 extends this concept to psychological activity by defining the psychologically well-prepared athlete through efficiency of thought and behavior: maintaining a task-relevant focus rather than wasting attentional capacity on task-irrelevant processing such as worrying, catastrophizing, or thinking about a critical audience or coach.",
+        "criteria": [
+          "Describes physical efficiency as fluid and graceful skilled performance",
+          "Connects psychological efficiency to efficiency of thought and behavior",
+          "Contrasts task-relevant focus with task-irrelevant processing"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which two foundational domains does sport psychology draw upon according to Section 8.1?",
+        "opts": [
+          "Constructs of exercise science and psychological principles",
+          "Pharmacological intervention and surgical orthopedics",
+          "Financial management and facility architecture",
+          "Clinical psychiatry and nutritional biochemistry only"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 defines sport psychology as a multifaceted discipline drawing on constructs of exercise science and psychological principles."
+      },
+      {
+        "id": 2,
+        "q": "Within what broader academic and clinical field is sport psychology typically classified in Section 8.1?",
+        "opts": [
+          "Sports medicine",
+          "Exercise endocrinology",
+          "Organizational sociology",
+          "Physical therapy administration"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 states that sport psychology is typically classified as a scientific field of study within sports medicine."
+      },
+      {
+        "id": 3,
+        "q": "What are the two internal processes whose influence on movement sport psychology seeks to understand?",
+        "opts": [
+          "Behavioral processes and cognitions",
+          "Tendon stiffness and bone remodeling",
+          "Hormonal clearance and plasma volume shifts",
+          "Cardiac output and stroke volume"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 states that sport psychology seeks to understand the influence of behavioral processes and cognitions on movement."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following is NOT one of the three major goals of sport psychology listed in Section 8.1?",
+        "opts": [
+          "Measuring psychological phenomena",
+          "Investigating relationships between psychological variables and performance",
+          "Applying theoretical knowledge to improve athletic performance",
+          "Eliminating the need for physical, technical, and tactical training"
+        ],
+        "correct": 3,
+        "rationale": "Section 8.1 lists measuring psychological phenomena, investigating relationships between psychological variables and performance, and applying theoretical knowledge to improve athletic performance as the three major goals; mental skills complement rather than replace physical, technical, and tactical skills."
+      },
+      {
+        "id": 5,
+        "q": "According to Section 8.1, how does awareness of sport psychology principles help athletes produce more effective performances?",
+        "opts": [
+          "By allowing athletes to better manage their physical resources",
+          "By replacing all weight room and field conditioning",
+          "By guaranteeing that mental skills develop automatically without practice",
+          "By removing public evaluation from competition"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 states that by applying information gained through awareness of sport psychology principles, athletes can better manage their physical resources, producing more effective performances."
+      },
+      {
+        "id": 6,
+        "q": "What misconception do athletes often hold when they arrive in a training environment with solid mental skills?",
+        "opts": [
+          "They often feel the skills 'just happen' with little understanding of how they evolved or how to best use them",
+          "They believe mental skills can only be learned in a classroom, never on a field",
+          "They assume mental skills are completely unrelated to physical or tactical skills",
+          "They think measuring psychological phenomena is impossible"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 notes that many athletes come to training with some solid mental skills already in their repertoire, but this often seems to 'just happen' with little understanding of how they evolved or how to best use them."
+      },
+      {
+        "id": 7,
+        "q": "With which three other skill domains must mental skills be interrelated according to Section 8.1?",
+        "opts": [
+          "Physical, technical, and tactical skills",
+          "Nutritional, financial, and academic skills",
+          "Surgical, pharmacological, and diagnostic skills",
+          "Administrative, legal, and marketing skills"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 emphasizes understanding the interrelationships not only between mental skills themselves, but between mental skills and the physical, technical, and tactical skills developed in the weight room and on the practice field."
+      },
+      {
+        "id": 8,
+        "q": "Which four-step sequence is required for mental skills to be truly effective, just like physical, technical, and tactical constructs?",
+        "opts": [
+          "Taught, practiced, integrated into performance, and evaluated for effectiveness",
+          "Ignored, assumed, isolated, and tested only after retirement",
+          "Memorized, written once, avoided in the weight room, and left unmeasured",
+          "Assessed once, separated from practice, and left to chance"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.1 concludes that mental skills need to be taught, practiced, integrated into performance, and evaluated for effectiveness."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are the three major goals of sport psychology identified in Section 8.1? (Select all that apply)",
+        "opts": [
+          "Measuring psychological phenomena",
+          "Investigating the relationships between psychological variables and performance",
+          "Applying theoretical knowledge to improve athletic performance",
+          "Replacing physical conditioning with mental imagery alone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 8.1 explicitly lists three major goals: measuring psychological phenomena, investigating the relationships between psychological variables and performance, and applying theoretical knowledge to improve athletic performance."
+      },
+      {
+        "id": 2,
+        "q": "Which steps are required for mental skills to become truly effective in the performance setting? (Select all that apply)",
+        "opts": [
+          "Taught",
+          "Practiced",
+          "Integrated into performance",
+          "Evaluated for effectiveness",
+          "Left to 'just happen' without coaching"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.1 states that mental skills can be truly effective only if they are understood, practiced, and applied, and specifically that they need to be taught, practiced, integrated into performance, and evaluated for effectiveness."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately reflect the role and relationships of mental skills in Section 8.1? (Select all that apply)",
+        "opts": [
+          "Mental skills are interrelated with one another",
+          "Mental skills are interrelated with physical, technical, and tactical skills",
+          "They are relevant both in the weight room and on the practice field",
+          "Awareness of sport psychology principles helps athletes better manage physical resources"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements directly reflect Section 8.1's framework connecting mental skills to each other and to physical, technical, and tactical skills in the weight room and on the practice field, aiding physical resource management."
+      },
+      {
+        "id": 4,
+        "q": "Which descriptors accurately characterize sport psychology in Section 8.1? (Select all that apply)",
+        "opts": [
+          "A multifaceted discipline",
+          "Draws on constructs of exercise science and psychological principles",
+          "Classified as a scientific field of study within sports medicine",
+          "Examines the influence of behavioral processes and cognitions on movement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.1 describes sport psychology using every one of these characteristics."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Sport psychology is classified as a scientific field of study within sports medicine.",
+        "ans": true,
+        "feedback": "Section 8.1 explicitly states that sport psychology is typically classified as a scientific field of study within sports medicine."
+      },
+      {
+        "id": 2,
+        "q": "Because many athletes arrive with natural mental skills in their repertoire, those skills do not need to be taught or practiced systematically.",
+        "ans": false,
+        "feedback": "Section 8.1 warns that although some athletes have mental skills that seem to 'just happen,' mental skills can be truly effective only if understood, practiced, applied, taught, integrated into performance, and evaluated for effectiveness."
+      },
+      {
+        "id": 3,
+        "q": "Applying sport psychology principles helps athletes better manage their physical resources to produce more effective performances.",
+        "ans": true,
+        "feedback": "Section 8.1 states that awareness and application of sport psychology principles allow athletes to better manage their physical resources for more effective performances."
+      },
+      {
+        "id": 4,
+        "q": "Mental skills exist independently of the physical, technical, and tactical skills developed in the weight room and on the practice field.",
+        "ans": false,
+        "feedback": "Section 8.1 emphasizes understanding the interrelationships between mental skills themselves and between mental skills and the physical, technical, and tactical skills developed in the weight room and on the practice field."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Sport psychology draws on constructs of **exercise science** and **psychological principles** to understand how behavioral processes and cognitions influence movement.",
+        "targets": [
+          "exercise science",
+          "psychological principles"
+        ],
+        "optionsBank": [
+          "exercise science",
+          "psychological principles",
+          "social comparison",
+          "catastrophizing",
+          "rules and regulations"
+        ],
+        "hint": "Recall the two foundational domains combined in the definition of sport psychology."
+      },
+      {
+        "id": 2,
+        "statement": "Sport psychology is classified within **sports medicine** and helps athletes better manage their **physical resources** for more effective performances.",
+        "targets": [
+          "sports medicine",
+          "physical resources"
+        ],
+        "optionsBank": [
+          "sports medicine",
+          "physical resources",
+          "task-irrelevant processing",
+          "public scrutiny",
+          "ego"
+        ],
+        "hint": "Identify the parent scientific field and what athletes manage more effectively."
+      },
+      {
+        "id": 3,
+        "statement": "Like physical, technical, and tactical constructs, mental skills must be **taught**, **practiced**, integrated into performance, and evaluated for effectiveness.",
+        "targets": [
+          "taught",
+          "practiced"
+        ],
+        "optionsBank": [
+          "taught",
+          "practiced",
+          "catastrophized",
+          "ignored",
+          "improvised"
+        ],
+        "hint": "Recall the first two steps of the deliberate mental skills training cycle."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A head coach says, 'Good athletes just naturally have mental toughness—you cannot coach it, and it has nothing to do with weight room training.' Refute this statement using Section 8.1.",
+        "model": "Section 8.1 directly refutes this view: although some athletes arrive with mental skills that seem to 'just happen,' they often lack understanding of how those skills evolved or how to use them consistently. Mental skills are interrelated both with one another and with the physical, technical, and tactical skills developed in the weight room and on the practice field. To be truly effective, mental skills must be understood, practiced, and applied—specifically taught, practiced, integrated into performance, and evaluated for effectiveness.",
+        "criteria": [
+          "Addresses the 'just happen' misconception regarding existing mental skills",
+          "Explains interrelationships with physical, technical, and tactical skills in the weight room and on the field",
+          "States the four-step requirement: taught, practiced, integrated into performance, and evaluated for effectiveness"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "State the three major goals of sport psychology from Section 8.1 and explain how they support athletic performance.",
+        "model": "Classified within sports medicine, sport psychology has three major goals: (1) measuring psychological phenomena, (2) investigating the relationships between psychological variables and performance, and (3) applying theoretical knowledge to improve athletic performance. Together, these goals reveal how behavioral processes and cognitions influence movement and enable athletes to better manage their physical resources for more effective performances.",
+        "criteria": [
+          "Lists all three major goals accurately (measure, investigate relationships, apply knowledge)",
+          "References behavioral processes and cognitions influencing movement",
+          "Connects application to better management of physical resources and improved performance"
+        ]
+      }
+    ]
+  }
+}

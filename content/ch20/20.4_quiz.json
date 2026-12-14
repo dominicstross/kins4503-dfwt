@@ -1,0 +1,1057 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which four sport seasons typically divide a year-round aerobic endurance training program?",
+        "opts": [
+          "Preparatory, competitive, transition, and peaking",
+          "Off-season (base training), preseason, in-season (competition), and postseason (active rest)",
+          "Hypertrophy, basic strength, power, and active recovery",
+          "General conditioning, lactate threshold, interval peaking, and detraining"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 states that the training year is typically divided into the off-season (base training), preseason, in-season (sport competition), and postseason (active rest). The other options use terminology from resistance periodization or non-textbook models."
+      },
+      {
+        "id": 2,
+        "q": "What is the primary objective during the off-season (base training) phase of an aerobic endurance program?",
+        "opts": [
+          "Maintain factors important to aerobic endurance performance",
+          "Develop a sound conditioning base of cardiorespiratory fitness",
+          "Maximize peak race velocity through high-intensity intervals",
+          "Rehabilitate injuries incurred during the competitive season"
+        ],
+        "correct": 1,
+        "rationale": "Table 20.5 and the text specify that the priority in off-season (base training) is to develop a sound conditioning base of cardiorespiratory fitness. Maintaining performance factors is the in-season objective, and injury rehabilitation is a postseason focus."
+      },
+      {
+        "id": 3,
+        "q": "According to Table 20.5, what is the typical weekly training frequency during the off-season (base training) phase?",
+        "opts": [
+          "1–2 sessions per week",
+          "3–4 sessions per week",
+          "5–6 sessions per week",
+          "7–10 sessions per week"
+        ],
+        "correct": 2,
+        "rationale": "Table 20.5 lists a typical frequency of 5–6 sessions per week for the off-season (base training) phase."
+      },
+      {
+        "id": 4,
+        "q": "How are workout duration and exercise intensity initially structured at the start of the off-season?",
+        "opts": [
+          "Short duration and high intensity",
+          "Long duration and low intensity",
+          "Moderate duration and maximal intensity",
+          "Short duration and low intensity"
+        ],
+        "correct": 1,
+        "rationale": "The text states that initially, the off-season training program should be composed of long-duration and low-intensity workouts."
+      },
+      {
+        "id": 5,
+        "q": "As the off-season progresses, what is the maximum recommended weekly increase in training duration?",
+        "opts": [
+          "No more than 1% to 3% per week",
+          "No more than 5% to 10% per week",
+          "No more than 15% to 20% per week",
+          "No more than 25% to 30% per week"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 specifies that increases in training duration during the off-season should not be more than 5% to 10% per week."
+      },
+      {
+        "id": 6,
+        "q": "What can occur if training duration is increased too rapidly during the off-season?",
+        "opts": [
+          "Immediate peaking of maximal aerobic capacity",
+          "Decreases in aerobic endurance performance",
+          "Accelerated conversion of Type I to Type IIx muscle fibers",
+          "Elimination of the need for a preseason phase"
+        ],
+        "correct": 1,
+        "rationale": "The textbook explicitly notes that increasing the training duration too much can actually lead to decreases in aerobic endurance performance."
+      },
+      {
+        "id": 7,
+        "q": "When should periodic increases in exercise intensity be introduced during the off-season?",
+        "opts": [
+          "Every single week regardless of fatigue status",
+          "Only after the athlete has adapted to the training stimulus and requires additional overload",
+          "Only during the final week before the postseason",
+          "Immediately on day one of base training"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 explains that periodic increases in exercise intensity occur when an athlete has adapted to the training stimulus and requires additional overload for continued improvements."
+      },
+      {
+        "id": 8,
+        "q": "According to Table 20.5, how are duration and intensity generally characterized for the off-season phase?",
+        "opts": [
+          "Short duration and high intensity",
+          "Long duration and low to moderate intensity",
+          "Moderate duration and maximal intensity",
+          "Variable duration and race-pace intensity"
+        ],
+        "correct": 1,
+        "rationale": "Table 20.5 lists Duration as 'Long' and Intensity as 'Low to moderate' for the off-season (base training) phase."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following describe the initial and progressive structure of off-season (base training)? (Select all that apply)",
+        "opts": [
+          "Initially composed of long-duration and low-intensity workouts",
+          "Weekly duration increases should not exceed 5% to 10%",
+          "Typical training frequency is 5–6 sessions per week",
+          "Intensity is set exclusively above maximal lactate steady state from week 1"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Off-season training begins with long-duration, low-intensity workouts (5–6 sessions/week per Table 20.5) and limits weekly duration increases to 5%–10%. Maximal-intensity work is not the focus of initial base training."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately reflect the rationale for dividing a year-round aerobic endurance program into sport seasons? (Select all that apply)",
+        "opts": [
+          "It applies program design variables and training types systematically across the year",
+          "Each season has specific goals and objectives",
+          "It is designed to improve performance gradually and progressively",
+          "It eliminates the need to monitor individual athlete adaptations"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 20.4 states that dividing the training year into sport seasons applies program design variables and training types to create a yearly program with specific goals and objectives so performance improves gradually and progressively."
+      },
+      {
+        "id": 3,
+        "q": "Which variables increase as the off-season continues after the initial base workouts? (Select all that apply)",
+        "opts": [
+          "Exercise intensity",
+          "Training duration (to a lesser extent)",
+          "Competition race days",
+          "Injury rehabilitation volume"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "The text states that as the off-season continues, intensity and, to a lesser extent, duration are increased. Competition days belong to in-season, and injury rehabilitation is a postseason focus."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about off-season overload and duration limits are supported by Section 20.4? (Select all that apply)",
+        "opts": [
+          "Increasing training duration too much can decrease aerobic endurance performance",
+          "Periodic intensity increases occur after the athlete adapts to the current training stimulus",
+          "Additional overload is required for continued improvements once adaptation occurs",
+          "Duration may be safely doubled every two weeks during base training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Exceeding the 5%–10% weekly duration limit can reduce aerobic endurance performance, and periodic intensity increases provide needed overload once the athlete has adapted."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The off-season phase is sometimes referred to as base training.",
+        "ans": true,
+        "feedback": "True. Section 20.4 explicitly notes that the off-season is sometimes called base training."
+      },
+      {
+        "id": 2,
+        "q": "During the off-season, training duration can be safely increased by 20% to 25% per week as long as intensity remains low.",
+        "ans": false,
+        "feedback": "False. Increases in training duration should not exceed 5% to 10% per week; increasing duration too much can decrease aerobic endurance performance."
+      },
+      {
+        "id": 3,
+        "q": "Periodic increases in exercise intensity during the off-season should occur when the athlete has adapted to the training stimulus and needs additional overload.",
+        "ans": true,
+        "feedback": "True. Adaptation to the training stimulus necessitates additional overload via periodic increases in exercise intensity for continued improvements."
+      },
+      {
+        "id": 4,
+        "q": "The priority in off-season training is to peak for immediate sport competition rather than develop cardiorespiratory fitness.",
+        "ans": false,
+        "feedback": "False. The priority in off-season training is to develop a sound conditioning base of cardiorespiratory fitness."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The priority in off-season training is to develop a base of **cardiorespiratory** fitness using **long-duration** and low-intensity workouts.",
+        "targets": [
+          "cardiorespiratory",
+          "long-duration"
+        ],
+        "optionsBank": [
+          "cardiorespiratory",
+          "long-duration",
+          "anaerobic",
+          "short-duration",
+          "maximal-intensity"
+        ],
+        "hint": "Off-season base training prioritizes cardiorespiratory fitness through initial long-duration, low-intensity workouts."
+      },
+      {
+        "id": 2,
+        "statement": "As the off-season continues, increases in training duration should not exceed **5% to 10%** per week because excessive increases can **decrease** aerobic endurance performance.",
+        "targets": [
+          "5% to 10%",
+          "decrease"
+        ],
+        "optionsBank": [
+          "5% to 10%",
+          "decrease",
+          "20% to 30%",
+          "maximize",
+          "stabilize"
+        ],
+        "hint": "Section 20.4 caps weekly duration increases at 5% to 10% to prevent declines in aerobic endurance performance."
+      },
+      {
+        "id": 3,
+        "statement": "Periodic increases in exercise **intensity** occur when an athlete has adapted to the training stimulus and requires additional **overload** for continued improvements.",
+        "targets": [
+          "intensity",
+          "overload"
+        ],
+        "optionsBank": [
+          "intensity",
+          "overload",
+          "rest",
+          "detraining",
+          "taper"
+        ],
+        "hint": "Once adaptation occurs, additional overload is applied via periodic increases in exercise intensity."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate cross-country coach plans to double an athlete's weekly running duration over a 2-week off-season block while simultaneously raising intensity. Evaluate this plan using Section 20.4 guidelines.",
+        "model": "This plan violates off-season progression principles. The off-season priority is building a sound cardiorespiratory conditioning base starting with long-duration, low-intensity workouts (5–6 sessions/week). Weekly duration increases must not exceed 5% to 10% per week, because increasing duration too much can decrease aerobic endurance performance. Furthermore, intensity should only be increased periodically once the athlete has adapted to the training stimulus and requires additional overload.",
+        "criteria": [
+          "Identifies the off-season priority as building a cardiorespiratory conditioning base with long-duration, low-intensity initial workouts.",
+          "Cites the 5% to 10% maximum weekly duration increase rule and the risk of decreased performance if exceeded.",
+          "Explains that periodic intensity increases should wait until the athlete adapts to the current training stimulus."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how the four sport seasons structure a year-round aerobic endurance training program and describe the off-season's role within that framework.",
+        "model": "A sound year-round aerobic endurance program divides the training year into four sport seasons—off-season (base training), preseason, in-season (competition), and postseason (active rest)—each with specific goals and objectives to improve performance gradually and progressively. The off-season establishes the foundational cardiorespiratory conditioning base (5–6 sessions/week, long duration, low to moderate intensity) that supports higher-intensity work in subsequent seasons.",
+        "criteria": [
+          "Lists all four sport seasons: off-season (base training), preseason, in-season (competition), and postseason (active rest).",
+          "States that dividing the year into seasons allows gradual and progressive performance improvement.",
+          "Describes the off-season's foundational role in developing a sound cardiorespiratory conditioning base."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Table 20.5, what is the primary objective of the preseason phase?",
+        "opts": [
+          "Develop a sound conditioning base",
+          "Improve factors important to aerobic endurance performance",
+          "Maintain factors important to aerobic endurance performance",
+          "Recover from the previous competitive season"
+        ],
+        "correct": 1,
+        "rationale": "Table 20.5 states that the objective of the preseason is to improve factors important to aerobic endurance performance."
+      },
+      {
+        "id": 2,
+        "q": "How should exercise intensity and training duration be adjusted during the preseason?",
+        "opts": [
+          "Decrease intensity and increase duration",
+          "Increase intensity while maintaining or reducing duration",
+          "Maintain low intensity and maximize duration",
+          "Eliminate high-intensity sessions and focus on active rest"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 states that during the preseason, the athlete should focus on increasing intensity and maintaining or reducing duration."
+      },
+      {
+        "id": 3,
+        "q": "Which types of aerobic endurance training should be incorporated into the preseason program?",
+        "opts": [
+          "Only long, slow distance (LSD) training",
+          "Only pace/tempo training",
+          "All types of training",
+          "Only active rest and injury rehabilitation"
+        ],
+        "correct": 2,
+        "rationale": "The textbook specifies that during the preseason, the athlete should incorporate all types of training into the program."
+      },
+      {
+        "id": 4,
+        "q": "What should determine the amount and frequency of each type of training during the preseason?",
+        "opts": [
+          "A uniform template copied from elite athletes",
+          "The strengths and weaknesses of the individual athlete",
+          "Increasing duration by 20% each week",
+          "Eliminating recovery days prior to time trials"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 explicitly states that the strengths and weaknesses of the individual athlete should determine the amount and frequency of each type of training during the preseason."
+      },
+      {
+        "id": 5,
+        "q": "Which shift best characterizes the transition from off-season to preseason?",
+        "opts": [
+          "From high-intensity competition to low-intensity active rest",
+          "From building a low-to-moderate intensity base to increasing intensity and integrating all training types",
+          "From maintaining performance to rehabilitating competitive injuries",
+          "From all types of training to strictly long, slow distance"
+        ],
+        "correct": 1,
+        "rationale": "Off-season builds a low-to-moderate intensity base, whereas preseason increases intensity, maintains or reduces duration, and incorporates all training types."
+      },
+      {
+        "id": 6,
+        "q": "If a swimmer has an adequate aerobic base entering the preseason but poor race-pace economy, how should preseason training be structured?",
+        "opts": [
+          "Allocate training types based on the athlete's weaknesses while maintaining or reducing duration",
+          "Return exclusively to long-duration, low-intensity base workouts",
+          "Eliminate all high-intensity work until postseason",
+          "Increase weekly duration by 25% regardless of intensity"
+        ],
+        "correct": 0,
+        "rationale": "Preseason programming uses the athlete's individual strengths and weaknesses to determine the amount and frequency of each training type while increasing intensity and maintaining or reducing duration."
+      },
+      {
+        "id": 7,
+        "q": "Why does the preseason maintain or reduce duration as intensity increases?",
+        "opts": [
+          "To transition the athlete into postseason active rest",
+          "To allow the athlete to focus on higher-intensity work that improves performance factors",
+          "To prevent any further overload on the cardiorespiratory system",
+          "To avoid incorporating multiple types of aerobic training"
+        ],
+        "correct": 1,
+        "rationale": "Maintaining or reducing duration accommodates the increased exercise intensity and inclusion of all training types aimed at improving factors important to aerobic endurance performance."
+      },
+      {
+        "id": 8,
+        "q": "Which statement is FALSE regarding the preseason phase in Section 20.4?",
+        "opts": [
+          "Intensity should be increased",
+          "Duration should be maintained or reduced",
+          "All types of training should be incorporated",
+          "Training type frequency should be identical for every athlete on the team"
+        ],
+        "correct": 3,
+        "rationale": "Section 20.4 states that the strengths and weaknesses of the individual athlete—not a uniform team template—should determine the amount and frequency of each type of training."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which programming priorities define the preseason phase? (Select all that apply)",
+        "opts": [
+          "Increasing exercise intensity",
+          "Maintaining or reducing training duration",
+          "Incorporating all types of training into the program",
+          "Determining training type amount and frequency from individual strengths and weaknesses"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements are explicitly stated in Section 20.4 as the defining characteristics of preseason training."
+      },
+      {
+        "id": 2,
+        "q": "Which factors guide how a coach allocates training sessions during the preseason? (Select all that apply)",
+        "opts": [
+          "The individual athlete's strengths",
+          "The individual athlete's weaknesses",
+          "The goal of improving factors important to aerobic endurance performance",
+          "The requirement to avoid all high-intensity training"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Preseason aims to improve factors important to aerobic endurance performance by increasing intensity and tailoring the amount and frequency of each training type to the athlete's strengths and weaknesses."
+      },
+      {
+        "id": 3,
+        "q": "How does the preseason differ from the off-season? (Select all that apply)",
+        "opts": [
+          "Preseason increases intensity rather than emphasizing low-to-moderate base intensity",
+          "Preseason maintains or reduces duration rather than gradually extending long base duration",
+          "Preseason incorporates all types of training",
+          "Preseason prioritizes injury rehabilitation over performance improvement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Preseason shifts toward higher intensity, maintained or reduced duration, and all training types to improve performance factors; injury rehabilitation is a postseason focus."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about preseason duration and intensity are accurate? (Select all that apply)",
+        "opts": [
+          "Duration is maintained or reduced",
+          "Intensity is increased",
+          "Duration must increase by 10% every week",
+          "All types of training are excluded until in-season"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "In the preseason, athletes focus on increasing intensity while maintaining or reducing duration and incorporating all types of training."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During the preseason, the athlete should focus on increasing intensity while maintaining or reducing duration.",
+        "ans": true,
+        "feedback": "True. Section 20.4 explicitly recommends increasing intensity and maintaining or reducing duration during the preseason."
+      },
+      {
+        "id": 2,
+        "q": "During the preseason, only long, slow distance training should be used so the athlete does not fatigue before competition.",
+        "ans": false,
+        "feedback": "False. The preseason program should incorporate all types of training, with amount and frequency determined by the athlete's strengths and weaknesses."
+      },
+      {
+        "id": 3,
+        "q": "The objective of the preseason is to improve factors important to aerobic endurance performance.",
+        "ans": true,
+        "feedback": "True. Table 20.5 lists 'Improve factors important to aerobic endurance performance' as the preseason objective."
+      },
+      {
+        "id": 4,
+        "q": "An individual athlete's strengths and weaknesses should determine the amount and frequency of each type of training during the preseason.",
+        "ans": true,
+        "feedback": "True. Individualized assessment of strengths and weaknesses governs how much and how often each training type is prescribed in the preseason."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During the preseason, the athlete should focus on increasing **intensity**, maintaining or reducing **duration**, and incorporating all types of training.",
+        "targets": [
+          "intensity",
+          "duration"
+        ],
+        "optionsBank": [
+          "intensity",
+          "duration",
+          "recovery",
+          "frequency",
+          "detraining"
+        ],
+        "hint": "Preseason training elevates intensity while holding or reducing duration and integrating all training types."
+      },
+      {
+        "id": 2,
+        "statement": "The primary objective of the preseason, according to Table 20.5, is to **improve** factors important to **aerobic endurance** performance.",
+        "targets": [
+          "improve",
+          "aerobic endurance"
+        ],
+        "optionsBank": [
+          "improve",
+          "aerobic endurance",
+          "maintain",
+          "anaerobic power",
+          "rehabilitate"
+        ],
+        "hint": "Preseason shifts from base building (off-season) to improving factors important to aerobic endurance performance."
+      },
+      {
+        "id": 3,
+        "statement": "In the preseason, the **strengths** and **weaknesses** of the individual athlete should determine the amount and frequency of each type of training.",
+        "targets": [
+          "strengths",
+          "weaknesses"
+        ],
+        "optionsBank": [
+          "strengths",
+          "weaknesses",
+          "chronological age",
+          "body height",
+          "jersey number"
+        ],
+        "hint": "Section 20.4 specifies that individual strengths and weaknesses dictate preseason training type allocation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe how a coach should transition an aerobic endurance athlete from the off-season into the preseason in terms of intensity, duration, and training variety.",
+        "model": "When transitioning from the off-season (base training) to the preseason, the objective shifts from building a conditioning base to improving factors important to aerobic endurance performance. The coach should increase exercise intensity, maintain or reduce training duration, and incorporate all types of aerobic endurance training into the program. The exact amount and frequency of each training type should be tailored to the individual athlete's strengths and weaknesses.",
+        "criteria": [
+          "States the preseason objective: improving factors important to aerobic endurance performance.",
+          "Specifies increasing intensity while maintaining or reducing duration.",
+          "Notes incorporating all types of training based on individual strengths and weaknesses."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why is it ineffective to prescribe the exact same preseason training distribution to two endurance athletes with different physiological profiles?",
+        "model": "Section 20.4 specifies that the amount and frequency of each type of training during the preseason should be determined by the strengths and weaknesses of the individual athlete. Because athletes differ in which performance factors need improvement, an individualized distribution ensures that specific weaknesses are targeted while strengths are supported.",
+        "criteria": [
+          "References the rule that individual strengths and weaknesses determine training type amount and frequency.",
+          "Explains that athletes have different performance-limiting factors requiring tailored prescriptions.",
+          "Connects individualized programming to improving aerobic endurance performance factors."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Table 20.5, what is the primary objective of the in-season (competition) phase?",
+        "opts": [
+          "Develop a sound conditioning base",
+          "Improve factors important to aerobic endurance performance",
+          "Maintain factors important to aerobic endurance performance",
+          "Recovery from the competitive season"
+        ],
+        "correct": 2,
+        "rationale": "Table 20.5 defines the in-season objective as maintaining factors important to aerobic endurance performance."
+      },
+      {
+        "id": 2,
+        "q": "What must be directly integrated into the in-season training schedule?",
+        "opts": [
+          "Long, continuous 5%–10% weekly duration progressions",
+          "Competition or race days",
+          "Postseason injury rehabilitation blocks",
+          "Extended periods of complete physical inactivity"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 states that the in-season training program needs to be designed to include competition or race days in the training schedule."
+      },
+      {
+        "id": 3,
+        "q": "What type of training days should precede scheduled competitions during the in-season?",
+        "opts": [
+          "High-intensity and long-duration training days",
+          "Low-intensity and short-duration training days",
+          "Maximal-intensity interval sessions",
+          "Heavy resistance testing days"
+        ],
+        "correct": 1,
+        "rationale": "Low-intensity and short-duration training days should precede scheduled competitions so that the athlete is fully recovered and rested."
+      },
+      {
+        "id": 4,
+        "q": "Why should low-intensity and short-duration training days precede scheduled competitions?",
+        "opts": [
+          "To build a new off-season cardiorespiratory base",
+          "So that the athlete is fully recovered and rested for competition",
+          "To induce glycogen depletion prior to race day",
+          "To transition immediately into postseason active rest"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 explains that low-intensity and short-duration training days precede competitions specifically so the athlete is fully recovered and rested."
+      },
+      {
+        "id": 5,
+        "q": "On non-recovery training days during the in-season, how are the types of training selected?",
+        "opts": [
+          "Based on the continued goal of improving weaknesses and maintaining strengths",
+          "Restricted exclusively to low-intensity, long-duration workouts",
+          "Chosen randomly to maximize training monotony",
+          "Focused solely on rehabilitating offseason injuries"
+        ],
+        "correct": 0,
+        "rationale": "The text states that the types of training employed during the in-season are based on the continued goal of improving weaknesses and maintaining strengths of the athlete."
+      },
+      {
+        "id": 6,
+        "q": "Which pairing correctly matches the training season with its primary objective?",
+        "opts": [
+          "In-season: Develop sound conditioning base",
+          "In-season: Maintain factors important to aerobic endurance performance",
+          "In-season: Recovery from competitive season",
+          "In-season: Exclusively increase weekly duration by 10%"
+        ],
+        "correct": 1,
+        "rationale": "Per Table 20.5, the in-season objective is to maintain factors important to aerobic endurance performance."
+      },
+      {
+        "id": 7,
+        "q": "A distance runner has a championship 10 km race on Saturday. According to Section 20.4, how should Friday's training session be structured?",
+        "opts": [
+          "High-intensity interval training close to VO2max",
+          "A long, slow distance run exceeding race distance",
+          "A low-intensity, short-duration session",
+          "A maximal lactate steady-state test"
+        ],
+        "correct": 2,
+        "rationale": "Low-intensity and short-duration training days should precede scheduled competitions so the athlete is fully recovered and rested."
+      },
+      {
+        "id": 8,
+        "q": "How do the goals of the in-season compare with those of the preseason?",
+        "opts": [
+          "Preseason focuses on improving performance factors, whereas in-season focuses on maintaining them while scheduling around competitions",
+          "Preseason focuses on active rest, whereas in-season focuses on base building",
+          "Both seasons eliminate race days and high-intensity workouts",
+          "In-season ignores individual athlete weaknesses"
+        ],
+        "correct": 0,
+        "rationale": "Preseason aims to improve factors important to aerobic endurance performance, while in-season aims to maintain those factors, include competition/race days, and continue improving weaknesses while maintaining strengths."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which guidelines apply to designing an in-season (competition) aerobic endurance program? (Select all that apply)",
+        "opts": [
+          "Include competition or race days in the training schedule",
+          "Schedule low-intensity and short-duration training days before competitions",
+          "Select training types to continue improving weaknesses and maintaining strengths",
+          "Maintain factors important to aerobic endurance performance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four guidelines are explicitly described in Section 20.4 and Table 20.5 for the in-season phase."
+      },
+      {
+        "id": 2,
+        "q": "What are the characteristics of training days that immediately precede scheduled competitions? (Select all that apply)",
+        "opts": [
+          "Low intensity",
+          "Short duration",
+          "Designed to ensure the athlete is fully recovered and rested",
+          "Designed to maximize weekly training volume overload"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Pre-competition days are low-intensity and short-duration so the athlete arrives fully recovered and rested."
+      },
+      {
+        "id": 3,
+        "q": "Which dual goals guide the selection of in-season training types? (Select all that apply)",
+        "opts": [
+          "Improving the athlete's weaknesses",
+          "Maintaining the athlete's strengths",
+          "Eliminating all aerobic training",
+          "Increasing duration by 10% every week regardless of race schedule"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Section 20.4 states that the types of training employed during the in-season are based on the continued goal of improving weaknesses and maintaining strengths."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately contrast in-season training with postseason training? (Select all that apply)",
+        "opts": [
+          "In-season integrates competition or race days into the schedule",
+          "In-season aims to maintain factors important to aerobic endurance performance",
+          "Postseason prioritizes recovery from the competitive season",
+          "Postseason schedules peak-effort races every weekend"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "In-season centers on maintaining performance factors and scheduling around race days, whereas postseason prioritizes recovery from the competitive season."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The in-season training program must be designed to include competition or race days in the training schedule.",
+        "ans": true,
+        "feedback": "True. Section 20.4 explicitly requires including competition or race days within the in-season training schedule."
+      },
+      {
+        "id": 2,
+        "q": "High-intensity, long-duration training days should immediately precede scheduled competitions to keep the athlete adapted.",
+        "ans": false,
+        "feedback": "False. Low-intensity and short-duration training days should precede scheduled competitions so that the athlete is fully recovered and rested."
+      },
+      {
+        "id": 3,
+        "q": "During the in-season, training types are selected based on the continued goal of improving weaknesses and maintaining strengths.",
+        "ans": true,
+        "feedback": "True. Even during competition, training types continue to target weaknesses while maintaining established strengths."
+      },
+      {
+        "id": 4,
+        "q": "The primary objective of the in-season phase is to maintain factors important to aerobic endurance performance.",
+        "ans": true,
+        "feedback": "True. Table 20.5 lists 'Maintain factors important to aerobic endurance performance' as the in-season objective."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The in-season training program must include **competition** or race days in the schedule, preceded by **low-intensity** and short-duration training days.",
+        "targets": [
+          "competition",
+          "low-intensity"
+        ],
+        "optionsBank": [
+          "competition",
+          "low-intensity",
+          "postseason",
+          "maximal-intensity",
+          "off-season"
+        ],
+        "hint": "Integrating competition days and preceding them with low-intensity, short-duration days ensures athletes are fully recovered and rested."
+      },
+      {
+        "id": 2,
+        "statement": "Low-intensity and short-duration days precede races so that the athlete is fully **recovered** and **rested**.",
+        "targets": [
+          "recovered",
+          "rested"
+        ],
+        "optionsBank": [
+          "recovered",
+          "rested",
+          "overloaded",
+          "fatigued",
+          "dehydrated"
+        ],
+        "hint": "Section 20.4 states this pre-competition scheduling ensures the athlete is fully recovered and rested."
+      },
+      {
+        "id": 3,
+        "statement": "The types of training employed during the in-season are based on the continued goal of improving **weaknesses** and maintaining **strengths**.",
+        "targets": [
+          "weaknesses",
+          "strengths"
+        ],
+        "optionsBank": [
+          "weaknesses",
+          "strengths",
+          "body mass",
+          "duration",
+          "injuries"
+        ],
+        "hint": "In-season training selection balances maintaining strengths while continuing to improve weaknesses."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Outline the key scheduling and workout selection principles for an in-season aerobic endurance training program.",
+        "model": "An in-season program aims to maintain factors important to aerobic endurance performance while integrating competition or race days directly into the training schedule. Low-intensity, short-duration training days must precede scheduled competitions so the athlete is fully recovered and rested. Across the rest of the schedule, training types are chosen with the continued goal of improving the athlete's weaknesses and maintaining their strengths.",
+        "criteria": [
+          "States the objective of maintaining performance factors while integrating competition/race days.",
+          "Specifies scheduling low-intensity, short-duration days before competitions for full recovery and rest.",
+          "Explains that training types continue to target improving weaknesses and maintaining strengths."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An athlete insists on performing a hard, long-duration workout the day before a major race so they do not lose fitness. Explain why this contradicts Section 20.4.",
+        "model": "Section 20.4 states that low-intensity and short-duration training days should precede scheduled competitions so that the athlete is fully recovered and rested. Performing a hard, long-duration session the day before competition compromises recovery and rest rather than supporting peak race readiness.",
+        "criteria": [
+          "Cites the rule that low-intensity, short-duration days should precede scheduled competitions.",
+          "Explains the purpose: ensuring the athlete is fully recovered and rested.",
+          "Identifies how a hard, long-duration session undermines pre-race recovery."
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the main focus during the postseason (active rest) phase?",
+        "opts": [
+          "Building a 5–6 day/week conditioning base",
+          "Maximizing race-pace intensity",
+          "Recovering from the previous competitive season",
+          "Increasing training duration by 10% per week"
+        ],
+        "correct": 2,
+        "rationale": "Section 20.4 and Table 20.5 state that during the postseason (active rest), the main focus is recovering from the previous competitive season."
+      },
+      {
+        "id": 2,
+        "q": "How are training duration and exercise intensity characterized during the postseason?",
+        "opts": [
+          "Long duration and moderate intensity",
+          "Low training duration and low intensity",
+          "Short duration and maximal intensity",
+          "Zero physical activity of any kind"
+        ],
+        "correct": 1,
+        "rationale": "Low training duration and intensity are typical for the postseason active rest phase."
+      },
+      {
+        "id": 3,
+        "q": "Why should an athlete still perform enough overall exercise during the postseason active rest phase?",
+        "opts": [
+          "To peak for an immediate postseason championship",
+          "To maintain a sufficient level of cardiorespiratory fitness, muscular strength, and lean body mass",
+          "To increase weekly duration by 5%–10%",
+          "To replace the off-season base training phase"
+        ],
+        "correct": 1,
+        "rationale": "Section 20.4 states that enough overall exercise or activity should be performed to maintain a sufficient level of cardiorespiratory fitness, muscular strength, and lean body mass."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following is a specific structural and clinical priority for the aerobic endurance athlete during the postseason?",
+        "opts": [
+          "Rehabilitating injuries incurred during the competitive season",
+          "Scheduling back-to-back high-intensity interval sessions",
+          "Eliminating all strength work to reduce body mass",
+          "Testing maximal lactate steady state every week"
+        ],
+        "correct": 0,
+        "rationale": "During the postseason, the aerobic endurance athlete should focus on rehabilitating injuries incurred during the competitive season and improving the strength of weak or underconditioned muscle groups."
+      },
+      {
+        "id": 5,
+        "q": "In addition to injury rehabilitation, what muscular focus is recommended during the postseason?",
+        "opts": [
+          "Improving the strength of weak or underconditioned muscle groups",
+          "Converting all Type I fibers to Type IIx fibers",
+          "Performing only sport-specific maximal sprints",
+          "Avoiding any resistance or strengthening activity"
+        ],
+        "correct": 0,
+        "rationale": "Section 20.4 explicitly recommends improving the strength of weak or underconditioned muscle groups during the postseason."
+      },
+      {
+        "id": 6,
+        "q": "What differentiates 'active rest' in the postseason from complete bed rest or total inactivity?",
+        "opts": [
+          "Active rest involves enough low-duration, low-intensity activity to maintain baseline fitness, strength, and lean body mass",
+          "Active rest requires 5–6 long-duration sessions per week",
+          "Active rest involves high-intensity interval training above VO2max",
+          "Active rest prohibits injury rehabilitation"
+        ],
+        "correct": 0,
+        "rationale": "While duration and intensity are low, active rest still includes enough overall exercise to maintain sufficient cardiorespiratory fitness, muscular strength, and lean body mass."
+      },
+      {
+        "id": 7,
+        "q": "Which combination of physiological variables is preserved by performing sufficient overall activity during the postseason?",
+        "opts": [
+          "Cardiorespiratory fitness, muscular strength, and lean body mass",
+          "Peak blood lactate, maximal heart rate, and race velocity",
+          "Glycogen supercompensation and maximal sprint acceleration",
+          "Type IIx fiber percentage and anaerobic power"
+        ],
+        "correct": 0,
+        "rationale": "Section 20.4 specifically names cardiorespiratory fitness, muscular strength, and lean body mass as the variables maintained during the postseason."
+      },
+      {
+        "id": 8,
+        "q": "Which sequence correctly orders the four sport seasons in a year-round aerobic endurance training program?",
+        "opts": [
+          "Preseason → Off-season → Postseason → In-season",
+          "Off-season (base training) → Preseason → In-season (competition) → Postseason (active rest)",
+          "Postseason → Preseason → Off-season → In-season",
+          "In-season → Off-season → Preseason → Postseason"
+        ],
+        "correct": 1,
+        "rationale": "The training year progresses through off-season (base training), preseason, in-season (competition), and postseason (active rest)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which objectives and activities characterize the postseason (active rest) phase? (Select all that apply)",
+        "opts": [
+          "Recovering from the previous competitive season",
+          "Using low training duration and low intensity",
+          "Maintaining sufficient cardiorespiratory fitness, muscular strength, and lean body mass",
+          "Rehabilitating competitive-season injuries and strengthening weak or underconditioned muscle groups"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four items are explicitly stated in Section 20.4 as key components of postseason active rest."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological qualities should be maintained through sufficient overall exercise during the postseason? (Select all that apply)",
+        "opts": [
+          "Cardiorespiratory fitness",
+          "Muscular strength",
+          "Lean body mass",
+          "Peak competition race pace"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook specifies maintaining sufficient cardiorespiratory fitness, muscular strength, and lean body mass during the postseason, not peak race pace."
+      },
+      {
+        "id": 3,
+        "q": "Which structural and clinical tasks should an aerobic endurance athlete address during the postseason? (Select all that apply)",
+        "opts": [
+          "Rehabilitating injuries incurred during the competitive season",
+          "Improving the strength of weak or underconditioned muscle groups",
+          "Increasing training duration by 10% per week",
+          "Scheduling high-intensity intervals before every weekend"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Postseason focuses on rehabilitating competitive-season injuries and strengthening weak or underconditioned muscle groups."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe why the postseason uses low duration and intensity rather than complete inactivity? (Select all that apply)",
+        "opts": [
+          "It allows recovery from the competitive season",
+          "It maintains a sufficient level of cardiorespiratory fitness",
+          "It preserves muscular strength and lean body mass",
+          "It guarantees a peak in maximal aerobic capacity during active rest"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Low-duration, low-intensity active rest promotes recovery while maintaining baseline cardiorespiratory fitness, muscular strength, and lean body mass."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During the postseason, athletes should cease all physical activity completely so that lean body mass decreases.",
+        "ans": false,
+        "feedback": "False. Enough overall exercise or activity should be performed to maintain a sufficient level of cardiorespiratory fitness, muscular strength, and lean body mass."
+      },
+      {
+        "id": 2,
+        "q": "Low training duration and low intensity are typical for the postseason active rest phase.",
+        "ans": true,
+        "feedback": "True. Section 20.4 states that low training duration and intensity are typical for this active rest phase."
+      },
+      {
+        "id": 3,
+        "q": "During the postseason, the aerobic endurance athlete should focus on rehabilitating injuries incurred during the competitive season.",
+        "ans": true,
+        "feedback": "True. Injury rehabilitation is a primary postseason focus alongside strengthening weak or underconditioned muscle groups."
+      },
+      {
+        "id": 4,
+        "q": "Strengthening weak or underconditioned muscle groups is an appropriate focus during the postseason.",
+        "ans": true,
+        "feedback": "True. Section 20.4 recommends improving the strength of weak or underconditioned muscle groups during the postseason."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During the postseason, low training **duration** and **intensity** are typical for the active rest phase.",
+        "targets": [
+          "duration",
+          "intensity"
+        ],
+        "optionsBank": [
+          "duration",
+          "intensity",
+          "overload",
+          "competition",
+          "lactate"
+        ],
+        "hint": "Postseason active rest is characterized by low training duration and low exercise intensity."
+      },
+      {
+        "id": 2,
+        "statement": "During active rest, enough overall exercise should be performed to maintain sufficient cardiorespiratory fitness, **muscular strength**, and **lean body mass**.",
+        "targets": [
+          "muscular strength",
+          "lean body mass"
+        ],
+        "optionsBank": [
+          "muscular strength",
+          "lean body mass",
+          "lactate threshold",
+          "race pace",
+          "training volume"
+        ],
+        "hint": "Section 20.4 identifies cardiorespiratory fitness, muscular strength, and lean body mass as key variables to maintain in the postseason."
+      },
+      {
+        "id": 3,
+        "statement": "In the postseason, the athlete should focus on **rehabilitating** injuries from the competitive season and strengthening **underconditioned** muscle groups.",
+        "targets": [
+          "rehabilitating",
+          "underconditioned"
+        ],
+        "optionsBank": [
+          "rehabilitating",
+          "underconditioned",
+          "overloading",
+          "hypertrophied",
+          "fatiguing"
+        ],
+        "hint": "Postseason provides the recovery window to rehabilitate competitive-season injuries and strengthen weak or underconditioned muscle groups."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the purpose of the postseason (active rest) phase and list the five specific physiological or clinical priorities identified in Section 20.4.",
+        "model": "The main focus of the postseason (active rest) is to recover from the previous competitive season using low training duration and low intensity. Within this phase, athletes should perform enough overall activity to: (1) maintain sufficient cardiorespiratory fitness, (2) maintain muscular strength, (3) maintain lean body mass, (4) rehabilitate injuries incurred during the competitive season, and (5) improve the strength of weak or underconditioned muscle groups.",
+        "criteria": [
+          "Identifies recovery from the competitive season via low duration and low intensity as the main focus.",
+          "Lists maintenance of cardiorespiratory fitness, muscular strength, and lean body mass.",
+          "Includes rehabilitating competitive-season injuries and strengthening weak or underconditioned muscle groups."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A marathoner finishes their competitive season with mild knee tendinopathy and wants to take 6 weeks of total bed rest. What would you recommend instead based on Section 20.4?",
+        "model": "Instead of complete inactivity, prescribe a postseason active rest program with low training duration and low intensity. The athlete should perform enough overall, joint-appropriate activity to maintain sufficient cardiorespiratory fitness, muscular strength, and lean body mass, while using this phase to rehabilitate the knee injury incurred during the season and strengthen weak or underconditioned muscle groups.",
+        "criteria": [
+          "Recommends low-duration, low-intensity active rest rather than complete inactivity.",
+          "Emphasizes maintaining cardiorespiratory fitness, muscular strength, and lean body mass.",
+          "Prioritizes rehabilitating the competitive-season injury and strengthening weak or underconditioned muscle groups."
+        ]
+      }
+    ]
+  }
+}

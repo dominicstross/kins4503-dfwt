@@ -1,0 +1,1065 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which of the following is the primary amino acid responsible for directly activating the Akt/mTOR pathway to stimulate skeletal muscle protein synthesis?",
+        "opts": [
+          "Arginine",
+          "Leucine",
+          "Lysine",
+          "Tryptophan"
+        ],
+        "correct": 1,
+        "rationale": "Among the essential and branched-chain amino acids, leucine is the key regulator that directly activates the Akt/mechanistic target of rapamycin (mTOR) pathway in skeletal muscle to stimulate muscle protein synthesis."
+      },
+      {
+        "id": 2,
+        "q": "In Tipton and colleagues' study comparing 6 g EAA plus 36 g sugar consumed 30 minutes before versus after resistance exercise, how much greater was the 3-hour postexercise anabolic response with pre-exercise ingestion?",
+        "opts": [
+          "33% greater",
+          "64% greater",
+          "158% greater",
+          "200% greater"
+        ],
+        "correct": 2,
+        "rationale": "Consuming 6 g of essential amino acids plus 36 g of sugar 30 minutes before resistance training produced an acute 3-hour postexercise anabolic response that was 158% greater than consuming the same supplement posttraining."
+      },
+      {
+        "id": 3,
+        "q": "In Pasiakos and colleagues' cycling study, consuming a 10 g EAA beverage enriched with 3.5 g leucine versus 1.87 g leucine increased 3-hour postexercise muscle protein synthesis by what percentage?",
+        "opts": [
+          "15%",
+          "33%",
+          "50%",
+          "94%"
+        ],
+        "correct": 1,
+        "rationale": "Ingesting the leucine-enriched 10 g EAA beverage (3.5 g leucine, ~46 mg/kg) elevated 3-hour postexercise muscle protein synthesis by 33% compared with the standard 10 g EAA beverage (1.87 g leucine, ~25 mg/kg)."
+      },
+      {
+        "id": 4,
+        "q": "Why does the textbook state that oral arginine supplementation is NOT recommended for healthy athletes?",
+        "opts": [
+          "It is banned by the World Anti-Doping Agency and NCAA",
+          "Even 6 g doses cause severe kidney failure in healthy adults",
+          "It does not increase nitric oxide production, muscle blood flow, or endurance beyond exercise alone in healthy individuals",
+          "It completely blocks the Akt/mTOR pathway during resistance training"
+        ],
+        "correct": 2,
+        "rationale": "Scientific investigations consistently show that oral arginine does not elevate nitric oxide production, increase muscle blood flow, or improve time to exhaustion, local muscular endurance, or intermittent anaerobic performance in healthy individuals."
+      },
+      {
+        "id": 5,
+        "q": "Which population MAY experience increased nitric oxide production from oral arginine supplementation?",
+        "opts": [
+          "Elite marathon runners during heat acclimatization",
+          "Individuals with risk factors for cardiovascular disease or people with diabetes",
+          "Trained Olympic weightlifters in a caloric surplus",
+          "Adolescent swimmers performing repeated 100 m sprints"
+        ],
+        "correct": 1,
+        "rationale": "In contrast to healthy athletes, individuals with risk factors for cardiovascular disease or diabetes may benefit from increased nitric oxide production following oral arginine supplementation."
+      },
+      {
+        "id": 6,
+        "q": "By what cellular mechanism does beta-hydroxy-beta-methylbutyrate (HMB) reduce muscle protein breakdown?",
+        "opts": [
+          "Inhibiting the ubiquitin-proteasome pathway",
+          "Blocking sarcoplasmic reticulum calcium release",
+          "Depleting intracellular malonyl-coenzyme A",
+          "Stimulating peripheral alpha-1 adrenergic receptors"
+        ],
+        "correct": 0,
+        "rationale": "HMB, a metabolite of leucine and alpha-ketoisocaproic acid, stimulates protein synthesis and decreases muscle protein breakdown by inhibiting the ubiquitin-proteasome pathway."
+      },
+      {
+        "id": 7,
+        "q": "In Nissen and colleagues' 3-week resistance training study, what urinary biomarker was measured to quantify myofibrillar protein breakdown?",
+        "opts": [
+          "Urine specific gravity",
+          "Creatine kinase",
+          "Urinary 3-methylhistidine",
+          "Blood urea nitrogen"
+        ],
+        "correct": 2,
+        "rationale": "Nissen and colleagues measured urinary 3-methylhistidine as an indicator of myofibrillar protein breakdown, finding that 1.5 and 3.0 g/day HMB blunted the rise in week 1 and dropped levels below baseline in week 2."
+      },
+      {
+        "id": 8,
+        "q": "What is the most common daily dosage of HMB used in published scientific investigations, and under what condition is it most effective in trained athletes?",
+        "opts": [
+          "1 g/day taken only on rest days",
+          "3 g/day (within a 3-6 g/day range), paired with a novel, periodized high-intensity, high-volume stimulus",
+          "20 g/day for 5 days followed by 2 g/day maintenance",
+          "0.3 g/kg taken 60-90 minutes before competition"
+        ],
+        "correct": 1,
+        "rationale": "Most published studies use 3 g/day of HMB (out of a 3 to 6 g/day range); in trained athletes, benefits require a novel, periodized high-intensity, high-volume training stimulus that induces sufficient muscle damage or protein turnover."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following amino acids are classified as branched-chain amino acids (BCAAs)? (Select all that apply)",
+        "opts": [
+          "Isoleucine",
+          "Leucine",
+          "Valine",
+          "Arginine",
+          "Methionine"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The three branched-chain amino acids are isoleucine, leucine, and valine. Arginine is conditionally essential, and methionine is an essential amino acid but not a BCAA."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe the role of nonessential amino acids in muscle protein synthesis and remodeling? (Select all that apply)",
+        "opts": [
+          "They are required to trigger the acute Akt/mTOR anabolic response",
+          "They are not needed to stimulate muscle protein synthesis when EAAs are present",
+          "They serve as structural substrates incorporated into newly formed muscle proteins",
+          "They spare the conversion of essential amino acids, effectively increasing EAA availability"
+        ],
+        "correctArray": [
+          1,
+          2,
+          3
+        ],
+        "rationale": "Tipton et al. demonstrated that nonessential amino acids are not needed to stimulate MPS, yet they remain important as substrates incorporated into new muscle proteins and spare EAAs from conversion."
+      },
+      {
+        "id": 3,
+        "q": "Which adverse reactions are associated with high oral doses (13 to 30 g) of arginine? (Select all that apply)",
+        "opts": [
+          "Nausea",
+          "Abdominal cramps",
+          "Diarrhea",
+          "Paresthesia",
+          "Premature epiphyseal plate closure"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "While oral arginine up to 13 g is generally well tolerated, doses of 13 to 30 g commonly cause gastrointestinal distress including nausea, abdominal cramps, and diarrhea."
+      },
+      {
+        "id": 4,
+        "q": "Which findings support the anticatabolic efficacy of HMB in catabolic or novice training states? (Select all that apply)",
+        "opts": [
+          "Older adults on 10 days of bed rest lost 0.37 lb LBM with 3 g/day HMB vs. 4.5 lb with placebo",
+          "Untrained individuals starting 4-8 weeks of resistance training gained more strength and LBM than placebo",
+          "HMB is banned by the NCAA and WADA as an anabolic agent",
+          "There is consensus that HMB presents no known adverse effects"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "HMB reduces LBM loss during bed rest, enhances strength and LBM in untrained individuals beginning resistance training, and has no known adverse effects; it is not banned by sport organizations."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In Tipton and colleagues' study, consuming 40 g of essential amino acids alone produced the same acute muscle protein synthesis response as consuming 40 g of mixed essential and nonessential amino acids.",
+        "ans": true,
+        "feedback": "True. Both 40 g EAA and 40 g mixed amino acids induced a significantly greater anabolic response than placebo with no difference between the two amino acid treatments."
+      },
+      {
+        "id": 2,
+        "q": "Plant foods such as spinach and broccoli provide higher concentrations of leucine than animal-based proteins.",
+        "ans": false,
+        "feedback": "False. Although leucine is present in spinach and broccoli, the amount is minimal compared with animal-based protein sources."
+      },
+      {
+        "id": 3,
+        "q": "Oral arginine supplementation at 6 g/day is well tolerated in healthy individuals, even though it fails to improve endurance exercise performance.",
+        "ans": true,
+        "feedback": "True. A 6 g dose of oral arginine poses no adverse side effects in healthy participants, though it fails to enhance nitric oxide, blood flow, or endurance performance."
+      },
+      {
+        "id": 4,
+        "q": "Trained athletes who keep their existing resistance training program unchanged consistently achieve large strength and hypertrophy gains from HMB supplementation.",
+        "ans": false,
+        "feedback": "False. Trained individuals instructed not to change their training programs do not benefit from HMB; a novel, periodized, high-intensity, high-volume stimulus is needed."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Among the branched-chain amino acids, **leucine** is the key amino acid that directly activates the **Akt/mTOR** pathway to stimulate muscle protein synthesis.",
+        "targets": [
+          "leucine",
+          "Akt/mTOR"
+        ],
+        "optionsBank": [
+          "leucine",
+          "Akt/mTOR",
+          "arginine",
+          "ubiquitin-proteasome",
+          "glycine"
+        ],
+        "hint": "Think of the primary BCAA trigger and its intracellular anabolic signaling cascade."
+      },
+      {
+        "id": 2,
+        "statement": "Arginine is a conditionally essential amino acid required for protein and creatine synthesis, and its metabolism produces **nitric oxide**, which promotes **vasodilation** during exercise.",
+        "targets": [
+          "nitric oxide",
+          "vasodilation"
+        ],
+        "optionsBank": [
+          "nitric oxide",
+          "vasodilation",
+          "carnosine",
+          "vasoconstriction",
+          "paresthesia"
+        ],
+        "hint": "Recall the vascular gas molecule produced from arginine metabolism."
+      },
+      {
+        "id": 3,
+        "statement": "HMB is a derivative of leucine and **alpha-ketoisocaproic acid** that reduces myofibrillar protein breakdown by inhibiting the **ubiquitin-proteasome** pathway.",
+        "targets": [
+          "alpha-ketoisocaproic acid",
+          "ubiquitin-proteasome"
+        ],
+        "optionsBank": [
+          "alpha-ketoisocaproic acid",
+          "ubiquitin-proteasome",
+          "malonyl-coenzyme A",
+          "Akt/mTOR",
+          "creatine kinase"
+        ],
+        "hint": "Identify the leucine metabolite and the cellular protein-degradation complex."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the concept of the 'leucine threshold' and compare the acute muscle protein synthesis findings from Pasiakos et al. (2011) and Tipton et al. (2001).",
+        "model": "The leucine threshold theory proposes that the leucine content of a protein dose—rather than total protein alone—is the rate-limiting factor for maximizing muscle protein synthesis via direct activation of the Akt/mTOR pathway. Pasiakos et al. showed that in trained males cycling, a 10 g EAA drink enriched with 3.5 g leucine (~46 mg/kg) increased 3-hour postexercise MPS by 33% compared with a 10 g EAA drink containing 1.87 g leucine (~25 mg/kg). Tipton et al. further demonstrated that timing 6 g EAA plus 36 g sugar 30 minutes before resistance exercise produced a 158% greater 3-hour postexercise anabolic response than postexercise ingestion.",
+        "criteria": [
+          "Define leucine threshold and Akt/mTOR pathway activation.",
+          "Cite Pasiakos et al. (3.5 g vs. 1.87 g leucine -> 33% greater MPS).",
+          "Cite Tipton et al. (6 g EAA + 36 g sugar pre- vs. post-exercise -> 158% greater response)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast the expected efficacy of HMB supplementation in untrained novices versus resistance-trained athletes, and explain how training stimulus modulates its effects.",
+        "model": "In untrained individuals starting a 4- to 8-week resistance training program—or older adults experiencing catabolic bed rest—HMB (typically 3 g/day) consistently reduces myofibrillar protein breakdown (lower urinary 3-methylhistidine) by inhibiting the ubiquitin-proteasome pathway, resulting in greater strength and lean body mass gains. In resistance-trained athletes, however, HMB is ineffective during short (<5 weeks) or unchanging training blocks because their muscles are already adapted to the stimulus; benefits in trained athletes require a novel, periodized, high-intensity, high-volume program that induces sufficient muscle damage and protein turnover.",
+        "criteria": [
+          "Contrast strong efficacy in untrained/catabolic states with equivocal findings in unchanging trained states.",
+          "Identify inhibition of the ubiquitin-proteasome pathway and reduced urinary 3-methylhistidine.",
+          "State the requirement for a novel, periodized, high-intensity, high-volume stimulus in trained athletes."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the rate-limiting substrate for intramuscular carnosine synthesis in fast-twitch (Type II) skeletal muscle?",
+        "opts": [
+          "L-Histidine",
+          "Beta-alanine",
+          "Sodium citrate",
+          "Creatine phosphate"
+        ],
+        "correct": 1,
+        "rationale": "Beta-alanine is a nonessential amino acid that serves as the rate-limiting substrate for carnosine synthesis within skeletal muscle cells."
+      },
+      {
+        "id": 2,
+        "q": "Approximately what percentage of skeletal muscle buffering capacity (MBC) against hydrogen ions during intense anaerobic exercise is attributed to carnosine?",
+        "opts": [
+          "Up to 10%",
+          "Up to 20%",
+          "Up to 40%",
+          "Up to 75%"
+        ],
+        "correct": 2,
+        "rationale": "Carnosine is concentrated in fast-twitch (Type II) skeletal muscle and is estimated to contribute up to 40% of the skeletal muscle buffering capacity against H+."
+      },
+      {
+        "id": 3,
+        "q": "In Hill and colleagues' 10-week beta-alanine trial (4.0 to 6.4 g/day), how much did total work done during cycling to exhaustion increase at weeks 4 and 10?",
+        "opts": [
+          "5% and 8%",
+          "13% and 16%",
+          "25% and 35%",
+          "58% and 64%"
+        ],
+        "correct": 1,
+        "rationale": "Hill and colleagues reported muscle carnosine increases of 58% at week 4 and an additional 15% at week 10, accompanied by 13% and 16% increases in total cycling work done, respectively."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following is the ONLY reported adverse effect of beta-alanine supplementation, and how is it prevented?",
+        "opts": [
+          "Renal dysfunction; prevented by drinking 1.5 L water per kg lost",
+          "Paresthesia (skin tingling/numbness); prevented by dividing the 2.4-6.4 g/day dose into 2-4 smaller doses",
+          "Hypertension; prevented by taking beta-alanine with caffeine",
+          "Severe diarrhea; prevented by taking 0.3 g/kg 60-90 minutes pre-exercise"
+        ],
+        "correct": 1,
+        "rationale": "High acute single doses of beta-alanine trigger temporary paresthesia (tingling, pricking, or numbness of the skin lasting ~1 hour), which is prevented by splitting the 2.4 to 6.4 g daily intake into two to four smaller doses."
+      },
+      {
+        "id": 5,
+        "q": "What is the minimum effective dose and optimal pre-exercise timing for sodium bicarbonate to improve high-intensity performance lasting 60 seconds to 6 minutes?",
+        "opts": [
+          "0.1 g/kg taken 15 minutes before exercise",
+          "0.2 g/kg taken 30 minutes before exercise",
+          "0.3 g/kg (136 mg/lb) taken 60-90 minutes before exercise",
+          "0.6 g/kg taken immediately after warm-up"
+        ],
+        "correct": 2,
+        "rationale": "A minimum sodium bicarbonate dose of 0.3 g/kg body mass (136 mg/lb) ingested 60 to 90 minutes before exercise is needed to improve performance; 0.2 g/kg reduces GI side effects but does not improve performance."
+      },
+      {
+        "id": 6,
+        "q": "In Hobson and coworkers' 2,000 m rowing ergometer time trial, which splits improved significantly following 0.3 g/kg sodium bicarbonate supplementation?",
+        "opts": [
+          "The first and second 500 m splits",
+          "The third and final 500 m splits",
+          "Only the overall 2,000 m finish time, with no split differences",
+          "None of the splits improved"
+        ],
+        "correct": 1,
+        "rationale": "While overall 2,000 m time did not differ significantly, 0.3 g/kg sodium bicarbonate significantly improved the third and final 500 m time splits."
+      },
+      {
+        "id": 7,
+        "q": "How does sodium citrate increase extracellular blood pH even though it is not chemically a base?",
+        "opts": [
+          "It directly stimulates carnosine synthesis in Type II fibers",
+          "Once in the blood, it breaks down into bicarbonate",
+          "It inhibits carbonic anhydrase in red blood cells",
+          "It increases urinary excretion of sodium chloride"
+        ],
+        "correct": 1,
+        "rationale": "Although sodium citrate is not a base, once in the blood it breaks down into bicarbonate, increasing extracellular pH and facilitating H+ efflux from contracting muscle."
+      },
+      {
+        "id": 8,
+        "q": "Which athlete group naturally exhibits significantly higher skeletal muscle carnosine concentrations?",
+        "opts": [
+          "Marathoners and elderly individuals",
+          "Sprinters and bodybuilders",
+          "Sedentary adolescents",
+          "Endurance swimmers and cross-country skiers"
+        ],
+        "correct": 1,
+        "rationale": "Sprinters and bodybuilders have significantly higher skeletal muscle carnosine concentrations than marathoners, untrained individuals, and elderly individuals."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which performance outcomes are positively correlated with muscle buffering capacity (MBC)? (Select all that apply)",
+        "opts": [
+          "Repeated-sprint ability",
+          "High-intensity exercise capacity",
+          "Anaerobic threshold",
+          "Training volume",
+          "One-repetition maximum (1RM) bench press"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "MBC shows a strong positive relationship with repeated-sprint ability, high-intensity exercise capacity, anaerobic threshold, and training volume."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately reflect the performance effects of beta-alanine supplementation? (Select all that apply)",
+        "opts": [
+          "It improves anaerobic threshold (lactate and ventilatory thresholds)",
+          "It improves performance in multiple high-intensity bouts lasting >60 seconds",
+          "It consistently increases maximal strength (1RM) to the same degree as creatine",
+          "It directly increases maximal aerobic power (VO2max)"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Beta-alanine improves anaerobic threshold and performance in extreme acidosis (>60 s bouts or fatigued single bouts), but it does not improve maximal strength or aerobic power."
+      },
+      {
+        "id": 3,
+        "q": "Which gastrointestinal side effects are associated with sodium bicarbonate doses above 0.3 g/kg (and sometimes at 0.3 g/kg)? (Select all that apply)",
+        "opts": [
+          "Diarrhea",
+          "Cramping",
+          "Nausea",
+          "Vomiting",
+          "Paresthesia"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Sodium bicarbonate can cause diarrhea, cramping, nausea, and vomiting, which is why athletes should trial it in practice first. Paresthesia is specific to beta-alanine."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe sodium citrate supplementation? (Select all that apply)",
+        "opts": [
+          "A dose of 0.44 g/kg (200 mg/lb) 60-90 min pre-exercise improved leg isometric muscular endurance by ~20% in one study",
+          "Overall research data on its ergogenic potential remain equivocal",
+          "Doses of 0.4 to 0.6 g/kg have zero risk of gastrointestinal distress",
+          "Athletes should test individual tolerance during training before competition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "While 0.44 g/kg improved leg isometric endurance by ~20% in one trial, overall data are equivocal, and 0.4 to 0.6 g/kg can still cause GI distress in some individuals."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Suzuki and colleagues found a significant positive relationship between skeletal muscle carnosine concentration and mean power during a 30-second maximal cycle ergometer sprint.",
+        "ans": true,
+        "feedback": "True. Suzuki et al. demonstrated a positive correlation between muscle carnosine levels and 30-second maximal sprint mean power in trained cyclists."
+      },
+      {
+        "id": 2,
+        "q": "High-intensity exercises that produce very little intramuscular acidosis are the most likely to benefit from beta-alanine supplementation.",
+        "ans": false,
+        "feedback": "False. Artioli et al. noted that beta-alanine improves performance in exercises creating extreme intramuscular acidosis (>60 s bouts or fatigued bouts), whereas low-acidosis exercises are unlikely to benefit."
+      },
+      {
+        "id": 3,
+        "q": "A 0.2 g/kg dose of sodium bicarbonate reduces gastrointestinal side effects and produces the same performance enhancement as 0.3 g/kg.",
+        "ans": false,
+        "feedback": "False. Although 0.2 g/kg reduces GI side effects, research shows it does not improve exercise performance; at least 0.3 g/kg is required."
+      },
+      {
+        "id": 4,
+        "q": "Sodium bicarbonate works primarily by increasing blood pH, creating a gradient that accelerates H+ efflux out of contracting skeletal muscle.",
+        "ans": true,
+        "feedback": "True. As an alkalinizing agent, sodium bicarbonate raises extracellular blood pH, accelerating the movement of H+ out of contracting muscle cells."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Beta-alanine is the rate-limiting substrate for **carnosine** synthesis, which is concentrated in **Type II** skeletal muscle fibers.",
+        "targets": [
+          "carnosine",
+          "Type II"
+        ],
+        "optionsBank": [
+          "carnosine",
+          "Type II",
+          "creatine",
+          "Type I",
+          "bicarbonate"
+        ],
+        "hint": "Recall the intracellular dipeptide buffer and the fast-twitch fiber type where it predominates."
+      },
+      {
+        "id": 2,
+        "statement": "To prevent **paresthesia**, daily beta-alanine intake (2.4–6.4 g/day) is typically divided into **two to four** smaller doses.",
+        "targets": [
+          "paresthesia",
+          "two to four"
+        ],
+        "optionsBank": [
+          "paresthesia",
+          "two to four",
+          "diarrhea",
+          "six to eight",
+          "hypoglycemia"
+        ],
+        "hint": "Name the skin-tingling side effect and the daily dosing split."
+      },
+      {
+        "id": 3,
+        "statement": "Sodium bicarbonate is an **alkalinizing** agent typically ingested at **0.3 g/kg** body mass 60 to 90 minutes before high-intensity exercise.",
+        "targets": [
+          "alkalinizing",
+          "0.3 g/kg"
+        ],
+        "optionsBank": [
+          "alkalinizing",
+          "0.3 g/kg",
+          "acidifying",
+          "0.2 g/kg",
+          "3 g/day"
+        ],
+        "hint": "Identify its acid-base classification and minimum effective dose per kilogram."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the physiological mechanisms, dosing timelines, and target exercise durations of beta-alanine versus sodium bicarbonate.",
+        "model": "Beta-alanine is an intracellular buffer precursor: 2.4 to 6.4 g/day (split into 2-4 doses to prevent paresthesia) over 4 to 10 weeks elevates muscle carnosine by ~58-64% in Type II fibers, enhancing anaerobic threshold and performance in extreme-acidosis bouts >60 seconds. Sodium bicarbonate is an acute extracellular alkalinizing agent: 0.3 g/kg (136 mg/lb) ingested 60 to 90 minutes pre-exercise raises blood pH to accelerate H+ efflux out of muscle, improving 60-second to 6-minute bouts (e.g., final 500 m splits in 2,000 m rowing) but carrying GI distress risk.",
+        "criteria": [
+          "Contrast intracellular carnosine loading (4-10 weeks, 2.4-6.4 g/day split) with acute extracellular blood pH elevation (60-90 min pre, 0.3 g/kg).",
+          "Identify target exercise profiles (>60 s extreme acidosis vs. 60 s-6 min high-intensity).",
+          "Contrast side effects (paresthesia vs. GI distress)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does sodium citrate produce fewer GI side effects than sodium bicarbonate, and why do sport scientists still recommend precompetition testing?",
+        "model": "Sodium citrate is not chemically a base; once absorbed into the bloodstream, it converts into bicarbonate to raise extracellular pH and assist H+ efflux without the direct stomach-acid neutralization reactions that trigger severe GI upset with sodium bicarbonate. However, efficacy data for sodium citrate remain equivocal, and doses of 0.4 to 0.6 g/kg (including the 0.44 g/kg dose used in research) can still cause individual GI distress, so athletes must test tolerance in practice.",
+        "criteria": [
+          "Explain conversion to bicarbonate in blood rather than acting as a direct base in the stomach.",
+          "Note equivocal efficacy findings across studies.",
+          "State that 0.4-0.6 g/kg can still trigger individual GI distress, requiring practice testing."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary physiological role of L-carnitine in energy metabolism, and what intracellular regulator may limit fat transport despite supplementation?",
+        "opts": [
+          "Transports glucose across the sarcolemma; limited by GLUT4",
+          "Transports fatty acids from the cytosol into mitochondria; limited by malonyl-coenzyme A",
+          "Rephosphorylates ADP to ATP; limited by creatine kinase",
+          "Buffers intramuscular H+; limited by carnosine synthase"
+        ],
+        "correct": 1,
+        "rationale": "L-Carnitine (synthesized from lysine and methionine) transports fatty acids from the cytosol into mitochondria for oxidation, but oral absorption limits and feedback regulators such as malonyl-coenzyme A prevent clear increases in lipid oxidation."
+      },
+      {
+        "id": 2,
+        "q": "In Kraemer and colleagues' studies, how did 2 g/day of L-carnitine for 3 weeks enhance recovery following high-intensity resistance exercise?",
+        "opts": [
+          "By doubling resting muscle glycogen stores",
+          "By upregulating androgen receptors and increasing IGF binding proteins that preserve IGF-I",
+          "By increasing hematocrit from 44.5% to 50%",
+          "By blocking the ubiquitin-proteasome pathway via urinary 3-methylhistidine"
+        ],
+        "correct": 1,
+        "rationale": "L-Carnitine (2 g/day for 3 weeks) reduces pain, muscle damage, and metabolic stress via vasodilatory reduction of hypoxia, upregulation of androgen receptors, and increased IGF binding proteins preserving IGF-I."
+      },
+      {
+        "id": 3,
+        "q": "Where is approximately 98% of the body's creatine stored, and in what ratio of free to phosphorylated forms?",
+        "opts": [
+          "In the liver; 60% free and 40% phosphorylated",
+          "In skeletal muscle; 40% free creatine and 60% creatine phosphate (CP)",
+          "In adipose tissue; 50% free and 50% phosphorylated",
+          "In blood plasma; 80% free and 20% phosphorylated"
+        ],
+        "correct": 1,
+        "rationale": "Approximately 98% of body creatine is stored in skeletal muscle as 40% free creatine and 60% phosphorylated creatine phosphate (CP or PCr), with small amounts in the heart, brain, and testes."
+      },
+      {
+        "id": 4,
+        "q": "By how much do skeletal muscle creatine phosphate (CP) stores decline during a 6-second versus a 30-second bout of maximal exercise?",
+        "opts": [
+          "10-15% at 6 s; 25-35% at 30 s",
+          "35-57% at 6 s; 64-80% at 30 s",
+          "64-80% at 6 s; 95-100% at 30 s",
+          "5-10% at 6 s; 15-20% at 30 s"
+        ],
+        "correct": 1,
+        "rationale": "During a 6-second bout of maximal exercise, muscle CP drops by 35% to 57%; at 30 seconds, CP declines by 64% to 80%, and repeated bouts nearly deplete CP completely."
+      },
+      {
+        "id": 5,
+        "q": "What is the intramuscular saturation ceiling for creatine in skeletal muscle, and by roughly how much does supplementation raise muscle creatine?",
+        "opts": [
+          "80-100 mmol/kg dry weight (~10% increase)",
+          "150-160 mmol/kg dry weight (~20% increase)",
+          "220-250 mmol/kg dry weight (~50% increase)",
+          "300-350 mmol/kg dry weight (~100% increase)"
+        ],
+        "correct": 1,
+        "rationale": "Creatine supplementation increases muscle creatine by approximately 20% up to a saturation limit of 150 to 160 mmol/kg dry weight, beyond which additional supplementation cannot further elevate stores."
+      },
+      {
+        "id": 6,
+        "q": "If an athlete skips the 5-day loading phase (20-25 g/day) and takes only the maintenance dose (2 g/day or 0.03 g/kg/day), how long does it take to reach full muscle creatine saturation?",
+        "opts": [
+          "5 days",
+          "14 days",
+          "Approximately 30 days",
+          "Approximately 84 days"
+        ],
+        "correct": 2,
+        "rationale": "Without a 5-day loading dose, ingesting 2 g/day (0.03 g/kg/day) achieves the same full muscle creatine saturation in approximately 30 days; upon cessation, levels return to baseline in ~4 weeks."
+      },
+      {
+        "id": 7,
+        "q": "Why do 5-day creatine loading studies often fail to improve a single isolated sprint or jump, whereas 28- to 84-day studies show significant power gains?",
+        "opts": [
+          "Creatine takes 28 days to enter skeletal muscle cells",
+          "5 days saturates muscle stores but is not enough time for training adaptations to occur—creatine acts primarily as a training enhancer",
+          "Creatine causes severe dehydration during the first 5 days",
+          "Muscle creatine returns to baseline after day 5"
+        ],
+        "correct": 1,
+        "rationale": "Five days of loading saturates intramuscular creatine, but extended supplementation (28-84 days) allows higher-quality workouts (less fatigue, better recovery) to translate into neuromuscular and hypertrophic adaptations."
+      },
+      {
+        "id": 8,
+        "q": "What does controlled scientific research conclude about creatine supplementation and renal dysfunction, dehydration, and muscle cramping?",
+        "opts": [
+          "Creatine causes kidney strain within 5 days of loading",
+          "Creatine increases muscle cramping by 40% in hot weather",
+          "No renal dysfunction (up to 5 years) or increased cramping/dehydration has been documented in controlled studies",
+          "Creatine causes irreversible liver damage after 4 weeks"
+        ],
+        "correct": 2,
+        "rationale": "Controlled short-term (5 days) and long-term (up to 5 years) studies show no renal dysfunction and no increased risk of dehydration or muscle cramping, with only occasional mild GI upset during loading."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which organs synthesize creatine endogenously from arginine, glycine, and methionine? (Select all that apply)",
+        "opts": [
+          "Liver (primary site)",
+          "Kidneys",
+          "Pancreas",
+          "Spleen",
+          "Adrenal cortex"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Creatine is synthesized primarily in the liver and in smaller amounts in the kidneys and pancreas from arginine, glycine, and methionine."
+      },
+      {
+        "id": 2,
+        "q": "Which mechanisms explain the typical 1 to 4.5 lb (0.5 to 2 kg) increase in body mass / fat-free mass during prolonged creatine supplementation? (Select all that apply)",
+        "opts": [
+          "Enhanced intracellular osmotic gradient drawing water into muscle cells",
+          "Increased rate of muscle contractile protein synthesis",
+          "Increased subcutaneous adipose tissue storage",
+          "Elevated bone mineral density within 5 days"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Prolonged creatine supplementation increases fat-free mass via intracellular osmotic water retention and an increased rate of muscle contractile protein synthesis."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately reflect creatine prevalence and strength efficacy in athletes? (Select all that apply)",
+        "opts": [
+          "37.2% of collegiate athletes use or have used creatine",
+          "90% of high school athletes who supplement choose creatine",
+          "Strength increases in bench press, squat, and power clean may be 2- to 3-fold higher than placebo in trained athletes",
+          "Creatine is banned by the NCAA and IOC"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Creatine is used by 37.2% of collegiate athletes, >80% in some strength/power sports, and 90% of supplementing high school athletes, and yields 2- to 3-fold greater strength gains in trained lifters; it is not banned."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe L-carnitine supplementation? (Select all that apply)",
+        "opts": [
+          "It is synthesized from lysine and methionine",
+          "Most studies fail to show increased muscle carnitine or enhanced lipid oxidation after oral dosing",
+          "Up to 3 g/day for 3 weeks is well tolerated with no adverse hematological or metabolic events",
+          "It reliably doubles marathon running speed within 5 days"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "L-Carnitine is made from lysine and methionine, rarely increases muscle carnitine or fat oxidation orally due to absorption limits and malonyl-CoA, and is well tolerated up to 3 g/day for 3 weeks."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Most studies demonstrate that oral L-carnitine supplementation reliably elevates muscle carnitine concentrations and increases fat oxidation during endurance exercise.",
+        "ans": false,
+        "feedback": "False. Most human and rat studies fail to show elevated muscle carnitine or enhanced lipid oxidation after oral L-carnitine, likely due to oral absorption limits and malonyl-CoA feedback regulation."
+      },
+      {
+        "id": 2,
+        "q": "During a 6-second maximal sprint, muscle creatine phosphate levels decline by 35% to 57% from resting values.",
+        "ans": true,
+        "feedback": "True. Muscle CP drops 35% to 57% in 6 seconds, 64% to 80% in 30 seconds, and approaches complete depletion during repeated high-intensity bouts."
+      },
+      {
+        "id": 3,
+        "q": "Once creatine supplementation is stopped, skeletal muscle creatine concentrations return to baseline within approximately 4 weeks.",
+        "ans": true,
+        "feedback": "True. Elevated muscle creatine persists while taking the 2 g/day maintenance dose and returns to baseline roughly 4 weeks after cessation."
+      },
+      {
+        "id": 4,
+        "q": "Exceeding the 150 to 160 mmol/kg dry weight saturation limit by taking 40 g/day of creatine forces additional creatine storage into skeletal muscle.",
+        "ans": false,
+        "feedback": "False. Once skeletal muscle reaches its saturation limit of 150 to 160 mmol/kg dry weight, additional creatine cannot further increase muscle creatine concentrations."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "L-Carnitine is synthesized from **lysine** and methionine, and its feedback regulation in muscle involves **malonyl-coenzyme A**.",
+        "targets": [
+          "lysine",
+          "malonyl-coenzyme A"
+        ],
+        "optionsBank": [
+          "lysine",
+          "malonyl-coenzyme A",
+          "glycine",
+          "ubiquitin",
+          "carnosine"
+        ],
+        "hint": "Identify the amino acid precursor paired with methionine and the lipid-transport regulator."
+      },
+      {
+        "id": 2,
+        "statement": "Approximately 98% of body creatine is stored in skeletal muscle (40% free, 60% **creatine phosphate**), and **creatine kinase** catalyzes ADP rephosphorylation to ATP.",
+        "targets": [
+          "creatine phosphate",
+          "creatine kinase"
+        ],
+        "optionsBank": [
+          "creatine phosphate",
+          "creatine kinase",
+          "carnosine",
+          "phosphorylase",
+          "adenylate kinase"
+        ],
+        "hint": "Recall the phosphorylated high-energy form and its catalyzing enzyme."
+      },
+      {
+        "id": 3,
+        "statement": "A standard creatine loading protocol uses **20 to 25 g** daily (0.3 g/kg) for 5 days, followed by a maintenance dose of **2 g/day** (0.03 g/kg/day).",
+        "targets": [
+          "20 to 25 g",
+          "2 g/day"
+        ],
+        "optionsBank": [
+          "20 to 25 g",
+          "2 g/day",
+          "40 to 50 g",
+          "10 g/day",
+          "0.3 g/kg"
+        ],
+        "hint": "Recall the 5-day loading dose and ongoing daily maintenance dose."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the loading versus non-loading creatine supplementation strategies, including timelines to saturation, saturation ceiling, and washout duration.",
+        "model": "The loading strategy uses 20 to 25 g/day (or 0.3 g/kg/day) for 5 days followed by a 2 g/day (0.03 g/kg/day) maintenance dose, rapidly elevating muscle creatine by ~20% to the 150–160 mmol/kg dry weight saturation ceiling. The non-loading strategy uses 2 g/day (0.03 g/kg/day) from the start, reaching the exact same saturation level in approximately 30 days without loading-phase GI upset. Once supplementation stops, muscle creatine returns to baseline in ~4 weeks.",
+        "criteria": [
+          "State loading (20-25 g/day or 0.3 g/kg for 5 days) + maintenance (2 g/day or 0.03 g/kg/day).",
+          "State non-loading timeline (~30 days to reach identical saturation).",
+          "Include the 150-160 mmol/kg dry weight ceiling (~20% increase) and ~4-week washout."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does L-carnitine generally fail as a fat-oxidation ergogenic aid yet still show promise for post-resistance-exercise recovery?",
+        "model": "Oral L-carnitine rarely elevates muscle carnitine levels or lipid oxidation because of intestinal absorption limits and intracellular feedback regulators such as malonyl-coenzyme A. However, 2 g/day for 3 weeks has been shown to reduce muscle pain, tissue damage, and metabolic stress after intense resistance exercise—likely by improving vasodilatory blood flow (reducing hypoxia), upregulating androgen receptors, and increasing IGF binding proteins that preserve IGF-I.",
+        "criteria": [
+          "Explain lipid-oxidation failure (oral absorption limits and malonyl-CoA).",
+          "Identify recovery outcomes (less pain, damage, and metabolic stress).",
+          "Cite mechanisms (vasodilation/reduced hypoxia, androgen receptor upregulation, IGFBP/IGF-I preservation)."
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What ergogenic dose range of caffeine consumed ~60 minutes before or during prolonged exercise is recommended, and what happens at dosages >=9 mg/kg?",
+        "opts": [
+          "1-2 mg/kg; >=9 mg/kg doubles endurance time to exhaustion",
+          "3-9 mg/kg; >=9 mg/kg provides no further benefit and increases side-effect risk",
+          "10-15 mg/kg; >=9 mg/kg eliminates exercise-induced fatigue completely",
+          "0.5-1.0 mg/kg; >=9 mg/kg causes immediate glycogen supercompensation"
+        ],
+        "correct": 1,
+        "rationale": "Caffeine at 3 to 9 mg/kg body weight ~60 minutes before or during prolonged exercise is ergogenic; dosages >=9 mg/kg yield no additional benefit while increasing anxiety, GI distress, insomnia, tremors, and arrhythmias."
+      },
+      {
+        "id": 2,
+        "q": "Why does pure anhydrous caffeine in tablet form often produce greater endurance gains (28-43%) than an equivalent dose of caffeine consumed in coffee?",
+        "opts": [
+          "Coffee has zero bioavailability in the human gut",
+          "Some compound in coffee appears to antagonize the ergogenic action of caffeine",
+          "Coffee causes severe diuresis that dehydrates the athlete within 10 minutes",
+          "Coffee destroys sarcoplasmic reticulum calcium stores"
+        ],
+        "correct": 1,
+        "rationale": "Graham and colleagues showed that although caffeine bioavailability is identical, some compound in coffee antagonizes caffeine's ergogenic action."
+      },
+      {
+        "id": 3,
+        "q": "During short-duration, high-intensity exercise, what is the primary proposed mechanism for caffeine's ergogenic effect?",
+        "opts": [
+          "Enhanced excitation-contraction coupling via sarcoplasmic reticulum Ca2+ mobilization and glycolytic phosphorylase kinetics",
+          "Direct activation of the Akt/mTOR pathway",
+          "Conversion of lactic acid into sodium bicarbonate",
+          "Inhibition of the ubiquitin-proteasome pathway"
+        ],
+        "correct": 0,
+        "rationale": "During short-duration, high-intensity work, caffeine enhances excitation-contraction coupling via neuromuscular transmission and intracellular Ca2+ mobilization from the sarcoplasmic reticulum, alongside enhanced glycolytic phosphorylase kinetics."
+      },
+      {
+        "id": 4,
+        "q": "In Forbes and colleagues' study on preworkout energy drinks (2 mg caffeine/kg body mass 60 minutes pre-exercise), which performance outcome improved?",
+        "opts": [
+          "Wingate anaerobic peak power",
+          "Speed and agility shuttle time",
+          "70% 1RM bench press performance to failure (resistance training volume)",
+          "Maximal 100 m sprint velocity"
+        ],
+        "correct": 2,
+        "rationale": "Preworkout energy drinks (~2 mg/kg caffeine) significantly increased 70% 1RM bench press performance and lifting volume as well as cycling/running endurance, but did NOT improve Wingate or speed/agility performance."
+      },
+      {
+        "id": 5,
+        "q": "What is a typical lethal dose of caffeine in humans?",
+        "opts": [
+          "In excess of 500 mg (~4 cups of coffee)",
+          "In excess of 1.5 g (~12 cups of coffee)",
+          "In excess of 5 g (~42 cups of coffee at 120 mg/cup or twenty-five 200 mg tablets)",
+          "In excess of 50 g (~420 cups of coffee)"
+        ],
+        "correct": 2,
+        "rationale": "A lethal dose of caffeine is typically in excess of 5 g, equating to roughly 42 cups of coffee (120 mg/cup) or twenty-five 200 mg caffeine tablets."
+      },
+      {
+        "id": 6,
+        "q": "Why did the U.S. FDA ban all products containing ephedra (ma huang) in April 2004?",
+        "opts": [
+          "Ephedra was proven completely ineffective for fat loss even with caffeine",
+          "A Rand Institute report linked ephedra supplements to 16,000 adverse events including psychiatric symptoms, palpitations, and death",
+          "Ephedra caused severe paresthesia in 90% of athletes",
+          "Ephedra lowered systolic blood pressure to dangerous levels"
+        ],
+        "correct": 1,
+        "rationale": "In April 2004, the FDA banned ephedra after a Rand Institute report documented 16,000 adverse events—including nausea, vomiting, anxiety, autonomic hyperactivity, palpitations, and death."
+      },
+      {
+        "id": 7,
+        "q": "In studies combining caffeine and ephedrine, how did lowering the stack from 5 mg/kg caffeine + 1 mg/kg ephedrine to 4 mg/kg caffeine + 0.8 mg/kg ephedrine affect outcomes?",
+        "opts": [
+          "It eliminated all ergogenic benefits",
+          "It produced similar aerobic endurance benefits while eliminating the 25% incidence of nausea and vomiting",
+          "It doubled the risk of heart arrhythmias",
+          "It made ephedrine legal under IOC rules"
+        ],
+        "correct": 1,
+        "rationale": "While 5 mg/kg caffeine + 1 mg/kg ephedrine caused postexercise nausea and vomiting in 25% of subjects, 4 mg/kg caffeine + 0.8 mg/kg ephedrine achieved similar endurance benefits with no side effects."
+      },
+      {
+        "id": 8,
+        "q": "What is the active sympathomimetic agent in Citrus aurantium (bitter orange), and what is its NCAA regulatory status?",
+        "opts": [
+          "Ephedrine; permitted up to 50 mg/day",
+          "Synephrine; currently on the NCAA banned substances list",
+          "Caffeine; permitted without restriction",
+          "Malonyl-CoA; permitted as a lipid optimizer"
+        ],
+        "correct": 1,
+        "rationale": "Citrus aurantium contains synephrine, a sympathomimetic agent that stimulates beta-3 and peripheral alpha-1 receptors (elevating systolic BP when combined with other herbs) and is on the NCAA banned list."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe caffeine's physiological effects and safety profile? (Select all that apply)",
+        "opts": [
+          "It may spare muscle glycogen by mobilizing free fatty acids for fat oxidation",
+          "Scientific literature does NOT support caffeine-induced diuresis or harmful fluid imbalance during exercise",
+          "Discontinuation in habitual users can cause withdrawal headaches, fatigue, and dysphoric mood",
+          "It is safe and produces linear endurance gains up to 25 mg/kg"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Caffeine mobilizes FFAs, does NOT cause harmful diuresis during exercise, and produces physical addiction/withdrawal upon cessation; >=9 mg/kg yields no extra benefit and raises toxicity."
+      },
+      {
+        "id": 2,
+        "q": "Which ingredients are commonly found in commercially available preworkout energy drinks, and which two serve as the primary ergogenic nutrients? (Select all that apply)",
+        "opts": [
+          "Caffeine (primary ergogenic nutrient)",
+          "Carbohydrates (primary ergogenic nutrient)",
+          "B vitamins, tyrosine, and ginkgo biloba (common co-ingredients)",
+          "Recombinant human erythropoietin (EPO)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Common energy drink ingredients include caffeine, carbohydrates, B vitamins, tyrosine, and ginkgo biloba, with caffeine and carbohydrate acting as the primary ergogenic nutrients."
+      },
+      {
+        "id": 3,
+        "q": "Which adverse effects were linked to ephedra-containing supplements or ephedrine plus caffeine in the Rand Institute report? (Select all that apply)",
+        "opts": [
+          "Nausea and vomiting",
+          "Psychiatric symptoms (anxiety and mood changes)",
+          "Autonomic hyperactivity and palpitations",
+          "Death in a few cases",
+          "Tooth enamel erosion"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Shekelle et al. (Rand Institute) documented 16,000 adverse events including nausea, vomiting, anxiety/mood changes, autonomic hyperactivity, palpitations, and death."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe Citrus aurantium (bitter orange) and synephrine? (Select all that apply)",
+        "opts": [
+          "Synephrine stimulates beta-3 receptors proposed to increase lipolysis",
+          "Synephrine stimulates peripheral alpha-1 receptors, causing vasoconstriction",
+          "Combined with other herbal products, it can significantly elevate systolic blood pressure",
+          "Alone, Citrus aurantium has extensive published proof recommending it as a solo ergogenic aid"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Synephrine targets beta-3 lipolysis and peripheral alpha-1 vasoconstriction, raising systolic BP when combined with other herbs; solo data are insufficient to recommend it, and synephrine is NCAA-banned."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The scientific literature strongly supports the claim that caffeine causes detrimental diuresis and dehydration during exercise.",
+        "ans": false,
+        "feedback": "False. The textbook explicitly states that scientific literature does not support caffeine-induced diuresis during exercise or any harmful change in fluid balance."
+      },
+      {
+        "id": 2,
+        "q": "Preworkout energy drinks containing ~2 mg/kg of caffeine improve resistance training volume and endurance performance, even though 2 mg/kg is below the standard 3 to 9 mg/kg caffeine threshold.",
+        "ans": true,
+        "feedback": "True. Researchers hypothesize that synergistic effects among caffeine, carbohydrate, and other ingredients explain improvements at ~2 mg/kg caffeine, though Wingate and speed/agility are unresponsive."
+      },
+      {
+        "id": 3,
+        "q": "Ephedrine is effective for improving aerobic endurance performance primarily when taken alone rather than with caffeine.",
+        "ans": false,
+        "feedback": "False. Studies show ephedrine is effective for aerobic endurance only when stacked with caffeine, and both the FDA (ephedra) and IOC ban its use."
+      },
+      {
+        "id": 4,
+        "q": "When Citrus aurantium is ingested alone, it has not been shown to raise blood pressure, but combining it with other herbal products can significantly elevate systolic blood pressure.",
+        "ans": true,
+        "feedback": "True. Solo Citrus aurantium showed no BP effect in research, whereas combinations with other herbal products significantly elevated systolic blood pressure."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During short-duration, high-intensity exercise, caffeine enhances excitation-contraction coupling by mobilizing intracellular **calcium** from the **sarcoplasmic reticulum**.",
+        "targets": [
+          "calcium",
+          "sarcoplasmic reticulum"
+        ],
+        "optionsBank": [
+          "calcium",
+          "sarcoplasmic reticulum",
+          "glycogen",
+          "mitochondria",
+          "potassium"
+        ],
+        "hint": "Recall the ion and muscle organelle central to excitation-contraction coupling."
+      },
+      {
+        "id": 2,
+        "statement": "Preworkout energy drinks (~2 mg/kg caffeine) improve resistance training **lifting volume** and endurance, but do not improve **Wingate** or speed/agility performance.",
+        "targets": [
+          "lifting volume",
+          "Wingate"
+        ],
+        "optionsBank": [
+          "lifting volume",
+          "Wingate",
+          "1RM strength",
+          "VO2max",
+          "glycogen"
+        ],
+        "hint": "Identify the resistance-training outcome that improves and the anaerobic cycle test that does not."
+      },
+      {
+        "id": 3,
+        "statement": "Citrus aurantium contains **synephrine**, which stimulates peripheral **alpha-1** receptors to cause vasoconstriction and is banned by the NCAA.",
+        "targets": [
+          "synephrine",
+          "alpha-1"
+        ],
+        "optionsBank": [
+          "synephrine",
+          "alpha-1",
+          "ephedrine",
+          "beta-2",
+          "carnosine"
+        ],
+        "hint": "Name the active bitter-orange alkaloid and the vascular adrenergic receptor."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Summarize the evidence-based dosing, delivery-form differences (anhydrous tablet vs. coffee), and safety ceiling for caffeine in athletes.",
+        "model": "Caffeine is ergogenic at 3 to 9 mg/kg consumed ~60 minutes before or during prolonged exercise, extending time to exhaustion (e.g., 75 to 96 min at 80% VO2max), lowering RPE, and improving work capacity without inducing exercise diuresis. Pure anhydrous caffeine tablets improve endurance by 28% to 43%, whereas coffee often yields smaller or absent effects due to antagonistic compounds in coffee. Doses >=9 mg/kg add no performance benefit while increasing anxiety, GI distress, insomnia, tremors, and arrhythmias; >5 g (~42 cups of coffee or twenty-five 200 mg tablets) can be lethal.",
+        "criteria": [
+          "State 3-9 mg/kg ~60 min pre/during exercise and lack of exercise diuresis.",
+          "Contrast anhydrous tablet efficacy (28-43%) with coffee antagonism.",
+          "Identify >=9 mg/kg side-effect threshold and >5 g lethal dose."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why must strength and conditioning professionals warn athletes against thermogenic products containing ephedra or Citrus aurantium?",
+        "model": "Ephedra (ma huang) contains ephedrine, which only improves endurance when stacked with caffeine and was linked by the Rand Institute to 16,000 adverse events including nausea, vomiting, psychiatric symptoms, palpitations, and death—leading to the April 2004 FDA ban and IOC prohibition. Citrus aurantium (bitter orange) contains synephrine, which stimulates beta-3 and peripheral alpha-1 receptors; when combined with other herbs it causes vasoconstriction and significant elevations in systolic blood pressure, lacks solo efficacy evidence, and is banned by the NCAA.",
+        "criteria": [
+          "Explain ephedra's 16,000 adverse events, 2004 FDA ban, and IOC prohibition.",
+          "Identify synephrine in Citrus aurantium, alpha-1 vasoconstriction/systolic BP risk with herbs, and lack of solo efficacy.",
+          "Note NCAA banned status of synephrine."
+        ]
+      }
+    ]
+  }
+}

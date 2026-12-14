@@ -1,0 +1,542 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In bodyweight training methods, what provides the primary resistance during exercise?",
+        "opts": [
+          "The individual's own body weight",
+          "Elastic resistance bands anchored to the floor",
+          "Pneumatic machine cylinders",
+          "External barbell plates loaded onto a sled"
+        ],
+        "correct": 0,
+        "rationale": "In bodyweight training methods, the individual's own body weight is used to provide the resistance. External bands, machines, and barbells represent other resistance modalities."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following broader movement disciplines are classified as bodyweight training methodologies in Section 16.2?",
+        "opts": [
+          "Olympic weightlifting and powerlifting",
+          "Calisthenics, gymnastics, and yoga",
+          "Plyometric depth jumping and sprint towing",
+          "Isokinetic dynamometry and cycle ergometry"
+        ],
+        "correct": 1,
+        "rationale": "Alongside classic exercises like push-ups, pull-ups, chin-ups, sit-ups, and squat thrusts, activities such as calisthenics, gymnastics, and yoga are classified as bodyweight training methodologies."
+      },
+      {
+        "id": 3,
+        "q": "According to Behm and colleagues, what is a key benefit of gymnastics within physical education systems?",
+        "opts": [
+          "It maximizes absolute 1RM squat strength without external loading",
+          "It strongly promotes development of the core musculature, which appears to reduce injury potential",
+          "It eliminates the need for warm-up or stretching protocols",
+          "It replaces all aerobic endurance conditioning"
+        ],
+        "correct": 1,
+        "rationale": "Behm and colleagues noted that gymnastics was classically part of the physical education system and strongly promotes the development of the core musculature, which appears to reduce injury potential when strengthened."
+      },
+      {
+        "id": 4,
+        "q": "Why does bodyweight resistance training tend not to significantly affect absolute strength levels?",
+        "opts": [
+          "Because bodyweight exercises cannot recruit fast-twitch motor units",
+          "Because the resistance load is limited to the individual's body weight",
+          "Because bodyweight exercises are exclusively open-chain movements",
+          "Because bodyweight exercises cannot be performed with a pronated grip"
+        ],
+        "correct": 1,
+        "rationale": "A primary issue with bodyweight resistance training is that the resistance load is limited to the individual's body weight, which prevents substantial progressive overload for absolute strength."
+      },
+      {
+        "id": 5,
+        "q": "If an athlete increases the number of repetitions performed in a bodyweight exercise, how does the training outcome shift?",
+        "opts": [
+          "It shifts toward maximal absolute strength",
+          "It shifts away from strength toward strength-endurance",
+          "It shifts exclusively toward anaerobic alactic power",
+          "It produces identical outcomes to heavy 1RM barbell training"
+        ],
+        "correct": 1,
+        "rationale": "While increasing the number of repetitions changes the total workload, it shifts the targeted outcome away from strength development and toward strength-endurance."
+      },
+      {
+        "id": 6,
+        "q": "Which movement pattern modification directly increases the mechanical resistance encountered during a push-up?",
+        "opts": [
+          "Performing the push-up against a wall",
+          "Elevating the legs while performing the push-up",
+          "Shortening the range of motion to half-repetitions",
+          "Slowing the eccentric phase while resting between every repetition"
+        ],
+        "correct": 1,
+        "rationale": "Changing the movement pattern—such as elevating the legs while doing a push-up—increases the resistance encountered by the working musculature."
+      },
+      {
+        "id": 7,
+        "q": "What did Snarr and Esco report when comparing push-ups performed in a suspension device to traditional push-ups on stable ground?",
+        "opts": [
+          "Muscle activation is significantly lower in the suspension device",
+          "Muscle activation is identical between both conditions",
+          "Muscle activation is significantly greater in the suspension device",
+          "Suspension devices only increase activation in the lower extremities"
+        ],
+        "correct": 2,
+        "rationale": "Snarr and Esco reported that muscle activation is significantly greater in push-ups performed in a suspension device compared to traditional push-ups performed on stable ground."
+      },
+      {
+        "id": 8,
+        "q": "Which type of strength is most effectively developed through low-cost bodyweight training methods?",
+        "opts": [
+          "Absolute strength",
+          "Relative strength",
+          "Isokinetic peak torque",
+          "Maximal explosive 1RM power clean strength"
+        ],
+        "correct": 1,
+        "rationale": "Bodyweight training offers a low-cost training method that allows for the development of relative strength levels, whereas it tends not to significantly affect absolute strength."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following exercises are explicitly listed as classic bodyweight training activities? (Select all that apply)",
+        "opts": [
+          "Push-ups",
+          "Pull-ups and chin-ups",
+          "Sit-ups and squat thrusts",
+          "Barbell back squats",
+          "Cable lat pulldowns"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Push-ups, pull-ups, chin-ups, sit-ups, and squat thrusts are explicitly listed in Section 16.2 as classic bodyweight training activities; barbell back squats and cable lat pulldowns use external resistance."
+      },
+      {
+        "id": 2,
+        "q": "Which strategies are identified in Section 16.2 as ways to increase the intensity or workload of bodyweight exercises? (Select all that apply)",
+        "opts": [
+          "Increasing the number of repetitions",
+          "Changing the movement pattern (e.g., elevating the legs during a push-up)",
+          "Using suspension devices with bodyweight exercises",
+          "Switching to seated isolation machines",
+          "Eliminating the eccentric phase"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Intensity/workload can be increased by increasing repetitions (which shifts toward strength-endurance), changing the movement pattern (such as elevating the legs), or using suspension devices."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately characterize suspension training with bodyweight exercises? (Select all that apply)",
+        "opts": [
+          "It can be used to increase training intensity",
+          "It elicits increases in muscle activation patterns",
+          "Snarr and Esco found greater muscle activation in suspension push-ups than in stable-ground push-ups",
+          "It decreases muscle activation compared to stable ground",
+          "It eliminates the need for proper body alignment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Suspension devices increase training intensity as indicated by greater muscle activation patterns, and Snarr and Esco specifically demonstrated significantly greater muscle activation in suspension push-ups than traditional stable-ground push-ups."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect the role of gymnastics and core development in bodyweight training? (Select all that apply)",
+        "opts": [
+          "Gymnastics is classified as a bodyweight training methodology",
+          "Gymnastics was classically part of the physical education system",
+          "Gymnastics strongly promotes development of the core musculature",
+          "Strengthening the core musculature appears to reduce injury potential",
+          "Gymnastics primarily develops maximal absolute barbell strength"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 16.2 classifies gymnastics (along with calisthenics and yoga) as a bodyweight methodology and cites Behm et al. that gymnastics strongly promotes core musculature development, which appears to reduce injury potential."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Bodyweight training tends to significantly increase maximal absolute strength levels in well-trained athletes.",
+        "ans": false,
+        "feedback": "False. Because the resistance load is limited to the individual's body weight, bodyweight training tends not to significantly affect absolute strength levels, though it effectively develops relative strength."
+      },
+      {
+        "id": 2,
+        "q": "Increasing the number of repetitions in a bodyweight exercise shifts the targeted outcome from strength toward strength-endurance.",
+        "ans": true,
+        "feedback": "True. Adding repetitions increases total workload but shifts the targeted physiological adaptation away from strength development and toward strength-endurance."
+      },
+      {
+        "id": 3,
+        "q": "Elevating the legs during a push-up is an example of changing the movement pattern to increase resistance.",
+        "ans": true,
+        "feedback": "True. Simple movement-pattern modifications such as elevating the legs during a push-up increase the resistance encountered by the working muscles."
+      },
+      {
+        "id": 4,
+        "q": "Traditional push-ups on stable ground elicit greater muscle activation than push-ups performed in a suspension device.",
+        "ans": false,
+        "feedback": "False. Snarr and Esco reported that muscle activation is significantly greater in push-ups performed in a suspension device compared with traditional push-ups on stable ground."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Because the resistance load in bodyweight training is limited to the individual's body weight, it tends not to significantly affect **absolute strength** levels, although it effectively develops **relative strength** levels.",
+        "targets": [
+          "absolute strength",
+          "relative strength"
+        ],
+        "optionsBank": [
+          "absolute strength",
+          "relative strength",
+          "aerobic capacity",
+          "maximal velocity",
+          "bone mineral density"
+        ],
+        "hint": "Contrast total force capacity independent of body mass with force capacity relative to body mass."
+      },
+      {
+        "id": 2,
+        "statement": "Increasing the number of repetitions in a bodyweight exercise shifts the targeted outcome away from strength toward **strength-endurance**, whereas elevating the legs during a push-up changes the **movement pattern** to increase resistance.",
+        "targets": [
+          "strength-endurance",
+          "movement pattern"
+        ],
+        "optionsBank": [
+          "strength-endurance",
+          "movement pattern",
+          "glycogenolysis",
+          "Valsalva maneuver",
+          "grip width"
+        ],
+        "hint": "Consider the adaptation shift from high repetitions versus altering mechanical leverage."
+      },
+      {
+        "id": 3,
+        "statement": "Research by Snarr and Esco demonstrated that **muscle activation** is significantly greater when push-ups are performed in a **suspension device** compared to traditional push-ups on stable ground.",
+        "targets": [
+          "muscle activation",
+          "suspension device"
+        ],
+        "optionsBank": [
+          "muscle activation",
+          "suspension device",
+          "blood viscosity",
+          "plyometric box",
+          "cable column"
+        ],
+        "hint": "Recall the instability apparatus used to overcome bodyweight push-up load ceilings."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete can easily perform 30 standard push-ups on the floor, and the coach wants to increase strength rather than endurance. Explain why simply prescribing more repetitions is suboptimal and describe two textbook-grounded modifications to increase resistance.",
+        "model": "Because bodyweight resistance is limited to the athlete's body weight, simply increasing repetitions increases total workload but shifts the targeted training outcome away from strength toward strength-endurance. To increase actual mechanical intensity, the coach should instead modify the movement pattern—such as elevating the athlete's legs during the push-up—to increase the resistance encountered, or utilize a suspension device, which Snarr and Esco showed elicits significantly greater muscle activation patterns than traditional stable-ground push-ups.",
+        "criteria": [
+          "Explains that increasing repetitions shifts the targeted outcome toward strength-endurance rather than strength.",
+          "Identifies changing the movement pattern (specifically elevating the legs during a push-up) to increase resistance.",
+          "Identifies using a suspension device to increase intensity and muscle activation patterns (Snarr & Esco)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how gymnastics, calisthenics, and yoga fit within bodyweight training methods, and explain the core-musculature and injury-prevention rationale cited from Behm and colleagues.",
+        "model": "Bodyweight training methods encompass not only classic exercises like push-ups, pull-ups, chin-ups, sit-ups, and squat thrusts, but also broader methodologies including calisthenics, gymnastics, and yoga, all of which use the individual's body weight as resistance. As noted by Behm and colleagues, gymnastics was classically part of the physical education system and strongly promotes development of the core musculature, which, when strengthened, appears to reduce overall injury potential while offering a low-cost way to develop relative strength.",
+        "criteria": [
+          "Classifies calisthenics, gymnastics, and yoga as bodyweight training methodologies.",
+          "Cites Behm and colleagues regarding gymnastics' strong promotion of core musculature development.",
+          "Connects core strengthening to reduced injury potential and low-cost relative strength development."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When performing a freestanding ground-based alternative-mode exercise, how should the athlete's feet be positioned?",
+        "opts": [
+          "Together with heels elevated off the floor",
+          "Slightly wider than shoulder-width and flat on the ground",
+          "In a narrow staggered stance with toes pointed inward",
+          "Twice shoulder-width with only the balls of the feet contacting the floor"
+        ],
+        "correct": 1,
+        "rationale": "General guidelines for alternative modes and nontraditional implement exercises specify that for freestanding ground-based exercises, the feet should be placed slightly wider than shoulder-width and kept flat on the ground."
+      },
+      {
+        "id": 2,
+        "q": "Which breathing pattern is recommended during standard bodyweight and alternative-mode exercises?",
+        "opts": [
+          "Inhale during the concentric portion and exhale during the eccentric phase",
+          "Exhale during the concentric portion and inhale during the eccentric phase",
+          "Hold the breath continuously across all repetitions of a set",
+          "Exhale only after the entire set is completed"
+        ],
+        "correct": 1,
+        "rationale": "Athletes should exhale during the concentric portion of the exercise and inhale during the eccentric phase."
+      },
+      {
+        "id": 3,
+        "q": "Under what loading conditions may the Valsalva maneuver be a useful technique for maintaining spinal stability?",
+        "opts": [
+          "Only during light warm-up stretches",
+          "With heavy loads (80% of maximal voluntary contraction or greater) or lighter loads performed to failure",
+          "Exclusively during aerobic treadmill running",
+          "Only during the eccentric lowering phase of unweighted sit-ups"
+        ],
+        "correct": 1,
+        "rationale": "With heavy loads (80% of maximal voluntary contraction or greater) or with lighter loads performed to failure, the Valsalva maneuver may be a useful technique for maintaining spinal stability."
+      },
+      {
+        "id": 4,
+        "q": "How does bodyweight training relate to an individual athlete's body dimensions?",
+        "opts": [
+          "It imposes identical external loads regardless of body size",
+          "It is specific to each individual's anthropometrics",
+          "It requires machine cam adjustments for limb length",
+          "It only benefits athletes with below-average body mass"
+        ],
+        "correct": 1,
+        "rationale": "A key benefit of bodyweight training is that it is specific to each individual's anthropometrics."
+      },
+      {
+        "id": 5,
+        "q": "Which kinetic chain classification is frequently represented in bodyweight training exercises?",
+        "opts": [
+          "Exclusively open-chain single-joint isolation exercises",
+          "Closed chain–based exercises",
+          "Isokinetic rotary machine exercises",
+          "Passive partner-assisted stretches"
+        ],
+        "correct": 1,
+        "rationale": "Bodyweight training often includes closed chain–based exercises, which strengthen several muscle groups at once."
+      },
+      {
+        "id": 6,
+        "q": "How should grip be selected when performing alternative modes and nontraditional implement exercises?",
+        "opts": [
+          "Always use an open false grip regardless of the implement",
+          "Use the appropriate grip based on the type of exercise (referencing Chapter 15)",
+          "Avoid gripping implements whenever possible",
+          "Always use a narrow supinated grip"
+        ],
+        "correct": 1,
+        "rationale": "The general guidelines specify using the appropriate grip for the exercise based on the type of exercise, referencing Chapter 15 for detailed grip mechanics."
+      },
+      {
+        "id": 7,
+        "q": "Which of the following is NOT listed as a benefit of bodyweight training in Section 16.2?",
+        "opts": [
+          "Strengthens several muscle groups at once",
+          "Improves body control",
+          "Is a low-cost training alternative",
+          "Maximizes absolute 1RM strength beyond external barbell loading"
+        ],
+        "correct": 3,
+        "rationale": "Bodyweight training strengthens several muscle groups at once, improves body control, is specific to anthropometrics, includes closed-chain exercises, develops relative strength, and is low-cost—but it tends not to significantly affect absolute strength."
+      },
+      {
+        "id": 8,
+        "q": "What is the primary purpose of selecting a stable body position in alternative-mode and bodyweight exercises?",
+        "opts": [
+          "To eliminate all core muscle involvement",
+          "To ensure proper body alignment during the movement",
+          "To shift the exercise from closed-chain to open-chain",
+          "To prevent exhalation during the concentric phase"
+        ],
+        "correct": 1,
+        "rationale": "The first general guideline for alternative modes and nontraditional implement exercises is to ensure proper body alignment via selection of a stable body position."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are listed in Section 16.2 as benefits of bodyweight training? (Select all that apply)",
+        "opts": [
+          "Is specific to each individual's anthropometrics",
+          "Often includes closed chain–based exercises",
+          "Strengthens several muscle groups at once",
+          "Develops relative strength and improves body control",
+          "Maximizes absolute 1RM strength"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All six benefits listed in Section 16.2 are anthropometric specificity, closed chain–based exercises, strengthening several muscle groups at once, developing relative strength, improving body control, and being a low-cost training alternative."
+      },
+      {
+        "id": 2,
+        "q": "Which statements are part of the General Guidelines for Alternative Modes and Nontraditional Implement Exercises? (Select all that apply)",
+        "opts": [
+          "Ensure proper body alignment via selection of a stable body position",
+          "For freestanding ground-based exercises, place feet slightly wider than shoulder-width and flat on the ground",
+          "Exhale during the concentric portion and inhale during the eccentric phase",
+          "Use the Valsalva maneuver with heavy loads (>=80% MVC) or lighter loads to failure for spinal stability",
+          "Always use a wide snatch grip regardless of the implement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four first options are direct guidelines in Section 16.2; grip should be selected appropriately based on the type of exercise (Chapter 15), not defaulted to a wide snatch grip."
+      },
+      {
+        "id": 3,
+        "q": "When may the Valsalva maneuver be useful during alternative-mode or bodyweight training? (Select all that apply)",
+        "opts": [
+          "During heavy loads at 80% of maximal voluntary contraction or greater",
+          "During lighter loads performed to muscular failure",
+          "To maintain spinal stability via increased intra-abdominal pressure",
+          "During light submaximal warm-up sets stopped well short of failure",
+          "To replace proper body alignment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook specifies that with heavy loads (80% MVC or greater) or lighter loads performed to failure, the Valsalva maneuver may be useful for maintaining spinal stability."
+      },
+      {
+        "id": 4,
+        "q": "Why is bodyweight training advantageous for large-group or budget-constrained athletic programs? (Select all that apply)",
+        "opts": [
+          "It is a low-cost training alternative",
+          "It strengthens several muscle groups at once",
+          "It scales naturally to each athlete's anthropometrics",
+          "It requires expensive hydraulic resistance machines",
+          "It improves body control and relative strength"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Bodyweight training is a low-cost alternative that is specific to each individual's anthropometrics, strengthens multiple muscle groups simultaneously, improves body control, and develops relative strength."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "For freestanding ground-based alternative-mode exercises, the athlete should place the feet slightly wider than shoulder-width and keep them flat on the ground.",
+        "ans": true,
+        "feedback": "True. This stance guideline provides a stable base of support and proper body alignment."
+      },
+      {
+        "id": 2,
+        "q": "Athletes should inhale during the concentric portion of a bodyweight exercise and exhale during the eccentric phase.",
+        "ans": false,
+        "feedback": "False. Athletes should exhale during the concentric portion (sticking point) and inhale during the eccentric phase."
+      },
+      {
+        "id": 3,
+        "q": "The Valsalva maneuver may be useful for maintaining spinal stability when lifting lighter loads to muscular failure.",
+        "ans": true,
+        "feedback": "True. Section 16.2 explicitly notes that the Valsalva maneuver may be useful with heavy loads (>=80% MVC) or lighter loads performed to failure."
+      },
+      {
+        "id": 4,
+        "q": "Bodyweight training is specific to each individual's anthropometrics and often includes closed chain–based exercises.",
+        "ans": true,
+        "feedback": "True. Both anthropometric specificity and closed chain–based exercises are explicit benefits of bodyweight training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During alternative-mode exercises, athletes should **exhale** during the concentric portion and **inhale** during the eccentric phase.",
+        "targets": [
+          "exhale",
+          "inhale"
+        ],
+        "optionsBank": [
+          "exhale",
+          "inhale",
+          "hyperventilate",
+          "suspend",
+          "flex"
+        ],
+        "hint": "Recall the standard breathing pattern relative to the sticking point and lowering phase."
+      },
+      {
+        "id": 2,
+        "statement": "With heavy loads at **80%** of maximal voluntary contraction or greater, or with lighter loads performed to **failure**, the Valsalva maneuver may help maintain spinal stability.",
+        "targets": [
+          "80%",
+          "failure"
+        ],
+        "optionsBank": [
+          "80%",
+          "failure",
+          "30%",
+          "warm-up",
+          "fatigue-free"
+        ],
+        "hint": "Recall the MVC threshold and high-effort lighter-load condition for the Valsalva maneuver."
+      },
+      {
+        "id": 3,
+        "statement": "Bodyweight training often includes **closed chain–based** exercises that strengthen several muscle groups at once and improve **body control**.",
+        "targets": [
+          "closed chain–based",
+          "body control"
+        ],
+        "optionsBank": [
+          "closed chain–based",
+          "body control",
+          "open-chain",
+          "absolute strength",
+          "hypertrophy"
+        ],
+        "hint": "Think of the kinetic chain type and neuromuscular coordination benefit listed in Section 16.2."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "List and explain the five general technique guidelines for alternative modes and nontraditional implement exercises presented in Section 16.2.",
+        "model": "First, ensure proper body alignment by selecting a stable body position. Second, for freestanding ground-based exercises, place the feet slightly wider than shoulder-width and keep them flat on the ground. Third, use the appropriate grip based on the exercise type (per Chapter 15). Fourth, exhale during the concentric portion and inhale during the eccentric phase. Fifth, when lifting heavy loads (>=80% maximal voluntary contraction) or lighter loads to failure, use the Valsalva maneuver as needed to maintain spinal stability.",
+        "criteria": [
+          "Includes stable body position/alignment and freestanding stance (>shoulder-width, flat feet).",
+          "Includes appropriate grip selection based on exercise type (Chapter 15).",
+          "Includes concentric exhalation/eccentric inhalation and Valsalva maneuver (>=80% MVC or lighter loads to failure)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Summarize the six benefits of bodyweight training listed in Section 16.2 and explain how they support athletic development.",
+        "model": "Bodyweight training (1) is specific to each individual's anthropometrics, (2) often includes closed chain–based exercises, (3) strengthens several muscle groups at once, (4) develops relative strength, (5) improves body control, and (6) serves as a low-cost training alternative. Together, these qualities make it an accessible, multi-joint foundation for athletic coordination and relative force production.",
+        "criteria": [
+          "Accurately names anthropometric specificity, closed chain–based exercises, and multi-muscle strengthening.",
+          "Accurately names relative strength, improved body control, and low-cost alternative.",
+          "Connects these benefits to practical athletic development."
+        ]
+      }
+    ]
+  }
+}

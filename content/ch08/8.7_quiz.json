@@ -1,0 +1,1065 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which physiological mechanism explains how diaphragmatic breathing reduces heart rate and skeletal muscle tension?",
+        "opts": [
+          "Direct inhibition of alpha motor neurons in the lumbar spinal cord",
+          "Brain stem cardiorespiratory feedback that increases vagal tone and parasympathetic activity",
+          "Immediate depletion of circulating epinephrine from the adrenal cortex",
+          "Hyperventilation-induced respiratory alkalosis suppressing cerebral cortex activity"
+        ],
+        "correct": 1,
+        "rationale": "Deep inspiration followed by controlled expiration activates feedback mechanisms linking the respiratory and cardiac control centers in the brain stem, shifting autonomic balance toward increased vagal tone and parasympathetic activity that opposes fight-or-flight stimulation."
+      },
+      {
+        "id": 2,
+        "q": "When teaching an athlete diaphragmatic breathing for the first time, which starting posture and cue are recommended?",
+        "opts": [
+          "Supine position with knees locked and abdominal muscles braced tightly",
+          "Seated position with arms crossed and maximal upper-chest elevation",
+          "Standing position with arms hanging loosely, relaxed neck/shoulders, and hand on the abdomen",
+          "Prone position with rapid nasal inhalations and breath holds"
+        ],
+        "correct": 2,
+        "rationale": "Text 8.7 recommends starting in a standing position so breathing is uninhibited, letting the arms hang loosely, relaxing the neck and shoulders, relaxing the abdominal muscles, and placing a hand on the abdomen to feel it protrude at breath initiation."
+      },
+      {
+        "id": 3,
+        "q": "What is the correct three-stage anatomical sequence of a maximal inhalation during diaphragmatic breathing?",
+        "opts": [
+          "Upper chest, midchest, lower abdomen",
+          "Midchest, upper chest, lower abdomen",
+          "Lower abdomen, upper chest, midchest",
+          "Lower abdomen, midchest, upper chest"
+        ],
+        "correct": 3,
+        "rationale": "As the abdomen distends and the diaphragm contracts and drops, maximal inhalation progresses sequentially through the lower abdomen first, then the midchest, and finally the upper chest."
+      },
+      {
+        "id": 4,
+        "q": "During progressive muscle relaxation (PMR), how long should each muscle group be maximally tensed before conscious relaxation?",
+        "opts": [
+          "2 to 4 seconds",
+          "10 to 15 seconds",
+          "30 to 45 seconds",
+          "60 to 90 seconds"
+        ],
+        "correct": 1,
+        "rationale": "Each PMR cycle involves maximally tensing a muscle group for 10 to 15 seconds, followed by a conscious attempt to relax that muscle completely before progressing to the next group."
+      },
+      {
+        "id": 5,
+        "q": "Why should athletes practice progressive muscle relaxation (PMR) in the days leading up to competition rather than debuting it on competition day?",
+        "opts": [
+          "PMR requires specialized biofeedback electrodes prohibited on game day",
+          "Initial use of PMR can produce a period of lethargy afterward",
+          "PMR permanently reduces maximal force production for 72 hours",
+          "PMR elevates sympathetic fight-or-flight arousal during the first session"
+        ],
+        "correct": 1,
+        "rationale": "When athletes first begin using PMR, there can be a period of lethargy following use; practicing it in the days before competition allows the athlete to determine its individual impact."
+      },
+      {
+        "id": 6,
+        "q": "Which relaxation technique replaces maximal muscular contraction–relaxation cycles with an attentional focus on warmth and heaviness?",
+        "opts": [
+          "Autogenic training",
+          "Diaphragmatic breathing",
+          "Systematic desensitization",
+          "Stress inoculation training"
+        ],
+        "correct": 0,
+        "rationale": "Autogenic training replaces uncomfortable levels of muscular tension in PMR with an attentional state focused on physical sensations of warmth and heaviness in a limb or muscle group, making it ideal for injured or older athletes."
+      },
+      {
+        "id": 7,
+        "q": "What is the underlying adaptive learning principle behind systematic desensitization (SD)?",
+        "opts": [
+          "Operant extinction",
+          "Counterconditioning",
+          "Motor automaticity",
+          "Positive punishment"
+        ],
+        "correct": 1,
+        "rationale": "Systematic desensitization uses counterconditioning—an adaptive, learned replacement process in which a relaxation response replaces a conditioned fear response to previously threatening cues."
+      },
+      {
+        "id": 8,
+        "q": "Before practicing systematic desensitization (SD), an athlete should already be reasonably skilled at which two techniques?",
+        "opts": [
+          "Outcome goal setting and instructional self-talk",
+          "Autogenic training and arousal enhancement",
+          "Progressive muscle relaxation (PMR) and mental imagery",
+          "External video modeling and verbal persuasion"
+        ],
+        "correct": 2,
+        "rationale": "To practice systematic desensitization, an athlete should be reasonably skilled at both PMR and mental imagery so they can clearly visualize scenes along a fear hierarchy while maintaining a strong physical relaxation response."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the purpose and situational indications for relaxation techniques? (Select all that apply)",
+        "opts": [
+          "They are designed to reduce physiological arousal",
+          "They are designed to increase task-relevant focus",
+          "They are especially important when executing complex or novel tasks",
+          "They are best reserved exclusively for simple, well-learned skills under minimal pressure"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Relaxation (arousal reduction) techniques reduce physiological arousal and increase task-relevant focus, making them critical for complex or novel tasks and high-pressure situations; simple, well-learned skills under minimal pressure call for arousal enhancement techniques instead."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological and functional effects are associated with diaphragmatic breathing and PMR in Section 8.7? (Select all that apply)",
+        "opts": [
+          "Diaphragmatic breathing decreases neural stimulation of skeletal muscles and organs",
+          "PMR can yield smoother, more fluid, or efficient movement",
+          "PMR can increase range of motion around the joint",
+          "Diaphragmatic breathing suppresses vagal tone to elevate fight-or-flight readiness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Diaphragmatic breathing increases vagal tone (parasympathetic activity), decreasing neural stimulation of skeletal muscles and organs; PMR reduces muscle tension, often improving movement fluidity and joint range of motion."
+      },
+      {
+        "id": 3,
+        "q": "Which groups of athletes are specifically identified as finding autogenic training an attractive alternative to PMR? (Select all that apply)",
+        "opts": [
+          "Athletes in rehabilitation from injury",
+          "Older athletes",
+          "Athletes for whom high muscular tension is uncomfortable or impractical",
+          "Healthy sprinters seeking maximal postactivation potentiation immediately before a 100 m dash"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Because autogenic training eliminates uncomfortable levels of muscular tension in contraction–relaxation cycles, injured athletes in rehabilitation, older athletes, and anyone who finds maximal tension impractical benefit from it."
+      },
+      {
+        "id": 4,
+        "q": "Which techniques share with systematic desensitization (SD) the goal of teaching a relaxation skill-based coping response to control cognitive arousal? (Select all that apply)",
+        "opts": [
+          "Cognitive–affective stress management training (SMT)",
+          "Stress inoculation training (SIT)",
+          "Positive punishment conditioning",
+          "Arousal enhancement priming"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Text 8.7 explicitly groups systematic desensitization (SD) with cognitive–affective stress management training (SMT) and stress inoculation training (SIT) as skill-based relaxation coping approaches for controlling cognitive arousal."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Diaphragmatic breathing is considered a precursor to virtually all other mental training techniques.",
+        "ans": true,
+        "feedback": "True. Referred to as belly breathing, diaphragmatic breathing is a foundational stress management skill and a precursor to virtually all other mental training techniques."
+      },
+      {
+        "id": 2,
+        "q": "During diaphragmatic breathing, the abdominal muscles should remain tightly contracted throughout inhalation so the chest expands first.",
+        "ans": false,
+        "feedback": "False. The abdominal muscles must be relaxed until flaccid so the abdomen protrudes naturally as the diaphragm contracts and drops, initiating inhalation in the lower abdomen first."
+      },
+      {
+        "id": 3,
+        "q": "In systematic desensitization, the athlete avoids visualizing fearful scenes until all mild anxiety disappears on its own.",
+        "ans": false,
+        "feedback": "False. Systematic desensitization prevents cognitive avoidance by having the athlete visualize each scene in a fear hierarchy in small, manageable doses while pairing it with a relaxation response."
+      },
+      {
+        "id": 4,
+        "q": "Psychological skills such as relaxation and imagery must be taught, learned, and practiced regularly to generate long-term behavioral change.",
+        "ans": true,
+        "feedback": "True. Like physical, technical, and tactical skills, psychological skills can be taught and learned and require regular practice to produce lasting behavioral change."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Deep, rhythmic **diaphragmatic breathing** activates brain stem feedback mechanisms that increase **vagal tone** and parasympathetic activity.",
+        "targets": [
+          "diaphragmatic breathing",
+          "vagal tone"
+        ],
+        "optionsBank": [
+          "diaphragmatic breathing",
+          "vagal tone",
+          "sympathetic tone",
+          "autogenic training",
+          "lethargy"
+        ],
+        "hint": "Think of the foundational breathing skill and the cranial nerve activity linked to parasympathetic relaxation."
+      },
+      {
+        "id": 2,
+        "statement": "In **autogenic training**, athletes replace contraction–relaxation cycles with an attentional focus on sensations of **warmth** and heaviness.",
+        "targets": [
+          "autogenic training",
+          "warmth"
+        ],
+        "optionsBank": [
+          "autogenic training",
+          "warmth",
+          "progressive muscle relaxation",
+          "cold",
+          "counterconditioning"
+        ],
+        "hint": "This PMR alternative suits injured or older athletes by avoiding high muscular tension."
+      },
+      {
+        "id": 3,
+        "statement": "The adaptive replacement process underlying **systematic desensitization**—in which relaxation replaces a conditioned fear response—is called **counterconditioning**.",
+        "targets": [
+          "systematic desensitization",
+          "counterconditioning"
+        ],
+        "optionsBank": [
+          "systematic desensitization",
+          "counterconditioning",
+          "progressive muscle relaxation",
+          "positive punishment",
+          "automaticity"
+        ],
+        "hint": "Combine the hierarchy-based fear reduction technique with its behavioral learning mechanism."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate gymnast suffered a serious ankle injury on the balance beam and now freezes with anxiety during beam warm-ups. Outline how a sport psychology consultant would apply systematic desensitization (SD) to help her return.",
+        "model": "First, ensure the gymnast is proficient in both progressive muscle relaxation (PMR) and mental imagery. Next, guide her to construct a progressive fear hierarchy of balance beam scenes, ordered from least threatening (e.g., warming up before the event) to most threatening (e.g., the specific beam skill that precipitated the injury). In a relaxed setting, she visualizes the first mild scene while applying diaphragmatic breathing or PMR until she can hold the image clearly in a relaxed state. She then advances step by step through the hierarchy, experiencing small, manageable doses of conditioned fear paired with relaxation, which prevents cognitive avoidance and counterconditions a relaxation response to the formerly fear-inducing cues.",
+        "criteria": [
+          "Requires prerequisite proficiency in PMR and mental imagery",
+          "Constructs a graded fear hierarchy from warm-up to the injury-precipitating movement",
+          "Pairs clear visualization of each scene with diaphragmatic breathing/PMR until relaxed before advancing",
+          "Identifies counterconditioning and prevention of cognitive avoidance"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare progressive muscle relaxation (PMR) and autogenic training for an older adult recovering from knee surgery versus a healthy collegiate basketball player preparing for a tournament.",
+        "model": "PMR self-regulates arousal through alternating cycles of maximally tensing each muscle group for 10–15 seconds followed by conscious relaxation, which can improve movement fluidity and joint ROM. However, because maximal muscle tension may be uncomfortable or impractical after surgery and initial PMR can cause temporary lethargy, the healthy collegiate basketball player should practice PMR in the days leading up to the tournament (not debuting it on game day). In contrast, the older adult in knee rehabilitation should use autogenic training, which replaces maximal contraction–relaxation cycles with an attentional focus on sensations of warmth and heaviness in the limbs and muscles.",
+        "criteria": [
+          "Describes PMR 10–15 s maximal tension and conscious relaxation cycles plus movement fluidity/ROM benefits",
+          "Notes the PMR lethargy precaution requiring practice in days prior to competition",
+          "Explains autogenic training's focus on warmth and heaviness without maximal contraction",
+          "Correctly matches autogenic training to the injured/older rehab client and PMR to the healthy athlete"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which sensory modalities should ideally be incorporated into athletic mental imagery to simulate reality?",
+        "opts": [
+          "Visual and auditory cues only",
+          "Visual and kinesthetic cues only",
+          "Visual, auditory, kinesthetic, olfactory, and gustatory cues",
+          "Kinesthetic and proprioceptive cues only"
+        ],
+        "correct": 2,
+        "rationale": "Ideally, athletic imagery uses all the senses—visual, auditory, kinesthetic, olfactory, and even gustatory (taste) cues—to create a realistic mental rehearsal of performance."
+      },
+      {
+        "id": 2,
+        "q": "Which sequence illustrates the recommended progression from simple to complex in mental imagery training?",
+        "opts": [
+          "Simulating a championship game, then visualizing a stationary tennis racket",
+          "Visualizing a static golf ball or tennis racket, then walking around and bouncing a basketball with fingertip feel",
+          "Starting with third-person game film review, then eliminating all sensory cues",
+          "Practicing only kinesthetic sensations before introducing visual detail"
+        ],
+        "correct": 1,
+        "rationale": "Athletes begin with simple, familiar static visual images (e.g., a golf ball or tennis racket) to build clarity, then progress to moving the object, walking around it, and adding multisensory tactile/kinesthetic control such as bouncing a basketball against the fingertips."
+      },
+      {
+        "id": 3,
+        "q": "Which statement accurately compares internal (first-person) and external (third-person) imagery perspectives?",
+        "opts": [
+          "Research proves external imagery is always superior for closed-loop motor skills",
+          "Internal imagery aligns most closely with actual skill execution, though external imagery may feel natural from film review",
+          "External imagery prevents athletes from experiencing kinesthetic sensations",
+          "Athletes should never switch between internal and external perspectives"
+        ],
+        "correct": 1,
+        "rationale": "Although research is unclear on whether one perspective is universally superior, the internal (first-person) perspective is more specific to skill execution, whereas the external (third-person) perspective can feel natural because athletes regularly review game film."
+      },
+      {
+        "id": 4,
+        "q": "What are the two potent ingredients that imagery offers for building confidence and preparedness, even though it is less powerful than actual physical success?",
+        "opts": [
+          "Elimination of physical fatigue and guaranteed physiological hypertrophy",
+          "Complete athlete control over successful execution and repeated exposure to competition",
+          "Automaticity without physical practice and suppression of all somatic arousal",
+          "Replacement of verbal coaching feedback and removal of task complexity"
+        ],
+        "correct": 1,
+        "rationale": "Imagery gives the athlete complete control to experience realistic, challenging success without real-world outcome uncertainty, and allows the athlete to repeatedly 'experience' competition despite limited live competitive minutes."
+      },
+      {
+        "id": 5,
+        "q": "Which meta-analytic finding is cited in Section 8.7 regarding mental imagery?",
+        "opts": [
+          "Feltz and Landers provided convincing evidence that mental imagery enhances sport skill",
+          "Bandura showed imagery is stronger than performance accomplishments",
+          "Jacobson proved imagery replaces the need for physical warm-ups",
+          "Wolpe demonstrated imagery works only when performed in a third-person view"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.7 cites Feltz and Landers's meta-analytic review as providing convincing evidence for the effectiveness of mental imagery in enhancing sport skill."
+      },
+      {
+        "id": 6,
+        "q": "When should an athlete employ arousal reduction techniques rather than arousal enhancement techniques?",
+        "opts": [
+          "When executing simple, well-learned skills under minimal pressure",
+          "When performing a new or complex skill, or competing in high-pressure situations",
+          "When feeling overly flat during a routine warm-up jog",
+          "Only during postseason active rest"
+        ],
+        "correct": 1,
+        "rationale": "Text 8.7 specifies employing arousal reduction techniques when performing a new or complex skill or in high-pressure situations, and arousal enhancement techniques for simple, well-learned skills under minimal pressure."
+      },
+      {
+        "id": 7,
+        "q": "What is the overarching purpose of matching arousal reduction or enhancement techniques to the demands of the task?",
+        "opts": [
+          "To eliminate all sympathetic nervous system activity prior to competition",
+          "To allow the athlete to perform with an unburdened mind while matching mental and physical intensity to task demands",
+          "To ensure every athlete reaches maximal heart rate before every skill",
+          "To replace physical conditioning with mental rehearsal"
+        ],
+        "correct": 1,
+        "rationale": "The purpose of arousal control techniques is to let the athlete perform with an unburdened mind while matching mental and physical intensity to the demands of the task."
+      },
+      {
+        "id": 8,
+        "q": "Why should imagined competitive successes be realistic rather than fantastical?",
+        "opts": [
+          "Unrealistic images trigger immediate sympathetic fight-or-flight responses",
+          "Mental images should be personally challenging yet within the realm of possibility to genuinely build preparedness",
+          "Realistic images require less working memory than simple static objects",
+          "External perspectives cannot represent unrealistic outcomes"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.7 advises that athletes be realistic in the kinds of success they imagine—personally challenging yet within the realm of possibility—so the subconscious builds credible, positive memories."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the development of vividness and complexity in mental imagery? (Select all that apply)",
+        "opts": [
+          "Everyone can improve image clarity with repeated practice, even without natural talent",
+          "Beginners should start with static, familiar visual images like a golf ball or tennis racket",
+          "Adding movement such as bouncing a basketball against the fingertips integrates tactile and kinesthetic cues",
+          "Athletes should skip static objects and begin immediately with high-pressure championship scenarios"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Image clarity improves with repeated practice; progression moves from simple static visual images (golf ball, tennis racket) to dynamic, multisensory manipulation (bouncing a basketball with fingertip feel)."
+      },
+      {
+        "id": 2,
+        "q": "Why is mental imagery especially valuable for athletes whose physical practice time far exceeds their live competitive minutes? (Select all that apply)",
+        "opts": [
+          "It allows repeated mental exposure to uncertain competitive environments",
+          "It fosters a sense of familiarity and preparedness",
+          "It provides subconscious positive memories of successful execution",
+          "It serves as a more powerful determinant of self-efficacy than actual physical success"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Although actual physical success is a stronger determinant of self-efficacy than imagery, imagery lets athletes repeatedly experience competition and build familiarity, preparedness, and positive subconscious memories."
+      },
+      {
+        "id": 3,
+        "q": "According to the arousal control guidelines in Section 8.7, when should an athlete use arousal enhancement techniques? (Select all that apply)",
+        "opts": [
+          "When executing simple skills",
+          "When executing well-learned skills",
+          "In situations of minimal pressure",
+          "When learning a complex new skill under high pressure"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Arousal enhancement techniques are recommended for simple skills, well-learned skills, and minimal-pressure situations, whereas complex/novel skills and high-pressure situations call for arousal reduction."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about imagery perspective are supported by Section 8.7? (Select all that apply)",
+        "opts": [
+          "Internal imagery uses a first-person orientation",
+          "External imagery uses a third-person orientation",
+          "Athletes accustomed to reviewing film may find external imagery natural",
+          "The most engaging and natural perspective for the individual athlete is most appropriate"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four points are explicitly stated in Section 8.7: internal is first-person (aligned with execution), external is third-person (familiar from film review), and athletes should use whichever perspective feels most engaging and natural."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Mental imagery is a more powerful determinant of self-efficacy than actual physical success.",
+        "ans": false,
+        "feedback": "False. Section 8.7 notes that mental imaging is not as powerful a determinant of self-efficacy as actual success, though it offers complete athlete control and repeated competitive exposure."
+      },
+      {
+        "id": 2,
+        "q": "During mental imagery, successful performance is entirely under the control of the athlete, unlike real competition.",
+        "ans": true,
+        "feedback": "True. In imagery, the athlete controls the outcome and can repeatedly experience realistic, challenging success without real-world competitive uncertainty."
+      },
+      {
+        "id": 3,
+        "q": "The research literature clearly establishes that internal (first-person) imagery is always superior to external (third-person) imagery.",
+        "ans": false,
+        "feedback": "False. Research is unclear as to whether one perspective is superior; whichever perspective is more engaging and natural to the athlete is most appropriate."
+      },
+      {
+        "id": 4,
+        "q": "Visualizing a basketball bouncing against the fingertips adds tactile and kinesthetic sensation to visual imagery.",
+        "ans": true,
+        "feedback": "True. Moving from a static object to bouncing a basketball and feeling it against the fingertips builds complexity and multisensory (tactile/kinesthetic + visual) control."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Imagery** is a cognitive skill in which an athlete creates or recreates a multisensory experience in the mind, progressing from **static** visual objects to dynamic movement.",
+        "targets": [
+          "Imagery",
+          "static"
+        ],
+        "optionsBank": [
+          "Imagery",
+          "static",
+          "Autogenic training",
+          "random",
+          "negative"
+        ],
+        "hint": "Recall the cognitive rehearsal skill and the starting point of its simple-to-complex progression."
+      },
+      {
+        "id": 2,
+        "statement": "The **internal** imagery perspective adopts a first-person execution view, whereas the **external** perspective adopts a third-person view similar to reviewing game film.",
+        "targets": [
+          "internal",
+          "external"
+        ],
+        "optionsBank": [
+          "internal",
+          "external",
+          "somatic",
+          "cognitive",
+          "outcome"
+        ],
+        "hint": "These two terms describe first-person versus third-person viewpoints in mental rehearsal."
+      },
+      {
+        "id": 3,
+        "statement": "Athletes should use arousal **reduction** techniques for new, complex, or high-pressure tasks, and arousal **enhancement** techniques for simple, well-learned skills under minimal pressure.",
+        "targets": [
+          "reduction",
+          "enhancement"
+        ],
+        "optionsBank": [
+          "reduction",
+          "enhancement",
+          "suppression",
+          "extinction",
+          "avoidance"
+        ],
+        "hint": "Match the direction of arousal regulation to task complexity and pressure."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A reserve collegiate volleyball player trains for months in the off-season and preseason but gets only a few minutes of live match play. Explain how she should structure an imagery program to build competitive readiness.",
+        "model": "She should progress from simple to complex: first practicing vivid, static visual images (e.g., a volleyball) to sharpen clarity, then advancing to dynamic, multisensory rehearsal (feeling the ball on her forearms or fingertips, hearing court cues, and executing serves or passes under realistic match conditions). She can use an internal (first-person) perspective for execution specificity or an external (third-person) perspective if film review feels more natural. By rehearsing personally challenging yet realistic successes repeatedly, she controls the outcome and gains repeated competitive exposure, building subconscious positive memories, familiarity, and preparedness despite limited live match minutes.",
+        "criteria": [
+          "Follows static-to-dynamic, multisensory progression",
+          "Addresses internal vs. external perspective choice based on natural engagement",
+          "Specifies realistic, personally challenging, athlete-controlled success",
+          "Explains how repeated competitive simulation compensates for scarce live match minutes"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A strength coach notices one lifter is learning a complex snatch for the first time under heavy scrutiny, while an experienced lifter is about to perform a simple, well-learned sled push in a quiet gym. Which arousal control strategy fits each athlete, and why?",
+        "model": "The novice performing a complex snatch under high pressure should use arousal reduction techniques (such as diaphragmatic breathing or PMR practiced beforehand) to lower physiological arousal and preserve task-relevant focus. The experienced lifter performing a simple, well-learned sled push under minimal pressure should use arousal enhancement techniques. In both cases, the goal is to allow the athlete to perform with an unburdened mind while matching mental and physical intensity to the demands of the task.",
+        "criteria": [
+          "Assigns arousal reduction to the new/complex skill under high pressure",
+          "Assigns arousal enhancement to the simple, well-learned skill under minimal pressure",
+          "States the unifying goal: performing with an unburdened mind while matching intensity to task demands"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How does Bandura's concept of self-efficacy differ from general self-confidence?",
+        "opts": [
+          "Self-efficacy is an inherited trait, whereas self-confidence is learned",
+          "Self-efficacy is a situationally specific form of self-confidence regarding a given task in a specific situation",
+          "Self-confidence is a better predictor of task execution than self-efficacy",
+          "Self-efficacy applies only to cognitive tasks, whereas self-confidence applies only to physical tasks"
+        ],
+        "correct": 1,
+        "rationale": "Self-confidence is the general belief that one can successfully perform a desired behavior, whereas self-efficacy is a situationally specific form of self-confidence—the perception of one's ability to perform a given task in a specific situation."
+      },
+      {
+        "id": 2,
+        "q": "According to Section 8.7, which construct is argued to be a better predictor of task execution than either arousal or anxiety?",
+        "opts": [
+          "Trait anxiety",
+          "Perceived self-efficacy",
+          "Extrinsic reward value",
+          "External imagery perspective"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.7 states that perceived self-confidence, or self-efficacy, has been argued to be a better predictor of task execution than either arousal or anxiety."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following is NOT one of Bandura's six sources of self-efficacy listed in Section 8.7?",
+        "opts": [
+          "Performance accomplishments",
+          "Vicarious experiences (modeling)",
+          "Verbal persuasion",
+          "Genetic muscle fiber typology"
+        ],
+        "correct": 3,
+        "rationale": "Bandura's six sources of self-efficacy are performance accomplishments, vicarious experiences, verbal persuasion, imaginal experience, physiological states, and emotional states. Genetic muscle fiber typology is not one of Bandura's six sources."
+      },
+      {
+        "id": 4,
+        "q": "Which three behavioral outcomes are directly influenced by an athlete's level of self-efficacy?",
+        "opts": [
+          "Heart rate variability, VO2max, and lactate threshold",
+          "Choice of activity, level of effort, and persistence in the face of challenging obstacles",
+          "Autogenic warmth, PMR tension duration, and inhalation depth",
+          "Social comparison, external locus of control, and outcome-only focus"
+        ],
+        "correct": 1,
+        "rationale": "Self-efficacy influences people's choice of activity, their level of effort in that activity, and how much persistence they will have in the face of challenging obstacles."
+      },
+      {
+        "id": 5,
+        "q": "What does 'intrapersonal communication' refer to in sport psychology?",
+        "opts": [
+          "Post-game feedback between head coach and athlete",
+          "Team huddles prior to competition",
+          "Self-talk—the inner dialogue spoken out loud or silently in one's head",
+          "Vicarious modeling from observing a teammate"
+        ],
+        "correct": 2,
+        "rationale": "Self-talk, or intrapersonal communication, is the inner dialogue we have with ourselves—out loud or in our heads—that provides the 'sound track' for our behaviors and performances."
+      },
+      {
+        "id": 6,
+        "q": "An athlete preparing for a back squat repeats the cues 'feet shoulder-width apart' and 'keep your torso erect.' Which category of self-talk is this?",
+        "opts": [
+          "Positive self-talk",
+          "Negative self-talk",
+          "Instructional self-talk",
+          "Spontaneous emotional self-talk"
+        ],
+        "correct": 2,
+        "rationale": "Instructional self-talk provides specific direction or focus on necessary performance cues for a particular skill or strategy, such as 'feet shoulder-width apart' and 'keep your torso erect.'"
+      },
+      {
+        "id": 7,
+        "q": "Statements such as 'Come on!', 'I can do this!', and 'I am ready!' exemplify which category of self-talk?",
+        "opts": [
+          "Instructional self-talk",
+          "Positive self-talk",
+          "Negative self-talk",
+          "Vicarious persuasion"
+        ],
+        "correct": 1,
+        "rationale": "Positive self-talk includes encouraging ('Come on!'), motivational ('I can do this!'), or reinforcing ('I am ready!') utterances reflecting favorable emotions."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following is an example of negative self-talk reflecting anger, discouragement, doubt, or negative judgment?",
+        "opts": [
+          "'Keep your torso erect'",
+          "'I am ready!'",
+          "'What were you thinking?'",
+          "'Feet shoulder-width apart'"
+        ],
+        "correct": 2,
+        "rationale": "Negative self-talk reflects anger, discouragement, doubt, or negative judgment, exemplified in the textbook by 'You suck!', 'You can't do this,' and 'What were you thinking?'"
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of Bandura's six sources of self-efficacy are explicitly listed in Section 8.7? (Select all that apply)",
+        "opts": [
+          "Performance accomplishments (past experiences of success or failure)",
+          "Vicarious experiences (watching others / modeling)",
+          "Physiological states (perception of arousal as facilitative or debilitative)",
+          "Emotional states (affect or mood)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four—along with verbal persuasion and imaginal experience—are Bandura's six sources of self-efficacy in Section 8.7."
+      },
+      {
+        "id": 2,
+        "q": "For which purposes is self-talk frequently used in sport and training? (Select all that apply)",
+        "opts": [
+          "Enhancing self-efficacy",
+          "Aiding in directing proper focus",
+          "Assisting in regulating arousal levels",
+          "Reinforcing motivation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.7 explicitly states that self-talk is used to enhance self-efficacy, aid in directing proper focus, assist in regulating arousal levels, and reinforce motivation."
+      },
+      {
+        "id": 3,
+        "q": "Which characteristics accurately describe highly self-efficacious athletes? (Select all that apply)",
+        "opts": [
+          "They do not doubt their ability to succeed at a given task even when failure is experienced",
+          "They generally work harder than those lacking self-efficacy",
+          "They show greater persistence in the face of challenging obstacles",
+          "They rely exclusively on negative self-talk to stay aroused"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Highly self-efficacious athletes maintain belief despite setbacks, work harder, and persist longer against obstacles; negative self-talk reflects doubt and discouragement rather than high efficacy."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about self-talk are accurate according to Section 8.7? (Select all that apply)",
+        "opts": [
+          "Self-talk can be spoken out loud or silently in one's head",
+          "Self-talk can be spontaneously generated or purposefully used to change mood or behavior",
+          "Self-talk is categorized as positive, negative, or instructional",
+          "Self-talk only works when combined with progressive muscle relaxation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Self-talk occurs aloud or silently, can be spontaneous or purposeful, and falls into positive, negative, or instructional categories; it does not require PMR."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Highly self-efficacious athletes immediately doubt their ability to succeed whenever they experience a single failure.",
+        "ans": false,
+        "feedback": "False. Someone who is highly self-efficacious does not doubt his or her ability to succeed at a given task, even when failure is experienced."
+      },
+      {
+        "id": 2,
+        "q": "In Bandura's theory, perceiving physiological arousal as facilitative rather than debilitative is a source of self-efficacy.",
+        "ans": true,
+        "feedback": "True. Physiological states—specifically the perception of arousal as facilitative or debilitative—constitute one of Bandura's six sources of self-efficacy."
+      },
+      {
+        "id": 3,
+        "q": "Self-talk must be spoken silently in one's head; speaking cues out loud does not qualify as intrapersonal communication.",
+        "ans": false,
+        "feedback": "False. Self-talk is what we say to ourselves either out loud or in our heads."
+      },
+      {
+        "id": 4,
+        "q": "Coaches as well as athletes can influence the six sources of self-efficacy in sport and training environments.",
+        "ans": true,
+        "feedback": "True. Section 8.7 notes that Bandura's six sources translate well into sport and training environments and can be influenced by both coaches and athletes."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "According to Bandura, **self-efficacy** is a situationally specific form of **self-confidence** reflecting one's perceived ability to perform a given task in a specific situation.",
+        "targets": [
+          "self-efficacy",
+          "self-confidence"
+        ],
+        "optionsBank": [
+          "self-efficacy",
+          "self-confidence",
+          "self-talk",
+          "state anxiety",
+          "automaticity"
+        ],
+        "hint": "Distinguish the task-specific belief from the general belief."
+      },
+      {
+        "id": 2,
+        "statement": "Watching others perform (modeling) represents **vicarious experiences**, whereas encouragement from oneself or others represents **verbal persuasion** in Bandura's theory.",
+        "targets": [
+          "vicarious experiences",
+          "verbal persuasion"
+        ],
+        "optionsBank": [
+          "vicarious experiences",
+          "verbal persuasion",
+          "performance accomplishments",
+          "imaginal experience",
+          "emotional states"
+        ],
+        "hint": "Match modeling and encouragement to Bandura's exact source labels."
+      },
+      {
+        "id": 3,
+        "statement": "Cues such as 'feet shoulder-width apart' and 'keep your torso erect' exemplify **instructional** self-talk, whereas 'I can do this!' exemplifies **positive** self-talk.",
+        "targets": [
+          "instructional",
+          "positive"
+        ],
+        "optionsBank": [
+          "instructional",
+          "positive",
+          "negative",
+          "external",
+          "outcome"
+        ],
+        "hint": "Identify the technical cue category versus the encouraging/motivational category."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A sprinter doubts her ability to clear the first hurdle cleanly after clipping it in her last meet. Using at least four of Bandura's six sources of self-efficacy, design a coaching plan to rebuild her task-specific efficacy.",
+        "model": "A coach can rebuild her hurdle-clearance self-efficacy using Bandura's sources: (1) Performance accomplishments—structure progressive, attainable hurdle drills so she experiences repeated clean clearances; (2) Vicarious experiences—have her watch teammates or model athletes with similar builds execute clean lead-leg mechanics; (3) Verbal persuasion—provide specific, encouraging feedback reinforcing her readiness and technical progress; (4) Imaginal experience—guide her through multisensory mental rehearsal of clearing the first hurdle smoothly; and (5) Physiological/Emotional states—help her interpret pre-race arousal as facilitative excitement rather than fear.",
+        "criteria": [
+          "Accurately applies at least four of Bandura's six sources (performance accomplishments, vicarious experiences, verbal persuasion, imaginal experience, physiological states, emotional states)",
+          "Connects each source to concrete hurdle-training or pre-race interventions",
+          "Frames self-efficacy as task- and situation-specific"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Contrast positive, negative, and instructional self-talk for an athlete preparing for a heavy squat attempt, giving a specific example of each from Section 8.7.",
+        "model": "Self-talk (intrapersonal communication) serves as the inner soundtrack for performance. Negative self-talk reflects anger, doubt, or negative judgment (e.g., 'You can't do this' or 'What were you thinking?'), which undermines confidence and focus. Positive self-talk uses encouraging, motivational, or reinforcing statements reflecting favorable emotions (e.g., 'Come on!', 'I can do this!', 'I am ready!'). Instructional self-talk directs attention to specific technical execution cues (e.g., 'feet shoulder-width apart,' 'keep your torso erect'), helping regulate focus and reinforce proper squat mechanics.",
+        "criteria": [
+          "Defines self-talk as intrapersonal communication (aloud or silent)",
+          "Distinguishes emotional/motivational tone of positive vs. negative self-talk with textbook examples",
+          "Explains instructional self-talk as technical/strategic cue direction with squat examples"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In the 50 m freestyle swimmer example in Section 8.7, how should the coach address low confidence caused by inefficient stroke mechanics despite strong Type II fibers and anaerobic capacity?",
+        "opts": [
+          "Shift the swimmer exclusively to outcome goals focused on winning medals",
+          "Break the skill and conditioning units into manageable components using the whole–part–whole method",
+          "Eliminate all short-term goals and focus solely on a 4-year championship",
+          "Use positive punishment after every technical stroke error"
+        ],
+        "correct": 1,
+        "rationale": "The coach and athlete can break the skill and conditioning units into manageable components (the whole–part–whole method); mastering each component nurtures progress, success, confidence, and motivation."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following is NOT one of the three reasons cited in Section 8.7 explaining why systematic goal setting improves performance?",
+        "opts": [
+          "Goals direct an athlete's attention by prioritizing efforts",
+          "Goals increase effort because success is contingent on goal attainment",
+          "Goals increase positive reinforcement through coaching feedback",
+          "Goals eliminate the need for physiological conditioning"
+        ],
+        "correct": 3,
+        "rationale": "Systematic goal setting improves performance by directing attention, increasing effort, and increasing positive reinforcement through feedback. It complements rather than replaces physiological conditioning."
+      },
+      {
+        "id": 3,
+        "q": "Which example in strength and conditioning represents a process goal rather than an outcome goal?",
+        "opts": [
+          "Emphasizing proper technique during the power clean",
+          "Focusing only on completing the set regardless of form",
+          "Winning a conference championship medal",
+          "Achieving a higher team ranking than a rival school"
+        ],
+        "correct": 0,
+        "rationale": "Process goals focus on controllable actions during performance—such as power clean technique or daily aerobic and dietary weight-loss strategies—whereas completing the set alone, winning medals, or rankings are outcome-oriented."
+      },
+      {
+        "id": 4,
+        "q": "How does an undue winning-only outcome focus impair athletic execution?",
+        "opts": [
+          "It expands attentional capacity too broadly across irrelevant spectators",
+          "It consumes fixed attentional capacity, narrows focus, misses task-relevant cues, slows reaction time, and disrupts automaticity and neuromuscular sequencing",
+          "It permanently converts Type II muscle fibers to Type I fibers",
+          "It eliminates all physiological arousal before competition"
+        ],
+        "correct": 1,
+        "rationale": "Undue emphasis on winning alone consumes fixed attentional capacity, causing attentional narrowing that misses task-relevant cues, slows reaction time, forces movements, and compromises automaticity and neuromuscular sequencing."
+      },
+      {
+        "id": 5,
+        "q": "Under which exceptional circumstance might an athlete appropriately focus solely on an outcome goal and a personal best?",
+        "opts": [
+          "When the athlete is a novice learning a complex Olympic lift",
+          "When the athlete is extremely confident and undermatched in competition",
+          "When the athlete has high trait anxiety and low self-efficacy",
+          "When the athlete is returning from a severe balance-beam injury"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.7 notes an exception to avoiding outcome-only focus: an extremely confident athlete who is undermatched in competition may focus solely on outcome and a personal best to maximize motivation."
+      },
+      {
+        "id": 6,
+        "q": "How do short-term goals counteract the boredom and frustration of long, arduous training regimens?",
+        "opts": [
+          "They remain close to current ability, increasing the likelihood of success, confidence, self-efficacy, and motivation",
+          "They remove all measurable criteria so athletes never experience failure",
+          "They replace long-term goals entirely so athletes never think about championships",
+          "They rely strictly on extrinsic trophies after every practice"
+        ],
+        "correct": 0,
+        "rationale": "Short-term goals are attainable in a brief time frame and close to the athlete's present ability level, increasing success, confidence, self-efficacy, and motivation while counteracting boredom and frustration."
+      },
+      {
+        "id": 7,
+        "q": "Which goal best illustrates a specific, quantifiable standard that enables cybernetic (thermostat-like) feedback for a competitive cross-country runner?",
+        "opts": [
+          "'Go out for a run today'",
+          "'Try to work harder during practice'",
+          "'Run continuously for 25 minutes in a heart rate range of 160 to 170 beats/min'",
+          "'Beat everyone on the rival team this season'"
+        ],
+        "correct": 2,
+        "rationale": "Feedback acts like a thermostat or cybernetic corrective mechanism and is far more effective with specific, quantifiable goals—such as 25 minutes of continuous running at 160 to 170 beats/min—than vague phrases like 'going out for a run.'"
+      },
+      {
+        "id": 8,
+        "q": "What uniquely distinguishes sport psychology goal setting from other behavioral sciences?",
+        "opts": [
+          "It excludes psychological mood goals entirely",
+          "Comprehensive programs integrate multiple exercise science subdisciplines—physiological, metabolic, biomechanical, nutrition, and psychological",
+          "It relies exclusively on outcome rankings rather than physiological metrics",
+          "It requires athletes to ignore metabolic pathways when setting time targets"
+        ],
+        "correct": 1,
+        "rationale": "Optimal goal setting in sport psychology requires biophysical and behavioral knowledge across physiological, metabolic, biomechanical, nutritional, and psychological subdisciplines—uniquely distinguishing it from other behavioral sciences."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe process goals? (Select all that apply)",
+        "opts": [
+          "They focus on actions within the athlete's personal control during performance",
+          "Success is strongly contingent on personal effort",
+          "Examples include form, technique, and daily aerobic/dietary weight-reduction strategies",
+          "They depend primarily on the efforts and abilities of opponents"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Process goals target controllable actions (form, technique, daily strategies, or individually determined times) where success depends on effort; dependence on opponents characterizes outcome goals."
+      },
+      {
+        "id": 2,
+        "q": "According to the 'Guidelines for Using Goal Setting' box, which principles apply? (Select all that apply)",
+        "opts": [
+          "Long-term goals and short-term goals are interdependent",
+          "Long-term goals provide meaningfulness and direction for pursuing short-term goals",
+          "Attaining short-term goals provides a hierarchical sense of mastery and success that builds self-confidence",
+          "Athletes should define process goals to focus on elements over which they have control"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements appear verbatim as the core guidelines for using goal setting in Section 8.7."
+      },
+      {
+        "id": 3,
+        "q": "Which factors must be integrated to set optimal goals for lowering a 400 m runner's time? (Select all that apply)",
+        "opts": [
+          "Physical profile of the athlete",
+          "Relevant metabolic pathways",
+          "Biomechanical technique to be developed",
+          "Nutrition and psychological subdisciplines"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.7 specifies that formulating goals for a 400 m runner rests on understanding physical profile, metabolic pathways, and biomechanical technique, and comprehensive programs integrate physiological, metabolic, biomechanical, nutrition, and psychological goals."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about purely psychological goals (e.g., adopting a positive mood state for an entire practice) are supported by Section 8.7? (Select all that apply)",
+        "opts": [
+          "They are only indirectly performance-based and demand less biophysical knowledge",
+          "Athletes have tremendous personal control over them",
+          "They can facilitate inhibiting habitual negative self-talk",
+          "They are ineffective unless paired with a medal-winning outcome goal"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Purely psychological goals like maintaining a positive mood state require less biophysical knowledge, give athletes high personal control, and help inhibit habitual negative self-talk."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An athlete can increase the likelihood of winning by combining both process and outcome goal orientations rather than holding a winning-only attitude.",
+        "ans": true,
+        "feedback": "True. Having both a process and an outcome goal orientation increases the likelihood of winning compared to a winning-only attitude that causes attentional narrowing."
+      },
+      {
+        "id": 2,
+        "q": "Feedback works like a thermostat or cybernetic device and is equally effective whether goals are vague or quantifiable.",
+        "ans": false,
+        "feedback": "False. Cybernetic feedback is much more effective in the presence of specific, quantifiable goals (e.g., 25 min at 160–170 beats/min) than vague standards."
+      },
+      {
+        "id": 3,
+        "q": "A gymnast with a long-term goal of winning a national floor routine championship may train more intensely in the weight room when she sees its relevance to her dream.",
+        "ans": true,
+        "feedback": "True. Long-term goals give everyday weight room conditioning meaningfulness and can elevate physiological and psychological arousal during practice."
+      },
+      {
+        "id": 4,
+        "q": "Focusing solely on completing a power clean set regardless of technique is an example of a process goal.",
+        "ans": false,
+        "feedback": "False. Emphasizing technique during the power clean illustrates a process orientation, whereas focusing only on completing the set illustrates an outcome orientation."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Process goals** focus on controllable actions such as technique and form, whereas **outcome goals** focus on competitive results partly dependent on opponents.",
+        "targets": [
+          "Process goals",
+          "outcome goals"
+        ],
+        "optionsBank": [
+          "Process goals",
+          "outcome goals",
+          "Short-term goals",
+          "Long-term goals",
+          "intrinsic goals"
+        ],
+        "hint": "Contrast controllable execution standards with competitive result standards."
+      },
+      {
+        "id": 2,
+        "statement": "To help a skilled-yet-frustrated 50 m swimmer build confidence, the coach breaks skills into manageable units using the **whole–part–whole** method, pairing attainable **short-term goals** with overarching long-term goals.",
+        "targets": [
+          "whole–part–whole",
+          "short-term goals"
+        ],
+        "optionsBank": [
+          "whole–part–whole",
+          "short-term goals",
+          "counterconditioning",
+          "outcome goals",
+          "autogenic"
+        ],
+        "hint": "Recall the instructional skill-breakdown method and the immediate, attainable goal category."
+      },
+      {
+        "id": 3,
+        "statement": "Specific, quantifiable goals enable **cybernetic** feedback—functioning like a thermostat—and comprehensive sport psychology goal setting integrates biophysical and **behavioral** domains.",
+        "targets": [
+          "cybernetic",
+          "behavioral"
+        ],
+        "optionsBank": [
+          "cybernetic",
+          "behavioral",
+          "sympathetic",
+          "catastrophic",
+          "external"
+        ],
+        "hint": "Recall the corrective feedback term and the complementary domain paired with biophysical knowledge."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A weightlifter fixates exclusively on winning his weight class at an upcoming meet and begins missing lifts because his movements feel forced and slow. Explain why this happens and how to restructure his goals.",
+        "model": "An undue winning-only (outcome) focus consumes fixed attentional capacity, causing attentional narrowing so the lifter misses task-relevant cues, slows reaction time, forces movements, and disrupts neuromuscular sequencing and automaticity. To fix this, restructure his program to combine process and outcome orientations: establish controllable short-term process goals (e.g., specific bar path, foot placement, and technical execution cues on every clean and snatch) that link hierarchically to his long-term competitive outcome goal. Attaining short-term process checkpoints restores control, confidence, and automaticity.",
+        "criteria": [
+          "Explains attentional capacity consumption, narrowing, missed cues, slowed reaction time, and disrupted automaticity/neuromuscular sequencing",
+          "Recommends combining process and outcome goal orientations rather than winning-only",
+          "Links controllable short-term process goals to the overarching long-term outcome goal"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Using the 400 m runner and cross-country runner examples from Section 8.7, explain why sport psychology goal setting requires both biophysical and behavioral knowledge.",
+        "model": "Effective athletic goals must match the athlete's physical profile, metabolic pathways, and biomechanical demands. For a 400 m runner, lowering race time requires goals grounded in anaerobic/glycolytic metabolism, biomechanics, nutrition, and psychology. Similarly, a competitive cross-country runner benefits from a specific, quantifiable physiological goal—such as running continuously for 25 minutes at 160–170 beats/min—rather than a vague 'go for a run,' because quantifiable goals enable cybernetic (thermostat-like) feedback. Integrating physiological, metabolic, biomechanical, nutritional, and psychological goals (such as maintaining a positive mood state) uniquely distinguishes sport psychology from other behavioral sciences.",
+        "criteria": [
+          "Cites physical profile, metabolic pathways, and biomechanical technique for the 400 m runner",
+          "Contrasts the quantifiable 25-min / 160–170 beats/min goal with vague standards for cybernetic feedback",
+          "Notes the integration of physiological, metabolic, biomechanical, nutrition, and psychological subdisciplines"
+        ]
+      }
+    ]
+  }
+}

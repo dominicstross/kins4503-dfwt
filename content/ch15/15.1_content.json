@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "15",
+    "section": "15.1",
+    "ch": "15",
+    "mod": "15.1",
+    "moduleTitle": "15.1 Fundamentals of Exercise Technique"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Handgrips and Grip Widths",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Handgrips and Bar Positioning</h2><p>Most free weight and machine resistance training exercises begin with establishing an appropriate <strong>handgrip</strong> on a bar, dumbbell, or handle. The two foundational grips are the <strong>pronated grip</strong> (palms down, knuckles up—also termed the <em>overhand grip</em>) and the <strong>supinated grip</strong> (palms up, knuckles down—also termed the <em>underhand grip</em>). A variation of either is the <strong>neutral grip</strong>, in which the knuckles point laterally as in a handshake.</p><p>Two specialized grips address higher force or stability demands: the <strong>alternated grip</strong> (one hand pronated and the other supinated) and the <strong>hook grip</strong>, which resembles the pronated grip except that the thumb is positioned underneath the index and middle fingers to create a stronger hold for power exercises such as the snatch. Across all standard grips, wrapping the thumb around the bar defines a <strong>closed grip</strong>, whereas not wrapping the thumb around the bar constitutes an <strong>open (false) grip</strong>.</p><table class=\"data-table\"><thead><tr><th>Grip Type</th><th>Hand Orientation</th><th>Primary Application</th></tr></thead><tbody><tr><td><strong>Pronated (Overhand)</strong></td><td>Palms down, knuckles up</td><td>General pressing, pulling, and weightlifting variations</td></tr><tr><td><strong>Supinated (Underhand)</strong></td><td>Palms up, knuckles down</td><td>Biceps curls, underhand rows/pulldowns</td></tr><tr><td><strong>Neutral</strong></td><td>Knuckles pointing laterally (handshake)</td><td>Dumbbell curls, hammer-grip rows, machine handles</td></tr><tr><td><strong>Alternated</strong></td><td>One hand pronated, one hand supinated</td><td>Heavy deadlifts requiring grip security</td></tr><tr><td><strong>Hook</strong></td><td>Pronated with thumb tucked under index and middle fingers</td><td>Power exercises (e.g., snatch, clean) needing stronger grip</td></tr></tbody></table><h3>Grip Widths and Weightlifting Grips</h3><p>Proper <strong>grip width</strong> places the hands at the correct distance from each other and equidistant from the center of the bar to maintain balance and an even bar. The three general grip widths are <strong>common</strong> (approximately shoulder-width apart for most exercises), <strong>wide</strong>, and <strong>narrow</strong>.</p><p>Weightlifting exercises and their variations rely on two pronated, closed-hand positions—often paired with a hook grip for extra security: (a) the <strong>clean grip</strong>, positioned slightly wider than shoulder-width apart and outside the knees, and (b) the <strong>snatch grip</strong>, a wide grip determined by either the <strong>fist-to-opposite-shoulder method</strong> or the <strong>elbow-to-elbow (scarecrow) method</strong>.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Always verify that an athlete's hands are equidistant from the center knurling before initiating a lift, and introduce the hook grip early during technical progressions for the clean and snatch so thumb discomfort does not limit bar control under heavier loads.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Stable Body and Limb Positioning, Range of Motion, and Speed",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Stable Body and Limb Positioning</h2><p>Establishing a stable body position is critical for safety and optimal performance because it preserves proper body alignment and directs appropriate mechanical stress onto muscles and joints. For standing exercises, the feet are typically positioned slightly wider than hip-width apart with both the heels and balls of the feet firmly in contact with the floor. On exercise machines, stability requires adjusting the seat or resistance arm and fastening belts snugly.</p><p>Seated or supine (lying face up) bench exercises require the <strong>five-point body contact position</strong> from the start and throughout all movement phases to promote maximal stability and spinal support:</p><ol><li>Head placed firmly on the bench or back pad.</li><li>Shoulders and upper back placed firmly and evenly on the bench or back pad.</li><li>Buttocks placed evenly on the bench or seat.</li><li>Right foot flat on the floor.</li><li>Left foot flat on the floor.</li></ol><p>On cam-, pulley-, or lever-based machines with an axis of rotation, the primary joint involved must align directly with the machine's axis. Adjusting the seat, ankle or arm roller pad, or thigh, chest, or back pad achieves this—for example, moving the ankle roller pad (up or down) and back pad (forward or backward) to align the knee joint with the machine axis before a leg (knee) extension.</p><h2>Range of Motion and Speed</h2><p>Moving through the full <strong>range of motion (ROM)</strong> maximizes exercise value and maintains or improves flexibility. Ideally, an exercise's full ROM mimics the full ROM of the involved joint(s), though anatomical or safety exceptions exist—such as the trailing leg knee joint during a lunge or avoiding excessive motion in the intervertebral joints during a squat.</p><p>Performing repetitions in a slow, controlled manner increases the likelihood of reaching full ROM. Conversely, during power or quick-lift exercises (e.g., <em>power clean</em>, <em>push jerk</em>, and <em>snatch</em>), the athlete should accelerate the bar to maximal speed while still maintaining control and proper form throughout the entire movement.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Before loading any machine or bench exercise, run a quick alignment check: confirm all five contact points on bench presses or verify that the joint axis of rotation matches the machine's cam pivot to prevent shear stress and maximize force transfer.</p></div>"
+    },
+    {
+      "id": "p3",
+      "title": "Part 3: Breathing Considerations and Weight Belts",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Breathing Through the Sticking Point and the Valsalva Maneuver</h2><p>The most strenuous portion of a repetition—typically occurring shortly after the transition from the eccentric phase to the concentric phase—is the <strong>sticking point</strong>. For most resistance exercises, athletes should <strong>exhale through the sticking point</strong> and <strong>inhale during the less stressful phase</strong> (e.g., exhaling during upward concentric elbow flexion in a biceps curl and inhaling while lowering the bar).</p><p>When experienced, resistance-trained athletes perform <strong>structural exercises</strong> (exercises that load and stress the vertebral column, such as the squat, deadlift, hip sled, leg press, shoulder press, or power clean) with high loads or during 1RM testing, the <strong>Valsalva maneuver</strong> can assist vertebral alignment and support. Expiring against a closed glottis while contracting the abdominal and rib cage muscles forms rigid compartments of fluid in the lower torso and air in the upper torso—the <strong>\"fluid ball\"</strong> effect. This increases overall torso rigidity, reduces compressive forces on the intervertebral disks, and helps maintain a normal lordotic lumbar spine (neutral spine) and erect upper torso.</p><p>Because elevated intra-abdominal pressure can cause dizziness, disorientation, excessively high blood pressure (quickly rising to triple resting levels), and blackouts, the breath-holding phase must remain transient—<strong>about 1 to 2 seconds at most</strong>, even in very well-trained athletes.</p><h2>Weight Belts</h2><p>A <strong>weight belt</strong> helps maintain intra-abdominal pressure during lifting, and its use depends on exercise type and relative load. A weight belt is recommended for exercises that stress the lower back during sets using near-maximal or maximal loads, reducing lower back injury risk when paired with proper lifting and spotting technique.</p><table class=\"data-table\"><thead><tr><th>Scenario</th><th>Weight Belt Recommended?</th><th>Rationale</th></tr></thead><tbody><tr><td>Structural exercise (e.g., back squat, deadlift) at near-maximal/maximal load</td><td><strong>Yes</strong></td><td>Helps maintain intra-abdominal pressure and reduce lower back injury risk</td></tr><tr><td>Exercises not stressing the lower back (e.g., biceps curl, lat pulldown)</td><td><strong>No</strong></td><td>No axial/lower-back stabilization demand; overuse limits abdominal training</td></tr><tr><td>Lower-back exercises (e.g., back squat, deadlift) with light loads</td><td><strong>No</strong></td><td>Allows natural abdominal musculature engagement and conditioning</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Reserve weight belts for heavy structural working sets and maximal tests rather than warm-ups or isolation lifts so athletes preserve natural trunk-stabilizing strength while protecting the lumbar spine under peak loads.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Pronated grip",
+      "def": "A grip with palms down and knuckles up, also called the overhand grip."
+    },
+    {
+      "term": "Supinated grip",
+      "def": "A grip with palms up and knuckles down, also called the underhand grip."
+    },
+    {
+      "term": "Neutral grip",
+      "def": "A variation of the pronated or supinated grip in which the knuckles point laterally, as in a handshake."
+    },
+    {
+      "term": "Alternated grip",
+      "def": "A grip in which one hand is in a pronated grip and the other is in a supinated grip."
+    },
+    {
+      "term": "Hook grip",
+      "def": "A grip similar to the pronated grip except that the thumb is positioned under the index and middle fingers, used for exercises requiring a stronger grip."
+    },
+    {
+      "term": "Closed grip",
+      "def": "A grip positioning in which the thumb is wrapped around the bar."
+    },
+    {
+      "term": "Open (false) grip",
+      "def": "A grip positioning in which the thumb does not wrap around the bar."
+    },
+    {
+      "term": "Five-point body contact position",
+      "def": "The seated or supine bench posture in which the head, shoulders/upper back, buttocks, right foot, and left foot are all firmly and evenly in contact with the bench/back pad and floor."
+    },
+    {
+      "term": "Sticking point",
+      "def": "The most strenuous movement of a repetition, typically occurring soon after the transition from the eccentric phase to the concentric phase."
+    },
+    {
+      "term": "Structural exercises",
+      "def": "Exercises that load the vertebral column and therefore place stress on it (e.g., squat, deadlift, shoulder press, power clean)."
+    },
+    {
+      "term": "Valsalva maneuver",
+      "def": "Expiring against a closed glottis combined with contracting the abdomen and rib cage muscles to create rigid fluid and air compartments that increase torso rigidity and support the vertebral column."
+    }
+  ]
+}

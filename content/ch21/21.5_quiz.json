@@ -1,0 +1,814 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What does Section 21.5 identify as a central tenet of periodization?",
+        "opts": [
+          "Maintaining constant weekly volume-load across the entire mesocycle",
+          "The removal of linearity from training",
+          "Eliminating microcycle load fluctuations to prevent neural fatigue",
+          "Using identical percentages of 1RM on every training day"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 explicitly states that a central tenet of periodization is the removal of linearity from training, even though contemporary literature frequently uses the terms linear and nonlinear."
+      },
+      {
+        "id": 2,
+        "q": "Why is the traditional resistance training model often falsely referred to as a 'linear' periodization model?",
+        "opts": [
+          "Because athletes perform only one set per exercise throughout the macrocycle",
+          "Because training intensity never changes across the mesocycle",
+          "Because of its gradual and progressive mesocycle increases in intensity over time",
+          "Because it prohibits daily variations in training load"
+        ],
+        "correct": 2,
+        "rationale": "The traditional model is falsely labeled linear because of its gradual and progressive mesocycle increases in intensity over time, overlooking the nonlinear variations that occur within microcycles and mesocycles."
+      },
+      {
+        "id": 3,
+        "q": "Which researchers described the traditional periodization model analyzed in Section 21.5 as containing nonlinear variation at the microcycle and mesocycle levels?",
+        "opts": [
+          "Stone, O'Bryant, and Garhammer",
+          "Selye and Zatsiorsky",
+          "Hickson and Mikkola",
+          "Karvonen and Borg"
+        ],
+        "correct": 0,
+        "rationale": "Section 21.5 notes that a closer look at the traditional model described by Stone, O'Bryant, and Garhammer shows nonlinear variation in training intensity and volume-load at the microcycle level and throughout the mesocycle."
+      },
+      {
+        "id": 4,
+        "q": "In the traditional periodization model's microcycle example, what remains constant across the three training days of the week?",
+        "opts": [
+          "The percentage of 1RM assigned",
+          "The total volume-load lifted each day",
+          "The number of sets and repetitions performed",
+          "The physiological fatigue response"
+        ],
+        "correct": 2,
+        "rationale": "In the traditional model, the athlete performs the same number of sets and repetitions across the training days (e.g., 4 sets of 6 repetitions) while varying the assigned training load."
+      },
+      {
+        "id": 5,
+        "q": "Which weekly intensity sequence illustrates the traditional model's heavy-to-light training structure when performing 4 sets of 6 repetitions?",
+        "opts": [
+          "Day 1: 65% of 1RM, Day 2: 75% of 1RM, Day 3: 85% of 1RM",
+          "Day 1: 85% of 1RM, Day 2: 75% of 1RM, Day 3: 65% of 1RM",
+          "Day 1: 95% of 1RM, Day 2: 95% of 1RM, Day 3: 95% of 1RM",
+          "Day 1: 50% of 1RM, Day 2: 90% of 1RM, Day 3: 50% of 1RM"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 illustrates the heavy-to-light structure with an athlete performing 4 sets of 6 at 85% of 1RM on the first day, 75% of 1RM on the second day, and 65% of 1RM on the third day."
+      },
+      {
+        "id": 6,
+        "q": "Why does the traditional model actually produce undulations in workload and training volume even when repetitions do not change?",
+        "opts": [
+          "Because exercise selection changes every session",
+          "Because changing the percentage of 1RM alters volume-load",
+          "Because rest periods are eliminated on light days",
+          "Because athletes perform maximal isometric testing daily"
+        ],
+        "correct": 1,
+        "rationale": "Although it appears only intensity changes when sets and repetitions stay fixed, varying the training load (% of 1RM) changes volume-load, resulting in undulations in workload and training volume."
+      },
+      {
+        "id": 7,
+        "q": "At which structural levels does the traditional periodization model exhibit nonlinear variation in intensity and volume-load?",
+        "opts": [
+          "Only at the quadrennial plan level",
+          "At the microcycle level and throughout the mesocycle",
+          "Only during the postseason active rest period",
+          "Exclusively during single-session warm-ups"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 states that the traditional model contains nonlinear variation in training intensity and volume-load at the microcycle level and throughout the mesocycle."
+      },
+      {
+        "id": 8,
+        "q": "Based on the workload and volume-load undulations in the traditional model, how does Section 21.5 conclude it should be classified?",
+        "opts": [
+          "Strictly linear",
+          "Random and unperiodized",
+          "Nonlinear, and it should not be classified as linear",
+          "Static maintenance training"
+        ],
+        "correct": 2,
+        "rationale": "Because volume-load changes create undulations in workload and training volume, Section 21.5 concludes that the traditional model is in fact nonlinear and should not be classified as linear."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the traditional periodization model as explained in Section 21.5? (Select all that apply)",
+        "opts": [
+          "It is falsely referred to as linear due to gradual mesocycle increases in intensity",
+          "It keeps sets and repetitions the same across training days while varying load",
+          "It maintains identical volume-load on every day of the microcycle",
+          "It uses a heavy-to-light training structure within the microcycle",
+          "It contains nonlinear variation in intensity and volume-load"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "rationale": "The traditional model is falsely called linear due to progressive mesocycle intensity increases, keeps sets and repetitions constant while varying %1RM in a heavy-to-light structure, and therefore creates nonlinear undulations in volume-load and workload."
+      },
+      {
+        "id": 2,
+        "q": "In the textbook's traditional heavy-to-light microcycle example, which training prescriptions are paired together? (Select all that apply)",
+        "opts": [
+          "4 sets of 6 at 85% of 1RM on Day 1",
+          "4 sets of 6 at 75% of 1RM on Day 2",
+          "4 sets of 6 at 65% of 1RM on Day 3",
+          "3 sets of 10RM on Day 2"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The traditional model example uses 4 sets of 6 at 85% of 1RM on Day 1, 75% of 1RM on Day 2, and 65% of 1RM on Day 3. Three sets of 10RM belongs to the undulating model example."
+      },
+      {
+        "id": 3,
+        "q": "Which factors explain why 'linear periodization' is an inaccurate label for traditional programming? (Select all that apply)",
+        "opts": [
+          "A central tenet of periodization is the removal of linearity from training",
+          "Volume-load changes across heavy-to-light days create workload undulations",
+          "Microcycle and mesocycle loadings fluctuate nonlinearly",
+          "Athletes change from 10RM to 3RM within every single traditional microcycle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Removing linearity is a central tenet of periodization; traditional models have nonlinear fluctuations in intensity and volume-load across microcycles and mesocycles. Changing from 10RM to 3RM daily describes the undulating model, not the traditional model."
+      },
+      {
+        "id": 4,
+        "q": "What variables undulate within a traditional heavy-to-light microcycle even when sets and repetitions remain unchanged? (Select all that apply)",
+        "opts": [
+          "Training load (percentage of 1RM)",
+          "Volume-load",
+          "Workload",
+          "Number of repetitions per set"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Because sets and repetitions remain constant, changing the %1RM directly alters volume-load, total workload, and training volume."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A central tenet of periodization is the removal of linearity from training.",
+        "ans": true,
+        "feedback": "Section 21.5 explicitly states that removing linearity from training is a central tenet of periodization, making the 'linear' label for traditional models inaccurate."
+      },
+      {
+        "id": 2,
+        "q": "In the traditional periodization model, the athlete changes both the number of repetitions and the number of sets on every training day of the microcycle.",
+        "ans": false,
+        "feedback": "In the traditional model, the athlete performs the same number of sets and repetitions across training days (e.g., 4 sets of 6) while varying the training load (%1RM)."
+      },
+      {
+        "id": 3,
+        "q": "Because volume-load changes across heavy, moderate, and light days in the traditional model, workload and training volume undulate even though repetitions stay constant.",
+        "ans": true,
+        "feedback": "Varying %1RM across constant sets and repetitions changes volume-load, creating undulations in workload and training volume."
+      },
+      {
+        "id": 4,
+        "q": "The traditional periodization model described by Stone, O'Bryant, and Garhammer contains zero nonlinear variation at the microcycle level.",
+        "ans": false,
+        "feedback": "A closer look at Stone, O'Bryant, and Garhammer's traditional model confirms that it contains nonlinear variation in training intensity and volume-load at the microcycle level and throughout the mesocycle."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "A central tenet of periodization is the removal of **linearity** from training, meaning the traditional model should not be classified as **linear**.",
+        "targets": [
+          "linearity",
+          "linear"
+        ],
+        "optionsBank": [
+          "linearity",
+          "linear",
+          "specificity",
+          "overload",
+          "undulating"
+        ],
+        "hint": "Periodization removes linearity from training; because traditional models contain microcycle and mesocycle undulations in volume-load, they should not be classified as linear."
+      },
+      {
+        "id": 2,
+        "statement": "In the traditional model's **heavy-to-light** training structure, sets and repetitions stay constant while load varies from **85%** to 75% to **65%** of 1RM across three training days.",
+        "targets": [
+          "heavy-to-light",
+          "85%",
+          "65%"
+        ],
+        "optionsBank": [
+          "heavy-to-light",
+          "85%",
+          "65%",
+          "light-to-heavy",
+          "95%",
+          "50%"
+        ],
+        "hint": "The textbook illustrates the traditional heavy-to-light structure with 4 sets of 6 at 85% of 1RM on Day 1, 75% on Day 2, and 65% on Day 3."
+      },
+      {
+        "id": 3,
+        "statement": "Even when repetitions do not change in the traditional model, varying intensity alters **volume-load**, creating undulations in **workload** and training volume.",
+        "targets": [
+          "volume-load",
+          "workload"
+        ],
+        "optionsBank": [
+          "volume-load",
+          "workload",
+          "frequency",
+          "exercise selection",
+          "1RM"
+        ],
+        "hint": "Changing %1RM with fixed sets and reps alters volume-load, producing undulations in workload and training volume."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why calling the traditional resistance training periodization model 'linear' is considered a misnomer in Section 21.5.",
+        "model": "Although the traditional model is often called linear because intensity increases gradually and progressively across mesocycles over time, a central tenet of periodization is the removal of linearity from training. As described by Stone, O'Bryant, and Garhammer, the traditional model incorporates nonlinear variation in both training intensity and volume-load at the microcycle level and throughout the mesocycle. Specifically, athletes use a heavy-to-light weekly structure (such as 4x6 at 85%, 75%, and 65% of 1RM), which changes volume-load and creates undulations in workload and training volume even when sets and repetitions remain constant.",
+        "criteria": [
+          "Identifies gradual, progressive mesocycle intensity increases as the source of the 'linear' misnomer.",
+          "States that removing linearity is a central tenet of periodization.",
+          "Explains how microcycle heavy-to-light load shifts alter volume-load and workload despite constant sets and repetitions."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline a 3-day microcycle using the traditional heavy-to-light training structure described in Section 21.5 and explain how it modulates training stress.",
+        "model": "Using the textbook's traditional heavy-to-light structure, an athlete performs the same set-and-repetition scheme—4 sets of 6 repetitions—across all three training days while decreasing relative intensity each session: 85% of 1RM on Day 1, 75% of 1RM on Day 2, and 65% of 1RM on Day 3. Because the relative load drops across the week while sets and repetitions stay constant, total volume-load and workload undulate from heavy to light, modulating daily training stress and recovery within the microcycle.",
+        "criteria": [
+          "Specifies 4 sets of 6 repetitions held constant across all three training days.",
+          "Lists the exact heavy-to-light intensities: 85% (Day 1), 75% (Day 2), and 65% (Day 3) of 1RM.",
+          "Explains that decreasing %1RM alters volume-load and produces workload undulations across the microcycle."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How does Section 21.5 state the 'nonlinear periodization model' is probably better described?",
+        "opts": [
+          "Block or conjugate periodization",
+          "Undulating or daily undulating periodization",
+          "Static or maintenance periodization",
+          "Linear heavy-to-light periodization"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 notes that the alternative model termed nonlinear periodization is probably better described as an undulating or daily undulating periodization model."
+      },
+      {
+        "id": 2,
+        "q": "What is the defining feature of the undulating (daily undulating) periodization model within a microcycle?",
+        "opts": [
+          "Keeping repetitions constant while varying %1RM slightly",
+          "Large daily fluctuations in load and volume (repetitions and volume-load) of assigned core exercises",
+          "Increasing intensity every 4 weeks without any daily changes",
+          "Eliminating core resistance exercises in favor of recreational sports"
+        ],
+        "correct": 1,
+        "rationale": "Daily undulating periodization involves large daily (within-microcycle) fluctuations in the load and volume (repetitions and volume-load) of assigned core resistance training exercises."
+      },
+      {
+        "id": 3,
+        "q": "In the textbook's daily undulating periodization weekly example, what prescription is performed on the first day of the week (Tuesday)?",
+        "opts": [
+          "3 sets with a 10RM load (hypertrophic focus)",
+          "5 sets with a 3RM load (power focus)",
+          "4 sets with a 6RM load (strength focus)",
+          "4 sets of 6 at 85% of 1RM"
+        ],
+        "correct": 2,
+        "rationale": "In the undulating example, the athlete performs 4 sets with a 6RM load (strength focus) on the first day of the week (Tuesday)."
+      },
+      {
+        "id": 4,
+        "q": "In the textbook's daily undulating periodization example, what training focus corresponds to Thursday's 3 sets with a 10RM load?",
+        "opts": [
+          "Power focus",
+          "Strength focus",
+          "Hypertrophic focus",
+          "Active rest focus"
+        ],
+        "correct": 2,
+        "rationale": "On the second training day (Thursday), the athlete performs 3 sets with a 10RM load, which represents a hypertrophic focus."
+      },
+      {
+        "id": 5,
+        "q": "In the textbook's daily undulating periodization example, what prescription is performed on Saturday?",
+        "opts": [
+          "5 sets with a 3RM load (power focus)",
+          "4 sets with a 6RM load (strength focus)",
+          "3 sets with a 10RM load (hypertrophic focus)",
+          "4 sets of 6 at 65% of 1RM"
+        ],
+        "correct": 0,
+        "rationale": "On the last training day (Saturday), the athlete performs 5 sets with a 3RM load for a power focus."
+      },
+      {
+        "id": 6,
+        "q": "Which set of variables are all modified within the microcycle under the undulating periodization model?",
+        "opts": [
+          "Only exercise order and rest intervals",
+          "Load, volume (repetitions and volume-load), and training focus",
+          "Only the percentage of 1RM while keeping sets and reps identical",
+          "Only sport-specific tactical drills"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 explicitly states that in the undulating model, the load, volume (e.g., repetitions and volume-load), and training focus are all modified within the microcycle."
+      },
+      {
+        "id": 7,
+        "q": "How does the undulating model differ structurally from the traditional periodization model within a microcycle?",
+        "opts": [
+          "Undulating keeps repetitions constant, whereas traditional changes repetitions daily",
+          "Undulating modifies load, repetitions, volume-load, and training focus daily, whereas traditional keeps sets and repetitions the same across training days",
+          "Traditional rotates strength, hypertrophy, and power within the same week, whereas undulating does not",
+          "Undulating never uses core resistance training exercises"
+        ],
+        "correct": 1,
+        "rationale": "The undulating model modifies load, repetitions, volume-load, and training focus daily within the microcycle, whereas the traditional model keeps sets and repetitions constant across training days and varies only the %1RM."
+      },
+      {
+        "id": 8,
+        "q": "Which type of exercises are assigned the large daily fluctuations in load and volume in the undulating model example?",
+        "opts": [
+          "Only single-joint isolation machines",
+          "Assigned core resistance training exercises",
+          "Only stretching and flexibility drills",
+          "Exclusively aerobic endurance intervals"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 specifies that daily undulating periodization involves large daily fluctuations in the load and volume of assigned core resistance training exercises."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which prescriptions appear in the textbook's Tuesday–Thursday–Saturday daily undulating periodization example? (Select all that apply)",
+        "opts": [
+          "Tuesday: 4 sets with a 6RM load (strength focus)",
+          "Thursday: 3 sets with a 10RM load (hypertrophic focus)",
+          "Saturday: 5 sets with a 3RM load (power focus)",
+          "Saturday: 4 sets of 6 at 65% of 1RM (heavy-to-light)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The undulating example prescribes 4 sets of 6RM (strength) on Tuesday, 3 sets of 10RM (hypertrophy) on Thursday, and 5 sets of 3RM (power) on Saturday. Performing 4x6 at 65% 1RM is from the traditional model example."
+      },
+      {
+        "id": 2,
+        "q": "Which training variables are simultaneously modified within a single microcycle in the undulating periodization model? (Select all that apply)",
+        "opts": [
+          "Training load",
+          "Repetitions",
+          "Volume-load",
+          "Training focus"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 21.5 states that in the undulating model, load, volume (repetitions and volume-load), and training focus are all modified within the microcycle."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately contrast undulating and traditional periodization? (Select all that apply)",
+        "opts": [
+          "Undulating periodization involves large daily fluctuations within the microcycle",
+          "Traditional periodization keeps sets and repetitions constant across training days",
+          "Undulating periodization shifts training focus across days (strength, hypertrophy, power)",
+          "Traditional periodization prohibits any change in training load within a microcycle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Undulating models use large daily fluctuations in load, volume, and focus, whereas traditional models keep sets and reps constant while varying %1RM in a heavy-to-light pattern."
+      },
+      {
+        "id": 4,
+        "q": "What alternative names are used in Section 21.5 to refer to the model featuring large daily within-microcycle fluctuations? (Select all that apply)",
+        "opts": [
+          "Nonlinear periodization model",
+          "Undulating periodization model",
+          "Daily undulating periodization model",
+          "Heavy-to-light linear model"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.5 notes that this model was introduced as the nonlinear periodization model and is probably better described as an undulating or daily undulating periodization model."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The nonlinear periodization model is better described as an undulating or daily undulating periodization model because of its large daily fluctuations within the microcycle.",
+        "ans": true,
+        "feedback": "Section 21.5 explains that large daily (within-microcycle) fluctuations in load and volume make 'undulating' or 'daily undulating' a more accurate description than 'nonlinear.'"
+      },
+      {
+        "id": 2,
+        "q": "In the undulating periodization model, an athlete performs the exact same number of sets and repetitions on Tuesday, Thursday, and Saturday.",
+        "ans": false,
+        "feedback": "In the undulating example, sets and repetitions change every day: 4 sets of 6RM on Tuesday, 3 sets of 10RM on Thursday, and 5 sets of 3RM on Saturday."
+      },
+      {
+        "id": 3,
+        "q": "Within a single undulating microcycle, an athlete can target strength on Day 1, hypertrophy on Day 2, and power on Day 3.",
+        "ans": true,
+        "feedback": "The textbook example explicitly pairs 4x6RM (strength focus) on Tuesday, 3x10RM (hypertrophic focus) on Thursday, and 5x3RM (power focus) on Saturday."
+      },
+      {
+        "id": 4,
+        "q": "Traditional periodization modifies training focus from hypertrophy to strength to power across every single week, whereas undulating periodization keeps sets and repetitions constant.",
+        "ans": false,
+        "feedback": "This reverses the two models: undulating periodization modifies load, repetitions, volume-load, and training focus daily within the microcycle, while traditional periodization keeps sets and repetitions constant across training days."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The nonlinear model is better described as an **undulating** or **daily undulating** periodization model because it involves large daily fluctuations within the **microcycle**.",
+        "targets": [
+          "undulating",
+          "daily undulating",
+          "microcycle"
+        ],
+        "optionsBank": [
+          "undulating",
+          "daily undulating",
+          "microcycle",
+          "macrocycle",
+          "quadrennial",
+          "linear"
+        ],
+        "hint": "Section 21.5 notes that large daily (within-microcycle) fluctuations in load and volume define the undulating or daily undulating periodization model."
+      },
+      {
+        "id": 2,
+        "statement": "In the textbook's undulating weekly example, Tuesday uses **4** sets of **6RM** (strength focus), Thursday uses **3** sets of **10RM** (hypertrophic focus), and Saturday uses **5** sets of **3RM** (power focus).",
+        "targets": [
+          "4",
+          "6RM",
+          "3",
+          "10RM",
+          "5",
+          "3RM"
+        ],
+        "optionsBank": [
+          "4",
+          "6RM",
+          "3",
+          "10RM",
+          "5",
+          "3RM",
+          "85%",
+          "15RM"
+        ],
+        "hint": "The exact textbook example is 4 sets of 6RM on Tuesday, 3 sets of 10RM on Thursday, and 5 sets of 3RM on Saturday."
+      },
+      {
+        "id": 3,
+        "statement": "Unlike the traditional model, the undulating model modifies **load**, **volume** (repetitions and volume-load), and **training focus** within the microcycle.",
+        "targets": [
+          "load",
+          "volume",
+          "training focus"
+        ],
+        "optionsBank": [
+          "load",
+          "volume",
+          "training focus",
+          "season",
+          "active rest"
+        ],
+        "hint": "Section 21.5 states that load, volume (repetitions and volume-load), and training focus are all modified within the undulating microcycle."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the microcycle programming structure of a daily undulating periodization (DUP) week with a traditional periodization week using the exact examples from Section 21.5.",
+        "model": "In a daily undulating periodization (DUP) microcycle, load, repetitions, sets, volume-load, and training focus all change daily for core exercises: for example, Tuesday prescribes 4 sets of 6RM (strength focus), Thursday prescribes 3 sets of 10RM (hypertrophic focus), and Saturday prescribes 5 sets of 3RM (power focus). In contrast, the traditional model keeps sets and repetitions constant across all three training days (4 sets of 6 repetitions) and varies only the relative load in a heavy-to-light sequence (85% of 1RM on Day 1, 75% on Day 2, and 65% on Day 3), which changes volume-load without shifting the repetition scheme or daily training focus.",
+        "criteria": [
+          "Accurately states the undulating example (4x6RM strength, 3x10RM hypertrophy, 5x3RM power).",
+          "Accurately states the traditional example (4x6 at 85%, 75%, and 65% of 1RM).",
+          "Contrasts what changes in each model (load, reps, volume-load, and focus in DUP vs. %1RM and volume-load with constant sets/reps in traditional)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does Section 21.5 state that 'undulating' or 'daily undulating periodization' is a better term than 'nonlinear periodization'?",
+        "model": "Section 21.5 explains that 'nonlinear periodization' is a poor distinguishing term because a central tenet of all periodization is the removal of linearity—meaning the traditional model itself already contains nonlinear fluctuations in intensity and volume-load at the microcycle and mesocycle levels. Calling the alternative model 'undulating' or 'daily undulating periodization' accurately highlights its defining feature: large daily (within-microcycle) fluctuations in load, repetitions, volume-load, and training focus.",
+        "criteria": [
+          "Notes that traditional periodization is already nonlinear in intensity and volume-load.",
+          "Explains that 'undulating' or 'daily undulating' specifies the large daily within-microcycle fluctuations in load, volume, and focus."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What does the overall body of research show when comparing undulating and traditional periodization models?",
+        "opts": [
+          "Undulating periodization is universally superior in every study",
+          "Traditional periodization is universally superior in every study",
+          "Results are mixed: some studies favor undulating, some show no difference, and some favor traditional",
+          "Neither model produces measurable strength gains"
+        ],
+        "correct": 2,
+        "rationale": "Section 21.5 reports mixed evidence: some studies suggest undulating is more effective, other evidence suggests no difference, and other studies indicate the traditional model is superior."
+      },
+      {
+        "id": 2,
+        "q": "According to proponents of the undulating model, what is one of its primary strengths compared to the traditional model?",
+        "opts": [
+          "It completely eliminates peripheral muscular fatigue",
+          "It avoids accumulated neural fatigue caused by extended, ever-increasing training intensities",
+          "It requires zero rest days between sessions",
+          "It keeps volume-load lower than all other models"
+        ],
+        "correct": 1,
+        "rationale": "Proponents of the undulating model suggest that one of its strengths is the absence of accumulated neural fatigue caused by extended, ever-increasing training intensities common to the traditional model."
+      },
+      {
+        "id": 3,
+        "q": "What criticism do proponents of the traditional model raise against the undulating model?",
+        "opts": [
+          "Its low training volumes fail to stimulate any metabolic stress",
+          "Its high overall volume-loads result in greater peripheral fatigue and increased risk of injury from high metabolic fatigue",
+          "It never uses loads heavier than 50% of 1RM",
+          "It prohibits hypertrophy training"
+        ],
+        "correct": 1,
+        "rationale": "Proponents of the traditional model argue that the high overall volume-loads in undulating programs cause greater peripheral fatigue and increased injury risk due to high levels of metabolic fatigue."
+      },
+      {
+        "id": 4,
+        "q": "When the undulating model is evaluated using the fitness–fatigue paradigm and stimulus-fatigue-recovery-adaptation theory, what can occur due to higher volume-load sessions?",
+        "opts": [
+          "Instantaneous supercompensation with zero fatigue",
+          "A decrease in athlete preparedness due to accumulated fatigue",
+          "Complete elimination of detraining",
+          "Permanent elevation of preparedness regardless of workload"
+        ],
+        "correct": 1,
+        "rationale": "Examination of the fitness–fatigue paradigm (Figure 21.3) and SFRA theory (Figure 21.2) indicates that the undulating model has the potential to decrease athlete preparedness because of accumulated fatigue from higher volume-load training sessions."
+      },
+      {
+        "id": 5,
+        "q": "Based on the General Adaptation Syndrome (GAS), which population may face increased overtraining potential when using the undulating model?",
+        "opts": [
+          "Sedentary beginners performing recreational walking",
+          "Higher-level athletes",
+          "Postseason athletes in active rest",
+          "Youth athletes performing bodyweight warm-ups"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 notes that based on the GAS, the accumulated fatigue response from undulating training may increase the potential for overtraining with higher-level athletes."
+      },
+      {
+        "id": 6,
+        "q": "When does the undulating model pose an increased injury risk according to Section 21.5?",
+        "opts": [
+          "When used exclusively during a 1-week unloading break",
+          "When athletes use the model in conjunction with their sport-based training",
+          "When athletes perform only 1 set of 1 repetition",
+          "When training intensities stay below 30% of 1RM"
+        ],
+        "correct": 1,
+        "rationale": "Some authors suggest that the accumulated fatigue and GAS exhaustion potential of the undulating model can result in an increased injury risk for athletes using it in conjunction with their sport-based training."
+      },
+      {
+        "id": 7,
+        "q": "Which type of fatigue is specifically linked by traditional-model proponents to the high overall volume-loads of undulating programming?",
+        "opts": [
+          "Peripheral and metabolic fatigue",
+          "Exclusively central neural fatigue",
+          "Hypoxic altitude fatigue",
+          "Vestibular balance fatigue"
+        ],
+        "correct": 0,
+        "rationale": "Proponents of the traditional model argue that high overall volume-loads in the undulating model result in greater peripheral fatigue and high levels of metabolic fatigue."
+      },
+      {
+        "id": 8,
+        "q": "Which three mechanistic frameworks from Section 21.1 are cited in Section 21.5 to explain potential preparedness drops and overtraining risk in undulating models?",
+        "opts": [
+          "Karvonen method, METs, and RPE",
+          "Fitness–fatigue paradigm, stimulus-fatigue-recovery-adaptation theory, and General Adaptation Syndrome (GAS)",
+          "Linear, step, and progressive tapering models",
+          "Hypertrophy, basic strength, and active rest"
+        ],
+        "correct": 1,
+        "rationale": "Section 21.5 explicitly cites the fitness–fatigue paradigm (Figure 21.3), the stimulus-fatigue-recovery-adaptation theory (Figure 21.2), and the General Adaptation Syndrome (GAS)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which research outcomes have been reported when comparing undulating and traditional periodization models? (Select all that apply)",
+        "opts": [
+          "Some studies suggest the undulating model is more effective",
+          "Other evidence suggests there is no difference between the models",
+          "Some studies suggest the traditional model is superior",
+          "All studies prove undulating periodization eliminates injury risk"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.5 notes all three outcomes in the literature: undulating superior, no difference, and traditional superior."
+      },
+      {
+        "id": 2,
+        "q": "Which fatigue and risk concerns are associated with the undulating periodization model in Section 21.5? (Select all that apply)",
+        "opts": [
+          "Greater peripheral fatigue from high overall volume-loads",
+          "High levels of metabolic fatigue",
+          "Decreased athlete preparedness due to accumulated fatigue",
+          "Increased overtraining potential in higher-level athletes and injury risk alongside sport-based training",
+          "Accumulated neural fatigue from extended, ever-increasing intensities"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Traditional proponents warn of peripheral/metabolic fatigue, reduced preparedness (via fitness-fatigue and SFRA), and GAS-related overtraining/injury risk in higher-level athletes. Accumulated neural fatigue from extended, ever-increasing intensities is the criticism directed at the traditional model."
+      },
+      {
+        "id": 3,
+        "q": "Which mechanistic theories are referenced in Section 21.5 to evaluate how undulating volume-loads affect preparedness and overtraining? (Select all that apply)",
+        "opts": [
+          "Fitness–fatigue paradigm (Figure 21.3)",
+          "Stimulus-fatigue-recovery-adaptation theory (Figure 21.2)",
+          "General Adaptation Syndrome (GAS)",
+          "Live high, train low (LHTL) hypothesis"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 21.5 specifically applies the fitness–fatigue paradigm, stimulus-fatigue-recovery-adaptation theory, and GAS to evaluate undulating training fatigue."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect the two sides of the undulating vs. traditional debate? (Select all that apply)",
+        "opts": [
+          "Undulating proponents highlight the absence of accumulated neural fatigue from extended, ever-increasing intensities",
+          "Traditional proponents highlight greater peripheral and metabolic fatigue from high volume-loads in undulating programs",
+          "Both models have supporting studies showing effectiveness",
+          "Traditional models never produce any neural fatigue"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Undulating proponents argue it avoids accumulated neural fatigue, while traditional proponents argue undulating's high volume-loads cause peripheral/metabolic fatigue and injury risk; empirical studies show mixed support for both."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Scientific research unanimously agrees that daily undulating periodization produces superior strength gains compared to traditional periodization.",
+        "ans": false,
+        "feedback": "Research findings are mixed: some studies favor undulating, others find no difference, and others find the traditional model superior."
+      },
+      {
+        "id": 2,
+        "q": "Proponents of the undulating model argue that it avoids the accumulated neural fatigue caused by extended, ever-increasing training intensities common to the traditional model.",
+        "ans": true,
+        "feedback": "Section 21.5 states that avoiding accumulated neural fatigue from prolonged, progressively increasing intensities is a key strength claimed by undulating proponents."
+      },
+      {
+        "id": 3,
+        "q": "Proponents of the traditional model argue that high overall volume-loads in the undulating model can cause greater peripheral and metabolic fatigue and increase injury risk.",
+        "ans": true,
+        "feedback": "Traditional-model proponents warn that high overall volume-loads in undulating programming stimulate high metabolic and peripheral fatigue, elevating injury risk."
+      },
+      {
+        "id": 4,
+        "q": "According to the fitness–fatigue paradigm and SFRA theory, higher volume-load undulating sessions always increase immediate athlete preparedness.",
+        "ans": false,
+        "feedback": "Section 21.5 notes that higher volume-load sessions in the undulating model have the potential to decrease athlete preparedness because of accumulated fatigue."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Proponents of the undulating model cite the absence of accumulated **neural** fatigue caused by extended, ever-increasing **intensities** common to the traditional model.",
+        "targets": [
+          "neural",
+          "intensities"
+        ],
+        "optionsBank": [
+          "neural",
+          "intensities",
+          "peripheral",
+          "durations",
+          "glycogen"
+        ],
+        "hint": "Undulating proponents argue daily variation prevents accumulated neural fatigue from prolonged, rising intensities."
+      },
+      {
+        "id": 2,
+        "statement": "Proponents of the traditional model argue that high overall **volume-loads** in the undulating model cause greater **peripheral** fatigue and **metabolic** fatigue, increasing injury risk.",
+        "targets": [
+          "volume-loads",
+          "peripheral",
+          "metabolic"
+        ],
+        "optionsBank": [
+          "volume-loads",
+          "peripheral",
+          "metabolic",
+          "neural",
+          "isometric"
+        ],
+        "hint": "Traditional proponents point to high overall volume-loads generating peripheral and metabolic fatigue."
+      },
+      {
+        "id": 3,
+        "statement": "Evaluated through the **fitness–fatigue paradigm** and **GAS**, accumulated fatigue from undulating training can decrease **preparedness** and raise **overtraining** potential in higher-level athletes.",
+        "targets": [
+          "fitness–fatigue paradigm",
+          "GAS",
+          "preparedness",
+          "overtraining"
+        ],
+        "optionsBank": [
+          "fitness–fatigue paradigm",
+          "GAS",
+          "preparedness",
+          "overtraining",
+          "hypertrophy",
+          "tapering"
+        ],
+        "hint": "Accumulated fatigue reduces preparedness (fitness-fatigue/SFRA) and can increase overtraining potential (GAS) in higher-level athletes."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Contrast the primary physiological argument in favor of undulating periodization with the primary physiological criticism raised by proponents of the traditional model.",
+        "model": "Proponents of the undulating model argue that its daily fluctuations prevent the accumulated neural fatigue caused by the extended, ever-increasing training intensities typical of the traditional model. Conversely, proponents of the traditional model argue that the high overall volume-loads required by undulating programming produce greater peripheral fatigue and high levels of metabolic fatigue, which can increase the athlete's risk of injury.",
+        "criteria": [
+          "Explains undulating proponents' claim: avoids accumulated neural fatigue from extended, rising intensities.",
+          "Explains traditional proponents' criticism: high overall volume-loads cause greater peripheral and metabolic fatigue.",
+          "Notes the associated increase in injury risk raised by traditional-model proponents."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Apply the fitness–fatigue paradigm, stimulus-fatigue-recovery-adaptation (SFRA) theory, and General Adaptation Syndrome (GAS) to explain why undulating periodization may pose risks for higher-level athletes.",
+        "model": "Under the fitness–fatigue paradigm and SFRA theory, higher volume-load training sessions in the undulating model generate substantial accumulated fatigue, which can outpace recovery and decrease athlete preparedness. Viewed through the General Adaptation Syndrome (GAS), persistent high volume-loads combined with concurrent sport-based training can push higher-level athletes toward the exhaustion phase, increasing both overtraining potential and injury risk.",
+        "criteria": [
+          "Links high volume-load sessions to accumulated fatigue and decreased preparedness via fitness–fatigue and SFRA.",
+          "Connects sustained stress to increased overtraining potential in higher-level athletes via GAS.",
+          "Notes the heightened injury risk when undulating resistance training is combined with sport-based training."
+        ]
+      }
+    ]
+  }
+}

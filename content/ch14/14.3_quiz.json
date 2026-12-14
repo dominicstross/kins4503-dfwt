@@ -1,0 +1,817 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which scenario best illustrates an active stretch as defined in Section 14.3?",
+        "opts": [
+          "An athlete contracts the abdominal muscles and hip flexors during a sitting toe touch to stretch the hamstrings",
+          "A partner pushes an athlete's leg upward into hip flexion while the athlete remains completely relaxed",
+          "A stretching machine applies external torque to extend an athlete's shoulder joint",
+          "Gravity pulls an athlete's relaxed arm downward off the edge of a treatment table"
+        ],
+        "correct": 0,
+        "rationale": "An active stretch occurs when the person stretching supplies the force of the stretch through voluntary muscular contraction, such as contracting the abdominals and hip flexors during a sitting toe touch. Partner, machine, and gravity-driven forces are passive stretches."
+      },
+      {
+        "id": 2,
+        "q": "What is the recommended end-position hold duration for a static stretch?",
+        "opts": [
+          "5 to 10 seconds",
+          "15 to 30 seconds",
+          "45 to 60 seconds",
+          "60 to 90 seconds"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 defines a static stretch as slow and constant with the end position held for 15 to 30 seconds without movement."
+      },
+      {
+        "id": 3,
+        "q": "Why does static stretching carry a lower likelihood of injury than ballistic stretching?",
+        "opts": [
+          "It is performed slowly and does not elicit the stretch reflex of the stretched muscle",
+          "It requires a partner to control the velocity of the joint movement",
+          "It maintains continuous isometric contraction of the stretched muscle throughout the hold",
+          "It restricts joint movement to less than 50% of normal range of motion"
+        ],
+        "correct": 0,
+        "rationale": "Because a static stretch is slow and constant, it does not elicit the stretch reflex, allowing the stretched muscle to relax and elongate with lower injury risk than rapid ballistic bouncing."
+      },
+      {
+        "id": 4,
+        "q": "When performing a static sitting toe touch, what sensation should signal the athlete to stop leaning forward and hold the position?",
+        "opts": [
+          "Sharp radiating pain behind the knee",
+          "Mild discomfort in the hamstrings or lower back",
+          "Audible joint cavitation in the lumbar spine",
+          "Involuntary trembling of the quadriceps"
+        ],
+        "correct": 1,
+        "rationale": "The athlete gradually increases stretch intensity by leaning forward until feeling mild discomfort in the hamstrings or lower back, holds for 15 to 30 seconds, and then slowly returns upright."
+      },
+      {
+        "id": 5,
+        "q": "Which physiological response is typically triggered by ballistic stretching that may actually limit range of motion?",
+        "opts": [
+          "Autogenic inhibition via the Golgi tendon organ",
+          "Reciprocal inhibition of the antagonist",
+          "The stretch reflex, preventing the involved muscles from relaxing",
+          "Plastic elongation of the joint capsule"
+        ],
+        "correct": 2,
+        "rationale": "Ballistic stretching uses rapid bouncing movements that usually trigger the stretch reflex, preventing the involved muscles from relaxing and potentially limiting ROM."
+      },
+      {
+        "id": 6,
+        "q": "How does the ROM-enhancing effectiveness of ballistic stretching compare to static stretching according to Section 14.3?",
+        "opts": [
+          "Ballistic stretching is completely ineffective for increasing ROM",
+          "Ballistic stretching is just as effective as static stretching in enhancing ROM",
+          "Ballistic stretching produces double the ROM gains of static stretching",
+          "Ballistic stretching only improves upper-body ROM"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 notes that ballistic stretching has been shown to be just as effective as static stretching in enhancing ROM, though it carries higher injury risk if poorly controlled or applied after prior injury."
+      },
+      {
+        "id": 7,
+        "q": "Under what condition can static stretching result in injury to muscles or connective tissue?",
+        "opts": [
+          "When it is performed after a warm-up",
+          "When the stretch is held for 15 seconds",
+          "When the static stretch is too intense",
+          "When it is performed actively without a partner"
+        ],
+        "correct": 2,
+        "rationale": "Section 14.3 states there are no real disadvantages to static stretching as long as proper technique is used, though injury to muscles or connective tissue may result if the static stretch is too intense."
+      },
+      {
+        "id": 8,
+        "q": "In a ballistic sitting toe touch, how does the end position change across consecutive repetitions?",
+        "opts": [
+          "It remains fixed at the exact same ankle landmark",
+          "It is held for 15 seconds on the final repetition",
+          "It extends farther than in the preceding repetition with each bounce",
+          "It progressively decreases to prevent stretch-reflex activation"
+        ],
+        "correct": 2,
+        "rationale": "In a ballistic sitting toe touch, the athlete reaches quickly, bounces at the end position, and immediately returns upright, with the end position extending farther than in the preceding repetition."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which characteristics accurately describe a static stretch? (Select all that apply)",
+        "opts": [
+          "Slow and constant movement",
+          "End position held for 15 to 30 seconds",
+          "Relaxation and concurrent elongation of the stretched muscle",
+          "Triggers the stretch reflex to maximize force",
+          "Appropriate for all athletes across a variety of sports"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Static stretching is slow and constant, held 15–30 seconds, involves relaxation and elongation of the stretched muscle, does not elicit the stretch reflex, and is appropriate for all athletes."
+      },
+      {
+        "id": 2,
+        "q": "Which sources of force define a passive stretch? (Select all that apply)",
+        "opts": [
+          "A partner",
+          "A stretching machine",
+          "Voluntary contraction of the athlete's abdominal muscles",
+          "External force applied to cause or enhance the stretch",
+          "Voluntary contraction of the athlete's hip flexors"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "A passive stretch occurs when an external force—such as a partner or a stretching machine—provides the force to cause or enhance the stretch, whereas voluntary abdominal or hip flexor contractions define an active stretch."
+      },
+      {
+        "id": 3,
+        "q": "Which statements about ballistic stretching are supported by Section 14.3? (Select all that apply)",
+        "opts": [
+          "It typically involves active muscular effort and a bouncing-type movement",
+          "The end position is not held",
+          "It may injure muscles or connective tissues if not appropriately controlled or sequenced",
+          "It poses zero risk for athletes with a previous injury",
+          "It is often used in the preexercise warm-up"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Ballistic stretching uses active bouncing without holding the end position, is often used in preexercise warm-ups, and carries injury risk—especially when there has been a previous injury."
+      },
+      {
+        "id": 4,
+        "q": "What precautions should a strength and conditioning professional take when incorporating ballistic stretching? (Select all that apply)",
+        "opts": [
+          "Ensure the athlete is appropriately prepared acutely and chronically",
+          "Take special care when a previous injury has been reported",
+          "Monitor for stretch-reflex activation that may limit ROM",
+          "Hold every bounce at peak discomfort for 30 seconds",
+          "Ensure the exercise is appropriately controlled and sequenced"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Ballistic stretching requires acute and chronic preparation, special caution with prior injuries, monitoring of stretch-reflex guarding, and proper control/sequencing; end positions are not held."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During an active sitting toe touch, the athlete supplies the stretch force by contracting the abdominal muscles and hip flexors.",
+        "ans": true,
+        "feedback": "True. In an active stretch, the person stretching supplies the force; during the sitting toe touch, contracting the abdominals and hip flexors flexes the torso forward to stretch the hamstrings and low back."
+      },
+      {
+        "id": 2,
+        "q": "Static stretching is more likely to cause muscle or connective tissue injury than ballistic stretching because it holds the muscle under tension for 15 to 30 seconds.",
+        "ans": false,
+        "feedback": "False. Because static stretching is performed slowly, it does not elicit the stretch reflex, making the likelihood of injury less than during ballistic stretching."
+      },
+      {
+        "id": 3,
+        "q": "Ballistic stretching has been shown to be just as effective as static stretching in enhancing range of motion.",
+        "ans": true,
+        "feedback": "True. Section 14.3 explicitly notes that ballistic stretching is just as effective as static stretching in enhancing ROM, though it requires careful preparation and monitoring."
+      },
+      {
+        "id": 4,
+        "q": "Static stretching is difficult to learn and is suitable only for athletes in flexibility-dominant sports such as gymnastics.",
+        "ans": false,
+        "feedback": "False. Static stretching is easy to learn and is appropriate for all athletes in a variety of sports for increasing flexibility."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "An **active stretch** occurs when the person stretching supplies the force, whereas a **passive stretch** relies on an external force such as a partner or stretching machine.",
+        "targets": [
+          "active stretch",
+          "passive stretch"
+        ],
+        "optionsBank": [
+          "active stretch",
+          "passive stretch",
+          "ballistic stretch",
+          "dynamic stretch",
+          "stretch reflex"
+        ],
+        "hint": "Distinguish between internal voluntary force and external force."
+      },
+      {
+        "id": 2,
+        "statement": "A **static stretch** is slow and constant with the end position held for **15 to 30 seconds**, allowing relaxation and elongation without eliciting the stretch reflex.",
+        "targets": [
+          "static stretch",
+          "15 to 30 seconds"
+        ],
+        "optionsBank": [
+          "static stretch",
+          "15 to 30 seconds",
+          "ballistic stretch",
+          "5 to 10 seconds",
+          "60 seconds"
+        ],
+        "hint": "Recall the standard hold duration for slow, constant stretching."
+      },
+      {
+        "id": 3,
+        "statement": "A **ballistic stretch** uses bouncing-type movements in which the end position is not held, usually triggering the **stretch reflex** and preventing muscle relaxation.",
+        "targets": [
+          "ballistic stretch",
+          "stretch reflex"
+        ],
+        "optionsBank": [
+          "ballistic stretch",
+          "stretch reflex",
+          "dynamic stretch",
+          "autogenic inhibition",
+          "reciprocal inhibition"
+        ],
+        "hint": "Identify the bouncing stretch method and the protective spindle-mediated reflex it activates."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Contrast active and passive stretching using the sitting toe touch and a partner-assisted stretch as examples.",
+        "model": "Stretching moves a body segment to a point of resistance in the ROM where force is applied. In an active stretch, the athlete supplies the force through voluntary muscle contraction—for example, contracting the abdominal muscles and hip flexors during a sitting toe touch to flex the torso forward and stretch the hamstrings and lower back. In a passive stretch, an external force such as a partner or a stretching machine supplies the force to cause or enhance the stretch while the athlete relaxes.",
+        "criteria": [
+          "Defines active stretch as force supplied by the person stretching via voluntary contraction",
+          "Uses the sitting toe touch (abdominal and hip flexor contraction) accurately",
+          "Defines passive stretch as external force provided by a partner or stretching machine"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why a strength and conditioning coach would choose static stretching over ballistic stretching for an athlete recovering from a recent hamstring strain.",
+        "model": "Static stretching is slow and constant with a 15- to 30-second hold at mild discomfort, allowing the hamstrings to relax and elongate without eliciting the stretch reflex. In contrast, ballistic stretching uses rapid bouncing movements that trigger the stretch reflex, prevent muscle relaxation, and carry a higher risk of injuring muscles or connective tissues—especially when a previous injury is present.",
+        "criteria": [
+          "Notes static stretching is slow, constant, and held 15–30 seconds without triggering the stretch reflex",
+          "Explains that ballistic bouncing triggers the stretch reflex and prevents muscle relaxation",
+          "Highlights the elevated injury risk of ballistic stretching in athletes with a previous injury"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is another common term used in Section 14.3 for dynamic stretching?",
+        "opts": [
+          "Isometric holds",
+          "Mobility drills",
+          "Ballistic rebounds",
+          "Passive prestretches"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 notes that dynamic stretching is sometimes referred to as mobility drills because it emphasizes movement requirements of the sport rather than individual muscles."
+      },
+      {
+        "id": 2,
+        "q": "Which feature most clearly distinguishes dynamic stretching from ballistic stretching?",
+        "opts": [
+          "Dynamic stretching avoids bouncing and uses controlled movement through the ROM",
+          "Dynamic stretching requires a partner to apply external resistance",
+          "Dynamic stretching relaxes the stretched muscle completely at end range",
+          "Dynamic stretching always produces a larger ROM than ballistic stretching"
+        ],
+        "correct": 0,
+        "rationale": "Dynamic stretching avoids bouncing and is performed in a more controlled manner than ballistic stretching, yielding a controlled ROM (often smaller than ballistic ROM) with active end-position control."
+      },
+      {
+        "id": 3,
+        "q": "When is static or PNF stretching preferred over dynamic stretching?",
+        "opts": [
+          "Immediately before a 100 m sprint when only warm-up activation is needed",
+          "In situations in which an increased static ROM is needed",
+          "When no partner or equipment is available for any movement",
+          "When the athlete wants to keep muscles active rather than relaxed"
+        ],
+        "correct": 1,
+        "rationale": "Although dynamic stretching is ideal for warm-up, it may be less effective than static or PNF stretching at increasing static ROM; thus static or PNF methods are preferred when increased static ROM is needed."
+      },
+      {
+        "id": 4,
+        "q": "What is the recommended starting point when designing a dynamic stretching program?",
+        "opts": [
+          "Selecting the highest-velocity plyometric drills first",
+          "Analyzing the major movement patterns within the sport and the ROM required within them",
+          "Measuring static sit-and-reach scores exclusively",
+          "Eliminating all in-place repetitions in favor of 50 m sprints"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 states that designing a dynamic stretching program should start with a careful analysis of the major movement patterns within the given sport and the ROM required within those movements."
+      },
+      {
+        "id": 5,
+        "q": "How long does an effective warm-up using dynamic stretching typically take?",
+        "opts": [
+          "2 to 4 minutes",
+          "10 to 15 minutes",
+          "25 to 35 minutes",
+          "45 to 60 minutes"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 specifies that an effective warm-up using dynamic stretching can be achieved in 10 to 15 minutes."
+      },
+      {
+        "id": 6,
+        "q": "How should a dynamic drill such as the knee lift over 15 m be progressed across repetitions or sets?",
+        "opts": [
+          "Start at maximal sprinting speed and gradually slow to a walk",
+          "Start slowly (e.g., walking) and gradually increase ROM, speed, or both (e.g., building to a skip)",
+          "Hold each knee lift statically for 30 seconds before stepping",
+          "Add bouncing rebounds at the top of every knee lift"
+        ],
+        "correct": 1,
+        "rationale": "Each dynamic drill should start slowly and gradually increase ROM, speed, or both during subsequent repetitions or sets—such as progressing a 15 m knee lift from a walk to a skip."
+      },
+      {
+        "id": 7,
+        "q": "During a sprinter's knee lift dynamic stretch, which specific joint position should be reinforced to maintain technical fidelity?",
+        "opts": [
+          "Plantarflexion of the ankle of the lifted foot",
+          "Dorsiflexion of the ankle of the lifted foot",
+          "Hyperextension of the lumbar spine",
+          "Internal rotation of the stance hip"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 specifically cites emphasizing effective body mechanics and key joint positions such as dorsiflexion of the ankle of the lifted foot during the sprinter's knee lift drill."
+      },
+      {
+        "id": 8,
+        "q": "How does muscle activity during dynamic stretching differ from muscle activity during static stretching?",
+        "opts": [
+          "In dynamic stretching, the muscle does not relax but remains active through the ROM",
+          "In dynamic stretching, the muscle relaxes completely while a partner moves the limb",
+          "In static stretching, the muscle contracts concentrically through the entire ROM",
+          "Neither method involves any voluntary muscle activation"
+        ],
+        "correct": 0,
+        "rationale": "Unlike static stretching—where the stretched muscle relaxes—the muscle in dynamic stretching does not relax during the stretch and instead remains active through the ROM."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe dynamic stretching? (Select all that apply)",
+        "opts": [
+          "It is a functionally based exercise using sport-generic and sport-specific movements",
+          "It emphasizes movement requirements of the sport rather than individual muscles",
+          "It avoids bouncing and is performed in a controlled manner",
+          "It is less sport specific than holding a static stretch",
+          "It is increasingly the preferred method of stretching during warm-up"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Dynamic stretching uses sport-generic/specific movements, focuses on movement requirements rather than isolated muscles, avoids bouncing, is more sport specific than static holds, and is preferred during warm-ups."
+      },
+      {
+        "id": 2,
+        "q": "Which programming formats can be used for dynamic stretching drills? (Select all that apply)",
+        "opts": [
+          "A series of repetitions in the same place (e.g., 10 lunges)",
+          "A series of repetitions covering a given distance (e.g., lunge for 15 m)",
+          "Combining multiple movements to provide warm-up variety",
+          "Gradually increasing ROM, speed, or both across repetitions or sets",
+          "Holding a passive partner stretch for 30 seconds"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Dynamic stretches can combine movements, be performed in place or over distance, and progress gradually in speed and/or ROM; passive 30-second partner holds belong to static or PNF stretching."
+      },
+      {
+        "id": 3,
+        "q": "Why is dynamic stretching considered advantageous for athletic warm-ups? (Select all that apply)",
+        "opts": [
+          "It promotes dynamic flexibility",
+          "It replicates the movement patterns and ROM required for sport",
+          "It keeps the muscle active through the ROM rather than relaxed",
+          "It always produces larger static ROM gains than PNF stretching",
+          "It can be completed effectively in 10 to 15 minutes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Dynamic stretching promotes dynamic flexibility, replicates sport movement patterns/ROM, keeps muscles active, and fits in a 10–15 min warm-up; however, it may be less effective than static or PNF stretching for increasing static ROM."
+      },
+      {
+        "id": 4,
+        "q": "Which technical principles apply when coaching a sprinter's knee lift drill? (Select all that apply)",
+        "opts": [
+          "Start slowly at a walk and build to a skip over 15 m",
+          "Emphasize effective body mechanics",
+          "Reinforce dorsiflexion of the ankle of the lifted foot",
+          "Allow technique to break down in order to maximize hip flexion speed",
+          "Coordinate the dynamic stretch with appropriate sport technique"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Dynamic stretches should progress from walk to skip, emphasize body mechanics and ankle dorsiflexion, and never compromise proper sport technique."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Dynamic stretching typically produces a larger ROM than ballistic stretching because it uses bouncing momentum.",
+        "ans": false,
+        "feedback": "False. Dynamic stretching avoids bouncing and produces a controlled ROM that is often smaller than that produced by ballistic stretching, while demonstrating active control."
+      },
+      {
+        "id": 2,
+        "q": "During dynamic stretching, the stretched muscle remains active through the ROM rather than relaxing as in static stretching.",
+        "ans": true,
+        "feedback": "True. Unlike static stretching, the muscle does not relax during dynamic stretching but stays active through the ROM, matching sport movement demands."
+      },
+      {
+        "id": 3,
+        "q": "Dynamic stretching is more effective than both static and PNF stretching at increasing static range of motion.",
+        "ans": false,
+        "feedback": "False. Dynamic stretching may be less effective than static or PNF stretching at increasing static ROM."
+      },
+      {
+        "id": 4,
+        "q": "An effective warm-up using dynamic stretching can be completed in 10 to 15 minutes.",
+        "ans": true,
+        "feedback": "True. Section 14.3 states that an effective warm-up using dynamic stretching can be achieved in 10 to 15 minutes."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Dynamic stretching, sometimes called **mobility drills**, emphasizes the **movement requirements** of the sport rather than individual muscles.",
+        "targets": [
+          "mobility drills",
+          "movement requirements"
+        ],
+        "optionsBank": [
+          "mobility drills",
+          "movement requirements",
+          "static holds",
+          "stretch reflex",
+          "bouncing momentum"
+        ],
+        "hint": "Recall the alternative name for dynamic stretching and its primary programming focus."
+      },
+      {
+        "id": 2,
+        "statement": "Athletes can perform dynamic stretches in place or over a set distance, starting slowly and gradually increasing **ROM**, **speed**, or both across subsequent repetitions.",
+        "targets": [
+          "ROM",
+          "speed"
+        ],
+        "optionsBank": [
+          "ROM",
+          "speed",
+          "external resistance",
+          "hold duration",
+          "partner force"
+        ],
+        "hint": "Identify the two variables that progress from a walk to a skip in a 15 m knee lift drill."
+      },
+      {
+        "id": 3,
+        "statement": "During a sprinter's knee lift drill, coaches should emphasize proper body mechanics and **dorsiflexion** of the ankle of the lifted foot, recognizing that dynamic stretching is less effective than static or PNF methods for increasing **static ROM**.",
+        "targets": [
+          "dorsiflexion",
+          "static ROM"
+        ],
+        "optionsBank": [
+          "dorsiflexion",
+          "static ROM",
+          "plantarflexion",
+          "ballistic ROM",
+          "eversion"
+        ],
+        "hint": "Recall the ankle position in sprinting mechanics and the ROM type better served by static/PNF stretching."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why dynamic stretching and ballistic stretching look similar externally yet produce different physiological and control outcomes.",
+        "model": "Both dynamic and ballistic stretches involve active movement through a range of motion, but dynamic stretching avoids bouncing and is performed in a controlled manner. As a result, dynamic stretching yields a controlled ROM—often smaller than ballistic ROM—that demonstrates the neuromuscular control to move actively through the full ROM and assume and hold the end position without triggering the stretch-reflex guarding and tissue injury risk associated with ballistic bouncing.",
+        "criteria": [
+          "Notes that dynamic stretching avoids bouncing and uses controlled movement",
+          "States that dynamic ROM is often smaller than ballistic ROM but demonstrates active control",
+          "Contrasts this with ballistic bouncing that triggers the stretch reflex and increases injury risk"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline how a coach should design and progress a 10- to 15-minute dynamic stretching warm-up for a track sprinter.",
+        "model": "The coach should first analyze the major movement patterns and ROM requirements of sprinting, then select combined sport-generic and sport-specific drills (performed in place such as 10 lunges or over distance such as 15 m). Drills should begin slowly and gradually increase ROM, speed, or both—for example, progressing a 15 m knee lift from a walk to a skip—while strictly reinforcing key sprint mechanics such as upright posture and ankle dorsiflexion of the lifted foot.",
+        "criteria": [
+          "Begins with analysis of sport movement patterns and required ROM",
+          "Includes in-place or distance progressions that gradually increase speed and/or ROM (e.g., walk to skip)",
+          "Emphasizes reinforcing sprint mechanics such as ankle dorsiflexion of the lifted foot within 10–15 minutes"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "For what clinical purpose was proprioceptive neuromuscular facilitation (PNF) stretching originally developed?",
+        "opts": [
+          "To maximize 1RM power clean performance",
+          "As part of a neuromuscular rehabilitation program to relax muscles with increased tone or activity",
+          "To replace dynamic warm-ups in youth team sports",
+          "To measure static flexibility with a goniometer"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 states that PNF stretching was originally developed as part of a neuromuscular rehabilitation program designed to relax muscles with increased tone or activity before expanding to athletics."
+      },
+      {
+        "id": 2,
+        "q": "In PNF terminology, what muscle action is referred to as 'hold'?",
+        "opts": [
+          "A passive static stretch of the agonist",
+          "A concentric muscle action of the antagonist",
+          "An isometric muscle action of the antagonist (the muscle being stretched)",
+          "A concentric muscle action of the agonist during passive stretching"
+        ],
+        "correct": 2,
+        "rationale": "In PNF stretching, 'hold' refers to an isometric muscle action of the antagonist (the muscle being stretched), whereas 'contract' refers to a concentric action of the antagonist."
+      },
+      {
+        "id": 3,
+        "q": "What is the duration and intensity of the first phase shared by all three basic PNF stretching techniques?",
+        "opts": [
+          "6-second maximal isometric contraction",
+          "10-second passive prestretch held at the point of mild discomfort",
+          "15-second ballistic bounce",
+          "30-second passive stretch with agonist contraction"
+        ],
+        "correct": 1,
+        "rationale": "All three PNF techniques begin with a first phase consisting of a 10-second passive prestretch held at the point of mild discomfort."
+      },
+      {
+        "id": 4,
+        "q": "In the hold-relax PNF hamstring stretch, how long is the isometric hold maintained before the 30-second passive stretch?",
+        "opts": [
+          "2 seconds",
+          "6 seconds",
+          "15 seconds",
+          "30 seconds"
+        ],
+        "correct": 1,
+        "rationale": "In hold-relax, after the 10-second passive prestretch, the athlete resists the partner's hip flexion force isometrically ('Hold and don't let me move the leg') for 6 seconds, then relaxes for a 30-second passive stretch."
+      },
+      {
+        "id": 5,
+        "q": "Why is full-ROM concentric hip extension preferred over isometric resistance during the second phase of the contract-relax PNF hamstring stretch?",
+        "opts": [
+          "Preventing movement during hip extension makes the action isometric and essentially replicates the hold-relax technique",
+          "Concentric hip extension eliminates the need for a 10-second passive prestretch",
+          "Isometric hip extension cannot activate the Golgi tendon organ",
+          "Concentric hip extension activates reciprocal inhibition instead of autogenic inhibition"
+        ],
+        "correct": 0,
+        "rationale": "Section 14.3 explains that if the athlete attempts to extend the hip and the partner does not allow movement, it is essentially the same as hold-relax; thus allowing concentric action through full ROM is preferred for contract-relax."
+      },
+      {
+        "id": 6,
+        "q": "Which PNF stretching technique is identified as the most effective, and why?",
+        "opts": [
+          "Contract-relax, because it eliminates partner assistance",
+          "Hold-relax, because it avoids any concentric muscle action",
+          "Hold-relax with agonist contraction, because it facilitates ROM via both reciprocal and autogenic inhibition",
+          "Passive prestretch alone, because it avoids Golgi tendon organ activation"
+        ],
+        "correct": 2,
+        "rationale": "Hold-relax with agonist contraction is the most effective PNF stretching technique because it facilitates the final stretch primarily through reciprocal inhibition (agonist activation) and secondarily through autogenic inhibition (antagonist hold)."
+      },
+      {
+        "id": 7,
+        "q": "During the third phase of hold-relax with agonist contraction for the hamstrings, which muscle group performs a concentric contraction to add to the stretch force?",
+        "opts": [
+          "Hamstrings (antagonist)",
+          "Hip flexors / quadriceps (agonist)",
+          "Gastrocnemius and soleus",
+          "Lumbar extensors"
+        ],
+        "correct": 1,
+        "rationale": "During the third phase of hold-relax with agonist contraction, the athlete concentrically contracts the hip flexors/quadriceps (the agonist) to flex the hip further into the new ROM alongside the passive stretch."
+      },
+      {
+        "id": 8,
+        "q": "What practical limitation often restricts the use of PNF stretching in large team settings?",
+        "opts": [
+          "It requires a specialized electronic goniometer for every athlete",
+          "Most PNF stretches require a partner and some expertise",
+          "It cannot be applied to the lower body",
+          "It can only be performed after maximal 1RM testing"
+        ],
+        "correct": 1,
+        "rationale": "Section 14.3 notes that PNF stretching is often impractical because most of the stretches require a partner and some expertise."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which muscle actions and inhibitory mechanisms are correctly paired in PNF stretching? (Select all that apply)",
+        "opts": [
+          "Hold (isometric antagonist action before passive stretch) → autogenic inhibition",
+          "Contract (concentric antagonist action before passive stretch) → autogenic inhibition",
+          "Agonist contraction (concentric agonist action during passive stretch) → reciprocal inhibition",
+          "Relax (passive static stretch) → stretch reflex activation",
+          "Hold-relax with agonist contraction → both reciprocal and autogenic inhibition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Hold and contract precede the passive stretch to achieve autogenic inhibition; agonist contraction occurs during the passive stretch to achieve reciprocal inhibition; hold-relax with agonist contraction combines both."
+      },
+      {
+        "id": 2,
+        "q": "Which are the three basic types of PNF stretching techniques listed in Section 14.3? (Select all that apply)",
+        "opts": [
+          "Hold-relax",
+          "Contract-relax",
+          "Hold-relax with agonist contraction",
+          "Ballistic-relax",
+          "Dynamic-hold"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The three basic PNF techniques are hold-relax, contract-relax, and hold-relax with agonist contraction."
+      },
+      {
+        "id": 3,
+        "q": "Which body regions are illustrated as common partner PNF stretches in Section 14.3? (Select all that apply)",
+        "opts": [
+          "Calves and ankles",
+          "Chest and shoulders",
+          "Groin",
+          "Hamstrings and hip extensors",
+          "Quadriceps and hip flexors"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "Section 14.3 lists all six common partner PNF stretches: calves and ankles, chest, groin, hamstrings and hip extensors, quadriceps and hip flexors, and shoulders."
+      },
+      {
+        "id": 4,
+        "q": "Which steps accurately describe the hold-relax PNF hamstring stretch? (Select all that apply)",
+        "opts": [
+          "10-second passive prestretch at mild discomfort",
+          "Partner applies hip flexion force while instructing 'Hold and don't let me move the leg'",
+          "6-second isometric hamstring action",
+          "30-second passive stretch after the athlete relaxes",
+          "Concentric hip flexor contraction during the final 30-second stretch"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Hold-relax uses a 10-second passive prestretch, a 6-second isometric hold against partner hip flexion force, and a 30-second passive stretch; adding concentric agonist contraction defines hold-relax with agonist contraction."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In PNF stretching, 'hold' refers to a concentric muscle action of the muscle being stretched.",
+        "ans": false,
+        "feedback": "False. 'Hold' refers to an isometric muscle action of the antagonist (the muscle being stretched), whereas 'contract' refers to a concentric muscle action of the antagonist."
+      },
+      {
+        "id": 2,
+        "q": "All three basic PNF stretching techniques begin with a 10-second passive prestretch.",
+        "ans": true,
+        "feedback": "True. Each of the three PNF techniques is completed in three phases, beginning with a 10-second passive prestretch held at the point of mild discomfort."
+      },
+      {
+        "id": 3,
+        "q": "Hold-relax with agonist contraction is the most effective PNF technique because it uses both reciprocal inhibition and autogenic inhibition.",
+        "ans": true,
+        "feedback": "True. Hold-relax with agonist contraction achieves greater ROM primarily via reciprocal inhibition (agonist activation) and secondarily via autogenic inhibition (antagonist hold)."
+      },
+      {
+        "id": 4,
+        "q": "PNF stretching requires no partner or specialized expertise, making it the easiest method for unsupervised large-group warm-ups.",
+        "ans": false,
+        "feedback": "False. Section 14.3 notes that PNF stretching is often impractical because most PNF stretches require a partner and some expertise."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In PNF stretching, **hold** is an isometric action and **contract** is a concentric action of the antagonist before a passive stretch to achieve autogenic inhibition.",
+        "targets": [
+          "hold",
+          "contract"
+        ],
+        "optionsBank": [
+          "hold",
+          "contract",
+          "agonist contraction",
+          "relax",
+          "prestretch"
+        ],
+        "hint": "Recall the two antagonist actions that precede the passive stretch."
+      },
+      {
+        "id": 2,
+        "statement": "Each PNF technique begins with a **10-second** passive prestretch, followed by an active phase and a **30-second** passive stretch.",
+        "targets": [
+          "10-second",
+          "30-second"
+        ],
+        "optionsBank": [
+          "10-second",
+          "30-second",
+          "6-second",
+          "60-second",
+          "15-second"
+        ],
+        "hint": "Recall the first and third phase durations in PNF hamstring protocols."
+      },
+      {
+        "id": 3,
+        "statement": "Hold-relax with agonist contraction is the most effective PNF technique because it facilitates ROM primarily via **reciprocal inhibition** and secondarily via **autogenic inhibition**.",
+        "targets": [
+          "reciprocal inhibition",
+          "autogenic inhibition"
+        ],
+        "optionsBank": [
+          "reciprocal inhibition",
+          "autogenic inhibition",
+          "stretch reflex",
+          "ballistic rebound",
+          "muscle viscosity"
+        ],
+        "hint": "Identify the primary (agonist-driven) and secondary (antagonist-driven) neural mechanisms."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Detail the three phases of the hold-relax with agonist contraction PNF hamstring stretch and explain the two inhibitory mechanisms involved.",
+        "model": "Phase 1 is a 10-second passive prestretch of the hamstrings held at mild discomfort. Phase 2 is a 6-second isometric hold of the hamstrings against the partner's hip flexion force. Phase 3 is a 30-second passive stretch during which the athlete simultaneously performs a concentric contraction of the agonist (hip flexors/quadriceps) to pull the leg further into hip flexion. This produces the greatest ROM gain primarily via reciprocal inhibition (activation of the hip flexors) and secondarily via autogenic inhibition (prior isometric activation of the hamstrings).",
+        "criteria": [
+          "Specifies Phase 1 (10-second passive prestretch) and Phase 2 (6-second isometric hamstring hold)",
+          "Describes Phase 3 (30-second passive stretch combined with concentric agonist/hip flexor contraction)",
+          "Identifies reciprocal inhibition as primary and autogenic inhibition as secondary"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare hold-relax and contract-relax PNF stretching, including why the partner must allow movement during contract-relax.",
+        "model": "Both techniques start with a 10-second passive prestretch of the hamstrings and end with a 30-second passive stretch facilitated by autogenic inhibition. In hold-relax, Phase 2 is a 6-second isometric hold where the partner prevents leg movement. In contract-relax, Phase 2 is a concentric hip extension through the full ROM against partner resistance. If the partner prevents movement during contract-relax, the contraction becomes isometric and effectively duplicates hold-relax, so full-ROM concentric movement is preferred for contract-relax.",
+        "criteria": [
+          "Notes shared 10-second passive prestretch, 30-second passive stretch, and autogenic inhibition mechanism",
+          "Distinguishes 6-second isometric hold (hold-relax) from full-ROM concentric extension against resistance (contract-relax)",
+          "Explains that blocking movement during contract-relax turns it into hold-relax"
+        ]
+      }
+    ]
+  }
+}

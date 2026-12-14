@@ -1,0 +1,1067 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which of the following is listed as Step 1 in the five-step sequence for designing an aerobic endurance training program?",
+        "opts": [
+          "Training frequency",
+          "Exercise mode",
+          "Training intensity",
+          "Exercise progression"
+        ],
+        "correct": 1,
+        "rationale": "The five primary program design variables are ordered as Step 1: Exercise mode, Step 2: Training frequency, Step 3: Training intensity, Step 4: Exercise duration, and Step 5: Exercise progression."
+      },
+      {
+        "id": 2,
+        "q": "Why is copying the training program of a currently successful coach or elite athlete often ineffective or potentially harmful?",
+        "opts": [
+          "Elite athletes always train at intensities below the lactate threshold",
+          "Female athletes require completely different program structures than male athletes",
+          "It fails to consider the specific strengths and weaknesses of the individual athlete",
+          "It eliminates the need for progressive overload"
+        ],
+        "correct": 2,
+        "rationale": "An effective aerobic endurance training program must be specifically developed for the individual athlete based on an evaluation of their performance factors, rather than blindly copying another athlete's program."
+      },
+      {
+        "id": 3,
+        "q": "If an evaluation reveals that an endurance athlete has poor exercise economy, which training adjustment is specifically recommended in Section 20.2?",
+        "opts": [
+          "Continuous long, slow distance sessions without rest",
+          "Eliminating mode specificity in favor of resistance training",
+          "Interval training with a focus on technique and long rest periods",
+          "Exclusively high-frequency, twice-daily glycogen-depleted runs"
+        ],
+        "correct": 2,
+        "rationale": "An athlete with poor exercise economy should emphasize training to improve economy, such as interval training focused on technique paired with long rest periods."
+      },
+      {
+        "id": 4,
+        "q": "What should an athlete who needs to increase their lactate threshold primarily consider incorporating into their training program?",
+        "opts": [
+          "Lower-intensity recovery walks",
+          "More high-intensity training",
+          "Exclusively cross-training in unrelated sports",
+          "Reducing training frequency to once per week"
+        ],
+        "correct": 1,
+        "rationale": "Athletes who need to increase their lactate threshold should consider performing more high-intensity training."
+      },
+      {
+        "id": 5,
+        "q": "How should training programs for female aerobic endurance athletes compare structurally to those designed for male athletes?",
+        "opts": [
+          "Female athletes require 50% lower training intensity",
+          "Female athletes must avoid high-intensity interval training",
+          "They do not have to be different, because males and females respond similarly to training programs",
+          "Female athletes require twice the recovery days of male athletes"
+        ],
+        "correct": 2,
+        "rationale": "Evidence indicates that males and females respond similarly to aerobic endurance training programs, so female programs do not have to be different from male programs."
+      },
+      {
+        "id": 6,
+        "q": "What is the primary physiological rationale for selecting an exercise mode that closely mimics the movement pattern of competition?",
+        "opts": [
+          "It minimizes cardiovascular strain during training",
+          "It recruits specific muscle fibers and challenges the energy systems within those fibers used in competition",
+          "It prevents any glycogen depletion during long sessions",
+          "It guarantees that heart rate remains below 50% HRR"
+        ],
+        "correct": 1,
+        "rationale": "Selecting a mode that mimics competition ensures positive adaptations in the specific physiological systems, muscle fibers, and energy systems utilized during the competitive event."
+      },
+      {
+        "id": 7,
+        "q": "For which type of individual is cross-training—participating in multiple aerobic endurance activities—most warranted?",
+        "opts": [
+          "A single-sport elite marathoner peaking for an Olympic trial",
+          "An athlete attempting to maximize running-specific stride economy only",
+          "A multi-sport athlete (e.g., triathlete) or someone pursuing general aerobic endurance fitness",
+          "An athlete who only trains once every two weeks"
+        ],
+        "correct": 2,
+        "rationale": "Cross-training or participation in multiple aerobic endurance activities is warranted for athletes involved in multiple aerobic endurance sports or individuals interested in general aerobic endurance fitness."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following is NOT one of the five primary aerobic training program design variables listed in Section 20.2?",
+        "opts": [
+          "Exercise mode",
+          "Training frequency",
+          "Exercise duration",
+          "Muscle fiber biopsy analysis"
+        ],
+        "correct": 3,
+        "rationale": "The five program design variables are exercise mode, training frequency, training intensity, exercise duration, and exercise progression."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are among the five primary aerobic training program design variables? (Select all that apply)",
+        "opts": [
+          "Exercise mode",
+          "Training frequency",
+          "Training intensity",
+          "Environmental altitude",
+          "Exercise progression"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "The five steps of aerobic program design are Step 1: Exercise mode, Step 2: Training frequency, Step 3: Training intensity, Step 4: Exercise duration, and Step 5: Exercise progression."
+      },
+      {
+        "id": 2,
+        "q": "According to Section 20.2, which statements accurately describe exercise mode selection? (Select all that apply)",
+        "opts": [
+          "The training mode should mimic the competitive movement pattern as closely as possible",
+          "The more specific the training mode is to the sport, the greater the performance improvement",
+          "Mode specificity only matters for swimming, not running or cycling",
+          "Cross-training is appropriate for multi-sport athletes or general aerobic fitness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Specificity of exercise mode challenges the exact muscle fibers and energy systems used in competition, yielding greater performance gains, while cross-training suits multi-sport athletes or general fitness."
+      },
+      {
+        "id": 3,
+        "q": "Which factors should guide the initial design of an individualized aerobic endurance training program? (Select all that apply)",
+        "opts": [
+          "Evaluation of the athlete's aerobic endurance performance factors",
+          "Identification of the athlete's specific strengths and weaknesses",
+          "Blindly replicating a world-champion athlete's weekly mileage",
+          "Targeting specific limiters such as exercise economy or lactate threshold"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Sound training programs are built by evaluating the athlete's performance factors, strengths, and weaknesses rather than copying another athlete's program."
+      },
+      {
+        "id": 4,
+        "q": "Which physiological adaptations are targeted when selecting a sport-specific exercise mode? (Select all that apply)",
+        "opts": [
+          "Recruitment of competition-specific muscle fibers",
+          "Adaptation of energy systems within those recruited muscle fibers",
+          "Permanent conversion of Type IIx fibers into cardiac muscle",
+          "Positive adaptations in the specific physiological systems challenged by competition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Mimicking the competitive movement pattern ensures recruitment of specific muscle fibers and adaptation of the energy systems within those fibers."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Training programs for female aerobic endurance athletes must be structured differently from those for male athletes because females adapt differently to endurance training.",
+        "ans": false,
+        "feedback": "Evidence indicates that males and females respond similarly to aerobic endurance training programs, so female programs do not have to be different from male programs."
+      },
+      {
+        "id": 2,
+        "q": "The more specific the training exercise mode is to the competitive sport, the greater the improvement in performance.",
+        "ans": true,
+        "feedback": "Mimicking the competitive movement pattern recruits the exact muscle fibers and energy systems used in competition, producing greater performance improvements."
+      },
+      {
+        "id": 3,
+        "q": "An athlete with poor exercise economy should emphasize high-volume continuous running without rest rather than technique-focused intervals.",
+        "ans": false,
+        "feedback": "An athlete with poor exercise economy should emphasize interval training with a focus on technique and long rest periods."
+      },
+      {
+        "id": 4,
+        "q": "Cross-training is warranted for athletes competing in multiple aerobic endurance sports or individuals seeking general aerobic endurance fitness.",
+        "ans": true,
+        "feedback": "Participation in multiple aerobic endurance activities (cross-training) is appropriate for multi-sport athletes or general fitness programs."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The five steps for designing an aerobic endurance program are exercise **mode**, training **frequency**, training intensity, exercise duration, and exercise progression.",
+        "targets": [
+          "mode",
+          "frequency"
+        ],
+        "optionsBank": [
+          "mode",
+          "frequency",
+          "lactate",
+          "economy",
+          "velocity"
+        ],
+        "hint": "The five sequential program design steps are exercise mode, training frequency, training intensity, exercise duration, and exercise progression."
+      },
+      {
+        "id": 2,
+        "statement": "An athlete with poor **exercise economy** may benefit from **interval training** focused on technique with long rest periods.",
+        "targets": [
+          "exercise economy",
+          "interval training"
+        ],
+        "optionsBank": [
+          "exercise economy",
+          "interval training",
+          "cross-training",
+          "heart rate reserve",
+          "glycogenolysis"
+        ],
+        "hint": "Improving exercise economy involves technique-focused interval training with long rest periods."
+      },
+      {
+        "id": 3,
+        "statement": "For an athlete involved in multiple aerobic endurance sports, **cross-training**—participating in multiple aerobic **endurance** activities—may be warranted.",
+        "targets": [
+          "cross-training",
+          "endurance"
+        ],
+        "optionsBank": [
+          "cross-training",
+          "endurance",
+          "isometric",
+          "hypertrophy",
+          "periodization"
+        ],
+        "hint": "Cross-training across multiple aerobic endurance activities is warranted for multi-sport athletes or general aerobic fitness."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate cross-country coach wants to adopt the exact training schedule of an Olympic marathoner for a freshman runner who currently struggles with poor running economy. Using Section 20.2, critique this approach and recommend a better strategy.",
+        "model": "Copying an elite athlete's program ignores the freshman's individual strengths and weaknesses and may produce an ineffective or harmful program. Instead, the coach should evaluate the runner's aerobic endurance performance factors first. Because the athlete has poor exercise economy, the coach should emphasize interval training with a focus on running technique and long rest periods using running (the sport-specific exercise mode).",
+        "criteria": [
+          "Identifies why copying an elite athlete's program is flawed (ignores individual strengths/weaknesses).",
+          "Recommends evaluating performance factors first to individualize the prescription.",
+          "Prescribes technique-focused interval training with long rest periods to improve exercise economy.",
+          "Maintains sport-specific exercise mode (running) to target competition muscle fibers."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the principle of Exercise Mode (Step 1) and contrast when strict mode specificity is required versus when cross-training is appropriate.",
+        "model": "Exercise mode refers to the specific activity performed (e.g., running, cycling, swimming). Strict mode specificity—mimicking the competitive movement pattern as closely as possible—is required when maximizing performance in a single aerobic sport, because it recruits competition-specific muscle fibers and adapts their internal energy systems. Cross-training across multiple aerobic activities is warranted for multi-sport athletes (e.g., triathletes) or individuals seeking general aerobic endurance fitness.",
+        "criteria": [
+          "Defines exercise mode with concrete examples (running, cycling, swimming).",
+          "Explains the physiological basis for specificity (recruiting specific muscle fibers and energy systems).",
+          "Identifies multi-sport athletes and general fitness seekers as appropriate candidates for cross-training."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the minimum training frequency required to produce increases in maximal oxygen uptake (VO2max) according to research cited in Section 20.2?",
+        "opts": [
+          "Once per week",
+          "Exactly twice per week",
+          "More than twice per week",
+          "Seven times per week"
+        ],
+        "correct": 2,
+        "rationale": "Research cited in Section 20.2 indicates that it is necessary to train more than twice per week in order to increase VO2max."
+      },
+      {
+        "id": 2,
+        "q": "Training frequencies exceeding how many sessions per week have been associated with increased injury rates in studies of active individuals across a wide age range?",
+        "opts": [
+          "Two times per week",
+          "Three times per week",
+          "Five times per week",
+          "Ten times per week"
+        ],
+        "correct": 2,
+        "rationale": "Several studies have reported increased injury rates when training frequency exceeds five times per week in active individuals across a wide age range."
+      },
+      {
+        "id": 3,
+        "q": "Which set of factors collectively determines the optimal training frequency for an aerobic endurance athlete?",
+        "opts": [
+          "Shoe brand, altitude, and caffeine intake",
+          "Interaction of intensity and duration, training status, and sport season",
+          "Sex of the athlete and height-to-weight ratio only",
+          "Resting heart rate and RPE scale version"
+        ],
+        "correct": 1,
+        "rationale": "Training frequency depends on the interaction of exercise intensity and duration, the athlete's training status, and the specific sport season."
+      },
+      {
+        "id": 4,
+        "q": "How does the training frequency required to maintain an achieved level of physiological function compare to the frequency required to attain it initially?",
+        "opts": [
+          "Maintenance requires twice as many sessions",
+          "Maintenance requires identical daily frequency",
+          "Fewer training sessions are required to maintain than to attain physiological function",
+          "Physiological function cannot be maintained below 6 sessions per week"
+        ],
+        "correct": 2,
+        "rationale": "Fewer training sessions may be required to maintain an achieved level of physiological function or performance than to attain that level initially."
+      },
+      {
+        "id": 5,
+        "q": "In the 10-week study by Hansen and colleagues comparing training twice every other day versus once daily in seven healthy untrained men, which physiological markers increased more with twice-every-other-day training?",
+        "opts": [
+          "Maximal heart rate and blood pressure",
+          "Time to exhaustion, resting muscle glycogen concentrations, and citrate synthase activity",
+          "Body fat percentage and tendon stiffness",
+          "Serum cortisol and creatine kinase"
+        ],
+        "correct": 1,
+        "rationale": "Hansen et al. observed greater increases in time to exhaustion, resting muscle glycogen concentrations, and citrate synthase activity after training twice every other day."
+      },
+      {
+        "id": 6,
+        "q": "Why did Hansen and colleagues caution coaches against immediately applying twice-every-other-day glycogen-depleted training with athletes?",
+        "opts": [
+          "It caused immediate bone fractures in all subjects",
+          "It reduced citrate synthase activity below baseline",
+          "Low glycogen concentrations may reduce trainable exercise duration and increase overtraining risk",
+          "It prevented any fluid absorption post-exercise"
+        ],
+        "correct": 2,
+        "rationale": "Researchers cautioned that low glycogen concentrations may reduce the duration an athlete is able to train and increase the risk of overtraining."
+      },
+      {
+        "id": 7,
+        "q": "When an aerobic training session is especially long or intense, what nutritional recovery priority is emphasized in Section 20.2?",
+        "opts": [
+          "Complete fasting for 24 hours",
+          "Postexercise carbohydrate intake to replace depleted muscle and liver glycogen stores",
+          "Exclusively high-fat intake to spare amino acids",
+          "Avoiding fluid ingestion to prevent hyponatremia"
+        ],
+        "correct": 1,
+        "rationale": "If a training session is especially long or intense, postexercise carbohydrate intake is critical for replacing depleted muscle and liver glycogen stores alongside fluid replacement."
+      },
+      {
+        "id": 8,
+        "q": "How does training status influence training frequency at the beginning of a training period?",
+        "opts": [
+          "Lesser-trained athletes should train twice daily from day one",
+          "Lesser-trained athletes require more recovery days than more highly trained athletes",
+          "Highly trained athletes require more recovery days than beginners",
+          "Training status has no effect on recovery needs"
+        ],
+        "correct": 1,
+        "rationale": "Lesser-trained athletes require more recovery days at the beginning of a training period than more highly trained athletes."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors influence an athlete's appropriate aerobic training frequency? (Select all that apply)",
+        "opts": [
+          "Interaction of exercise intensity and duration",
+          "Training status of the athlete",
+          "Specific sport season (e.g., off-season vs. preseason)",
+          "Lactate dehydrogenase isoform ratio"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Training frequency depends on the interaction of exercise intensity and duration, the athlete's training status, and the specific sport season."
+      },
+      {
+        "id": 2,
+        "q": "Which outcomes were observed in Hansen and colleagues' 10-week study of training twice every other day versus once daily? (Select all that apply)",
+        "opts": [
+          "Increased time to exhaustion",
+          "Increased resting muscle glycogen concentrations",
+          "Increased citrate synthase activity",
+          "Decreased gene transcription rates for metabolic adaptations"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Hansen et al. found increases in time to exhaustion, resting muscle glycogen concentrations, and citrate synthase activity, likely via upregulated gene transcription."
+      },
+      {
+        "id": 3,
+        "q": "Which recovery strategies are emphasized following high-intensity or long-duration aerobic training sessions? (Select all that apply)",
+        "opts": [
+          "Relaxation and avoidance of strenuous physical activity",
+          "Postexercise ingestion of adequate fluids to replace fluid losses",
+          "Postexercise carbohydrate intake to replenish muscle and liver glycogen",
+          "Performing maximal 1RM squats immediately after the run"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Recovery requires relative rest, avoiding strenuous physical activity, rehydrating with adequate fluids, and consuming carbohydrates to restore muscle and liver glycogen."
+      },
+      {
+        "id": 4,
+        "q": "What are the consequences of inappropriate training frequency? (Select all that apply)",
+        "opts": [
+          "Too much training increases the risk of injury, illness, or overtraining",
+          "Training more than 5 times/week is linked to higher injury rates in broad active populations",
+          "Training 2 times/week or less fails to increase VO2max",
+          "Training 3 times/week always causes overtraining"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Excessive frequency elevates injury, illness, and overtraining risk (>5x/wk linked to higher injury rates), whereas training <=2x/wk is insufficient to increase VO2max."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Training twice per week is sufficient to produce consistent increases in VO2max in most individuals.",
+        "ans": false,
+        "feedback": "Research shows it is necessary to train more than twice per week in order to increase VO2max."
+      },
+      {
+        "id": 2,
+        "q": "Higher exercise intensity and longer exercise duration typically necessitate less frequent training sessions to allow adequate recovery.",
+        "ans": true,
+        "feedback": "Greater intensity and duration impose higher physiological stress, requiring fewer weekly sessions to ensure sufficient recovery."
+      },
+      {
+        "id": 3,
+        "q": "Hansen and colleagues recommended that all competitive endurance coaches immediately adopt twice-every-other-day glycogen-depleted training.",
+        "ans": false,
+        "feedback": "Hansen and colleagues cautioned that low glycogen may reduce trainable duration and increase the risk of overtraining."
+      },
+      {
+        "id": 4,
+        "q": "Exercise performance has been shown to improve following relative rest from difficult training sessions.",
+        "ans": true,
+        "feedback": "Adequate recovery—including rest, rehydration, and fuel restoration—allows performance to improve following hard training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Research indicates it is necessary to train more than **twice** per week to increase **VO2max**, while training more than **five** times per week has been linked to higher injury rates.",
+        "targets": [
+          "twice",
+          "VO2max",
+          "five"
+        ],
+        "optionsBank": [
+          "twice",
+          "VO2max",
+          "five",
+          "once",
+          "lactate",
+          "ten"
+        ],
+        "hint": "Training >2 times/week is required to increase VO2max, whereas >5 times/week is associated with increased injury rates."
+      },
+      {
+        "id": 2,
+        "statement": "In Hansen et al., training twice every other day increased time to exhaustion, resting muscle **glycogen**, and **citrate synthase** activity.",
+        "targets": [
+          "glycogen",
+          "citrate synthase"
+        ],
+        "optionsBank": [
+          "glycogen",
+          "citrate synthase",
+          "creatine kinase",
+          "hemoglobin",
+          "lactate"
+        ],
+        "hint": "The twice-every-other-day protocol elevated time to exhaustion, resting muscle glycogen, and citrate synthase activity."
+      },
+      {
+        "id": 3,
+        "statement": "Following especially long or intense training, postexercise **carbohydrate** intake is important for replacing depleted muscle and **liver** glycogen stores.",
+        "targets": [
+          "carbohydrate",
+          "liver"
+        ],
+        "optionsBank": [
+          "carbohydrate",
+          "liver",
+          "protein",
+          "kidney",
+          "triglyceride"
+        ],
+        "hint": "Postexercise carbohydrate intake replenishes depleted muscle and liver glycogen stores."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how sport season and training status interact to dictate training frequency across an annual plan, including the distinction between attaining and maintaining fitness.",
+        "model": "Lesser-trained athletes need more recovery days at the beginning of a training cycle than highly trained athletes. Across the sport season, frequency progresses from lower volumes (e.g., 5 days/week in the off-season) up to daily workouts—or multiple daily sessions for triathletes—in the preseason. Additionally, fewer training sessions are needed to maintain an achieved level of physiological function or performance than were required to attain it initially.",
+        "criteria": [
+          "Explains that lesser-trained athletes require more recovery days initially.",
+          "Describes seasonal progression (e.g., 5 days/week off-season to daily or multiple daily sessions in preseason).",
+          "Notes that fewer sessions are required to maintain fitness than to attain it."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Summarize the findings and practical cautions of the Hansen et al. study on twice-every-other-day training.",
+        "model": "Hansen and colleagues studied seven healthy untrained men for 10 weeks, comparing training twice every other day versus once daily. The twice-every-other-day group showed greater increases in time to exhaustion, resting muscle glycogen concentrations, and citrate synthase activity, likely due to enhanced gene transcription when training in a glycogen-depleted state. However, the researchers cautioned coaches against directly applying this method because low glycogen limits how long an athlete can train and increases overtraining risk.",
+        "criteria": [
+          "States the study design (7 untrained men, 10 weeks, twice every other day vs. once daily).",
+          "Lists the three key adaptations (time to exhaustion, resting muscle glycogen, citrate synthase activity).",
+          "Explains the caution (reduced training duration and increased overtraining risk)."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How does increasing aerobic exercise intensity affect skeletal muscle fiber recruitment?",
+        "opts": [
+          "It exclusively recruits Type I fibers while inhibiting Type II fibers",
+          "It increases recruitment of Type II muscle fibers, allowing them to become more aerobically trained",
+          "It prevents oxygen delivery to working skeletal muscles",
+          "It converts smooth muscle into skeletal muscle"
+        ],
+        "correct": 1,
+        "rationale": "As exercise intensity increases, greater recruitment of Type II muscle fibers occurs to meet higher power demands, allowing those fibers to become more aerobically trained."
+      },
+      {
+        "id": 2,
+        "q": "What are the two most accurate laboratory methods for regulating aerobic exercise intensity?",
+        "opts": [
+          "Age-predicted maximal heart rate and step-count pedometry",
+          "Body mass index and skinfold thickness",
+          "Monitoring %VO2max via oxygen consumption and measuring blood lactate relative to lactate threshold",
+          "Listening to music and estimating stride length"
+        ],
+        "correct": 2,
+        "rationale": "The most accurate methods are monitoring oxygen consumption to determine %VO2max and periodically measuring blood lactate concentration relative to the lactate threshold."
+      },
+      {
+        "id": 3,
+        "q": "Between what percentages of functional capacity (VO2max) does heart rate exhibit a close, linear relationship with oxygen consumption?",
+        "opts": [
+          "10% to 30%",
+          "25% to 45%",
+          "50% to 90%",
+          "95% to 100% only"
+        ],
+        "correct": 2,
+        "rationale": "Heart rate and oxygen consumption share a close relationship especially when intensity is between 50% and 90% of functional capacity (VO2max)."
+      },
+      {
+        "id": 4,
+        "q": "Using the Karvonen method, what is the target heart rate (THR) at 60% intensity for a 30-year-old athlete (APMHR = 190 beats/min) with a resting heart rate (RHR) of 60 beats/min?",
+        "opts": [
+          "114 beats/min",
+          "130 beats/min",
+          "138 beats/min",
+          "151 beats/min"
+        ],
+        "correct": 2,
+        "rationale": "HRR = 190 - 60 = 130 beats/min. THR = (130 × 0.60) + 60 = 78 + 60 = 138 beats/min."
+      },
+      {
+        "id": 5,
+        "q": "Using the Percentage of Maximal Heart Rate method, what is the target heart rate range (THRR) at 70% to 85% intensity for a 20-year-old athlete (APMHR = 200 beats/min)?",
+        "opts": [
+          "120 to 150 beats/min",
+          "140 to 170 beats/min",
+          "150 to 180 beats/min",
+          "160 to 190 beats/min"
+        ],
+        "correct": 1,
+        "rationale": "Lowest THR = 200 × 0.70 = 140 beats/min; Highest THR = 200 × 0.85 = 170 beats/min (23 to 28 beats per 10 seconds)."
+      },
+      {
+        "id": 6,
+        "q": "What percentage of the variability in maximal heart rate is accounted for by age when using age-predicted maximal heart rate equations?",
+        "opts": [
+          "25%",
+          "50%",
+          "75%",
+          "100%"
+        ],
+        "correct": 2,
+        "rationale": "Age contributes 75% of the variability of heart rate, meaning mode of exercise, fitness level, and other factors also influence heart rate."
+      },
+      {
+        "id": 7,
+        "q": "One metabolic equivalent (1 MET) is defined as how much oxygen consumption at rest?",
+        "opts": [
+          "1.0 ml·kg^-1·min^-1",
+          "3.5 ml·kg^-1·min^-1",
+          "10.0 ml·kg^-1·min^-1",
+          "22.0 ml·kg^-1·min^-1"
+        ],
+        "correct": 1,
+        "rationale": "One metabolic equivalent (MET) is equal to 3.5 ml·kg^-1·min^-1 of oxygen consumption, representing resting oxygen demand."
+      },
+      {
+        "id": 8,
+        "q": "Why do cycling power-measuring devices offer a distinct advantage over heart rate and training velocity for monitoring intensity?",
+        "opts": [
+          "They require no calibration or bicycle attachment",
+          "Metabolic rate is closely related to mechanical power production and remains reproducible regardless of environmental conditions",
+          "They directly measure blood lactate concentration",
+          "They eliminate the need for any athlete effort"
+        ],
+        "correct": 1,
+        "rationale": "Metabolic rate is closely related to mechanical power production, allowing reproducible intensity efforts regardless of environmental conditions that affect heart rate or velocity."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which practical field methods can be used to monitor aerobic exercise intensity when VO2max laboratory testing is unavailable? (Select all that apply)",
+        "opts": [
+          "Heart rate (Karvonen or %MHR)",
+          "Ratings of perceived exertion (RPE)",
+          "Metabolic equivalents (METs)",
+          "Exercise velocity or cycling power-measuring devices",
+          "Resting bone mineral density"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "When VO2max testing is unavailable, intensity can be monitored via heart rate, RPE, METs, exercise velocity, or cycling power-measuring devices."
+      },
+      {
+        "id": 2,
+        "q": "Which factors can influence an athlete's Rating of Perceived Exertion (RPE) during aerobic exercise? (Select all that apply)",
+        "opts": [
+          "Listening to music or watching television/video",
+          "Environmental temperature and altitude",
+          "Age, sex, training status, and fitness level",
+          "Nutritional considerations and external feedback"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Haddad, Padula, and Chamari noted that subject characteristics (age, sex, training status, fitness) and environmental/external factors (music, video, temperature, altitude, nutrition, feedback) can influence RPE."
+      },
+      {
+        "id": 3,
+        "q": "What are the key limitations of relying solely on age-predicted maximal heart rate (220 - age) formulas? (Select all that apply)",
+        "opts": [
+          "Age accounts for only 75% of heart rate variability",
+          "Exercise mode and fitness level also affect heart rate",
+          "Estimated equations provide no information about the athlete's lactate threshold",
+          "They cannot be divided by 6 to count 10-second pulse intervals"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Age-predicted equations only explain 75% of heart rate variability, ignore mode and fitness effects, and provide no information about the athlete's lactate threshold."
+      },
+      {
+        "id": 4,
+        "q": "According to Table 20.1, which pairings of %VO2max, %HRR, and %MHR are accurate? (Select all that apply)",
+        "opts": [
+          "50% VO2max = 50% HRR = 66% MHR",
+          "70% VO2max = 70% HRR = 81% MHR",
+          "80% VO2max = 60% HRR = 74% MHR",
+          "90% VO2max = 90% HRR = 96% MHR"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "In Table 20.1, %VO2max equals %HRR across the scale, while %MHR corresponds to 66% (at 50%), 81% (at 70%), and 96% (at 90%)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An exercise intensity that is too low fails to overload the body's systems, whereas an intensity that is too high causes premature fatigue and early termination of the session.",
+        "ans": true,
+        "feedback": "Proper regulation of intensity is critical because under-loading prevents adaptation while excessive intensity causes premature fatigue."
+      },
+      {
+        "id": 2,
+        "q": "In the Karvonen method, Heart Rate Reserve (HRR) is calculated by adding resting heart rate to maximal heart rate.",
+        "ans": false,
+        "feedback": "Heart rate reserve (HRR) is the difference between maximal heart rate and resting heart rate (HRR = APMHR - RHR)."
+      },
+      {
+        "id": 3,
+        "q": "An activity rated at 10.0 METs requires 10 times the oxygen uptake required by an individual at rest.",
+        "ans": true,
+        "feedback": "Because 1 MET equals resting oxygen consumption (3.5 ml·kg^-1·min^-1), a 10.0 MET activity requires 10 times resting oxygen uptake."
+      },
+      {
+        "id": 4,
+        "q": "Assigning MET values in an aerobic exercise prescription does not require knowing or estimating the athlete's maximal oxygen uptake.",
+        "ans": false,
+        "feedback": "Assigning MET values requires the strength and conditioning professional to know or estimate the athlete's maximal oxygen uptake to calculate an appropriate exercise MET level."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the Karvonen method, **heart rate reserve** is calculated as age-predicted maximal heart rate minus **resting heart rate**.",
+        "targets": [
+          "heart rate reserve",
+          "resting heart rate"
+        ],
+        "optionsBank": [
+          "heart rate reserve",
+          "resting heart rate",
+          "lactate threshold",
+          "stroke volume",
+          "metabolic equivalent"
+        ],
+        "hint": "HRR = APMHR - RHR."
+      },
+      {
+        "id": 2,
+        "statement": "One **metabolic equivalent** (MET) equals **3.5** ml·kg^-1·min^-1 of oxygen consumption at rest.",
+        "targets": [
+          "metabolic equivalent",
+          "3.5"
+        ],
+        "optionsBank": [
+          "metabolic equivalent",
+          "3.5",
+          "heart rate reserve",
+          "9.8",
+          "10.0"
+        ],
+        "hint": "1 MET = 3.5 ml·kg^-1·min^-1 of resting oxygen consumption."
+      },
+      {
+        "id": 3,
+        "statement": "Using **power** to monitor cycling intensity is advantageous because metabolic rate is closely tied to **mechanical** power production regardless of environmental conditions.",
+        "targets": [
+          "power",
+          "mechanical"
+        ],
+        "optionsBank": [
+          "power",
+          "mechanical",
+          "altitude",
+          "perceived",
+          "cadence"
+        ],
+        "hint": "Cycling power meters measure mechanical power, which closely tracks metabolic rate independently of weather or terrain."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Calculate the target heart rate range (THRR) in beats/min and 10-second pulse counts for a 30-year-old athlete with a resting heart rate of 60 beats/min exercising at 60% to 70% of functional capacity using the Karvonen method.",
+        "model": "First, APMHR = 220 - 30 = 190 beats/min. Second, HRR = 190 - 60 = 130 beats/min. Third, lowest THR = (130 × 0.60) + 60 = 138 beats/min, and highest THR = (130 × 0.70) + 60 = 151 beats/min. Dividing by 6 yields a 10-second pulse count of 23 to 25 beats per 10 seconds.",
+        "criteria": [
+          "Correctly computes APMHR = 190 beats/min.",
+          "Correctly computes HRR = 130 beats/min.",
+          "Correctly computes THRR = 138 to 151 beats/min.",
+          "Correctly converts to 23 to 25 beats per 10 seconds."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the strengths and limitations of using Heart Rate versus RPE versus Cycling Power Meters to monitor aerobic training intensity.",
+        "model": "Heart rate closely tracks oxygen uptake between 50% and 90% VO2max, but age-predicted formulas only explain 75% of heart rate variability and fail to identify lactate threshold. RPE (1–10 scale) is valid across fitness changes, though it can be influenced by music, temperature, altitude, nutrition, and subject characteristics. Cycling power meters measure mechanical power directly, closely reflecting metabolic rate and remaining reproducible regardless of environmental conditions.",
+        "criteria": [
+          "Explains HR utility (50–90% VO2max linearity) and limitations (75% age variability, no LT info).",
+          "Explains RPE validity and external/subject confounders.",
+          "Explains cycling power meter advantage (tracks metabolic rate independent of environment)."
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the fundamental relationship between exercise duration and exercise intensity?",
+        "opts": [
+          "They are directly proportional; higher intensity allows longer duration",
+          "They are inversely related; the longer the duration, the lower the sustainable intensity",
+          "Duration is completely independent of intensity",
+          "Higher intensity eliminates lactate accumulation during long sessions"
+        ],
+        "correct": 1,
+        "rationale": "The duration of a training session is influenced by exercise intensity: the longer the exercise duration, the lower the exercise intensity."
+      },
+      {
+        "id": 2,
+        "q": "Approximately how long can exercise be sustained when performed above the maximal lactate steady state (e.g., at 85% of VO2max)?",
+        "opts": [
+          "2 to 3 minutes",
+          "20 to 30 minutes",
+          "2 to 3 hours",
+          "Over 5 hours"
+        ],
+        "correct": 1,
+        "rationale": "Exercise conducted above the maximal lactate steady state (such as 85% VO2max) has a relatively short duration of 20 to 30 minutes due to lactate accumulation and fatigue."
+      },
+      {
+        "id": 3,
+        "q": "For how many weeks can aerobic fitness be maintained without decreasing if training intensity is maintained and frequency is reduced to as few as two times per week?",
+        "opts": [
+          "Up to 1 week",
+          "Up to 2 weeks",
+          "Up to 5 weeks",
+          "Up to 20 weeks"
+        ],
+        "correct": 2,
+        "rationale": "Research indicates that aerobic fitness does not decrease for up to five weeks when training intensity is maintained and frequency drops to as few as two times per week."
+      },
+      {
+        "id": 4,
+        "q": "What is the general weekly ceiling recommended for increasing exercise frequency, intensity, or duration during aerobic progression?",
+        "opts": [
+          "No more than 2% per week",
+          "No more than 10% per week",
+          "At least 25% per week",
+          "50% every two weeks"
+        ],
+        "correct": 1,
+        "rationale": "Typically, exercise frequency, intensity, or duration should not increase by more than 10% each week."
+      },
+      {
+        "id": 5,
+        "q": "How many recovery or active rest days are generally recommended in each week of aerobic endurance training?",
+        "opts": [
+          "Zero recovery days",
+          "At least one recovery or active rest day per week",
+          "At least five recovery days per week",
+          "One recovery day per month"
+        ],
+        "correct": 1,
+        "rationale": "General recommendations are that individuals always include at least one recovery or active rest day in each week of training."
+      },
+      {
+        "id": 6,
+        "q": "When highly fit athletes reach a point where it is no longer feasible to increase training frequency or duration, how must further training progression occur?",
+        "opts": [
+          "By switching exclusively to anaerobic 1RM lifting",
+          "Only through exercise intensity manipulation",
+          "By eliminating all recovery days",
+          "By reducing training intensity by 20%"
+        ],
+        "correct": 1,
+        "rationale": "When it is no longer feasible to increase frequency or duration at higher fitness levels, progressions in training occur only through exercise intensity manipulation."
+      },
+      {
+        "id": 7,
+        "q": "In Example A of Aerobic Exercise Progression, how does the program structure evolve in Week 3 compared to Week 2?",
+        "opts": [
+          "Frequency increases to 7 times per week at 90% THR",
+          "Frequency adjusts to 3x/wk at 70%–85% THR (40 min) plus 1x/wk for 50 min at 60%–75% THR",
+          "All sessions drop to 20 minutes at 50% THR",
+          "Training is halted completely for 7 days"
+        ],
+        "correct": 1,
+        "rationale": "In Example A, Week 3 shifts from 5x/wk (45 min) to 3x/wk at 70%–85% THR (40 min) plus one longer 50-min session at 60%–75% THR."
+      },
+      {
+        "id": 8,
+        "q": "Which practical constraints can limit the progression of training frequency and session duration for athletes?",
+        "opts": [
+          "Muscle fiber pennation angle only",
+          "School, work schedules, and available daylight hours for outdoor training",
+          "Resting heart rate below 70 beats/min",
+          "Using the 1–10 RPE scale"
+        ],
+        "correct": 1,
+        "rationale": "Progression of frequency and duration is often constrained by school, work, and daylight hours (especially in late fall, winter, and early spring)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe Exercise Duration (Step 4)? (Select all that apply)",
+        "opts": [
+          "Exercise duration refers to the length of time of a training session",
+          "Longer exercise durations require lower exercise intensities",
+          "Exercising above MLSS (e.g., 85% VO2max) limits duration to ~20–30 minutes",
+          "Exercising at 70% VO2max causes exhaustion within 10 minutes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Duration is inversely related to intensity: efforts above MLSS (85% VO2max) last ~20–30 minutes, while lower-intensity work (70% VO2max) can be sustained for several hours."
+      },
+      {
+        "id": 2,
+        "q": "Which principles govern Step 5: Exercise Progression? (Select all that apply)",
+        "opts": [
+          "Frequency, intensity, or duration should not increase by more than 10% per week",
+          "Include at least one recovery or active rest day each week",
+          "Aerobic fitness is maintained for up to 5 weeks at 2x/week if intensity is kept constant",
+          "Intensity should be progressed using a different monitoring tool every week"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Progression follows the <=10% weekly rule, includes >=1 rest/active recovery day weekly, maintains fitness for up to 5 weeks at 2x/week if intensity holds, and should use consistent intensity-monitoring methods."
+      },
+      {
+        "id": 3,
+        "q": "Why must intensity progression be monitored carefully using the same initial prescription method? (Select all that apply)",
+        "opts": [
+          "To ensure consistency across the equipment/method selected (HR, RPE, METs)",
+          "To prevent overtraining",
+          "Because intensity becomes the sole progression lever when frequency and duration are capped",
+          "To eliminate the need for recovery days"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Consistent intensity monitoring (HR, RPE, or METs) prevents overtraining, especially when frequency and duration are constrained and intensity is the primary progression variable."
+      },
+      {
+        "id": 4,
+        "q": "Which environmental or lifestyle constraints can limit an athlete's ability to add training sessions or lengthen workouts? (Select all that apply)",
+        "opts": [
+          "Work commitments",
+          "School schedules",
+          "Limited daylight hours during late fall, winter, and early spring",
+          "Inherent inability of Type I fibers to oxidize fat"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "School, work, and seasonal daylight hours commonly constrain training frequency and session duration."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Exercise performed at 70% of VO2max can typically be sustained for several hours before the athlete experiences fatigue.",
+        "ans": true,
+        "feedback": "Lower-intensity exercise below MLSS (e.g., 70% VO2max) can be sustained for several hours prior to fatigue."
+      },
+      {
+        "id": 2,
+        "q": "If an athlete reduces training frequency to two times per week while maintaining intensity, aerobic fitness immediately drops within the first week.",
+        "ans": false,
+        "feedback": "Research indicates aerobic fitness does not decrease for up to five weeks when training intensity is maintained and frequency drops to twice per week."
+      },
+      {
+        "id": 3,
+        "q": "Weekly increases in exercise frequency, intensity, or duration should generally not exceed 10% per week.",
+        "ans": true,
+        "feedback": "The standard progression guideline limits weekly increases in frequency, intensity, or duration to no more than 10%."
+      },
+      {
+        "id": 4,
+        "q": "When an athlete's schedule prevents adding more frequency or duration, further fitness progression is impossible.",
+        "ans": false,
+        "feedback": "When frequency and duration cannot be increased further, training progression can still occur through exercise intensity manipulation."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Exercise performed above the **maximal lactate steady state** (e.g., 85% VO2max) has a relatively short duration of **20 to 30** minutes due to lactate accumulation.",
+        "targets": [
+          "maximal lactate steady state",
+          "20 to 30"
+        ],
+        "optionsBank": [
+          "maximal lactate steady state",
+          "20 to 30",
+          "resting heart rate",
+          "5 to 10",
+          "exercise economy"
+        ],
+        "hint": "Above MLSS (e.g., 85% VO2max), sustainable duration drops to ~20–30 minutes."
+      },
+      {
+        "id": 2,
+        "statement": "Aerobic fitness does not decrease for up to **five** weeks when training **intensity** is maintained and frequency drops to two times per week.",
+        "targets": [
+          "five",
+          "intensity"
+        ],
+        "optionsBank": [
+          "five",
+          "intensity",
+          "two",
+          "duration",
+          "mode"
+        ],
+        "hint": "Maintaining intensity preserves aerobic fitness for up to 5 weeks even at 2 sessions/week."
+      },
+      {
+        "id": 3,
+        "statement": "Typically, exercise frequency, intensity, or duration should not increase more than **10%** each week, and athletes should include at least one **recovery** or active rest day.",
+        "targets": [
+          "10%",
+          "recovery"
+        ],
+        "optionsBank": [
+          "10%",
+          "recovery",
+          "25%",
+          "plyometric",
+          "maximal"
+        ],
+        "hint": "Follow the <=10% weekly progression rule and include at least one recovery/active rest day per week."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the inverse relationship between exercise intensity and duration using physiological examples above and below the maximal lactate steady state.",
+        "model": "Exercise duration is inversely related to exercise intensity: higher intensities shorten sustainable duration, whereas lower intensities allow longer sessions. For example, exercising above the maximal lactate steady state (such as 85% VO2max) can only be sustained for 20 to 30 minutes because intramuscular lactate accumulation contributes to fatigue. Conversely, exercising below that threshold (such as 70% VO2max) can be sustained for several hours before fatigue occurs.",
+        "criteria": [
+          "States the inverse relationship between intensity and duration.",
+          "Cites 85% VO2max (above MLSS) lasting 20–30 minutes due to lactate accumulation.",
+          "Cites 70% VO2max lasting several hours before fatigue."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An endurance runner works full-time and has reached the maximum training frequency and duration their schedule and winter daylight hours allow. Using Step 5, explain how they should continue progressing safely.",
+        "model": "When frequency and duration can no longer be increased due to schedule or daylight constraints, progression must occur solely through exercise intensity manipulation. The runner should limit weekly intensity increases to no more than 10%, maintain at least one recovery or active rest day per week, and monitor intensity using the same method established in their initial prescription (e.g., heart rate, RPE, or METs) to avoid overtraining.",
+        "criteria": [
+          "Identifies exercise intensity manipulation as the sole progression lever when frequency/duration are capped.",
+          "Applies the <=10% weekly progression limit and >=1 recovery day/week rule.",
+          "Emphasizes consistent intensity monitoring to prevent overtraining."
+        ]
+      }
+    ]
+  }
+}

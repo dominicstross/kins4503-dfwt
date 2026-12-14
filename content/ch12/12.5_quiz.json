@@ -1,0 +1,803 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When should the strength and conditioning professional remain attentive to an athlete's health status around maximal testing exertions?",
+        "opts": [
+          "Only before the test begins",
+          "Only during the test itself",
+          "Before, during, and after maximal exertions",
+          "Only during the posttest cool-down"
+        ],
+        "correct": 2,
+        "rationale": "The strength and conditioning professional must remain attentive to the health status of athletes before, during, and after maximal exertions such as maximal runs or 1RM tests, because symptoms can even occur long after exercise is terminated."
+      },
+      {
+        "id": 2,
+        "q": "Why does standard medical screening not completely eliminate cardiac risk during maximal runs or 1RM tests?",
+        "opts": [
+          "Medical screening only evaluates musculoskeletal flexibility",
+          "Standard medical screening cannot always reveal hidden heart problems",
+          "Hidden heart problems only occur in older sedentary adults",
+          "1RM tests do not elevate cardiovascular strain"
+        ],
+        "correct": 1,
+        "rationale": "Strenuous exercise such as maximal runs or 1RM tests can uncover or worsen existing heart problems (e.g., impaired blood flow to the heart muscle or irregular heartbeats), and standard medical screening cannot always reveal hidden heart problems, which occasionally result in fatality among young athletes."
+      },
+      {
+        "id": 3,
+        "q": "Which single severe symptom calls for immediate medical attention even if it occurs only once?",
+        "opts": [
+          "Mild muscle soreness",
+          "Loss of consciousness",
+          "Temporary thirst",
+          "Elevated post-sprint heart rate"
+        ],
+        "correct": 1,
+        "rationale": "While persistent symptoms warrant medical referral, even symptoms that occur only once—if severe, such as loss of consciousness—call for immediate medical attention."
+      },
+      {
+        "id": 4,
+        "q": "How far below the Figure 12.1 temperature-humidity limits is it recommended to test during aerobic endurance testing in the heat, especially on sunny days?",
+        "opts": [
+          "At least 1 °F (0.5 °C) below the limits",
+          "At least 5 °F (3 °C) below the limits",
+          "At least 15 °F (8 °C) below the limits",
+          "Exactly at the Figure 12.1 limit"
+        ],
+        "correct": 1,
+        "rationale": "Using temperature limits at least 5 °F (3 °C) below those listed in Figure 12.1 is recommended, especially on sunny days, to provide a safety margin and enable better test performance."
+      },
+      {
+        "id": 5,
+        "q": "At minimum, how long should athletes—especially those arriving from cool climates—acclimatize to heat and humidity before aerobic endurance testing in the heat?",
+        "opts": [
+          "24 hours",
+          "48 hours",
+          "At least 1 week",
+          "At least 6 weeks"
+        ],
+        "correct": 2,
+        "rationale": "Athletes, especially those coming from cool climates, should be acclimatized to the heat and humidity for at least 1 week before testing, starting with short workouts and progressing to longer durations."
+      },
+      {
+        "id": 6,
+        "q": "For aerobic endurance exercise lasting up to 1 hour in the heat, what is the most appropriate fluid to drink during the test?",
+        "opts": [
+          "Plain water",
+          "Concentrated salt tablet solution",
+          "Hypertonic energy beverage",
+          "Caffeinated soda"
+        ],
+        "correct": 0,
+        "rationale": "Athletes should be encouraged to drink during exercise in the heat, and plain water is most appropriate for exercise up to 1 hour in duration, while snack breaks during longer durations help replenish fluids and electrolytes."
+      },
+      {
+        "id": 7,
+        "q": "Which set of findings characterizes hyponatremia (water intoxication) rather than heatstroke?",
+        "opts": [
+          "Extremely dilute urine, bloated skin, altered consciousness, and no increase in body temperature",
+          "Dark concentrated urine, dry hot skin, and core temperature above 104 °F",
+          "Normal sodium levels with localized calf cramping only",
+          "Rapid sweating with elevated blood sodium"
+        ],
+        "correct": 0,
+        "rationale": "Hyponatremia (water intoxication) occurs when excess water intake reduces blood sodium to dangerously low levels, presenting with extremely dilute urine, bloated skin, altered or lost consciousness, and no increase in body temperature."
+      },
+      {
+        "id": 8,
+        "q": "What is the immediate rule regarding fluid administration for an athlete suspected of experiencing hyponatremia?",
+        "opts": [
+          "Give 16 oz of plain water immediately",
+          "Administer salt tablets with cold water",
+          "Never give fluid and have the athlete treated by a physician",
+          "Provide a 10% carbohydrate beverage every 10 minutes"
+        ],
+        "correct": 2,
+        "rationale": "A victim of hyponatremia should never be given fluid and should be treated by a physician, because excess water intake has already reduced blood sodium to dangerously low levels."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following persistent symptoms warrant medical referral during or after testing? (Select all that apply)",
+        "opts": [
+          "Chest pressure, pain, or discomfort",
+          "Deeply reddened or cold and clammy skin",
+          "Blurred vision or nausea",
+          "Shortness of breath or rapid pulse unresponsive to rest",
+          "Normal sweating during a warm-up"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Chest pressure/pain/discomfort, deeply reddened or cold and clammy skin, blurred vision, nausea, and shortness of breath or rapid pulse not commensurate with exertion or unresponsive to rest all warrant medical referral."
+      },
+      {
+        "id": 2,
+        "q": "Which clothing and hydration practices are recommended for aerobic endurance testing in the heat? (Select all that apply)",
+        "opts": [
+          "Wearing a light-colored, loose-fitting, breathable tank top and shorts",
+          "Ensuring adequate hydration in the 24-hour period before testing (clear urine)",
+          "Routine use of salt tablets before the test",
+          "Drinking water ad libitum according to thirst before and during heavy exertion"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Light-colored, loose-fitting, breathable clothing, 24-hour pre-test hydration (plentiful clear urine), and drinking water ad libitum are recommended; salt tablets should generally be avoided."
+      },
+      {
+        "id": 3,
+        "q": "Which signs and symptoms should testers monitor as indicators of heatstroke or heat exhaustion? (Select all that apply)",
+        "opts": [
+          "Cramps, nausea, and dizziness",
+          "Difficulty walking or standing and garbled speech",
+          "Lack of sweat and red or ashen skin",
+          "Goose bumps and faintness",
+          "Bloated skin with no increase in body temperature"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Cramps, nausea, dizziness, difficulty walking or standing, faintness, garbled speech, lack of sweat, red or ashen skin, and goose bumps are symptoms of heatstroke or heat exhaustion; bloated skin with no temperature increase indicates hyponatremia."
+      },
+      {
+        "id": 4,
+        "q": "When temperatures exceed or are expected to exceed Figure 12.1 heat limits, what adjustments should be made? (Select all that apply)",
+        "opts": [
+          "Use indoor facilities if available",
+          "Conduct testing during morning or early evening hours",
+          "Proceed at midday outdoors with double the rest period",
+          "Ensure proficient medical coverage is readily available"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "When temperatures exceed limits, use indoor facilities or schedule testing during morning or early evening hours, and always ensure proficient medical coverage is readily available."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Once an athlete has passed a standard preparticipation medical screening, the strength and conditioning professional no longer needs to monitor for hidden cardiac symptoms during maximal testing.",
+        "ans": false,
+        "feedback": "Standard medical screening cannot always reveal hidden heart problems; therefore, the strength and conditioning professional must remain attentive before, during, and after maximal exertions."
+      },
+      {
+        "id": 2,
+        "q": "Medical referral symptoms such as dizziness, irregular pulse, or chest discomfort can occur long after exercise is terminated.",
+        "ans": true,
+        "feedback": "The textbook explicitly notes that symptoms warranting medical referral can occur long after exercise is terminated, requiring continued vigilance posttest."
+      },
+      {
+        "id": 3,
+        "q": "Salt tablets are generally recommended before aerobic endurance testing in the heat to prevent cramping.",
+        "ans": false,
+        "feedback": "The textbook states that salt tablets should generally be avoided; athletes should hydrate well over the preceding 24 hours and use water or snack breaks as appropriate."
+      },
+      {
+        "id": 4,
+        "q": "Heart rate may be monitored during aerobic endurance testing in the heat to detect adverse reactions to thermal stress.",
+        "ans": true,
+        "feedback": "Guideline 7 for aerobic endurance testing in the heat states that heart rate may be monitored to detect reactions to the heat."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Athletes should wear light clothing in warm weather and drink water **ad libitum** according to the dictates of **thirst** before and during heavy physical exertion in the heat.",
+        "targets": [
+          "ad libitum",
+          "thirst"
+        ],
+        "optionsBank": [
+          "ad libitum",
+          "thirst",
+          "hyperhydration",
+          "salt tablets",
+          "osmolality"
+        ],
+        "hint": "Voluntary drinking guided by physiological cues."
+      },
+      {
+        "id": 2,
+        "statement": "Using temperature limits at least **5 °F** (**3 °C**) below those listed in Figure 12.1 is recommended, especially on sunny days, to provide a safety margin.",
+        "targets": [
+          "5 °F",
+          "3 °C"
+        ],
+        "optionsBank": [
+          "5 °F",
+          "3 °C",
+          "10 °F",
+          "1 °C",
+          "15 °F"
+        ],
+        "hint": "The textbook's recommended thermal safety buffer."
+      },
+      {
+        "id": 3,
+        "statement": "A victim of **hyponatremia** (water intoxication) exhibits extremely **dilute** urine, bloated skin, and altered consciousness without increased body temperature, and must never be given fluid.",
+        "targets": [
+          "hyponatremia",
+          "dilute"
+        ],
+        "optionsBank": [
+          "hyponatremia",
+          "dilute",
+          "hyperthermia",
+          "concentrated",
+          "rhabdomyolysis"
+        ],
+        "hint": "Dangerously low blood sodium from excess water intake."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete collapses briefly after a maximal 1.5-mile run in warm, humid weather, then regains consciousness feeling nauseated and dizzy. How should the strength and conditioning professional respond, and what if the athlete instead showed bloated skin and extremely dilute urine with normal body temperature?",
+        "model": "Loss of consciousness—even if it occurs only once—is a severe symptom requiring immediate medical attention and rapid medical evacuation/physician evaluation. The tester should activate emergency medical coverage immediately and monitor for heatstroke or heat exhaustion (nausea, dizziness, faintness, garbled speech, lack of sweat, red/ashen skin). However, if the athlete instead presents with bloated skin, extremely dilute urine, altered consciousness, and no increase in body temperature, the likely condition is hyponatremia (water intoxication); in that case, the athlete must NEVER be given any fluid and must be treated immediately by a physician.",
+        "criteria": [
+          "Recognizes loss of consciousness as a single severe event requiring immediate medical attention.",
+          "Distinguishes heatstroke/heat exhaustion signs from hyponatremia (dilute urine, bloated skin, normal temperature).",
+          "Explicitly states that a hyponatremia victim must never be given fluid and requires physician treatment."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline four key proactive safeguards a coach should implement during the week leading up to and on the day of an outdoor aerobic endurance test in hot weather.",
+        "model": "First, ensure athletes build baseline fitness and acclimatize to heat and humidity for at least 1 week prior (especially those from cool climates), progressing from short to longer workouts. Second, enforce 24-hour pre-test hydration (plentiful clear urine) while avoiding salt tablets. Third, verify environmental conditions remain at least 5 °F (3 °C) below Figure 12.1 limits—or shift testing indoors or to morning/early evening hours—and require light-colored, loose-fitting, breathable clothing. Fourth, monitor heart rate, provide plain water for bouts up to 1 hour (with snack breaks for longer sessions), and ensure proficient medical coverage is on site.",
+        "criteria": [
+          "Includes at least 1 week of heat acclimatization and baseline fitness.",
+          "Addresses the 5 °F (3 °C) safety margin below Figure 12.1 limits or indoor/morning scheduling.",
+          "Covers 24-hour hydration without salt tablets, breathable clothing, and ready medical coverage."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How does inconsistent verbal encouragement between two test administrators affect a testing session?",
+        "opts": [
+          "It improves interrater reliability by motivating all groups differently",
+          "It impairs test reliability because testers are not administering the test consistently",
+          "It only affects nonfatiguing anthropometric measurements",
+          "It eliminates measurement error in stopwatch timing"
+        ],
+        "correct": 1,
+        "rationale": "Testers must be trained to explain and administer tests as consistently as possible; test reliability is impaired if one administrator provides considerable verbal encouragement while another provides none."
+      },
+      {
+        "id": 2,
+        "q": "Why should specific setup details—such as the barbell pin height used for a 1RM squat—be documented on pre-developed recording forms?",
+        "opts": [
+          "To eliminate the need for a warm-up in future sessions",
+          "To allow testing time to be used more efficiently and reduce recording errors",
+          "To replace the need for trained spotters",
+          "To convert 1RM scores into aerobic capacity estimates"
+        ],
+        "correct": 1,
+        "rationale": "Developing scoring forms beforehand with space for results, comments, environmental conditions, and setup details (like 1RM squat pin height) uses test time more efficiently and reduces recording errors."
+      },
+      {
+        "id": 3,
+        "q": "What is the primary advantage of having the same person administer a given test to all athletes?",
+        "opts": [
+          "It allows the tester to run four stations simultaneously",
+          "It eliminates the issue of interrater reliability",
+          "It removes the need for written test protocols",
+          "It halves the recovery time needed between 1RM trials"
+        ],
+        "correct": 1,
+        "rationale": "Having the same person administer a given test—if time and schedules permit—eliminates the issue of interrater reliability."
+      },
+      {
+        "id": 4,
+        "q": "When multiple testers must be used due to a large group, how should test assignments be divided?",
+        "opts": [
+          "Assign complex form-judgment tests to novice personnel and push-up counts to senior staff",
+          "Allow different testers to score simple, well-defined tests (e.g., push-ups) and assign schooled-judgment tests (e.g., squat form) to the most skilled personnel",
+          "Rotate every tester randomly across all complex tests mid-session",
+          "Have each tester simultaneously score two complex tests at once"
+        ],
+        "correct": 1,
+        "rationale": "Simple, well-defined tests (such as counting correct push-ups) can be administered by different testers, while tests requiring schooled judgment (such as proper squat form) should be scored by the most skilled and experienced personnel."
+      },
+      {
+        "id": 5,
+        "q": "Under what condition may one tester administer two tests in sequence at a single station, such as vertical jump followed immediately by static jump?",
+        "opts": [
+          "When both tests are fatiguing anaerobic capacity tests",
+          "When both tests are nonfatiguing and test reliability can be maintained",
+          "Only when athletes are tested without a warm-up",
+          "Whenever at least 30 seconds of rest is given between two 1RM tests"
+        ],
+        "correct": 1,
+        "rationale": "A tester can administer up to two nonfatiguing tests in sequence (e.g., vertical jump followed immediately by static jump) as long as test reliability can be maintained."
+      },
+      {
+        "id": 6,
+        "q": "When conducting repeated trials to find a 1RM, what is the minimum rest required between attempts that are NOT close to the athlete's maximum?",
+        "opts": [
+          "At least 30 seconds",
+          "At least 1 minute",
+          "At least 2 minutes",
+          "At least 5 minutes"
+        ],
+        "correct": 2,
+        "rationale": "There should be at least 2 minutes of rest between attempts that are not close to the athlete's maximum."
+      },
+      {
+        "id": 7,
+        "q": "What is the minimum rest interval required between 1RM attempts that ARE close to the athlete's maximum?",
+        "opts": [
+          "At least 1 minute",
+          "At least 2 minutes",
+          "At least 3 minutes",
+          "At least 10 minutes"
+        ],
+        "correct": 2,
+        "rationale": "There should be at least 3 minutes of rest between attempts that are close to the athlete's maximum, as judged by the relative difficulty of the previous trial or testing set."
+      },
+      {
+        "id": 8,
+        "q": "When administering a test battery of local muscular endurance tests (such as wrestlers performing maximal pull-up and push-up tests), how much rest should separate the tests?",
+        "opts": [
+          "At least 1 minute",
+          "At least 2 minutes",
+          "At least 3 minutes",
+          "At least 5 minutes"
+        ],
+        "correct": 3,
+        "rationale": "Tests in a battery (such as maximal-repetition pull-up and push-up tests) should be separated by at least 5 minutes to prevent fatigue from confounding subsequent test results."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which practices ensure proper selection and training of test administrators? (Select all that apply)",
+        "opts": [
+          "Verify novice personnel perform and score tests accurately (e.g., stopwatch timing, 1RM squat)",
+          "Provide sufficient practice so novice scores correlate closely with experienced personnel",
+          "Equip administrators with a materials checklist and written test protocols",
+          "Encourage testers to vary their verbal encouragement based on personal preference"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Novices must practice until their scores correlate closely with experienced personnel, and all testers need standardized administration, checklists, and written protocols rather than varying encouragement."
+      },
+      {
+        "id": 2,
+        "q": "What items should be included on pre-developed recording forms? (Select all that apply)",
+        "opts": [
+          "Space for all test results and comments",
+          "Environmental conditions",
+          "Specific setup details such as barbell pin height for a 1RM squat",
+          "Unverified estimates of future game statistics"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Recording forms should be developed beforehand with space for test results, comments, environmental conditions, and specific setup details like 1RM squat pin height."
+      },
+      {
+        "id": 3,
+        "q": "Which strategies help manage large athlete groups efficiently without sacrificing test quality? (Select all that apply)",
+        "opts": [
+          "Using duplicate test setups (e.g., two 300-yard [274 m] shuttle courses)",
+          "Having one tester alternate between two stations while focusing on only one test at a time",
+          "Allowing one tester to administer two nonfatiguing tests in sequence if reliability is maintained",
+          "Having one tester score three complex tests simultaneously"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Duplicate setups, alternating between two stations (focusing on one test at a time), and pairing two nonfatiguing tests sequentially preserve efficiency and reliability."
+      },
+      {
+        "id": 4,
+        "q": "Which rest intervals are correctly matched to their testing contexts? (Select all that apply)",
+        "opts": [
+          "At least 2 minutes between non-near-maximal 1RM trials",
+          "At least 3 minutes between near-maximal 1RM trials",
+          "At least 5 minutes between tests in a battery (e.g., pull-ups and push-ups)",
+          "At least 30 seconds between near-maximal 1RM trials"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook specifies at least 2 minutes for non-near-max trials, at least 3 minutes for near-max trials, and at least 5 minutes between tests in a battery."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "It is permissible for one tester to alternate between two testing stations to avoid wasting time as athletes get ready, provided the tester focuses on only one test at a time.",
+        "ans": true,
+        "feedback": "The textbook allows a tester to alternate between two stations during athlete preparation as long as the tester focuses on only one test at a time."
+      },
+      {
+        "id": 2,
+        "q": "A 1RM back squat test requiring judgment of proper depth and form should be assigned to novice testers so they gain experience during official testing.",
+        "ans": false,
+        "feedback": "Tests requiring schooled judgment, such as proper form in the squat, should be scored by the most skilled and experienced personnel, while novice testers should first practice until their scores correlate with experienced staff."
+      },
+      {
+        "id": 3,
+        "q": "Duplicate test setups, such as two 300-yard (274 m) shuttle courses, can be used to save time when testing large groups of athletes.",
+        "ans": true,
+        "feedback": "Duplicate test setups are recommended when time is limited and the athlete group is large."
+      },
+      {
+        "id": 4,
+        "q": "When athletes perform multiple trials of a 1RM test, 2 minutes of rest is sufficient even when the attempts are very close to the athlete's maximum.",
+        "ans": false,
+        "feedback": "Attempts close to the athlete's maximum require at least 3 minutes of rest, whereas 2 minutes applies to attempts not close to maximum."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Having the **same** person administer a given test to all athletes eliminates the issue of **interrater** reliability.",
+        "targets": [
+          "same",
+          "interrater"
+        ],
+        "optionsBank": [
+          "same",
+          "interrater",
+          "intrasubject",
+          "duplicate",
+          "construct"
+        ],
+        "hint": "Consistency across different scorers."
+      },
+      {
+        "id": 2,
+        "statement": "Recording setup details such as barbell **pin height** for a 1RM squat on pre-developed scoring forms improves time efficiency and reduces **recording** errors.",
+        "targets": [
+          "pin height",
+          "recording"
+        ],
+        "optionsBank": [
+          "pin height",
+          "recording",
+          "pinch grip",
+          "circadian",
+          "hyponatremia"
+        ],
+        "hint": "Documenting exact rack geometry on the form."
+      },
+      {
+        "id": 3,
+        "statement": "Allow at least **2 minutes** of rest between non-near-maximal trials, **3 minutes** between near-maximal trials, and **5 minutes** between tests in a battery.",
+        "targets": [
+          "2 minutes",
+          "3 minutes",
+          "5 minutes"
+        ],
+        "optionsBank": [
+          "2 minutes",
+          "3 minutes",
+          "5 minutes",
+          "1 minute",
+          "15 minutes"
+        ],
+        "hint": "Progressive recovery thresholds for trials and batteries."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "You are supervising four testers (two experienced staff, two novice interns) for a 60-athlete testing session that includes push-ups, vertical jump, static jump, and 1RM back squat. How should you assign personnel and structure the stations?",
+        "model": "Assign the most skilled and experienced personnel to score the 1RM back squat because it requires schooled judgment of proper form, and ensure they enforce at least 2 minutes of rest between submaximal trials and 3 minutes between near-maximal trials. Assign the simple, well-defined push-up test to trained novice testers whose scoring has been verified against experienced staff, and provide all testers with checklists, written protocols, and standardized verbal encouragement rules. One tester can administer the two nonfatiguing power tests (vertical jump followed immediately by static jump) sequentially at a single station, and separate any battery tests by at least 5 minutes.",
+        "criteria": [
+          "Assigns 1RM squat to experienced personnel and push-ups to verified novice testers.",
+          "Pairs vertical jump and static jump as two sequential nonfatiguing tests.",
+          "Applies standardized protocols, equal encouragement, and 2/3/5-minute rest intervals."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why should testing supervisors train novice testers with practice trials and pre-develop detailed recording forms before testing day?",
+        "model": "Novice testers must practice performing and scoring tests (such as stopwatch sprint timing or 1RM squats) until their scores correlate closely with experienced, reliable personnel and they can deliver uniform instructions and encouragement. Pre-developing recording forms with spaces for results, comments, environmental conditions, and specific setup details (like 1RM squat pin height) streamlines test administration and reduces recording errors.",
+        "criteria": [
+          "Explains correlation with experienced personnel and standardized administration/encouragement.",
+          "Identifies environmental conditions and setup details (e.g., pin height) on recording forms.",
+          "Connects both practices to higher reliability, efficiency, and fewer errors."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the fundamental principle governing the sequence of tests in a multi-test battery?",
+        "opts": [
+          "Fatiguing tests should always come first while athletes are motivated",
+          "One test should not affect the performance of a subsequent test",
+          "Tests should be ordered alphabetically by muscle group",
+          "Aerobic tests must immediately precede agility tests"
+        ],
+        "correct": 1,
+        "rationale": "The fundamental principle with test sequencing is that one test should not affect the performance of a subsequent test, allowing optimal performance and valid comparisons."
+      },
+      {
+        "id": 2,
+        "q": "How much recovery time is required after a maximal test of the anaerobic glycolytic energy system compared to a test maximally taxing the phosphagen system?",
+        "opts": [
+          "1 minute for glycolytic vs. 30 seconds for phosphagen",
+          "3 to 5 minutes for glycolytic vs. 1 hour for phosphagen",
+          "At least 1 hour for glycolytic vs. 3 to 5 minutes for phosphagen",
+          "24 hours for both systems"
+        ],
+        "correct": 2,
+        "rationale": "A test maximally taxing the phosphagen energy system requires 3 to 5 minutes for complete recovery, whereas a maximal anaerobic glycolytic test requires at least 1 hour for complete recovery."
+      },
+      {
+        "id": 3,
+        "q": "In the textbook's seven-step test sequence, which category is administered immediately AFTER nonfatiguing tests?",
+        "opts": [
+          "Aerobic capacity tests",
+          "Agility tests (e.g., T-test, pro agility test)",
+          "Local muscular endurance tests",
+          "Fatiguing anaerobic capacity tests"
+        ],
+        "correct": 1,
+        "rationale": "The logical sequence is: (1) nonfatiguing tests, (2) agility tests, (3) maximum power and strength tests, (4) sprint tests, (5) local muscular endurance tests, (6) fatiguing anaerobic capacity tests, and (7) aerobic capacity tests."
+      },
+      {
+        "id": 4,
+        "q": "Why should fatiguing anaerobic capacity tests (e.g., 300-yard shuttle) and aerobic capacity tests ideally be administered on a different day—or last after an extended rest?",
+        "opts": [
+          "They require no warm-up",
+          "They generate substantial fatigue that would confound skill, power, strength, and sprint tests",
+          "They are insensitive to circadian rhythm",
+          "They take less than 30 seconds to recover from"
+        ],
+        "correct": 1,
+        "rationale": "Fatiguing anaerobic and aerobic tests should be on a different day—or last after an extended rest—because their fatigue would impair subsequent high-skill, power, strength, and sprint assessments."
+      },
+      {
+        "id": 5,
+        "q": "Why should repeat test sessions be conducted at the same time of day?",
+        "opts": [
+          "To avoid fluctuations in physiological responses due to differences in circadian rhythm",
+          "To ensure the sun is always directly overhead",
+          "To eliminate the need for recording forms",
+          "To allow athletes to skip the general warm-up"
+        ],
+        "correct": 0,
+        "rationale": "Conducting test sessions at the same time of day avoids fluctuations in physiological responses caused by differences in circadian rhythm."
+      },
+      {
+        "id": 6,
+        "q": "When should a short, supervised pretest practice or familiarization session be conducted to maximize test reliability?",
+        "opts": [
+          "Immediately after the 1.5-mile run",
+          "1 to 3 days before the test at somewhat less than full intensity",
+          "30 days before the test at maximal intensity",
+          "Only on the morning of the posttest"
+        ],
+        "correct": 1,
+        "rationale": "A short, supervised pretest practice or familiarization session 1 to 3 days before the test, exerted at somewhat less than full intensity, helps maximize test reliability and should be repeated at future sessions."
+      },
+      {
+        "id": 7,
+        "q": "How many activity-specific warm-up trials are typically acceptable before scored trials begin?",
+        "opts": [
+          "None",
+          "Two or three activity-specific warm-up trials",
+          "Eight to ten maximal trials",
+          "Only one trial at 100% effort"
+        ],
+        "correct": 1,
+        "rationale": "After an organized general warm-up and specific warm-up, it is acceptable to allow two or three activity-specific warm-up trials, depending on the test protocol, before subsequent trials count toward the score."
+      },
+      {
+        "id": 8,
+        "q": "What should an athlete do immediately after completing a high-heart-rate test such as the 300-yard (274 m) shuttle?",
+        "opts": [
+          "Sit or lie down immediately to conserve energy",
+          "Perform a supervised active cool-down using low-intensity movement and light stretching",
+          "Begin a 1RM squat test within 2 minutes",
+          "Drink 2 liters of plain water as rapidly as possible"
+        ],
+        "correct": 1,
+        "rationale": "After high-heart-rate tests like the 300-yard (274 m) shuttle, athletes should not sit or lie down; a supervised active recovery cool-down using low-intensity movement and light stretching enhances recovery."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which tests belong in the first three positions of the textbook's seven-step test sequence? (Select all that apply)",
+        "opts": [
+          "Nonfatiguing tests (height, weight, flexibility, skinfolds, girths, vertical jump)",
+          "Agility tests (T-test, pro agility test)",
+          "Maximum power and strength tests (1RM power clean, 1RM squat)",
+          "Fatiguing anaerobic capacity tests (300-yard shuttle)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Positions 1–3 are nonfatiguing tests, agility tests, and maximum power and strength tests; fatiguing anaerobic capacity tests are position 6."
+      },
+      {
+        "id": 2,
+        "q": "Which elements must be included in clear, concise athlete instructions before testing? (Select all that apply)",
+        "opts": [
+          "Purpose of the test and how it is performed",
+          "Recommended warm-up and number of practice attempts allowed",
+          "Number of trials, scoring method, and criteria for disallowing attempts",
+          "Live demonstration and opportunity to ask questions before and after"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Clear, concise instructions covering purpose, execution, warm-up, practice attempts, trials, scoring, disallowance criteria, and performance tips—paired with a live demonstration and Q&A—maximize reliability and objectivity."
+      },
+      {
+        "id": 3,
+        "q": "Which practices help standardize and optimize athlete performance across a testing battery? (Select all that apply)",
+        "opts": [
+          "Conducting tests indoors to keep climate and surfaces consistent",
+          "Testing at the same time of day to control circadian rhythm fluctuations",
+          "Motivating all athletes equally and giving immediate scores after each trial",
+          "Giving special verbal encouragement only to team captains"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Indoor testing, same-time-of-day scheduling, equal motivation, and immediate trial feedback all improve reliability and comparability; selective encouragement impairs reliability."
+      },
+      {
+        "id": 4,
+        "q": "Which warm-up and cool-down practices are supported by Section 12.5? (Select all that apply)",
+        "opts": [
+          "An organized, instructor-led general warm-up followed by a specific warm-up",
+          "Allowing 2 to 3 activity-specific warm-up trials before scored attempts",
+          "A supervised active cool-down with low-intensity movement and light stretching after high-HR tests",
+          "Having athletes sit or lie down immediately after the 300-yard shuttle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "General + specific warm-ups (with 2–3 activity-specific trials) increase reliability, and active recovery cool-down—not sitting or lying down—enhances recovery after high-heart-rate tests."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Sprint tests (e.g., 40 m sprint) should be administered before local muscular endurance tests (e.g., push-up test) in a test battery.",
+        "ans": true,
+        "feedback": "In the seven-step sequence, sprint tests are step 4 and local muscular endurance tests are step 5, ensuring endurance fatigue does not impair sprint speed."
+      },
+      {
+        "id": 2,
+        "q": "Conducting tests outdoors on different days of the year improves comparability because athletes experience varied weather.",
+        "ans": false,
+        "feedback": "Conducting tests indoors is recommended so climate and testing surfaces remain consistent across sessions."
+      },
+      {
+        "id": 3,
+        "q": "Whenever possible, testers should tell athletes their test scores immediately after each trial to motivate better performance on subsequent trials.",
+        "ans": true,
+        "feedback": "Immediate trial feedback motivates athletes to perform better on subsequent trials."
+      },
+      {
+        "id": 4,
+        "q": "If a 1- to 3-day pretest familiarization session is used before the pretest, it does not need to be repeated before midtests or posttests.",
+        "ans": false,
+        "feedback": "If a pretest familiarization session is conducted, it should be repeated at all future testing sessions to maintain consistency."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "A test maximally taxing the **phosphagen** energy system requires **3 to 5 minutes** for complete recovery, whereas a maximal **anaerobic glycolytic** test requires at least **1 hour**.",
+        "targets": [
+          "phosphagen",
+          "3 to 5 minutes",
+          "anaerobic glycolytic",
+          "1 hour"
+        ],
+        "optionsBank": [
+          "phosphagen",
+          "3 to 5 minutes",
+          "anaerobic glycolytic",
+          "1 hour",
+          "oxidative",
+          "30 seconds"
+        ],
+        "hint": "Energy system recovery durations dictating test order."
+      },
+      {
+        "id": 2,
+        "statement": "Test sessions should be conducted at the same time of day to avoid fluctuations from **circadian rhythm** and ideally held **indoors** to keep climate and surfaces consistent.",
+        "targets": [
+          "circadian rhythm",
+          "indoors"
+        ],
+        "optionsBank": [
+          "circadian rhythm",
+          "indoors",
+          "hyponatremia",
+          "outdoors",
+          "interrater"
+        ],
+        "hint": "Time-of-day biology and environmental control."
+      },
+      {
+        "id": 3,
+        "statement": "A short, supervised pretest **familiarization** session **1 to 3 days** before testing at submaximal intensity maximizes test reliability.",
+        "targets": [
+          "familiarization",
+          "1 to 3 days"
+        ],
+        "optionsBank": [
+          "familiarization",
+          "1 to 3 days",
+          "exhaustion",
+          "10 to 14 days",
+          "cool-down"
+        ],
+        "hint": "Pretest rehearsal timing."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A coach wants to test height/weight, vertical jump, T-test agility, 1RM squat, 40 m sprint, push-up endurance, 300-yard shuttle, and 1.5-mile run in one day. List the correct order and explain the bioenergetic rationale.",
+        "model": "The correct sequence is: (1) Nonfatiguing tests (height/weight, vertical jump), (2) Agility (T-test), (3) Maximum power/strength (1RM squat), (4) Sprint (40 m sprint), (5) Local muscular endurance (push-up test), (6) Fatiguing anaerobic capacity (300-yard shuttle), and (7) Aerobic capacity (1.5-mile run). Because phosphagen-system tests recover in 3–5 minutes whereas maximal anaerobic glycolytic tests require at least 1 hour, placing high-skill, power, strength, and speed tests first prevents metabolic fatigue from confounding subsequent scores. Ideally, the 300-yard shuttle and 1.5-mile run are moved to a separate day or placed last after an extended rest.",
+        "criteria": [
+          "Orders all 7 categories accurately from nonfatiguing to aerobic capacity.",
+          "Explains 3–5 min phosphagen recovery vs. >=1 h glycolytic recovery.",
+          "Recommends separating fatiguing anaerobic/aerobic tests onto another day or placing them last."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how an instructor should prepare athletes from 3 days before testing through the final cool-down to maximize test reliability.",
+        "model": "Announce the date, time, and purpose in advance and hold a submaximal pretest familiarization session 1–3 days prior (repeating it before future sessions). On test day (same time of day, indoors if possible), deliver clear, concise instructions (purpose, execution, warm-up, practice attempts, trials, scoring, disallowance rules, performance tips) with a live demonstration and Q&A. Lead an organized general warm-up followed by a specific warm-up (allowing 2–3 activity-specific warm-up trials), motivate all athletes equally with immediate trial scores, and conclude high-heart-rate tests with a supervised active cool-down of low-intensity movement and light stretching.",
+        "criteria": [
+          "Covers advance notice and 1–3 day submaximal familiarization.",
+          "Includes clear instructions, demonstration, Q&A, general + specific warm-up, and equal motivation.",
+          "Specifies active recovery cool-down rather than sitting or lying down."
+        ]
+      }
+    ]
+  }
+}

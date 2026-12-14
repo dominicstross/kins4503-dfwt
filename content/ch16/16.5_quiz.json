@@ -1,0 +1,802 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What general rule governs the maximum recommended height of a tire selected for tire flipping?",
+        "opts": [
+          "The tire should not be taller than the athlete's upright standing height",
+          "The tire should reach no higher than the athlete's mid-thigh",
+          "The tire should be at least 15 cm taller than the athlete's standing reach",
+          "Tire height is irrelevant as long as extra weight is added to the center"
+        ],
+        "correct": 0,
+        "rationale": "The text states as a general rule that the tire should not be taller than the athlete's upright standing height because taller tires create a mechanical disadvantage and increase the overall lifting distance required."
+      },
+      {
+        "id": 2,
+        "q": "Why are narrow tires generally harder for taller athletes to flip?",
+        "opts": [
+          "Narrow tires always weigh more than wide tires of the same diameter",
+          "Limb length and starting-depth requirements create a mechanical disadvantage",
+          "Narrow tires cannot accommodate a supinated grip",
+          "Worn treads only occur on narrow truck tires"
+        ],
+        "correct": 1,
+        "rationale": "Narrow tires are generally harder for taller athletes to flip because of limb length and depth requirements, whereas wider tires are more difficult for shorter athletes due to shorter arm lengths."
+      },
+      {
+        "id": 3,
+        "q": "Which tire-flipping technique is currently preferred in practical literature?",
+        "opts": [
+          "Backlift style",
+          "Sumo style",
+          "Shoulders-against-the-tire technique",
+          "Split-snatch tire pull"
+        ],
+        "correct": 2,
+        "rationale": "While some authors suggest the sumo style is the safest, shoulders-against-the-tire has more recently become the preferred technique in the practical literature."
+      },
+      {
+        "id": 4,
+        "q": "When setting up for the shoulders-against-the-tire technique, which grip is used initially on the tire?",
+        "opts": [
+          "Pronated grip",
+          "Alternated grip",
+          "Hook grip",
+          "Supinated grip"
+        ],
+        "correct": 3,
+        "rationale": "In the shoulders-against-the-tire starting position, the athlete places the chin and anterior deltoid on the tire and grips the tire with a supinated grip (arms extended but not locked out)."
+      },
+      {
+        "id": 5,
+        "q": "In the shoulders-against-the-tire technique, what action immediately precedes reorienting the hands into a pronated grip?",
+        "opts": [
+          "Flexing one hip and forcefully striking the tire with the quadriceps at hip height",
+          "Dropping to both knees to rest the tire on the thighs",
+          "Rotating the torso 90 degrees to perform a lateral push",
+          "Lowering the chest below the hips to reset lumbar flexion"
+        ],
+        "correct": 0,
+        "rationale": "Once the tire reaches hip height, the athlete forcefully flexes one hip to strike the tire with the quadriceps for upward momentum and immediately after striking the tire reorients the hands into a pronated grip."
+      },
+      {
+        "id": 6,
+        "q": "Which technical flaw occurs when an athlete places the feet too close to the tire at the start?",
+        "opts": [
+          "Excessive ankle plantar flexion prior to liftoff",
+          "Rounding the back and positioning the knees close to the chest",
+          "Reorienting into a pronated grip too early",
+          "Striking the tire with both knees simultaneously"
+        ],
+        "correct": 1,
+        "rationale": "Placing the feet too close to the tire forces the athlete to round the back and position the knees close to the chest to initiate the movement; the correction is moving the feet away and raising the chest while contracting the lower back."
+      },
+      {
+        "id": 7,
+        "q": "Why is using a lifting motion instead of a pushing motion especially dangerous with heavier tires?",
+        "opts": [
+          "It causes excessive ankle dorsiflexion during the finish",
+          "It reduces lifting speed so the tire loses momentum at hip height and can fall onto the athlete",
+          "It forces the spotters to stand directly in front of the tire",
+          "It prevents the athlete from using a supinated grip at the start"
+        ],
+        "correct": 1,
+        "rationale": "A lifting motion reduces speed with heavier tires, causing the tire to lose momentum at hip height and forcing the athlete to 'muscle' it over—an extremely dangerous position because the tire can easily fall onto the athlete."
+      },
+      {
+        "id": 8,
+        "q": "How many spotters are generally required for the tire flip, and where should they stand?",
+        "opts": [
+          "One spotter standing directly behind the athlete",
+          "Two spotters positioned on either side of the athlete",
+          "One spotter standing directly in the landing zone",
+          "Spotters are not used for tire flipping"
+        ],
+        "correct": 1,
+        "rationale": "Spotting the tire flip generally requires two spotters positioned on either side of the athlete to push the tire if needed, assist if grip is lost, and keep the landing area clear."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following physiological and mechanical characteristics are associated with strongman training exercises? (Select all that apply)",
+        "opts": [
+          "High-intensity stimulus resulting in an elevated blood lactate response",
+          "Greater degree of instability compared to traditional resistance training",
+          "Extensive peer-reviewed longitudinal efficacy data across all strongman lifts",
+          "Inclusion of exercises such as tire flipping, log lifting, and farmer's walks",
+          "Exclusive reliance on selectorized weight stacks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Strongman training (tire flipping, log lifting, farmer's walks) provides a high-intensity stimulus with elevated blood lactate and greater instability, though research directly exploring its efficacy remains limited."
+      },
+      {
+        "id": 2,
+        "q": "Which factors must a strength and conditioning professional evaluate when selecting a tire for tire flipping? (Select all that apply)",
+        "opts": [
+          "Tire height relative to the athlete's upright standing height",
+          "Tire width relative to the athlete's limb and arm lengths",
+          "Tread condition (worn treads vs. pronounced treads with cuts, debris, or exposed metal)",
+          "Color coding of the rubber sidewall",
+          "Tire weight and potential extra load placed in the center"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Tire selection depends on height, width, weight (modifiable via center load), and tread condition, all of which influence mechanical leverage, grip, and injury risk."
+      },
+      {
+        "id": 3,
+        "q": "Which actions are part of the proper movement phase of the shoulders-against-the-tire flip? (Select all that apply)",
+        "opts": [
+          "Extending the knees and hips and plantar flexing the ankles while pushing forward and up",
+          "Allowing the hips to rise much faster than the shoulders at liftoff",
+          "Moving forward explosively by taking two or three steps",
+          "Flexing one hip to forcefully strike the tire with the quadriceps at hip height",
+          "Switching to a pronated grip and extending the arms while running the feet forward"
+        ],
+        "correctArray": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "rationale": "Shoulders and hips should rise at the same rate (not hips faster than shoulders) into triple extension, followed by 2–3 steps forward, a quadriceps strike at hip height, switching to a pronated grip, and running forward while extending the arms."
+      },
+      {
+        "id": 4,
+        "q": "Which responsibilities belong to the two spotters during a tire flip? (Select all that apply)",
+        "opts": [
+          "Assist the athlete by pushing on the tire when needed",
+          "Pay close attention to assist if the athlete loses grip on the tire",
+          "Ensure the landing area and flipping path are clear of people and apparatus",
+          "Stand directly in front of the tire in the landing zone to catch it"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Two spotters stand on either side of the athlete to push if needed, assist on grip loss, and monitor the landing path so it stays clear of people and apparatus."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Wider tires are generally more difficult for shorter athletes to flip because of their shorter arm lengths.",
+        "ans": true,
+        "feedback": "True. Tire width interacts with anthropometry: narrow tires challenge taller athletes due to limb length and depth requirements, whereas wider tires challenge shorter athletes due to shorter arm lengths."
+      },
+      {
+        "id": 2,
+        "q": "In the shoulders-against-the-tire technique, a wider tire requires a wider supinated grip.",
+        "ans": false,
+        "feedback": "False. The text explicitly states that grip width depends on tire size such that a wider tire requires a narrower grip."
+      },
+      {
+        "id": 3,
+        "q": "If an athlete's hips rise faster than the shoulders during the initial tire-flipping push, the coach should cue the athlete to keep the hips low and drive forward.",
+        "ans": true,
+        "feedback": "True. Hips rising faster than the shoulders is a common flaw similar to faulty deadlifting; the correction is keeping hips low (slightly below the shoulders) and driving forward rather than lifting."
+      },
+      {
+        "id": 4,
+        "q": "Scientific research has conclusively proven that the shoulders-against-the-tire technique is safer than the sumo and backlift styles.",
+        "ans": false,
+        "feedback": "False. Currently no research has directly explored the overall safety of any of the tire-flipping techniques, though some authors suggest sumo is safest while shoulders-against-the-tire is preferred in practical literature."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the shoulders-against-the-tire starting position, the athlete places the chin and anterior deltoid on the tire and grasps it with a supinated grip.",
+        "targets": [
+          "anterior deltoid",
+          "supinated grip"
+        ],
+        "optionsBank": [
+          "anterior deltoid",
+          "supinated grip",
+          "pronated grip",
+          "sternum",
+          "hook grip",
+          "posterior deltoid"
+        ],
+        "hint": "Recall the front-squat-like shoulder placement and initial hand orientation before the quadriceps strike."
+      },
+      {
+        "id": 2,
+        "statement": "When flipping a tire, narrow tires are harder for taller athletes due to limb-length and depth requirements, whereas wider tires are harder for shorter athletes.",
+        "targets": [
+          "narrow",
+          "wider"
+        ],
+        "optionsBank": [
+          "narrow",
+          "wider",
+          "worn",
+          "lighter",
+          "taller"
+        ],
+        "hint": "Consider how tire width interacts with tall vs. short athlete anthropometry."
+      },
+      {
+        "id": 3,
+        "statement": "Immediately after striking the tire at hip height with the quadriceps, the athlete reorients the hands into a pronated grip to push the tire over.",
+        "targets": [
+          "quadriceps",
+          "pronated grip"
+        ],
+        "optionsBank": [
+          "quadriceps",
+          "pronated grip",
+          "supinated grip",
+          "hamstrings",
+          "alternated grip"
+        ],
+        "hint": "Think about the leg strike that creates upward momentum and the hand switch needed for the final press."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete preparing for a tire flip places their feet too close to the tire, rounds their lower back, and then allows their hips to rise faster than their shoulders while trying to lift the tire vertically. Identify the technical flaws and explain the specific coaching corrections.",
+        "model": "The athlete is exhibiting three interrelated flaws: (1) placing the feet too close to the tire, which forces back rounding and knees close to the chest—corrected by moving the feet back, raising the chest, and contracting the lower back musculature; (2) hips rising faster than the shoulders—corrected by keeping the hips low (slightly below the shoulders) and rising at the same rate; and (3) using a lifting motion instead of a pushing motion, which stalls momentum at hip height and risks the tire falling back onto the athlete—corrected by driving the tire forward into triple extension, taking 2–3 explosive steps forward, striking the tire with the quadriceps at hip height, switching to a pronated grip, and pushing over.",
+        "criteria": [
+          "Identifies feet-too-close flaw and correction (move feet back, raise chest, contract lower back)",
+          "Identifies hips rising faster than shoulders and correction (keep hips low/below shoulders, rise evenly)",
+          "Identifies lifting-vs-pushing flaw, falling-tire danger, and forward-drive/quadriceps-strike correction"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain the physical dimensions and tread criteria a strength and conditioning coach should evaluate when selecting a tire for athletes of varying heights.",
+        "model": "The coach should evaluate tire height, width, weight (adjustable via center load), and tread condition. As a general rule, the tire should not exceed the athlete's upright standing height because taller tires create a mechanical disadvantage and lengthen the lifting distance. Width must match athlete anthropometry: narrow tires challenge taller athletes due to limb-length and depth requirements, while wider tires challenge shorter athletes due to shorter arm lengths. Finally, worn treads impair grip, and pronounced treads may contain cuts, debris, or exposed metal that pose injury hazards.",
+        "criteria": [
+          "States the height rule (not taller than upright standing height) and mechanical rationale",
+          "Explains width-anthropometry trade-off for taller vs. shorter athletes",
+          "Addresses tread safety (worn treads reduce grip; pronounced treads risk cuts/debris/exposed metal)"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which traditional lifting movement is the classic strongman log lift essentially a variation of?",
+        "opts": [
+          "Snatch",
+          "Clean",
+          "Back squat",
+          "Bench press"
+        ],
+        "correct": 1,
+        "rationale": "The text identifies the log lift as a classic strongman exercise that is essentially a version of the clean, though logs can also be used for presses, jerks, rows, squats, deadlifts, and lunges."
+      },
+      {
+        "id": 2,
+        "q": "What handgrip position do typical strongman logs accommodate via their midrange grip cutout?",
+        "opts": [
+          "Supinated grip",
+          "Alternated grip",
+          "Pronated grip",
+          "Hook grip"
+        ],
+        "correct": 2,
+        "rationale": "Logs are typically designed to have weight added via traditional plates while offering a midrange grip support to accommodate a pronated grip position."
+      },
+      {
+        "id": 3,
+        "q": "In Winwood and colleagues' log training study, what relative load was prescribed based on traditional barbell performance?",
+        "opts": [
+          "50% of a traditional back squat 1RM",
+          "70% of a traditional clean and jerk 1RM",
+          "85% of a traditional bench press 1RM",
+          "100% of a traditional deadlift 1RM"
+        ],
+        "correct": 1,
+        "rationale": "Winwood and colleagues used 70% of a 1RM for a traditional clean and jerk when prescribing log training, noting that athletes generally lift less absolute load on a log due to mechanical difficulties."
+      },
+      {
+        "id": 4,
+        "q": "Why do athletes typically lift less absolute weight on a log than in the comparable barbell exercise?",
+        "opts": [
+          "Logs cannot be loaded with standard weight plates",
+          "Mechanical difficulties associated with lifting the bulky log apparatus",
+          "Logs eliminate eccentric muscle actions",
+          "Pronated grips produce less force than neutral grips"
+        ],
+        "correct": 1,
+        "rationale": "Athletes are unlikely to lift the same load as in a comparable traditional barbell exercise because of the mechanical difficulties associated with lifting the log apparatus."
+      },
+      {
+        "id": 5,
+        "q": "What physiological effect did Ratamess propose for water-filled logs compared to plate-loaded logs?",
+        "opts": [
+          "Reduced blood lactate accumulation",
+          "Increased activation of stabilizer muscles due to moving fluid inside the log",
+          "Elimination of grip strength demands",
+          "Higher maximal 1RM loads than barbells"
+        ],
+        "correct": 1,
+        "rationale": "Ratamess suggested that when water provides the resistance inside a log, the moving fluid results in increased activation of the stabilizer muscles, though no scientific papers have yet tested this contention."
+      },
+      {
+        "id": 6,
+        "q": "Which combination of fitness qualities has the farmer's walk been suggested to develop?",
+        "opts": [
+          "Maximal aerobic VO2max, flexibility, and vertical jump height",
+          "Total-body anaerobic endurance, back endurance, and grip strength",
+          "Upper-body hypertrophy only",
+          "Static balance and shoulder internal rotation"
+        ],
+        "correct": 1,
+        "rationale": "The text notes that the farmer's walk has been suggested to develop total-body anaerobic endurance, back endurance, and grip strength."
+      },
+      {
+        "id": 7,
+        "q": "According to McGill and colleagues, how does the farmer's walk enhance traditional resistance training programs?",
+        "opts": [
+          "It isolates the biceps without engaging the trunk",
+          "It challenges body linkages and stabilizing systems in a different way",
+          "It replaces all lower-body strength exercises",
+          "It lowers core muscle activation"
+        ],
+        "correct": 1,
+        "rationale": "McGill and colleagues suggest the farmer's walk may enhance traditional resistance training programs because it challenges body linkages and stabilizing systems in a different way."
+      },
+      {
+        "id": 8,
+        "q": "Given the absence of formal safety research on the farmer's walk, which athlete population should attempt it?",
+        "opts": [
+          "Novice youth athletes learning basic posture",
+          "Rehabilitating athletes during the inflammatory phase",
+          "Only advanced athletes who possess high levels of strength",
+          "Any recreational athlete regardless of training status"
+        ],
+        "correct": 2,
+        "rationale": "Because no available research has examined the safety of the farmer's walk, athletes should follow general safety precautions, and only advanced athletes who possess high levels of strength should attempt this exercise."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which traditional lifting movements can be performed using a strongman log? (Select all that apply)",
+        "opts": [
+          "Cleans and jerks",
+          "Presses and rows",
+          "Squats, deadlifts, and lunges",
+          "Leg extensions and seated calf raises"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The text lists cleans, presses, jerks, rows, squats, deadlifts, and lunges as traditional movements that can be performed with logs."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe water-filled logs and plate-loaded logs? (Select all that apply)",
+        "opts": [
+          "Plate-loaded logs accept traditional weight plates, eliminating the need for multiple logs",
+          "Water-filled logs have been conclusively proven in multiple RCTs to double hypertrophy",
+          "Ratamess suggested that fluid movement in water-filled logs increases stabilizer muscle activation",
+          "Little scientific research has explored the overall efficacy of log-based training"
+        ],
+        "correctArray": [
+          0,
+          2,
+          3
+        ],
+        "rationale": "Plate-loaded logs use standard plates, Ratamess proposed moving water increases stabilizer activation (though untested scientifically), and overall research on log training efficacy remains limited."
+      },
+      {
+        "id": 3,
+        "q": "Which characteristics describe the farmer's walk? (Select all that apply)",
+        "opts": [
+          "The athlete holds a load at the sides in each hand while walking forward",
+          "It involves unstable and awkward resistances with both unilateral and bilateral motions",
+          "It can be performed with static loads (heavy dumbbells) or variable loads (water-filled objects)",
+          "It has been extensively validated for safety in novice adolescents"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The farmer's walk involves carrying static or variable loads at the sides while walking forward, combining unilateral and bilateral motions with unstable/awkward resistances; safety research is lacking, so it is reserved for advanced, strong athletes."
+      },
+      {
+        "id": 4,
+        "q": "Why do strongman exercises like log lifting and the farmer's walk require cautious programming? (Select all that apply)",
+        "opts": [
+          "Little scientific research has explored their efficacy or optimal sport application",
+          "Mechanical difficulties of the log prevent matching barbell 1RM loads",
+          "No available research has examined the safety of the farmer's walk",
+          "They require specialized electronic ergometers for scoring"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Both modalities lack extensive efficacy and safety research, and logs impose mechanical difficulties that reduce absolute load capacity compared to barbells."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Adding traditional weight plates to a single log eliminates the need to maintain a variety of fixed-weight logs.",
+        "ans": true,
+        "feedback": "True. Logs are typically designed so weight can be added with traditional plates, eliminating the need for a variety of logs."
+      },
+      {
+        "id": 2,
+        "q": "Peer-reviewed studies have definitively confirmed Ratamess's hypothesis that water-filled logs increase stabilizer muscle activation.",
+        "ans": false,
+        "feedback": "False. While Ratamess's suggestion that moving fluid increases stabilizer activation seems logical, no scientific papers appear to have explored this contention."
+      },
+      {
+        "id": 3,
+        "q": "The farmer's walk can be performed using either static loads like heavy dumbbells or variable loads like water-filled objects.",
+        "ans": true,
+        "feedback": "True. The text explicitly notes that the farmer's walk can be performed with static loads (e.g., heavy dumbbells) or variable loads (e.g., water-filled objects)."
+      },
+      {
+        "id": 4,
+        "q": "Athletes can typically lift heavier absolute loads in a log clean and jerk than in a traditional barbell clean and jerk.",
+        "ans": false,
+        "feedback": "False. Athletes will likely not be able to lift the same load as in comparable traditional barbell exercises because of the mechanical difficulties associated with lifting the log apparatus."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Strongman logs typically feature a midrange grip support to accommodate a pronated grip and accept traditional plates to vary resistance.",
+        "targets": [
+          "pronated grip",
+          "traditional plates"
+        ],
+        "optionsBank": [
+          "pronated grip",
+          "traditional plates",
+          "supinated grip",
+          "kettlebells",
+          "hook grip"
+        ],
+        "hint": "Recall the log handle orientation and how weight is added without owning multiple logs."
+      },
+      {
+        "id": 2,
+        "statement": "Winwood and colleagues prescribed log training at 70% of a traditional clean and jerk 1RM.",
+        "targets": [
+          "70%",
+          "clean and jerk"
+        ],
+        "optionsBank": [
+          "70%",
+          "clean and jerk",
+          "90%",
+          "back squat",
+          "50%"
+        ],
+        "hint": "Identify the relative percentage and barbell reference lift used by Winwood et al."
+      },
+      {
+        "id": 3,
+        "statement": "The farmer's walk has been suggested to develop total-body anaerobic endurance, back endurance, and grip strength.",
+        "targets": [
+          "anaerobic endurance",
+          "back endurance"
+        ],
+        "optionsBank": [
+          "anaerobic endurance",
+          "back endurance",
+          "aerobic power",
+          "elbow flexion",
+          "ankle mobility"
+        ],
+        "hint": "Think about the metabolic and postural endurance qualities challenged by carrying heavy loads while walking."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare plate-loaded logs and water-filled logs in terms of loading mechanics, proposed neuromuscular demands, and current scientific evidence.",
+        "model": "Plate-loaded logs accept standard weight plates around a midrange pronated grip cutout, allowing one log to serve multiple loads (e.g., Winwood et al. used 70% of traditional clean-and-jerk 1RM), though mechanical bulk limits absolute load compared to barbells. Water-filled logs use internal fluid as resistance; Ratamess proposed that shifting fluid increases stabilizer muscle activation. However, neither design has robust peer-reviewed efficacy research, and the water-log stabilizer hypothesis has not been tested in scientific studies.",
+        "criteria": [
+          "Describes plate-loaded log design (standard plates, midrange pronated grip) and lower absolute load vs. barbell",
+          "Explains water-filled log concept and Ratamess's stabilizer-activation hypothesis",
+          "Notes the lack of scientific efficacy research for both log types"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does McGill and colleagues' perspective support including the farmer's walk for advanced athletes, and what safety constraint limits its broader use?",
+        "model": "McGill and colleagues suggest the farmer's walk enhances traditional resistance training because carrying unstable, awkward unilateral and bilateral loads while walking challenges body linkages, core activation patterns, and stabilizing systems differently than standard lifts, developing total-body anaerobic endurance, back endurance, and grip strength. However, because no scientific research has examined its safety, coaches must apply conservative precautions and restrict the exercise to advanced athletes who already possess high levels of strength.",
+        "criteria": [
+          "Explains McGill et al. rationale (body linkages, stabilizing systems, unique core activation)",
+          "Identifies proposed fitness benefits (total-body anaerobic endurance, back endurance, grip strength)",
+          "States the safety limitation (no safety research; restrict to advanced, high-strength athletes)"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "From which Russian word is the term 'kettlebell' derived?",
+        "opts": [
+          "Babushka",
+          "Girya",
+          "Sputnik",
+          "Samovar"
+        ],
+        "correct": 1,
+        "rationale": "The word kettlebell comes from the Russian word girya, which refers to a cast-iron cannonball with a handle on it."
+      },
+      {
+        "id": 2,
+        "q": "How do kettlebell swings compare with treadmill running or traditional aerobic exercise for cardiovascular fitness?",
+        "opts": [
+          "Kettlebell swings produce superior VO2max gains compared to treadmill running",
+          "Kettlebell swings have a positive impact but do not offer the same level of cardiovascular benefit as treadmill running",
+          "Kettlebell swings have zero cardiovascular effect",
+          "Kettlebell swings are only effective for anaerobic sprint capacity"
+        ],
+        "correct": 1,
+        "rationale": "While kettlebell swings appear to have a positive impact on cardiovascular fitness, they do not offer the same level of cardiovascular benefit as treadmill running or more traditional aerobic exercise."
+      },
+      {
+        "id": 3,
+        "q": "In Otto and colleagues' 6-week study, how did traditional weightlifting compare with kettlebell training for vertical jump and back squat strength?",
+        "opts": [
+          "Kettlebells improved vertical jump by 4% and back squat by 13.6%",
+          "Traditional weightlifting improved vertical jump by 4% vs. 0.8% for kettlebells, and back squat by 13.6% vs. 4.5%",
+          "Both modalities produced identical 4.5% increases in back squat strength",
+          "Kettlebells outperformed traditional weightlifting in both vertical jump and back squat"
+        ],
+        "correct": 1,
+        "rationale": "Otto and colleagues reported that 6 weeks of traditional weightlifting increased vertical jump by 4% (vs. 0.8% for kettlebells) and back squat strength by 13.6% (vs. 4.5% for kettlebells)."
+      },
+      {
+        "id": 4,
+        "q": "What are the standardized dimensions of a competition (sport) kettlebell?",
+        "opts": [
+          "Height 228 mm (8.5 in.), diameter 210 mm (8.25 in.), handle diameter 35 mm (1.4 in.)",
+          "Height 186 mm (7.3 in.), diameter 55 mm (2.2 in.), handle diameter 33 mm (1.3 in.)",
+          "Height 250 mm (9.8 in.), diameter 228 mm (8.5 in.), handle diameter 28 mm (1.1 in.)",
+          "Dimensions vary with every 4 kg weight increment"
+        ],
+        "correct": 0,
+        "rationale": "Competition kettlebells are made of steel with universal dimensions regardless of weight: height 228 mm (8.5 in.), diameter 210 mm (8.25 in.), and handle diameter 35 mm (1.4 in.)."
+      },
+      {
+        "id": 5,
+        "q": "Which statement best differentiates cast iron kettlebells from sport (competition) kettlebells?",
+        "opts": [
+          "Cast iron kettlebells have universal dimensions and are more expensive",
+          "Sport kettlebells are made of steel, maintain universal dimensions regardless of weight, and use color coding",
+          "Cast iron kettlebells are hollow and filled with mercury",
+          "Sport kettlebells change size as weight increases"
+        ],
+        "correct": 1,
+        "rationale": "Cast iron kettlebells change size with weight and are less expensive/more prevalent, whereas steel sport/competition kettlebells maintain universal dimensions across weights and indicate weight by color."
+      },
+      {
+        "id": 6,
+        "q": "Why is a partially filled shot-loaded kettlebell an increased training stressor?",
+        "opts": [
+          "Its handle diameter expands during the swing",
+          "The internal shot (sand, water, lead, or mercury) moves around inside the hollow ball",
+          "It cannot be gripped with two hands",
+          "It weighs more at the bottom of the swing than at the top"
+        ],
+        "correct": 1,
+        "rationale": "When a hollow shot-loaded kettlebell is only partially filled, the shot moves around inside the ball, creating an increased training stressor."
+      },
+      {
+        "id": 7,
+        "q": "What is the typical standardized spacing between the bottom of the handle and the top of the ball in good kettlebells?",
+        "opts": [
+          "33 mm (1.3 inches)",
+          "55 mm (2.2 inches)",
+          "186 mm (7.3 inches)",
+          "210 mm (8.25 inches)"
+        ],
+        "correct": 1,
+        "rationale": "In good kettlebells, the space between the bottom of the handle and the top of the ball is typically 55 mm (2.2 inches), and the handle length is 186 mm (7.3 inches)."
+      },
+      {
+        "id": 8,
+        "q": "Why do bare polished steel kettlebell handles generally provide a better grip than smooth painted handles?",
+        "opts": [
+          "They have a wider 45 mm diameter",
+          "They hold chalk better and do not get as slippery when athletes sweat",
+          "They are coated with rubberized vinyl",
+          "They eliminate the need for forearm contact during cleans"
+        ],
+        "correct": 1,
+        "rationale": "Bare polished steel handles hold chalk better and do not become as slippery as painted handles when athletes sweat on them."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe the findings of kettlebell efficacy research? (Select all that apply)",
+        "opts": [
+          "Kettlebells are useful as a general physical or fitness preparation tool",
+          "Kettlebell swings match treadmill running for cardiovascular fitness gains",
+          "Kettlebell training increases strength compared to no training in clinical and recreationally trained populations",
+          "Traditional weightlifting produces greater vertical jump and back squat gains than kettlebells"
+        ],
+        "correctArray": [
+          0,
+          2,
+          3
+        ],
+        "rationale": "Kettlebells improve strength over no training and aid general physical preparation, but they do not match treadmill running for cardiovascular fitness or traditional weightlifting for vertical jump and back squat gains."
+      },
+      {
+        "id": 2,
+        "q": "Which materials were historically used to fill hollow shot-loaded kettlebells? (Select all that apply)",
+        "opts": [
+          "Sand",
+          "Water",
+          "Lead",
+          "Mercury",
+          "Concrete"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Historically, shot-loaded kettlebells (popular with early 20th-century strongmen like Arthur Saxon and Eugen Sandow) were filled with sand, water, lead, and even mercury."
+      },
+      {
+        "id": 3,
+        "q": "Which specifications apply to cast iron kettlebells? (Select all that apply)",
+        "opts": [
+          "Physical size increases as weight increases",
+          "Handle diameter for 20 kg (45 lb) or heavier is between 33 and 35 mm (1.3–1.4 in.)",
+          "Less expensive and more prevalent in strength and conditioning facilities than competition kettlebells",
+          "Always maintain identical dimensions across all weights"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Cast iron kettlebells vary in size with weight, have 33–35 mm handles at ≥20 kg, and are less expensive and more common than competition kettlebells (which maintain universal dimensions)."
+      },
+      {
+        "id": 4,
+        "q": "Which of the following are true regarding adjustable kettlebells? (Select all that apply)",
+        "opts": [
+          "Adjustable kettlebells are either plate loaded or shot loaded",
+          "A plate-loaded kettlebell is essentially a handle attached to weight plates",
+          "Shot-loaded kettlebells are the most popular kettlebell type in contemporary S&C facilities",
+          "Arthur Saxon and Eugen Sandow popularized shot-loaded kettlebells in the early 20th century"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Adjustable kettlebells are plate loaded or shot loaded; plate-loaded units are simply handles on plates, and shot-loaded kettlebells were popular with early 20th-century strongmen (Saxon, Sandow) but are not popular today."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In Western literature, a weighted ball with a handle is arguably better termed a 'kettleball.'",
+        "ans": true,
+        "feedback": "True. The text notes that in Western literature the weighted implement consisting of a ball with a handle is probably better termed a kettleball."
+      },
+      {
+        "id": 2,
+        "q": "Competition kettlebells change physical diameter and height as their weight increases.",
+        "ans": false,
+        "feedback": "False. Sport or competition kettlebells are made of steel with universal dimensions (228 mm height, 210 mm diameter, 35 mm handle) regardless of weight, using color coding to indicate weight."
+      },
+      {
+        "id": 3,
+        "q": "A 6-week kettlebell training program in recreationally trained men produced a 4.5% increase in back squat strength compared to 13.6% from traditional weightlifting.",
+        "ans": true,
+        "feedback": "True. Otto and colleagues (61) found 13.6% back squat gains with traditional weightlifting versus 4.5% with kettlebell training."
+      },
+      {
+        "id": 4,
+        "q": "Smooth painted kettlebell handles hold chalk better than bare polished steel handles.",
+        "ans": false,
+        "feedback": "False. Bare polished steel handles hold chalk better and do not get as slippery as painted handles when athletes sweat."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The word kettlebell derives from the Russian word girya, and competition kettlebells are made of steel with universal dimensions.",
+        "targets": [
+          "girya",
+          "steel"
+        ],
+        "optionsBank": [
+          "girya",
+          "steel",
+          "cast iron",
+          "kettleball",
+          "aluminum"
+        ],
+        "hint": "Recall the Russian term for cannonball-with-handle and the material used for universal competition kettlebells."
+      },
+      {
+        "id": 2,
+        "statement": "In Otto and colleagues' 6-week study, traditional weightlifting increased vertical jump by 4% and back squat strength by 13.6%.",
+        "targets": [
+          "4%",
+          "13.6%"
+        ],
+        "optionsBank": [
+          "4%",
+          "13.6%",
+          "0.8%",
+          "4.5%",
+          "10%"
+        ],
+        "hint": "Recall the weightlifting group's jump and squat percentages (higher than the kettlebell group's 0.8% and 4.5%)."
+      },
+      {
+        "id": 3,
+        "statement": "In quality kettlebells, the standardized window space between the bottom of the handle and top of the ball is 55 mm, and the handle length is 186 mm.",
+        "targets": [
+          "55 mm",
+          "186 mm"
+        ],
+        "optionsBank": [
+          "55 mm",
+          "186 mm",
+          "35 mm",
+          "210 mm",
+          "228 mm"
+        ],
+        "hint": "Distinguish handle-to-ball spacing (2.2 in.) and handle length (7.3 in.) from competition ball height/diameter."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Based on Otto and colleagues' 6-week study and cardiovascular research, how should a strength and conditioning coach position kettlebells within an athlete's overall training program?",
+        "model": "Kettlebells should be positioned as general physical preparation (GPP) and conditioning tools rather than primary maximal strength, power, or aerobic endurance replacements. While kettlebell swings improve cardiovascular fitness and general strength over no training, they do not match treadmill running for aerobic adaptations. Moreover, Otto et al. showed traditional weightlifting produced much larger 6-week gains in vertical jump (4% vs. 0.8%) and back squat strength (13.6% vs. 4.5%) in recreationally trained men.",
+        "criteria": [
+          "Positions kettlebells as general physical preparation (GPP) tools",
+          "Notes swings do not match treadmill running for cardiovascular fitness",
+          "Cites Otto et al. data (4% vs. 0.8% vertical jump; 13.6% vs. 4.5% back squat)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare cast iron kettlebells and competition (sport) kettlebells across material, sizing, cost, and handle characteristics.",
+        "model": "Cast iron (fitness) kettlebells are cast from iron, are less expensive and more prevalent in S&C facilities, and change physical size and handle diameter with weight (33–35 mm handle at >=20 kg, smaller at lighter weights). Sport (competition) kettlebells are made of steel, maintain universal dimensions regardless of weight (228 mm height, 210 mm diameter, 35 mm handle), and indicate weight by color. Across quality kettlebells, standardized handle-to-ball spacing (55 mm) and handle length (186 mm) matter, and bare polished steel handles outperform painted handles by holding chalk better and resisting sweat slip.",
+        "criteria": [
+          "Contrasts cast iron (variable size, lower cost, 33–35 mm at >=20 kg) vs. steel competition (universal 228/210/35 mm, color-coded)",
+          "States standardized handle window (55 mm) and length (186 mm)",
+          "Explains why bare polished steel handles outperform painted handles"
+        ]
+      }
+    ]
+  }
+}

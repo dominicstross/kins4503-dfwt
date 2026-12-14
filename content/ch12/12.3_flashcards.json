@@ -1,0 +1,90 @@
+{
+  "chapterId": "12.3",
+  "title": "12.3 Evaluation of Test Quality",
+  "cards": [
+    {
+      "id": "12.3-01",
+      "tag": "Test Quality Foundations",
+      "reference": "Section 12.3",
+      "front": "What are the two essential characteristics for evaluating <b>test quality</b>, and what does each mean?",
+      "back": "<ul><li><b>Validity:</b> The degree to which a test or test item measures what it is supposed to measure.</li><li><b>Reliability:</b> A measure of the degree of consistency or repeatability of a test.</li></ul>Both must be present for test results to be beneficial."
+    },
+    {
+      "id": "12.3-02",
+      "tag": "Validity Types",
+      "reference": "Section 12.3",
+      "front": "What is <b>construct validity</b>, and how do other validity types relate to it?",
+      "back": "<b>Construct validity</b> is the ability of a test to represent the underlying <i>construct</i> (the theory organizing existing knowledge and observations) and refers to <b>overall validity</b>. <b>Face</b>, <b>content</b>, and <b>criterion-referenced validity</b> are secondary to and provide evidence for construct validity."
+    },
+    {
+      "id": "12.3-03",
+      "tag": "Validity Criteria",
+      "reference": "Section 12.3",
+      "front": "When choosing between two equally valid physical performance tests, what two practical factors should be prioritized?",
+      "back": "<b>Simplicity</b> and <b>economy</b> of test administration. Valid tests must also measure sport-important abilities, produce repeatable results, test one athlete at a time (unless specified), appear meaningful, have suitable difficulty, differentiate ability levels, permit accurate scoring, include sufficient trials, and withstand statistical evaluation."
+    },
+    {
+      "id": "12.3-04",
+      "tag": "Validity Types",
+      "reference": "Section 12.3",
+      "front": "Why is high <b>face validity</b> desirable in athletic testing even though it is sometimes avoided in psychology?",
+      "back": "<b>Face validity</b> is the informal, nonquantitative appearance to athletes and casual observers that a test measures what it purports to measure. In athletics, examinees want to do well and are <b>more motivated</b> to respond positively when a test appears relevant to a physical capability."
+    },
+    {
+      "id": "12.3-05",
+      "tag": "Validity Types",
+      "reference": "Section 12.3",
+      "front": "How does <b>content validity</b> differ from face validity, and what is the minimum soccer battery example?",
+      "back": "<b>Content validity</b> is the assessment by <i>experts</i> that testing covers all relevant subtopics or component abilities in appropriate proportions (actual validity), whereas <b>face validity</b> is the <i>appearance</i> of validity to nonexperts. A soccer battery should include at minimum: <b>sprinting speed</b>, <b>agility</b>, <b>endurance</b>, and <b>kicking power</b>."
+    },
+    {
+      "id": "12.3-06",
+      "tag": "Criterion-Referenced Validity",
+      "reference": "Section 12.3",
+      "front": "What are the three types of <b>criterion-referenced validity</b>?",
+      "back": "<ul><li><b>Concurrent validity</b> (including <b>convergent validity</b>)</li><li><b>Predictive validity</b></li><li><b>Discriminant validity</b></li></ul>All three examine the statistical or empirical association between test scores and other measures."
+    },
+    {
+      "id": "12.3-07",
+      "tag": "Criterion-Referenced Validity",
+      "reference": "Section 12.3",
+      "front": "Define <b>convergent validity</b> and explain when a field test is preferable to the laboratory gold standard.",
+      "back": "<b>Convergent validity</b> is a type of concurrent validity evidenced by a <b>high positive correlation</b> between a test's results and those of the recognized &ldquo;gold standard.&rdquo; A field test is preferable when it exhibits convergent validity with the gold standard while requiring <b>less time, equipment, expense, or expertise</b>."
+    },
+    {
+      "id": "12.3-08",
+      "tag": "Criterion-Referenced Validity",
+      "reference": "Section 12.3",
+      "front": "Contrast <b>predictive validity</b> and <b>discriminant validity</b>.",
+      "back": "<ul><li><b>Predictive validity:</b> Extent to which a test score corresponds with future sport behavior or performance (e.g., correlating a basketball battery with points, rebounds, assists, blocks, turnovers forced, and steals).</li><li><b>Discriminant validity:</b> Ability to distinguish between two different constructs, evidenced by a <b>low correlation</b> between tests of independent abilities (e.g., flexibility, speed, aerobic endurance).</li></ul>"
+    },
+    {
+      "id": "12.3-09",
+      "tag": "Reliability vs. Validity",
+      "reference": "Section 12.3",
+      "front": "Why must a test be reliable to be valid, yet a reliable test is not always valid?",
+      "back": "Highly variable (unreliable) scores have little meaning, so reliability is required for validity. However, a test can consistently measure the wrong quality: both the <b>60 m (66-yard) dash</b> and the <b>1.5-mile (2.4 km) run</b> are reliable field tests, but only the <b>1.5-mile run</b> is valid for aerobic fitness."
+    },
+    {
+      "id": "12.3-10",
+      "tag": "Quantifying Reliability",
+      "reference": "Section 12.3",
+      "front": "What is <b>typical error of measurement (TE)</b>, and how is <b>test–retest reliability</b> determined?",
+      "back": "<b>Test–retest reliability</b> is determined by administering the same test multiple times to the same group of athletes and calculating the statistical correlation between scores. Differences represent measurement error, and <b>typical error of measurement (TE)</b> captures both <b>equipment error</b> and <b>biological variation of athletes</b>."
+    },
+    {
+      "id": "12.3-11",
+      "tag": "Sources of Error",
+      "reference": "Section 12.3",
+      "front": "Why do handheld stopwatches produce artificially shorter 40-yard (37 m) dash times than automatic timers?",
+      "back": "Timers exhibit a <b>reaction-time delay</b> when pressing the start button in response to the starting gun, but <b>no delay</b> when pressing stop at the finish line because they can see the runner approaching—creating both random and systematic interrater error."
+    },
+    {
+      "id": "12.3-12",
+      "tag": "Sources of Error",
+      "reference": "Section 12.3",
+      "front": "Distinguish <b>intrasubject variability</b>, <b>interrater reliability</b>, and <b>intrarater variability</b>.",
+      "back": "<ul><li><b>Intrasubject variability:</b> Lack of consistent performance by the athlete being tested.</li><li><b>Interrater reliability (objectivity):</b> Degree to which <i>different</i> raters agree in their test results over time.</li><li><b>Intrarater variability:</b> Lack of consistent scores by a <i>single</i> tester across occasions (e.g., posttest leniency, inadequate training, or failure to follow standardized procedures).</li></ul>"
+    }
+  ]
+}

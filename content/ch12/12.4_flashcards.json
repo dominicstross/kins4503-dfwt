@@ -1,0 +1,83 @@
+{
+  "chapterId": "12.4",
+  "title": "Test Selection",
+  "cards": [
+    {
+      "id": "12.4-01",
+      "tag": "Test Selection Principles",
+      "reference": "Section 12.4",
+      "front": "What five core factors must a strength and conditioning professional consider when selecting valid and reliable performance tests?",
+      "back": "<ul><li><strong>Sport specificity</strong> (metabolic energy systems and biomechanical movement patterns)</li><li><strong>Athlete experience</strong></li><li><strong>Training status</strong></li><li><strong>Age and sex</strong></li><li><strong>Environmental factors</strong> (temperature, humidity, altitude)</li></ul>"
+    },
+    {
+      "id": "12.4-02",
+      "tag": "Metabolic Specificity",
+      "reference": "Section 12.4",
+      "front": "What three basic energy systems must be understood to apply <strong>metabolic energy system specificity</strong> in test selection?",
+      "back": "The <strong>phosphagen</strong>, <strong>glycolytic</strong>, and <strong>oxidative</strong> energy systems and their interrelationships, ensuring the test emulates the energy requirements of the sport."
+    },
+    {
+      "id": "12.4-03",
+      "tag": "Metabolic Specificity",
+      "reference": "Section 12.4",
+      "front": "How should a strength and conditioning professional select a running ability test for <strong>basketball</strong>?",
+      "back": "Recognize that basketball is predominantly an <strong>anaerobic running sport</strong> and select tests that simulate the actual <strong>sprint distances and directions</strong> of a real basketball game."
+    },
+    {
+      "id": "12.4-04",
+      "tag": "Biomechanical Specificity",
+      "reference": "Section 12.4",
+      "front": "Why is the <strong>vertical jump test</strong> highly specific for basketball and volleyball, yet less relevant for hockey?",
+      "back": "Basketball and volleyball both involve <strong>vertical jumping</strong> during play, whereas <strong>hockey</strong> does not involve vertical jumping."
+    },
+    {
+      "id": "12.4-05",
+      "tag": "Positional Specificity",
+      "reference": "Section 12.4",
+      "front": "Contrast the biomechanically specific test selections for an American football <strong>defensive lineman</strong> versus a <strong>wide receiver</strong>.",
+      "back": "<ul><li><strong>Defensive lineman:</strong> Needs pushing strength and 5–15 yd (5–14 m) pursuit speed &rarr; <strong>bench press</strong> and <strong>10-yard (9 m) sprint test</strong>.</li><li><strong>Wide receiver:</strong> Depends less on pushing strength and must sprint 30–100 yd (27–91 m) &rarr; <strong>30- to 100-yard (27–91 m) sprint tests</strong>.</li></ul>"
+    },
+    {
+      "id": "12.4-06",
+      "tag": "Athlete Experience",
+      "reference": "Section 12.4",
+      "front": "How does athlete experience affect the validity of the <strong>27-yard (25 m) one-leg hop</strong> plyometric test?",
+      "back": "It is a valid and reliable test of plyometric strength for an <strong>experienced long jumper</strong>, but not for a <strong>novice</strong> whose poor technique can impair test performance."
+    },
+    {
+      "id": "12.4-07",
+      "tag": "Training Status",
+      "reference": "Section 12.4",
+      "front": "Give two textbook examples of a mismatch between a selected test and an athlete's <strong>training status</strong>.",
+      "back": "<ul><li>Asking a <strong>baseball player</strong> (performing interval training and short runs) to run a <strong>3-mile (4.8 km)</strong> test 1 week before fall practice.</li><li>Testing lower-body strength with the <strong>parallel squat</strong> in an athlete who has trained exclusively on the <strong>leg press</strong>.</li></ul>"
+    },
+    {
+      "id": "12.4-08",
+      "tag": "Age & Sex",
+      "reference": "Section 12.4",
+      "front": "Why is the <strong>1.5-mile (2.4 km) run</strong> valid for college-aged adults but often inappropriate for <strong>preadolescents</strong>?",
+      "back": "Preadolescents generally lack the <strong>experience and interest in sustained running</strong> needed for valid, reliable 1.5-mile (2.4 km) field test performance."
+    },
+    {
+      "id": "12.4-09",
+      "tag": "Age & Sex",
+      "reference": "Section 12.4",
+      "front": "What is a more valid alternative to maximum-repetition <strong>chin-ups</strong> for differentiating elbow flexion muscular endurance in <strong>females</strong>?",
+      "back": "A <strong>modified prone pull-up with the feet supported</strong>, because sex differences in upper-body pulling strength can prevent standard chin-ups from differentiating endurance levels."
+    },
+    {
+      "id": "12.4-10",
+      "tag": "Environmental Factors",
+      "reference": "Section 12.4",
+      "front": "What ambient temperature and humidity conditions impair aerobic endurance and intermittent sprint tests, and how should testers adapt?",
+      "back": "Temperature approaching <strong>80 &deg;F</strong> with humidity <strong>&gt;50%</strong> impairs performance and causes the 1.5-mile run to underestimate VO<sub>2</sub>max (cold also impairs run times). Move aerobic tests to an <strong>indoor track, treadmill, or stationary cycle</strong>."
+    },
+    {
+      "id": "12.4-11",
+      "tag": "Altitude Effects",
+      "reference": "Section 12.4",
+      "front": "How does <strong>altitude</strong> affect aerobic endurance tests versus strength and power tests, and what are the textbook thresholds?",
+      "back": "<ul><li><strong>Strength &amp; power:</strong> Not impaired by altitude.</li><li><strong>Aerobic norms:</strong> Adjust above <strong>1,900 feet (580 m)</strong>.</li><li><strong>VO<sub>2</sub>max decline:</strong> ~<strong>5% per 3,000 feet (910 m)</strong> up to ~<strong>9,000 feet (2,740 m)</strong>, then declines more sharply.</li><li><strong>Acclimatization:</strong> Allow at least <strong>10 days</strong> for sea-level athletes before aerobic testing.</li></ul>"
+    }
+  ]
+}

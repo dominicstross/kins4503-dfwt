@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "8",
+    "section": "8.6",
+    "ch": "8",
+    "mod": "8.6",
+    "moduleTitle": "8.6 Attention and Focus"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Selective Attention, Routines, and Motor Learning Stages",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Selective Attention and Working Memory Constraints</h2><p>An athlete's ability to focus is governed by <strong>attention</strong>, defined as the processing of both environmental and internal cues that come to awareness. Because a performer's conscious attention is continuously bombarded with external stimuli and internal thoughts, effective execution depends on <strong>selective attention</strong>—the ability to inhibit awareness of some stimuli in order to process others. Commonly referred to by athletes as their level of focus, selective attention suppresses <strong>task-irrelevant cues</strong> (such as people on the sidelines or planes flying over the stadium) so that <strong>task-relevant cues</strong> can be processed within limited attentional space. For example, a baseball pitcher uses selective attention to prioritize hitter tendencies and the locations of runners on base while filtering out crowd or environmental distractions.</p><p>The underlying cognitive mechanism is the <strong>limited capacity of working memory</strong>: thinking one set of thoughts actively precludes attending to other worrisome thoughts. Athletes can exploit this constraint deliberately. Before a lifting performance such as a squat, using key phrases to direct focus toward task-relevant biomechanical cues—specifically <strong>foot placement</strong>, <strong>back position</strong>, <strong>point of visual focus</strong>, and <strong>knee angle</strong>—reduces distractions that deter optimal effort. Such focusing strategies promote <strong>mental consistency</strong> during the preparatory state, which in turn promotes <strong>physical consistency</strong>, the hallmark of a skilled athlete.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>American football coaches often exploit an opponent's selective attention by calling a time-out immediately before a field goal attempt, hoping the kicker attends to task-irrelevant thoughts of self-doubt and potential failure rather than self-reassurance or minor instructional cues. Placekickers counter this attentional threat by adopting a <strong>routine</strong>—a ritual or mental checklist that consciously directs thoughts to task-relevant, controllable concerns such as breathing, checking the turf, and stretching the hamstrings. Similarly, coaches should rely primarily on <strong>reinforcement strategies</strong> (and use punishment sparingly): under narrow-focus conditions, positive reinforcement aids focus on task-relevant cues and what athletes do correctly, whereas punishment increases focus on errors and floods attentional capacity with task-irrelevant cues.</p></div><h2>Fitts and Posner's Three Stages of Motor Learning</h2><p>The capacity to focus attention on task-relevant cues and control distraction is a trainable skill that improves with experience. According to Fitts and Posner's classic motor learning theory, athletes progress through three distinct stages when acquiring new motor skills:</p><table class=\"data-table\"><thead><tr><th>Motor Learning Stage</th><th>Attentional Demand &amp; Cognitive Processing</th><th>Cue Filtering &amp; Execution Profile</th></tr></thead><tbody><tr><td><strong>Cognitive Stage</strong></td><td>Effortful and conscious regulation of movement; athlete must actively think about task details.</td><td>High working-memory load on movement mechanics; vulnerable to attentional overload and distraction.</td></tr><tr><td><strong>Associative Stage</strong></td><td>Athlete must focus on the task but is less concerned with the fine details of movement execution.</td><td>Transitioning from explicit mechanical control toward refined, task-level cue processing.</td></tr><tr><td><strong>Stage of Automaticity</strong></td><td>Mind is relaxed and the skill is executed automatically without conscious thinking.</td><td>With proper instruction and coaching, the relaxed mind focuses only on relevant cues and automatically filters out all irrelevant cues.</td></tr></tbody></table>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Nideffer's Attentional Styles (Four Quadrants)",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Dimensions of Attentional Focus</h2><p>Nideffer formulated a foundational framework in sport psychology by theorizing that individuals experience shifting categories of <strong>attentional styles</strong> during performance. Rather than treating focus as a single fixed trait, Nideffer's model characterizes attentional categories along two overlapping continuums: <strong>direction (internal–external)</strong> and <strong>width (broad–narrow)</strong>. The direction dimension reflects an introspective (internal) versus externally oriented perspective, whereas the width dimension reflects an integrative, expansive (broad) versus highly selective (narrow) orientation.</p><h2>The Four Quadrants of Attentional Focus (Figure 8.3)</h2><p>Intersecting the direction and width continuums produces four distinct quadrants of attentional focus, each serving a specific operational purpose across sport and strength and conditioning settings:</p><table class=\"data-table\"><thead><tr><th>Attentional Quadrant</th><th>Dimension Profile</th><th>Primary Performance Function</th></tr></thead><tbody><tr><td><strong>Broad External</strong></td><td>Integrative / expansive width + externally oriented direction</td><td>Assesses the situation by scanning the environment and multiple elements within it.</td></tr><tr><td><strong>Broad Internal</strong></td><td>Integrative / expansive width + introspective direction</td><td>Processes information and develops a tactical or performance strategy.</td></tr><tr><td><strong>Narrow Internal</strong></td><td>Highly selective width + introspective direction</td><td>Mentally rehearses the upcoming action prior to execution.</td></tr><tr><td><strong>Narrow External</strong></td><td>Highly selective width + externally oriented direction</td><td>Specifically focuses on one or two external cues to generate action.</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Understanding Nideffer's four quadrants allows coaches to diagnose and correct attentional mismatches. An athlete who becomes overloaded by external stimuli should be coached to shift into a <strong>narrow external</strong> focus on a single critical cue, such as an opponent's footwork. Conversely, athletes who get lost in their own head (excessive internal focus) can practice describing out loud to a coach what they are feeling during an exercise such as a <strong>lunge</strong>. Without targeted attentional coaching, athletes tend to attend to inappropriate cues and react too slowly.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Attention",
+      "def": "The processing of both environmental and internal cues that come to awareness."
+    },
+    {
+      "term": "Selective Attention",
+      "def": "The ability to inhibit awareness of some stimuli in order to process others, suppressing task-irrelevant cues to process task-relevant cues in limited attentional space (commonly called level of focus by athletes)."
+    },
+    {
+      "term": "Routine",
+      "def": "A ritual or mental checklist (e.g., breathing, checking the turf, stretching hamstrings) that consciously directs thoughts to task-relevant and controllable concerns."
+    },
+    {
+      "term": "Cognitive Stage",
+      "def": "The first stage of Fitts and Posner's motor learning theory, characterized by effortful and conscious regulation of movement where the athlete must think about task details."
+    },
+    {
+      "term": "Associative Stage",
+      "def": "The second stage of Fitts and Posner's motor learning theory, during which the athlete must focus on the task but is less concerned with movement details."
+    },
+    {
+      "term": "Stage of Automaticity",
+      "def": "The final stage of Fitts and Posner's motor learning theory, in which the mind is relaxed, the skill is executed automatically without thinking, and irrelevant cues are automatically filtered out."
+    },
+    {
+      "term": "Attentional Styles",
+      "def": "Nideffer's shifting categories of focus during performance, defined along two overlapping continuums: direction (internal–external) and width (broad–narrow)."
+    },
+    {
+      "term": "Broad External Focus",
+      "def": "An attentional quadrant in which the athlete assesses the situation by looking at the environment and various elements within it."
+    },
+    {
+      "term": "Broad Internal Focus",
+      "def": "An attentional quadrant in which the athlete processes information and develops a strategy."
+    },
+    {
+      "term": "Narrow Internal Focus",
+      "def": "An attentional quadrant in which the athlete mentally rehearses the upcoming action."
+    },
+    {
+      "term": "Narrow External Focus",
+      "def": "An attentional quadrant in which the athlete specifically focuses on one or two external cues to generate action."
+    }
+  ]
+}

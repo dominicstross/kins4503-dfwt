@@ -1,0 +1,79 @@
+[
+  {
+    "index": 1,
+    "heading": "Motor Neurons and Motor Unit Precision",
+    "bullets": [
+      "Motor neurons transmit electrochemical impulses from the spinal cord to skeletal muscle fibers",
+      "Terminal axon branches innervate multiple fibers, determining fiber type, function, and exercise involvement",
+      "Precision muscles (e.g., eye muscles) can have as few as one muscle fiber per motor neuron",
+      "Large muscles (e.g., quadriceps) may have several hundred fibers served by a single motor neuron"
+    ],
+    "transcript": "Welcome to Section 1.2 on the Neuromuscular System. Movement begins when motor neurons transmit impulses in the form of electrochemical signals from the spinal cord to skeletal muscle. Because a single motor neuron generally has numerous terminal branches at the end of its axon, it innervates many different muscle fibers, and that whole structure determines the muscle fiber type, its physiological characteristics, and its involvement in exercise. When a motor neuron fires an action potential, all of the fibers it serves are simultaneously activated and develop force. Notice how the size of a motor unit—the number of muscle fibers innervated by one motor neuron—shapes movement control. Muscles requiring extreme precision, such as the eye muscles, may have as few as one muscle fiber per motor neuron so small changes in active motor units create ultra-fine gradations in force. By contrast, a large locomotor muscle group like the quadriceps moves the leg with much less precision and may have several hundred fibers served by a single motor neuron. Next, let's trace the chemical signal at the neuromuscular junction and the five steps of muscle contraction."
+  },
+  {
+    "index": 2,
+    "heading": "Neuromuscular Junction and All-or-None Contraction",
+    "bullets": [
+      "Motor neuron action potentials trigger acetylcholine release across the neuromuscular junction to excite the sarcolemma",
+      "All-or-none principle: all fibers in a motor unit contract maximally together once threshold is reached",
+      "Myosin ATPase splits ATP to energize the myosin head, followed by phosphate release and the power stroke",
+      "A new ATP molecule must bind to the myosin head to detach it from actin and reset the cycle"
+    ],
+    "transcript": "An electrical action potential traveling along a motor neuron cannot directly excite muscle fibers. Instead, it relies on chemical transmission: when the action potential arrives at the nerve terminal, it releases the neurotransmitter acetylcholine, which diffuses across the neuromuscular junction to excite the sarcolemma. Once enough acetylcholine is released, an action potential travels along the sarcolemma and triggers contraction. Crucially, all muscle fibers within that motor unit contract and develop force at the same time—there is no partial activation, and a stronger action potential does not produce a stronger contraction. That is the all-or-none principle of muscle. Inside the sarcomere, contraction proceeds through five steps: first, myosin ATPase initiates ATP splitting to put the myosin head in an energized state; second, phosphate release causes the myosin head to change shape and shift; third, the power stroke pulls the actin filament toward the center of the sarcomere as ADP is released; fourth, a new ATP molecule binds to the myosin head so it can detach from actin; and fifth, the cycle repeats as long as ATP, ATPase, and calcium bound to troponin remain available. Let's see how the timing of these neural impulses shapes force in twitches and tetanus."
+  },
+  {
+    "index": 3,
+    "heading": "Twitch, Twitch Summation, and Tetanus",
+    "bullets": [
+      "A twitch is the brief contraction following a single motor neuron action potential (Figure 1.8a)",
+      "During a single twitch, calcium is removed before force reaches its maximum and the muscle relaxes",
+      "Twitch summation occurs when a second stimulus arrives before complete relaxation, increasing force (Figure 1.8b)",
+      "High-frequency stimuli merge twitches into unfused and fused tetanus, the maximal force of the motor unit (Figure 1.8c–d)"
+    ],
+    "transcript": "Each action potential traveling down a motor neuron produces a short period of activation in the motor unit's muscle fibers, creating a brief contraction called a twitch. When the sarcolemma is activated, calcium is released inside the fiber and crossbridges pull on actin if external resistance is present. However, as shown in Figure 1.8a, during a single twitch, calcium is pumped back out before force reaches its peak, so the muscle relaxes early. Now, what happens if the motor neuron fires a second impulse before the fibers completely relax? The forces from the two twitches summate, producing greater total force than a single twitch—this is twitch summation, shown in Figure 1.8b. As we decrease the time interval between stimuli even further, crossbridge binding and force summate more and more until the individual twitches begin to merge into unfused tetanus and eventually completely fuse into fused tetanus, shown in Figure 1.8c and d. Fused tetanus represents the maximal amount of force that a motor unit can develop. Next, we'll examine how different muscle fiber types vary in their twitch speeds and metabolic profiles."
+  },
+  {
+    "index": 4,
+    "heading": "Muscle Fiber Types: Type I, IIa, and IIx",
+    "bullets": [
+      "Fibers are classified by twitch time (slow-twitch vs. fast-twitch), myosin ATPase staining, and myosin heavy chain (MHC) content",
+      "Type I (slow-twitch): red, small diameter, high aerobic enzymes, capillaries, myoglobin, and fatigue resistance",
+      "Type IIa (fast-twitch): intermediate/high power and anaerobic enzymes with greater aerobic capacity and fatigue resistance than IIx",
+      "Type IIx (fast-twitch): white, large diameter, high myosin ATPase and anaerobic power, but low fatigue resistance (Table 1.1)"
+    ],
+    "transcript": "Skeletal muscles contain fibers with markedly different structural and physiological properties. The most familiar classification groups motor units by twitch time into slow-twitch and fast-twitch fibers, while laboratory methods use histochemical staining for myosin ATPase or quantify myosin heavy chain—MHC—protein to identify Type I, Type IIa, and Type IIx fibers. As summarized in Table 1.1, Type I slow-twitch fibers have small motor neurons, slow contraction and relaxation speeds, low myosin ATPase activity, and high capillary density, myoglobin, mitochondrial density, and aerobic enzyme content—making them highly efficient and fatigue resistant, ideal for postural muscles like the soleus. Type II fast-twitch motor units are essentially the opposite: large motor neurons, fast conduction and contraction speeds, high myosin ATPase activity, high sarcoplasmic reticulum complexity, and high anaerobic power, though they fatigue quickly. Between the two fast subtypes, Type IIa fibers have greater aerobic capacity and more surrounding capillaries than Type IIx fibers, giving them greater fatigue resistance. Locomotor muscles like the quadriceps contain a mixture of Type I and Type II fibers to support both jogging and sprinting. Let's look at how the nervous system grades force by recruiting these different motor units."
+  },
+  {
+    "index": 5,
+    "heading": "Force Gradation: Frequency and Recruitment",
+    "bullets": [
+      "Force output is varied by firing frequency (rate coding) or by the number of motor units activated (recruitment)",
+      "Small muscles (e.g., hand) activate most motor units early and rely heavily on firing frequency to increase force",
+      "Large muscles (e.g., thigh) activate motor units at near-tetanic frequency and rely on recruiting additional units",
+      "Distance running relies on Type I units, whereas maximal efforts like a power clean require Type II recruitment (Table 1.2)"
+    ],
+    "transcript": "To produce smooth, coordinated movements, a muscle must be able to grade its force output to match the demands of the task. The nervous system accomplishes this in two ways. First, it can vary the firing frequency of individual motor units so twitches summate. This mechanism is especially important in small muscles like those of the hand, where most motor units are already activated even at low forces, so increasing firing rate drives higher force. Second, the nervous system can vary the number of active motor units—a process called recruitment. In large muscles like those of the thigh, motor units are activated at near-tetanic frequency when called upon, so force increases primarily by recruiting additional motor units. As shown in Table 1.2, physiological characteristics dictate which units are recruited: a marathon relies primarily on fatigue-resistant Type I motor units, whereas a 100-meter sprint or an explosive power clean relies heavily on Type II motor units. Notably, untrained individuals generally cannot activate their entire motor neuron pool or fire large fast-twitch units fast enough to reach true maximal force. Now let's turn to the sensory receptors that monitor muscle length and tension."
+  },
+  {
+    "index": 6,
+    "heading": "Proprioception and Muscle Spindle Reflexes",
+    "bullets": [
+      "Proprioceptors in joints, muscles, and tendons relay pressure and tension to conscious and subconscious CNS centers",
+      "Muscle spindles contain intrafusal fibers running parallel to extrafusal fibers to detect length and rate of stretch (Figure 1.9)",
+      "Muscle stretch activates spindle sensory neurons, synapsing in the spinal cord to contract the same muscle (e.g., knee jerk reflex)",
+      "Athletes improve force production via heavier loads, greater muscle cross-sectional area, and explosive multijoint exercises"
+    ],
+    "transcript": "Movement control also depends on proprioceptors—specialized sensory receptors located in joints, muscles, and tendons that sense pressure and tension and relay muscle dynamics to the central nervous system. While they contribute to conscious kinesthetic sense, most proprioceptive feedback is processed subconsciously to maintain posture and coordinate movement. Muscle spindles, illustrated in Figure 1.9, are proprioceptors made of modified intrafusal fibers enclosed in a connective tissue sheath running parallel to normal extrafusal fibers. They monitor muscle length and the rate of change in length. When a muscle is stretched, the spindle deforms and its sensory neuron fires an impulse to the spinal cord, synapsing directly with motor neurons that activate the same muscle. The classic knee jerk reflex demonstrates this: tapping the patellar tendon stretches the quadriceps spindles, causing extrafusal fibers to contract and shorten, which stops spindle discharge. Muscles performing precise tasks contain more spindles per unit of mass. Practically, athletes can improve force production by incorporating heavier loads to optimize neural recruitment, increasing muscle cross-sectional area, and performing explosive multimuscle, multijoint exercises to recruit fast-twitch fibers. Next, let's examine the protective counterbalance to muscle spindles: Golgi tendon organs."
+  },
+  {
+    "index": 7,
+    "heading": "Golgi Tendon Organs and Heavy Resistance Adaptation",
+    "bullets": [
+      "Golgi tendon organs (GTOs) sit in tendons near the myotendinous junction in series with extrafusal fibers (Figure 1.10)",
+      "Rising muscle tension stretches the tendon and increases GTO sensory discharge to the spinal cord",
+      "GTO sensory neurons synapse with an inhibitory interneuron, reducing motor neuron activation and tension in the same muscle",
+      "Overriding GTO-mediated reflexive inhibition via the motor cortex is a fundamental adaptation to heavy resistance training"
+    ],
+    "transcript": "While muscle spindles facilitate muscle activation, Golgi tendon organs—or GTOs—act as a protective inhibitory counterbalance. As shown in Figure 1.10, GTOs are proprioceptors located in tendons near the myotendinous junction, arranged in series—end to end—with extrafusal muscle fibers. Whenever an active muscle pulls on its tendon, tension increases and GTO discharge rises. That sensory neuron enters the spinal cord and synapses with an inhibitory interneuron, which in turn inhibits the motor neuron serving the same muscle, reducing tension across the muscle and tendon. At low forces, GTO inhibition is minimal; however, when an extremely heavy load is placed on the muscle, reflexive GTO inhibition causes the muscle to relax to protect against excessive, potentially damaging tension. One of the fundamental neural adaptations to heavy resistance training is the motor cortex learning to override this protective GTO inhibition, allowing trained athletes to express higher levels of maximal force safely. That concludes Section 1.2 on the Neuromuscular System."
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "chapterId": "11.3",
+  "title": "Dietary Supplements",
+  "cards": [
+    {
+      "id": "11.3-01",
+      "tag": "Amino Acids & MPS",
+      "reference": "Section 11.3",
+      "front": "Which **amino acid** is the primary molecular trigger for muscle protein synthesis, and which intracellular pathway does it activate?",
+      "back": "<b>Leucine</b> (one of the three branched-chain amino acids alongside isoleucine and valine) directly activates the <b>Akt/mTOR pathway</b> in skeletal muscle, serving as the rate-limiting factor for maximizing muscle protein synthesis."
+    },
+    {
+      "id": "11.3-02",
+      "tag": "Amino Acids & Timing",
+      "reference": "Section 11.3",
+      "front": "What did Tipton et al. and Pasiakos et al. demonstrate regarding **EAA timing** and **leucine enrichment**?",
+      "back": "<ul><li><b>Tipton et al.:</b> 6 g EAA + 36 g sugar consumed 30 min <i>before</i> resistance training produced a <b>158% greater</b> 3-hour postexercise anabolic response than posttraining ingestion.</li><li><b>Pasiakos et al.:</b> A 10 g EAA drink with <b>3.5 g leucine</b> (~46 mg/kg) increased post-cycling MPS by <b>33%</b> vs. 1.87 g leucine (~25 mg/kg).</li></ul>"
+    },
+    {
+      "id": "11.3-03",
+      "tag": "Arginine",
+      "reference": "Section 11.3",
+      "front": "Why is oral **arginine** supplementation NOT recommended for healthy athletes despite its role in nitric oxide synthesis?",
+      "back": "Controlled studies in healthy individuals consistently show oral arginine fails to raise <b>nitric oxide</b>, increase <b>muscle blood flow</b>, or improve time to exhaustion, local muscular endurance, or intermittent anaerobic performance (benefits are limited to CVD risk or diabetes; 13–30 g causes GI distress)."
+    },
+    {
+      "id": "11.3-04",
+      "tag": "HMB",
+      "reference": "Section 11.3",
+      "front": "What is **HMB** (&beta;-hydroxy-&beta;-methylbutyrate), how does it reduce muscle breakdown, and when is it effective in trained athletes?",
+      "back": "HMB is a metabolite of leucine and &alpha;-ketoisocaproic acid that inhibits the <b>ubiquitin&ndash;proteasome pathway</b> (lowering urinary 3-methylhistidine). Typically dosed at <b>3 g/day</b> (3–6 g/day range), it benefits novices and catabolic states, while trained athletes require a <i>novel, periodized, high-intensity, high-volume stimulus</i>."
+    },
+    {
+      "id": "11.3-05",
+      "tag": "Muscle Buffers",
+      "reference": "Section 11.3",
+      "front": "How does **&beta;-alanine** improve high-intensity exercise performance, and how do you prevent its sole reported side effect?",
+      "back": "&beta;-Alanine is the rate-limiting substrate for intramuscular <b>carnosine</b> synthesis in fast-twitch (Type II) fibers (up to 40% of muscle buffering capacity), improving anaerobic threshold and >60 s extreme-acidosis bouts. Divide <b>2.4–6.4 g/day</b> into 2–4 smaller doses to prevent <b>paresthesia</b> (skin tingling lasting ~1 hour)."
+    },
+    {
+      "id": "11.3-06",
+      "tag": "Muscle Buffers",
+      "reference": "Section 11.3",
+      "front": "What is the minimum effective dose, timing, and mechanism of **sodium bicarbonate** for 60-second to 6-minute high-intensity exercise?",
+      "back": "Ingesting <b>0.3 g/kg</b> (136 mg/lb) <b>60–90 minutes</b> pre-exercise raises blood pH, accelerating H<sup>+</sup> efflux from contracting muscle (0.2 g/kg is ineffective). Because &ge;0.3 g/kg can cause diarrhea, cramping, nausea, and vomiting, athletes must trial it in practice."
+    },
+    {
+      "id": "11.3-07",
+      "tag": "Muscle Buffers",
+      "reference": "Section 11.3",
+      "front": "How does **sodium citrate** differ from sodium bicarbonate in acid&ndash;base chemistry and clinical evidence?",
+      "back": "Sodium citrate is not chemically a base, but converts to <b>bicarbonate</b> in the blood to raise extracellular pH with less GI distress. Efficacy data are equivocal (e.g., 0.44 g/kg improved leg isometric endurance ~20%), and <b>0.4–0.6 g/kg</b> can still cause GI upset."
+    },
+    {
+      "id": "11.3-08",
+      "tag": "L-Carnitine",
+      "reference": "Section 11.3",
+      "front": "Why does oral **L-carnitine** fail to reliably boost fat oxidation, yet show promise for post-resistance-exercise recovery?",
+      "back": "Oral absorption limits and intracellular <b>malonyl&ndash;coenzyme A</b> prevent reliable increases in muscle carnitine or lipid oxidation. However, <b>2 g/day for 3 weeks</b> reduces pain and muscle damage by enhancing vasodilation (reducing hypoxia), upregulating <b>androgen receptors</b>, and preserving IGF-I via IGFBPs."
+    },
+    {
+      "id": "11.3-09",
+      "tag": "Creatine Bioenergetics",
+      "reference": "Section 11.3",
+      "front": "Where is **creatine** synthesized and stored, and how quickly does creatine phosphate (CP) deplete during maximal exercise?",
+      "back": "Synthesized primarily in the <b>liver</b> (plus kidneys/pancreas) from arginine, glycine, and methionine; ~98% is stored in skeletal muscle (40% free, 60% CP). Muscle CP drops <b>35–57%</b> in 6 s, <b>64–80%</b> in 30 s, and nears complete depletion in repeated sprints."
+    },
+    {
+      "id": "11.3-10",
+      "tag": "Creatine Dosing",
+      "reference": "Section 11.3",
+      "front": "Compare **loading** vs. **non-loading** creatine protocols, the saturation ceiling, and washout time.",
+      "back": "<ul><li><b>Loading:</b> 20–25 g/day (0.3 g/kg) for 5 days, then <b>2 g/day</b> (0.03 g/kg/day) maintenance.</li><li><b>Non-loading:</b> 2 g/day reaches identical saturation in ~<b>30 days</b>.</li><li><b>Ceiling &amp; Washout:</b> ~20% rise to <b>150–160 mmol/kg dry weight</b>; returns to baseline in ~<b>4 weeks</b> after stopping.</li></ul>"
+    },
+    {
+      "id": "11.3-11",
+      "tag": "Caffeine",
+      "reference": "Section 11.3",
+      "front": "What is the ergogenic dose range for **caffeine**, how do tablets compare to coffee, and what is the lethal dose?",
+      "back": "Doses of <b>3–9 mg/kg</b> ~60 min pre- or during prolonged exercise improve endurance (without exercise diuresis); anhydrous tablets yield 28–43% gains while coffee compounds can antagonize caffeine. Doses <b>&ge;9 mg/kg</b> add no benefit and raise side effects; <b>&gt;5 g</b> (~42 cups of coffee) is lethal."
+    },
+    {
+      "id": "11.3-12",
+      "tag": "Preworkout Energy Drinks",
+      "reference": "Section 11.3",
+      "front": "Which exercise modes respond to **preworkout energy drinks** (~2 mg/kg caffeine), and which do NOT?",
+      "back": "Preworkout energy drinks (primary ergogenic nutrients: <b>caffeine + carbohydrate</b>) increase <b>resistance training lifting volume</b> (e.g., 70% 1RM bench press) and endurance cycling/running, but do <b>NOT</b> improve Wingate anaerobic tests or speed/agility."
+    },
+    {
+      "id": "11.3-13",
+      "tag": "Ephedrine & Citrus Aurantium",
+      "reference": "Section 11.3",
+      "front": "Why are **ephedra (ephedrine)** and **Citrus aurantium (synephrine)** restricted or banned in sport?",
+      "back": "<ul><li><b>Ephedra:</b> Linked to 16,000 adverse events (psych symptoms, palpitations, death); <b>FDA-banned (April 2004)</b> and IOC-banned.</li><li><b>Citrus aurantium:</b> Contains <b>synephrine</b>, which stimulates peripheral &alpha;-1 vasoconstriction (raising systolic BP with other herbs) and is <b>NCAA-banned</b>.</li></ul>"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "chapterId": "13.2",
+  "title": "13.2 Statistical Evaluation of Test Data",
+  "cards": [
+    {
+      "id": "13.2-01",
+      "tag": "Data Analysis",
+      "reference": "Section 13.2",
+      "front": "What are the **four post-testing analyses** performed after test scores are collected?",
+      "back": "<ul><li>Change in individual or group performance over the training period (weeks, months, or years)</li><li>Performance relative to similar individuals or groups tested in the past</li><li>Relationship of each athlete's scores to those of the group</li><li>Comparison of individual scores to local, state, national, or international norms</li></ul>"
+    },
+    {
+      "id": "13.2-02",
+      "tag": "Program Evaluation",
+      "reference": "Section 13.2",
+      "front": "What are the **two major limitations** of evaluating a training program solely by **difference score** or **percent change**?",
+      "back": "<ul><li><b>Higher baseline training status:</b> Well-trained athletes have a smaller <i>window of adaptation</i> and improve less than untrained athletes.</li><li><b>Submaximal pretesting effort:</b> Athletes may deliberately withhold maximal effort on pretraining tests to inflate improvement scores.</li></ul>"
+    },
+    {
+      "id": "13.2-03",
+      "tag": "Descriptive Statistics",
+      "reference": "Section 13.2",
+      "front": "When is **descriptive statistics** used, and what are its **three categories** of numerical measurement?",
+      "back": "Used to summarize or describe a large group of data when all information about a population (e.g., an entire team) is known. Its three categories are <b>central tendency</b>, <b>variability</b>, and <b>percentile rank</b>."
+    },
+    {
+      "id": "13.2-04",
+      "tag": "Central Tendency",
+      "reference": "Section 13.2",
+      "front": "How do the **mean**, **median**, and **mode** differ, and when is the **median** preferred over the mean?",
+      "back": "<ul><li><b>Mean:</b> Arithmetic average (sum divided by count); most common.</li><li><b>Median:</b> Middlemost score in an ordered set; <i>preferred when extreme high or low outliers skew the mean</i>.</li><li><b>Mode:</b> Most frequent score (none if all unique; least useful).</li></ul>"
+    },
+    {
+      "id": "13.2-05",
+      "tag": "Variability",
+      "reference": "Section 13.2",
+      "front": "Why can the **range** be misleading compared to the **standard deviation (SD)**?",
+      "back": "The <b>range</b> uses only the two extreme scores (lowest to highest), so a tightly clustered group with one outlier can share the same range as a widely dispersed group. <b>SD</b> measures dispersion of all scores about the mean and is most useful for normal bell-shaped distributions."
+    },
+    {
+      "id": "13.2-06",
+      "tag": "Standardized Scores",
+      "reference": "Section 13.2",
+      "front": "What is the **z score** formula, and what does a 40-yard sprint z score of **-1.2** mean?",
+      "back": "Formula: <b>z = (x - mean) / SD</b> (Equation 13.2).<br>For a 4.6 s sprint when mean = 5.00 s and SD = 0.33 s, <b>z = -1.2</b>, meaning the athlete is 1.2 standard deviation units below (faster than) the group mean."
+    },
+    {
+      "id": "13.2-07",
+      "tag": "Relative Standing",
+      "reference": "Section 13.2",
+      "front": "What does a **percentile rank** represent, and what does the **75th percentile** mean?",
+      "back": "<b>Percentile rank</b> is the percentage of test takers scoring below a given individual after arranging scores ordinally from lowest to highest. The <b>75th percentile</b> means 75% of the group scored below that athlete."
+    },
+    {
+      "id": "13.2-08",
+      "tag": "Inferential Statistics",
+      "reference": "Section 13.2",
+      "front": "What is **inferential statistics**, and what is its **fundamental assumption**?",
+      "back": "<b>Inferential statistics</b> draws general conclusions about a population from data collected in a population sample (e.g., inferring school-wide 9th-grade boys' fitness from one 9th-grade gym class). It assumes the sample is <b>truly representative of the population</b>."
+    },
+    {
+      "id": "13.2-09",
+      "tag": "Magnitude Statistics",
+      "reference": "Section 13.2",
+      "front": "How is **smallest worthwhile change (SWC)** defined and typically calculated?",
+      "back": "<b>SWC</b> is the smallest practically important change in performance that a valid and reliable test can detect. It is typically calculated as <b>0.2 × between-subjects SD</b> (e.g., 0.2 × 10 cm = 2 cm for vertical jump)."
+    },
+    {
+      "id": "13.2-10",
+      "tag": "Magnitude Statistics",
+      "reference": "Section 13.2",
+      "front": "What is the **effect size (ES)** formula and what are the textbook's **magnitude reference thresholds**?",
+      "back": "Formula (Equation 13.3): <b>ES = (x<sub>posttest</sub> - x<sub>pretest</sub>) / SD<sub>pretest</sub></b>.<br>Reference scale: <b>0.2</b> (small), <b>0.6</b> (moderate), <b>1.2</b> (large), and <b>2.0</b> (very large). Example: (111.7 - 104.5) / 5.7 = <b>1.26</b> (large effect)."
+    },
+    {
+      "id": "13.2-11",
+      "tag": "Athletic Profiling",
+      "reference": "Section 13.2",
+      "front": "What is an **athletic profile**, and what are the **first three steps** in developing one?",
+      "back": "An <b>athletic profile</b> is a group of sport- and position-specific test results reflecting abilities important for quality performance.<ol><li>Select sport-specific tests (e.g., wrestling: pulling, pushing, local muscular endurance).</li><li>Choose valid/reliable tests in proper order with sufficient rest (e.g., &ge;10 min between push-ups and sit-ups).</li><li>Administer the battery to as many athletes as possible.</li></ol>"
+    },
+    {
+      "id": "13.2-12",
+      "tag": "Athletic Profiling",
+      "reference": "Section 13.2",
+      "front": "What are **Steps 4 through 6** in developing and applying an **athletic profile**?",
+      "back": "<ol start='4'><li>Determine SWC, compare to norms, and archive standardized results to build internal team norms.</li><li>Conduct repeat testing (pre/post) and present visual profiles with figures.</li><li>Use results meaningfully to identify strengths and weaknesses and design training programs.</li></ol>"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "index": 1,
+    "heading": "Individualizing Aerobic Endurance Program Design",
+    "bullets": [
+      "Effective aerobic programs require individualized exercise prescriptions across five core design variables",
+      "Copying an elite athlete's or famous coach's program ignores individual strengths and weaknesses",
+      "Evaluate aerobic performance factors first: prescribe technique intervals for poor economy or high intensity for lactate threshold",
+      "Training programs for female athletes do not need to differ structurally from those for male athletes"
+    ],
+    "transcript": "Welcome, class. Today we move into Section 20.2, where we translate physiological theory into practical program design. An effective aerobic endurance program is never a one-size-fits-all template. Too often, coaches simply copy the weekly mileage or workouts of a famous champion, which ignores the unique strengths and weaknesses of the athlete in front of them and can lead to stagnation or injury. Instead, we start by evaluating the athlete's performance limiters and then systematically manipulate five primary design variables: exercise mode, training frequency, training intensity, exercise duration, and exercise progression. For example, if testing reveals poor exercise economy, we emphasize technique-focused interval training with long rest periods; if lactate threshold is the bottleneck, we emphasize higher-intensity training. Finally, remember that evidence shows males and females respond similarly to aerobic endurance training, so female programs do not require separate structural rules. Let's walk through Step 1 next."
+  },
+  {
+    "index": 2,
+    "heading": "Step 1: Exercise Mode and Specificity",
+    "bullets": [
+      "Exercise mode refers to the specific activity performed, such as running, cycling, or swimming",
+      "Training activities should mimic the competitive movement pattern as closely as possible",
+      "Mode specificity recruits competition-specific muscle fibers and adapts their internal energy systems",
+      "Cross-training across multiple aerobic modes is warranted for multi-sport athletes or general fitness"
+    ],
+    "transcript": "Step 1 in designing an aerobic endurance program is selecting the exercise mode—the specific physical activity performed, such as running, cycling, or swimming. The governing principle here is biomechanical and physiological specificity. When training to improve performance in a specific sport, the athlete should choose activities that mimic the competitive movement pattern as closely as possible. Why? Because mimicking the exact movement pattern ensures that the specific muscle fibers recruited during competition are challenged, driving positive adaptations within the energy systems of those exact fibers. The more specific the training mode is to the sport, the greater the performance transfer. Of course, there are exceptions: for multi-sport athletes like triathletes, or for general fitness clients seeking broad cardiovascular health, cross-training across multiple aerobic activities is completely warranted. Once the mode is selected, we determine how often to train in Step 2."
+  },
+  {
+    "index": 3,
+    "heading": "Step 2: Training Frequency and Seasonal Factors",
+    "bullets": [
+      "Training frequency is the number of sessions per day or per week, shaped by intensity, duration, status, and season",
+      "Training more than twice per week is necessary to produce increases in maximal oxygen uptake (VO2max)",
+      "Training more than five times per week is associated with increased injury rates in broad active populations",
+      "Fewer training sessions are required to maintain achieved physiological function than to attain it initially"
+    ],
+    "transcript": "Step 2 is training frequency—the number of sessions conducted per day or per week. Frequency does not exist in a vacuum; it interacts directly with intensity, duration, the athlete's training status, and the sport season. Higher intensities and longer durations demand fewer weekly sessions so the athlete can recover. Likewise, lesser-trained athletes need more recovery days early in a program than highly trained athletes. Across the year, frequency often scales from five days per week in the off-season to daily—or even multiple daily workouts for triathletes—in the preseason. Keep two critical research thresholds in mind: first, you must train more than twice per week to increase VO2max; second, training more than five times per week is linked to higher injury rates in broad active populations. Fortunately, once an athlete reaches a target fitness level, fewer sessions are needed to maintain it than were required to attain it initially."
+  },
+  {
+    "index": 4,
+    "heading": "Glycogen-Depleted Training and Post-Session Recovery",
+    "bullets": [
+      "Hansen et al. compared training twice every other day vs. once daily over 10 weeks in untrained men",
+      "Twice-every-other-day training yielded greater gains in time to exhaustion, resting glycogen, and citrate synthase",
+      "Researchers cautioned that low glycogen limits trainable duration and elevates overtraining risk",
+      "Effective recovery requires relative rest, fluid replacement, and postexercise carbohydrate intake"
+    ],
+    "transcript": "Before leaving training frequency, let's examine an intriguing study by Hansen and colleagues. Over 10 weeks, they had seven healthy untrained men train one leg once daily and the other leg twice every other day, meaning the second session occurred in a glycogen-depleted state. That twice-every-other-day protocol produced greater increases in time to exhaustion, resting muscle glycogen concentrations, and citrate synthase activity—likely because low glycogen upregulates gene transcription for metabolic adaptations. However, the researchers explicitly cautioned coaches against jumping straight to this method, because training with low glycogen shortens how long an athlete can train and raises the risk of overtraining. That underscores why recovery is essential: performance actually improves during relative rest after hard sessions. Following long or intense workouts, athletes must prioritize relaxation, rehydration to replace lost fluids, and postexercise carbohydrate intake to restore muscle and liver glycogen."
+  },
+  {
+    "index": 5,
+    "heading": "Step 3: Training Intensity and Fiber Recruitment",
+    "bullets": [
+      "Intensity interacts inversely with duration and drives specific cardiovascular and respiratory adaptations",
+      "Higher exercise intensity recruits higher-threshold Type II muscle fibers, enhancing their aerobic capacity",
+      "Under-loading fails to trigger adaptation, while excessive intensity causes premature fatigue",
+      "Most accurate lab monitoring uses %VO2max and periodic blood lactate relative to lactate threshold"
+    ],
+    "transcript": "Step 3 is training intensity, which is central to driving specific physiological adaptations. Generally, the higher the intensity, the shorter the session duration. High-intensity aerobic work improves cardiovascular and respiratory function, enhancing oxygen delivery to working muscles. Just as importantly, raising intensity forces the neuromuscular system to recruit higher-threshold Type II muscle fibers to meet power demands, allowing those fibers to become more aerobically trained. Getting intensity right is a balancing act: too low fails to overload the body's systems, while too high triggers premature fatigue and cuts the workout short. In the laboratory, the gold-standard ways to regulate intensity are monitoring oxygen consumption as a percentage of VO2max and measuring blood lactate relative to the lactate threshold. Because lab testing isn't always available on the field, let's look at the practical field methods next."
+  },
+  {
+    "index": 6,
+    "heading": "Heart Rate Prescription: Karvonen and %MHR Methods",
+    "bullets": [
+      "Heart rate closely tracks oxygen uptake between 50% and 90% of functional capacity (VO2max)",
+      "Karvonen method uses Heart Rate Reserve (HRR = APMHR − RHR): THR = (HRR × intensity) + RHR",
+      "Percentage of Maximal Heart Rate method calculates THR directly as APMHR × exercise intensity",
+      "Age accounts for only 75% of heart rate variability, and estimated equations do not identify lactate threshold"
+    ],
+    "transcript": "Heart rate is the most popular field method for prescribing aerobic intensity because it shares a close linear relationship with oxygen consumption between 50 and 90 percent of VO2max. When lab-tested maximal heart rate isn't available, we estimate age-predicted maximal heart rate as 220 minus age. Using the Karvonen method, we subtract resting heart rate from APMHR to find heart rate reserve, multiply by the target intensity, and add resting heart rate back in. For example, a 30-year-old with an RHR of 60 training at 60 to 70 percent functional capacity gets a target range of 138 to 151 beats per minute, or 23 to 25 beats per 10 seconds. The simpler %MHR method multiplies APMHR directly by the target percentage. However, remember two key limitations: age only explains 75 percent of heart rate variability—mode and fitness also matter—and estimated heart rate formulas tell us nothing about the athlete's lactate threshold."
+  },
+  {
+    "index": 7,
+    "heading": "Monitoring Intensity via Ratings of Perceived Exertion",
+    "bullets": [
+      "The 1–10 Rating of Perceived Exertion (RPE) scale validly tracks intensity across fitness changes",
+      "Scale anchors span from 1 (nothing at all, lying down) to 10 (maximum effort, can't go any further)",
+      "Subject factors—age, sex, training status, and fitness level—can influence perceived exertion",
+      "Environmental factors like music, video, temperature, altitude, nutrition, and feedback also affect RPE"
+    ],
+    "transcript": "Another practical, zero-equipment tool for regulating intensity is the 1-to-10 Rating of Perceived Exertion, or RPE, scale. As shown in Table 20.2, ratings range from 1—nothing at all, lying down—through 5 for moderate, up to 10—maximum effort, where the athlete can't go any further. Research confirms that RPE remains a valid tool for monitoring intensity even as an athlete's fitness level improves. Still, as strength and conditioning professionals, you must be aware of factors that skew perception. Haddad, Padula, and Chamari noted that both internal subject characteristics—like age, sex, training status, and fitness level—and external environmental factors—such as listening to music, watching television, ambient temperature, altitude, nutritional status, and external coaching feedback—can shift RPE ratings. Even with those influences, pairing RPE with objective metrics makes intensity monitoring far more reliable."
+  },
+  {
+    "index": 8,
+    "heading": "Metabolic Equivalents and Cycling Power Output",
+    "bullets": [
+      "One metabolic equivalent (1 MET) equals 3.5 ml·kg^-1·min^-1 of resting oxygen consumption",
+      "An activity rated at 10.0 METs requires 10 times the oxygen uptake needed at rest",
+      "Prescribing via METs requires knowing or estimating the athlete's maximal oxygen uptake (VO2max)",
+      "Cycling power meters track mechanical power directly, staying reproducible across environmental conditions"
+    ],
+    "transcript": "Two additional tools for monitoring intensity are metabolic equivalents, or METs, and cycling power meters. One MET is defined as 3.5 milliliters of oxygen per kilogram of body weight per minute, representing resting oxygen demand. Table 20.3 lists MET values across dozens of activities—for instance, outdoor cycling at 14 to 15.9 miles per hour is 10.0 METs, meaning it demands 10 times resting oxygen uptake. To prescribe workouts using METs effectively, however, you must know or estimate the athlete's VO2max so you know what relative percentage a given MET workload represents. In cycling, elite and top amateur athletes frequently rely on power-measuring devices. Power meters have a major advantage over heart rate and speed: metabolic rate is tightly linked to mechanical power output, allowing reproducible intensity targets regardless of wind, hills, or ambient heat."
+  },
+  {
+    "index": 9,
+    "heading": "Step 4: Exercise Duration and Intensity Interaction",
+    "bullets": [
+      "Exercise duration refers to the length of time of a single aerobic training session",
+      "Duration is inversely related to exercise intensity: longer durations require lower intensities",
+      "Efforts above maximal lactate steady state (e.g., 85% VO2max) last ~20 to 30 minutes before fatigue",
+      "Lower-intensity efforts below MLSS (e.g., 70% VO2max) can be sustained for several hours"
+    ],
+    "transcript": "Step 4 is exercise duration—simply the length of time of the training session. Duration is governed by a fundamental inverse relationship with intensity: the longer the session, the lower the sustainable exercise intensity. Let's ground that in physiology. If an athlete exercises at an intensity above their maximal lactate steady state—say, 85 percent of VO2max—intramuscular lactate accumulates faster than it can be cleared, contributing to fatigue and limiting the session to roughly 20 to 30 minutes. By contrast, if that same athlete drops the intensity to 70 percent of VO2max, below the maximal lactate steady state, they can sustain the effort for several hours before fatiguing. When designing a program, you never set duration in isolation; you always pair it with the prescribed intensity zone to match the session's physiological goal."
+  },
+  {
+    "index": 10,
+    "heading": "Step 5: Exercise Progression and Maintenance",
+    "bullets": [
+      "Fitness is maintained for up to 5 weeks if intensity stays constant and frequency drops to >=2x/week",
+      "Include at least one recovery or active rest day in every training week",
+      "Limit weekly increases in frequency, intensity, or duration to no more than 10% per week",
+      "When schedules or daylight cap frequency and duration, progress solely by manipulating exercise intensity"
+    ],
+    "transcript": "We conclude Section 20.2 with Step 5: exercise progression. Once an athlete builds aerobic fitness, continued training is required to maintain or advance it. Encouragingly, research shows aerobic fitness does not drop for up to five weeks if training intensity is maintained, even when frequency drops to twice per week. To continue improving, however, we must apply progressive overload safely. Include at least one recovery or active rest day every week, and follow the 10 percent rule: never increase frequency, intensity, or duration by more than 10 percent in a single week. Look at Examples A and B in the text—we can progress one variable while holding or slightly adjusting another. Eventually, athletes hit practical ceilings from work, school, or limited winter daylight hours where frequency and duration cannot grow further. At that point, progression must come strictly through manipulating exercise intensity, monitored consistently to prevent overtraining. Thank you, class!"
+  }
+]

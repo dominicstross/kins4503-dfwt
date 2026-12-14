@@ -1,0 +1,812 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which two foundational characteristics determine whether athletic test results are useful and beneficial?",
+        "opts": [
+          "Validity and reliability",
+          "Simplicity and economy",
+          "Face validity and objectivity",
+          "Predictive power and normative data"
+        ],
+        "correct": 0,
+        "rationale": "Section 12.3 states that test results are useful only if the test actually measures what it is supposed to measure (validity) and if the measurement is repeatable (reliability). These two characteristics are the key factors in evaluating test quality."
+      },
+      {
+        "id": 2,
+        "q": "How is the validity of a spring scale most directly established for measuring body weight?",
+        "opts": [
+          "By asking athletes if the scale looks accurate",
+          "By comparing spring scale readings to readings on a calibrated balance scale",
+          "By testing the same athlete on three consecutive days",
+          "By correlating weight with 40-yard dash performance"
+        ],
+        "correct": 1,
+        "rationale": "For physical properties like height and weight, validity is easy to establish: close correspondence between readings on a spring scale and readings on a calibrated balance scale indicates validity of weighing with the spring scale."
+      },
+      {
+        "id": 3,
+        "q": "Which type of validity represents overall validity—the extent to which a test represents the underlying theory and actually measures what it was designed to measure?",
+        "opts": [
+          "Face validity",
+          "Content validity",
+          "Construct validity",
+          "Discriminant validity"
+        ],
+        "correct": 2,
+        "rationale": "Construct validity is the ability of a test to represent the underlying construct and refers to overall validity. Face validity, content validity, and criterion-referenced validity are secondary to and provide evidence for construct validity."
+      },
+      {
+        "id": 4,
+        "q": "When choosing between two equally valid physical performance tests, which practical factors should a strength and conditioning professional consider?",
+        "opts": [
+          "Simplicity and economy of test administration",
+          "Whether the test uses expensive laboratory equipment",
+          "Whether the test hides its true purpose from athletes",
+          "Whether all athletes can be tested simultaneously"
+        ],
+        "correct": 0,
+        "rationale": "The textbook notes that given the choice between two valid tests, consideration should be given to simplicity and economy of test administration."
+      },
+      {
+        "id": 5,
+        "q": "Why is high face validity generally desirable in athletic physical ability testing, unlike in some psychological testing?",
+        "opts": [
+          "It replaces the need for statistical evaluation",
+          "Athletes who want to do well are more motivated by a test that appears to measure a relevant capability",
+          "It guarantees expert agreement on component proportions",
+          "It eliminates intrasubject variability across trials"
+        ],
+        "correct": 1,
+        "rationale": "In psychology, poor face validity may prevent deceptive answers; in athletic testing, however, face validity is desirable because athletes want to do well and respond more positively when a test appears to measure a relevant physical capability."
+      },
+      {
+        "id": 6,
+        "q": "Who evaluates whether a test possesses content validity?",
+        "opts": [
+          "Casual observers and spectators",
+          "Novice athletes taking the test for the first time",
+          "Experts assessing coverage of all relevant subtopics or component abilities in appropriate proportions",
+          "Equipment manufacturers calibrating the testing devices"
+        ],
+        "correct": 2,
+        "rationale": "Content validity is the assessment by experts that the testing covers all relevant subtopics or component abilities in appropriate proportions, whereas face validity reflects the appearance of validity to nonexperts."
+      },
+      {
+        "id": 7,
+        "q": "According to the textbook, a content-valid test battery for potential soccer players should include at minimum tests of which four component abilities?",
+        "opts": [
+          "Upper body hypertrophy, vertical jump, grip strength, and balance",
+          "Sprinting speed, agility, endurance, and kicking power",
+          "Flexibility, 1RM bench press, skinfold thickness, and reaction time",
+          "Anaerobic power, swimming speed, balance, and throwing velocity"
+        ],
+        "correct": 1,
+        "rationale": "The textbook specifies that a test battery for potential soccer players should include, at minimum, tests of sprinting speed, agility, endurance, and kicking power."
+      },
+      {
+        "id": 8,
+        "q": "Which statement accurately distinguishes content validity from face validity?",
+        "opts": [
+          "Content validity is informal and nonquantitative, whereas face validity requires Pearson correlations",
+          "Content validity relates to actual validity judged by experts, whereas face validity relates to the appearance of validity to nonexperts",
+          "Face validity requires proportional weighting of sport abilities, whereas content validity does not",
+          "Face validity is a subtype of criterion-referenced validity, whereas content validity is not"
+        ],
+        "correct": 1,
+        "rationale": "While face validity and content validity are sometimes used interchangeably, content validity relates to actual validity assessed by experts, whereas face validity relates to the appearance of validity to athletes and other nonexperts."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are subtypes of validity that provide evidence for construct validity? (Select all that apply)",
+        "opts": [
+          "Face validity",
+          "Content validity",
+          "Criterion-referenced validity",
+          "Intrarater validity",
+          "Objectivity validity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Face validity, content validity, and criterion-referenced validity are secondary to and provide evidence for construct validity. Intrarater variability and objectivity relate to reliability rather than validity subtypes."
+      },
+      {
+        "id": 2,
+        "q": "According to Section 12.3, which criteria must a physical performance test satisfy to be valid? (Select all that apply)",
+        "opts": [
+          "Measure abilities important in the sport",
+          "Produce repeatable results",
+          "Measure one athlete at a time unless specified otherwise",
+          "Differentiate between various levels of ability",
+          "Guarantee identical scores for athletes of different ages"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Valid physical performance tests must measure sport-important abilities, produce repeatable results, measure one athlete at a time (unless specified), appear meaningful, be of suitable difficulty, differentiate ability levels, permit accurate scoring, include sufficient trials, and withstand statistical evaluation."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe face validity? (Select all that apply)",
+        "opts": [
+          "It is the appearance to the athlete and casual observers that the test measures what it purports to measure",
+          "Its assessment is generally informal and nonquantitative",
+          "It makes athletes more likely to respond positively to the test",
+          "It requires statistical correlation with a laboratory gold standard",
+          "It is formally evaluated by subject-matter experts"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Face validity is an informal, nonquantitative assessment of how a test appears to athletes and casual observers, increasing athlete motivation and positive response. Statistical gold-standard correlation describes convergent validity, and expert evaluation describes content validity."
+      },
+      {
+        "id": 4,
+        "q": "Which steps are recommended by the textbook to ensure content validity in an athletic test battery? (Select all that apply)",
+        "opts": [
+          "List all component abilities to be assessed and ensure they are represented on the test",
+          "Ensure the proportion of the total score for each component matches its importance to total performance",
+          "Verify that nonexperts find the test visually impressive",
+          "Include sport- or position-specific abilities such as jumping, sprinting, and lower body strength",
+          "Omit endurance tests if they take longer than sprint tests"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Ensuring content validity requires listing all relevant sport or position component abilities (such as jumping, sprinting, and lower body strength), representing all of them on the test, and weighting each component's share of the total score proportionally to its importance to total performance."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Face validity, content validity, and criterion-referenced validity are secondary to and provide evidence for construct validity.",
+        "ans": true,
+        "feedback": "True. Construct validity represents overall validity—the extent to which a test represents the underlying construct—and face, content, and criterion-referenced validity provide supporting evidence for it."
+      },
+      {
+        "id": 2,
+        "q": "In athletic testing, poor face validity is preferred so that athletes cannot figure out what physical ability is being measured.",
+        "ans": false,
+        "feedback": "False. While psychological tests sometimes use poor face validity to prevent deceptive answers, athletic tests benefit from high face validity because athletes want to do well and are more motivated when a test appears relevant."
+      },
+      {
+        "id": 3,
+        "q": "To establish content validity, the proportion of the total score attributable to each component ability should be proportional to its importance to total sport performance.",
+        "ans": true,
+        "feedback": "True. Content validity requires experts to verify both that all relevant component abilities are included and that their score weightings match their relative importance to overall performance."
+      },
+      {
+        "id": 4,
+        "q": "Face validity and content validity mean the exact same thing and both require quantitative expert evaluation.",
+        "ans": false,
+        "feedback": "False. Although sometimes used interchangeably, content validity reflects actual validity assessed by experts, whereas face validity is an informal, nonquantitative appearance of validity to athletes and nonexperts."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Test results are useful only if the test actually measures what it is supposed to measure (**validity**) and if the measurement is repeatable (**reliability**).",
+        "targets": [
+          "validity",
+          "reliability"
+        ],
+        "optionsBank": [
+          "validity",
+          "reliability",
+          "objectivity",
+          "economy",
+          "variability"
+        ],
+        "hint": "Identify the two primary factors used to evaluate test quality."
+      },
+      {
+        "id": 2,
+        "statement": "The ability of a test to represent the underlying theory organizing existing knowledge is **construct validity**, which represents overall validity.",
+        "targets": [
+          "construct validity"
+        ],
+        "optionsBank": [
+          "construct validity",
+          "face validity",
+          "discriminant validity",
+          "intrarater reliability"
+        ],
+        "hint": "Recall the overarching validity type supported by face, content, and criterion-referenced validity."
+      },
+      {
+        "id": 3,
+        "statement": "While **face validity** reflects the informal appearance of validity to nonexperts, **content validity** reflects actual validity assessed by experts.",
+        "targets": [
+          "face validity",
+          "content validity"
+        ],
+        "optionsBank": [
+          "face validity",
+          "content validity",
+          "predictive validity",
+          "convergent validity",
+          "test-retest reliability"
+        ],
+        "hint": "Contrast the appearance of validity to athletes with expert evaluation of component proportions."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate soccer coach wants to build a preseason test battery and ensure it has strong content validity and face validity. Explain how the coach should design and weight the battery, and distinguish between the two validity types.",
+        "model": "To establish content validity, the coach (with subject-matter expertise) must list all component abilities essential to soccer—at minimum sprinting speed, agility, endurance, and kicking power—ensure every component is included in the battery, and weight each test's share of the total score proportionally to its importance in match performance. Face validity, by contrast, is an informal, nonquantitative judgment of whether the tests appear to athletes and casual observers to measure relevant soccer capabilities, which helps motivate athletes to give maximal effort. Content validity reflects actual validity judged by experts, whereas face validity reflects the appearance of validity to nonexperts.",
+        "criteria": [
+          "Includes the minimum soccer component abilities: sprinting speed, agility, endurance, and kicking power",
+          "Explains proportional weighting of each component score relative to total sport performance",
+          "Defines face validity as informal appearance to athletes/nonexperts that boosts motivation",
+          "Clearly distinguishes actual expert-assessed content validity from appearance-based face validity"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "What is construct validity, and what key criteria must a physical performance test meet to be considered valid?",
+        "model": "Construct validity is the overall extent to which a test represents the underlying construct (the theory developed to organize and explain existing knowledge and observations) and actually measures what it was designed to measure; face, content, and criterion-referenced validity all provide evidence for it. To be valid, a physical performance test must measure abilities important in the sport, produce repeatable (reliable) results, test one athlete at a time (unless specified), appear meaningful, have suitable difficulty, differentiate between ability levels, allow accurate scoring, include sufficient trials, and withstand statistical evaluation, while favoring simplicity and economy when choosing between two valid tests.",
+        "criteria": [
+          "Defines construct validity as representing the underlying construct and overall validity",
+          "Notes that face, content, and criterion-referenced validity provide evidence for construct validity",
+          "Lists at least five textbook criteria for valid physical performance tests (e.g., sport importance, repeatability, ability differentiation, accurate scoring, sufficient trials, statistical evaluation)",
+          "Mentions simplicity and economy when selecting between two valid tests"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What does criterion-referenced validity measure?",
+        "opts": [
+          "The informal appearance of a test to casual observers",
+          "The extent to which test scores are associated with some other measure of the same ability",
+          "The degree of agreement between two different testers",
+          "The biological variation of an athlete across consecutive days"
+        ],
+        "correct": 1,
+        "rationale": "Criterion-referenced validity is the extent to which test scores are associated with some other measure of the same ability and is often estimated statistically across concurrent, predictive, and discriminant subtypes."
+      },
+      {
+        "id": 2,
+        "q": "Correlating scores from a new body fat assessment device with dual-energy x-ray absorptiometry (DEXA) using a Pearson product–moment correlation coefficient evaluates which type of validity?",
+        "opts": [
+          "Face validity",
+          "Predictive validity",
+          "Concurrent validity",
+          "Discriminant validity"
+        ],
+        "correct": 2,
+        "rationale": "Concurrent validity is the extent to which test scores are associated with other accepted tests measuring the same ability, exemplified in the textbook by a Pearson product–moment correlation between a new body fat device and DEXA."
+      },
+      {
+        "id": 3,
+        "q": "Which specific type of concurrent validity is evidenced by a high positive correlation with the recognized 'gold standard' measure of a construct?",
+        "opts": [
+          "Convergent validity",
+          "Discriminant validity",
+          "Predictive validity",
+          "Face validity"
+        ],
+        "correct": 0,
+        "rationale": "Convergent validity is a type of concurrent validity evidenced by a high positive correlation between the test being assessed and the recognized measure of the construct (the gold standard)."
+      },
+      {
+        "id": 4,
+        "q": "When is a field test preferable to a laboratory gold standard?",
+        "opts": [
+          "When it has low correlation with the gold standard",
+          "When it exhibits convergent validity with the gold standard while requiring less time, equipment, expense, or expertise",
+          "When it has poor face validity so athletes cannot predict their scores",
+          "When it measures multiple unrelated constructs simultaneously"
+        ],
+        "correct": 1,
+        "rationale": "The textbook states that a test may be preferable to the gold standard if it exhibits convergent validity with the standard but is less demanding in terms of time, equipment, expense, or expertise."
+      },
+      {
+        "id": 5,
+        "q": "A researcher correlates scores on a basketball potential test battery with actual season statistics (points, rebounds, assists, blocked shots, turnovers forced, steals). Which validity is being assessed?",
+        "opts": [
+          "Face validity",
+          "Content validity",
+          "Predictive validity",
+          "Discriminant validity"
+        ],
+        "correct": 2,
+        "rationale": "Predictive validity is the extent to which a test score corresponds with future behavior or performance, such as correlating a basketball potential test battery with a composite of actual game performance metrics."
+      },
+      {
+        "id": 6,
+        "q": "What statistical outcome provides evidence of strong discriminant validity between two tests in a battery?",
+        "opts": [
+          "A high positive correlation between the two tests",
+          "A low correlation between results of tests measuring different constructs",
+          "A high positive correlation with a single gold standard",
+          "Identical mean scores across two administrations"
+        ],
+        "correct": 1,
+        "rationale": "Discriminant validity is the ability of a test to distinguish between two different constructs and is evidenced by a low correlation between results of the test and results of tests measuring a different construct."
+      },
+      {
+        "id": 7,
+        "q": "Why is good discriminant validity valuable when assembling an athletic test battery?",
+        "opts": [
+          "It guarantees that athletes will enjoy the testing session",
+          "It avoids unnecessary expenditures of time, energy, and resources on redundant tests that correlate highly with each other",
+          "It replaces the need for test–retest reliability",
+          "It ensures all tests measure aerobic endurance"
+        ],
+        "correct": 1,
+        "rationale": "Good discriminant validity ensures tests in a battery measure relatively independent ability components (e.g., flexibility, speed, aerobic endurance), avoiding wasted time, energy, and resources on highly overlapping tests."
+      },
+      {
+        "id": 8,
+        "q": "Which three categories make up criterion-referenced validity in Section 12.3?",
+        "opts": [
+          "Face, content, and construct validity",
+          "Concurrent, predictive, and discriminant validity",
+          "Intrasubject, interrater, and intrarater validity",
+          "Objectivity, repeatability, and economy"
+        ],
+        "correct": 1,
+        "rationale": "Criterion-referenced validity comprises three types: concurrent (including convergent), predictive, and discriminant validity."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are types of criterion-referenced validity? (Select all that apply)",
+        "opts": [
+          "Concurrent validity",
+          "Predictive validity",
+          "Discriminant validity",
+          "Face validity",
+          "Content validity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The three types of criterion-referenced validity are concurrent, predictive, and discriminant validity. Face and content validity are separate validity categories supporting construct validity."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately characterize convergent validity? (Select all that apply)",
+        "opts": [
+          "It is a type of concurrent validity",
+          "It is evidenced by a high positive correlation with the recognized gold standard measure",
+          "Field tests used by strength and conditioning professionals should exhibit it",
+          "It is evidenced by a low correlation with tests of a different construct",
+          "It can justify choosing a less expensive or faster field test over a gold standard"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          4
+        ],
+        "rationale": "Convergent validity is a type of concurrent validity showing high positive correlation with the gold standard, is expected of S&C field tests, and justifies using practical field tests that save time, equipment, expense, or expertise. Low correlation with different constructs describes discriminant validity."
+      },
+      {
+        "id": 3,
+        "q": "Which basketball game metrics are cited in the textbook as criterion measures for evaluating predictive validity? (Select all that apply)",
+        "opts": [
+          "Points scored and rebounds",
+          "Assists and blocked shots",
+          "Forced turnovers and steals",
+          "DEXA body fat percentage",
+          "Resting heart rate"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The textbook illustrates predictive validity using a composite of actual basketball performance quantities: points scored, rebounds, assists, blocked shots, forced turnovers, and steals."
+      },
+      {
+        "id": 4,
+        "q": "Which independent ability components are cited in the textbook to illustrate why a test battery needs good discriminant validity? (Select all that apply)",
+        "opts": [
+          "Flexibility",
+          "Speed",
+          "Aerobic endurance",
+          "Stopwatch reaction time",
+          "Equipment calibration"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Tests in a battery should measure relatively independent ability components—such as flexibility, speed, and aerobic endurance—to avoid wasting time, energy, and resources on redundant tests."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Convergent validity is a subtype of concurrent validity that field tests used by strength and conditioning professionals should exhibit.",
+        "ans": true,
+        "feedback": "True. Convergent validity is a form of concurrent validity demonstrated by a high positive correlation with the recognized gold standard, which field tests should exhibit."
+      },
+      {
+        "id": 2,
+        "q": "Strong discriminant validity is evidenced by a high positive correlation between tests measuring two completely different physical constructs.",
+        "ans": false,
+        "feedback": "False. Discriminant validity is evidenced by a LOW correlation between results of a test and results of tests measuring a different construct."
+      },
+      {
+        "id": 3,
+        "q": "Predictive validity can be evaluated by correlating a preseason test battery score with actual in-sport performance statistics.",
+        "ans": true,
+        "feedback": "True. Predictive validity measures the extent to which test scores correspond with future behavior or sport performance, such as game statistics."
+      },
+      {
+        "id": 4,
+        "q": "A field test should never be chosen over a laboratory gold standard, even if it demonstrates strong convergent validity with that standard.",
+        "ans": false,
+        "feedback": "False. A field test may be preferable to the gold standard if it exhibits convergent validity while being less demanding in terms of time, equipment, expense, or expertise."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "High positive correlation between a field test and the recognized gold standard demonstrates **convergent validity**, which is a type of **concurrent validity**.",
+        "targets": [
+          "convergent validity",
+          "concurrent validity"
+        ],
+        "optionsBank": [
+          "convergent validity",
+          "concurrent validity",
+          "discriminant validity",
+          "face validity",
+          "predictive validity"
+        ],
+        "hint": "Recall the relationship between gold-standard correlation and accepted-test association."
+      },
+      {
+        "id": 2,
+        "statement": "The extent to which a test score corresponds with future sport performance is **predictive validity**.",
+        "targets": [
+          "predictive validity"
+        ],
+        "optionsBank": [
+          "predictive validity",
+          "content validity",
+          "concurrent validity",
+          "discriminant validity"
+        ],
+        "hint": "Think about forecasting future athletic behavior or game success."
+      },
+      {
+        "id": 3,
+        "statement": "Good **discriminant validity** is evidenced by a low correlation between tests of different constructs, preventing wasted time and resources on redundant assessments.",
+        "targets": [
+          "discriminant validity"
+        ],
+        "optionsBank": [
+          "discriminant validity",
+          "convergent validity",
+          "construct validity",
+          "intrarater reliability"
+        ],
+        "hint": "Identify the validity type that confirms tests measure independent ability components."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare convergent validity and discriminant validity, and explain how both guide a strength and conditioning professional when selecting field tests for a team battery.",
+        "model": "Convergent validity is a type of concurrent validity shown by a high positive correlation between a field test and the recognized laboratory gold standard for the same construct; it justifies using a practical field test that saves time, equipment, expense, or expertise. Discriminant validity is the ability to distinguish between different constructs, shown by a low correlation between tests of separate abilities (such as flexibility, speed, and aerobic endurance). Together, convergent validity ensures each field test accurately reflects its target physiological gold standard, while discriminant validity prevents wasting time, energy, and resources on redundant tests within the battery.",
+        "criteria": [
+          "Defines convergent validity as high positive correlation with the gold standard",
+          "Notes practical advantages of convergent field tests (less time, equipment, expense, expertise)",
+          "Defines discriminant validity as low correlation between tests of different constructs",
+          "Explains how discriminant validity prevents redundant testing and wasted resources"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how concurrent validity and predictive validity are evaluated statistically using examples from Section 12.3.",
+        "model": "Both are forms of criterion-referenced validity typically estimated statistically. Concurrent validity is evaluated by correlating scores on a new test with another accepted test of the same ability at the same time—for example, computing a Pearson product–moment correlation coefficient between a new body fat assessment device and dual-energy x-ray absorptiometry (DEXA). Predictive validity is evaluated by correlating a test score with future sport behavior or performance—for example, correlating a basketball potential test battery score against a composite of actual game performance metrics such as points scored, rebounds, assists, blocked shots, forced turnovers, and steals.",
+        "criteria": [
+          "Identifies both as criterion-referenced validity subtypes estimated statistically",
+          "Explains concurrent validity using the Pearson correlation between a new body fat device and DEXA",
+          "Explains predictive validity using correlation with future sport performance",
+          "Includes the basketball composite performance example (points, rebounds, assists, blocks, turnovers, steals)"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the relationship between test reliability and test validity?",
+        "opts": [
+          "A valid test does not need to be reliable",
+          "A test must be reliable to be valid, though a reliable test is not necessarily valid",
+          "Any reliable field test is automatically valid for all athletic qualities",
+          "Validity and reliability are independent and unrelated"
+        ],
+        "correct": 1,
+        "rationale": "A test must be reliable to be valid because highly variable results have little meaning. However, even a reliable test may not be valid if it does not measure what it is supposed to measure (e.g., the 60 m dash is reliable but not valid for aerobic fitness)."
+      },
+      {
+        "id": 2,
+        "q": "Which textbook example illustrates a test that is reliable yet NOT valid for assessing aerobic fitness?",
+        "opts": [
+          "The 1.5-mile (2.4 km) run",
+          "The 60 m (66-yard) dash",
+          "Dual-energy x-ray absorptiometry (DEXA)",
+          "A calibrated balance scale"
+        ],
+        "correct": 1,
+        "rationale": "Both the 60 m (66-yard) dash and the 1.5-mile (2.4 km) run are reliable field tests, but only the 1.5-mile run is considered a valid field test for aerobic fitness."
+      },
+      {
+        "id": 3,
+        "q": "Why might a test be highly reliable for college tennis players yet only moderately reliable for high school tennis players?",
+        "opts": [
+          "College courts have different dimensions than high school courts",
+          "Differences in physical or emotional maturity and skill level can affect test performance consistency",
+          "High school athletes always have greater biological equipment error",
+          "College athletes do not experience intrasubject variability"
+        ],
+        "correct": 1,
+        "rationale": "Section 12.3 explains that a test can be highly reliable for one group (college tennis players) and only moderately reliable for another (high school tennis players) because of differences in physical or emotional maturity and skill level."
+      },
+      {
+        "id": 4,
+        "q": "What two components are included in the typical error of measurement (TE)?",
+        "opts": [
+          "Face validity and content validity",
+          "Equipment error and biological variation of athletes",
+          "Construct error and predictive error",
+          "Interrater agreement and discriminant correlation"
+        ],
+        "correct": 1,
+        "rationale": "Typical error of measurement (TE) is a reliability statistic that includes both equipment error and biological variation of athletes."
+      },
+      {
+        "id": 5,
+        "q": "Why do handheld stopwatches typically produce shorter sprint times than automatic timers in a 40-yard (37 m) dash?",
+        "opts": [
+          "Automatic timers run slower than mechanical stopwatches",
+          "Timers experience reaction-time delay starting the watch at the gun but no delay stopping it at the finish line because they see the runner approaching",
+          "Athletes run faster when they see a human holding a stopwatch",
+          "Handheld stopwatches eliminate intrasubject variability"
+        ],
+        "correct": 1,
+        "rationale": "Raters using handheld stopwatches exhibit reaction-time delay when pressing start in response to the gun, but do not delay pressing stop at the finish line because they can see the athlete approaching, yielding artificially shorter times."
+      },
+      {
+        "id": 6,
+        "q": "An athlete improves strength over a training block, yet scores lower on the squat posttest than the pretest because the pretest scorer was lenient on squat depth and the posttest scorer was strict. Which error occurred?",
+        "opts": [
+          "Intrasubject variability",
+          "Lack of interrater reliability (objectivity)",
+          "Test–retest validity failure",
+          "Discriminant error"
+        ],
+        "correct": 1,
+        "rationale": "When two different scorers have different leniency standards (e.g., lenient pretest scorer vs. strict posttest scorer on squat depth), the resulting measurement discrepancy reflects a lack of interrater reliability (objectivity)."
+      },
+      {
+        "id": 7,
+        "q": "A coach eager to see training improvement unintentionally grades athletes more leniently on a posttest than on a pretest. Which source of error does this represent?",
+        "opts": [
+          "Intrarater variability",
+          "Intrasubject variability",
+          "Equipment calibration drift",
+          "Failure of discriminant validity"
+        ],
+        "correct": 0,
+        "rationale": "Intrarater variability is the lack of consistent scores by a single given tester across occasions—for example, a coach eager to see improvement being unintentionally more lenient on a posttest than on a pretest."
+      },
+      {
+        "id": 8,
+        "q": "How can a strength and conditioning professional reduce variability when a test itself fails to provide consistent results due to high technique demands?",
+        "opts": [
+          "Use two different scorers for pretest and posttest",
+          "Provide more pretest practice so athletes develop movement consistency",
+          "Replace automatic timers with handheld stopwatches",
+          "Switch to a test with lower face validity"
+        ],
+        "correct": 1,
+        "rationale": "More technique-intensive tests generally exhibit greater variability in results and require more pretest practice to produce consistent performance."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "According to Section 12.3, which four factors can cause differences between two sets of repeated test scores? (Select all that apply)",
+        "opts": [
+          "Intrasubject (within subjects) variability",
+          "Lack of interrater (between raters) reliability or agreement",
+          "Intrarater (within raters) variability",
+          "Failure of the test itself to provide consistent results",
+          "Excessive face validity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Differences between repeated test scores arise from intrasubject variability, lack of interrater reliability/agreement, intrarater variability, and failure of the test itself to provide consistent results."
+      },
+      {
+        "id": 2,
+        "q": "Which factors can contribute to interrater differences between testers? (Select all that apply)",
+        "opts": [
+          "Variations in calibrating testing devices",
+          "Differences in preparing athletes and running the test",
+          "Differences in how testers motivate athletes (e.g., coach vs. assistant)",
+          "Differences in leniency standards between pretest and posttest scorers",
+          "Consistent automatic electronic timing"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Interrater differences arise from variations in device calibration, athlete preparation, test administration, scorer leniency, and differences in how testers motivate athletes (based on personality, status, physical appearance, demeanor, and sex)."
+      },
+      {
+        "id": 3,
+        "q": "Which factors are listed in the textbook as causes of intrarater variability? (Select all that apply)",
+        "opts": [
+          "Unintentional leniency on a posttest due to eagerness to see improvement",
+          "Inadequate training of the tester",
+          "Inattentiveness or lack of concentration",
+          "Failure to follow standardized procedures for calibration, preparation, administration, or scoring",
+          "Biological differences between college and high school athletes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Intrarater variability (inconsistency within the same tester) is caused by eagerness-driven posttest leniency, inadequate training, inattentiveness, lack of concentration, and failure to follow standardized procedures."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe reliability and its assessment? (Select all that apply)",
+        "opts": [
+          "Reliability is the degree of consistency or repeatability of a test",
+          "Test–retest reliability is measured by statistical correlation of scores from repeated administrations",
+          "Typical error of measurement (TE) includes equipment error and biological variation",
+          "Interrater reliability is also called objectivity or interrater agreement",
+          "A reliable test is always valid for the intended construct"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Reliability measures consistency/repeatability via test–retest correlation and TE (equipment error + biological variation), and interrater reliability is also called objectivity. However, a reliable test is not automatically valid."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A test must be reliable in order to be valid, because highly variable results have little meaning.",
+        "ans": true,
+        "feedback": "True. Reliability is a prerequisite for validity; however, a reliable test is not guaranteed to be valid if it measures the wrong construct."
+      },
+      {
+        "id": 2,
+        "q": "To obtain an accurate measure of training improvement, it is best for the same trained scorer to test a group at both the pretest and the posttest.",
+        "ans": true,
+        "feedback": "True. Using the same trained scorer at both pretest and posttest prevents differences in scorer leniency or motivation from distorting improvement measurements."
+      },
+      {
+        "id": 3,
+        "q": "Intrarater variability refers to disagreement between two different testers scoring the same athlete.",
+        "ans": false,
+        "feedback": "False. Disagreement between different testers is a lack of interrater reliability (objectivity). Intrarater variability is the lack of consistent scores by a single tester across occasions."
+      },
+      {
+        "id": 4,
+        "q": "Technique-intensive physical performance tests generally exhibit greater score variability and require more pretest practice to produce consistent results.",
+        "ans": true,
+        "feedback": "True. When an athlete has not developed consistent movement mechanics for a technique-intensive test, the test itself may fail to provide consistent results without adequate pretest practice."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The **typical error of measurement (TE)** is a reliability statistic that includes both **equipment error** and the biological variation of athletes.",
+        "targets": [
+          "typical error of measurement (TE)",
+          "equipment error"
+        ],
+        "optionsBank": [
+          "typical error of measurement (TE)",
+          "equipment error",
+          "face validity",
+          "construct error",
+          "discriminant validity"
+        ],
+        "hint": "Recall the two sources captured by the TE statistic."
+      },
+      {
+        "id": 2,
+        "statement": "The degree to which different raters agree in their test results over time is **interrater reliability**, also referred to as **objectivity**.",
+        "targets": [
+          "interrater reliability",
+          "objectivity"
+        ],
+        "optionsBank": [
+          "interrater reliability",
+          "objectivity",
+          "intrarater variability",
+          "intrasubject variability",
+          "content validity"
+        ],
+        "hint": "Identify the between-raters consistency term and its synonym."
+      },
+      {
+        "id": 3,
+        "statement": "A lack of consistent performance by the athlete being tested is **intrasubject variability**, whereas a lack of consistent scoring by a single tester is **intrarater variability**.",
+        "targets": [
+          "intrasubject variability",
+          "intrarater variability"
+        ],
+        "optionsBank": [
+          "intrasubject variability",
+          "intrarater variability",
+          "interrater reliability",
+          "test-retest reliability",
+          "convergent validity"
+        ],
+        "hint": "Distinguish within-athlete variation from within-tester variation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why a test must be reliable to be valid, yet a reliable test may still lack validity, using the textbook's field-test example.",
+        "model": "Reliability is the consistency or repeatability of a test. If a test produces highly variable, inconsistent scores when an athlete's ability has not changed, the scores have little meaning and cannot validly measure anything—so reliability is required for validity. However, a test can consistently measure the wrong quality. For example, both the 60 m (66-yard) dash and the 1.5-mile (2.4 km) run are reliable field tests, yet only the 1.5-mile run is valid for assessing aerobic fitness because the 60 m dash measures anaerobic sprint speed rather than aerobic capacity.",
+        "criteria": [
+          "Defines reliability as consistency or repeatability of test measurements",
+          "Explains why unreliable/variable scores cannot be valid",
+          "Explains that a reliable test can still measure the wrong construct",
+          "Uses the 60 m (66-yard) dash vs. 1.5-mile (2.4 km) run aerobic fitness example"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Distinguish between interrater reliability and intrarater variability, and describe specific procedural steps from Section 12.3 to minimize both in athletic testing.",
+        "model": "Interrater reliability (objectivity or interrater agreement) is the degree to which different raters agree in their test scores over time, whereas intrarater variability is the lack of consistent scores by a single given tester across occasions. Interrater error can arise from differing scorer leniency (such as squat depth standards), stopwatch reaction-time error, device calibration differences, or motivational differences (e.g., head coach vs. assistant). Intrarater error arises from a tester being lenient on posttests, inadequate training, inattentiveness, or failing to follow standardized procedures. To minimize both, use a clearly defined scoring system, assign the same trained and attentive scorer to administer both pretest and posttest, use automatic timers where appropriate, and strictly standardize device calibration, athlete preparation, test administration, and scoring.",
+        "criteria": [
+          "Accurately contrasts interrater reliability (between raters/objectivity) with intrarater variability (within one rater)",
+          "Cites concrete examples such as handheld stopwatch reaction delay, squat depth leniency, or posttest eagerness",
+          "Recommends keeping the same trained scorer for pretest and posttest",
+          "Includes standardized calibration, preparation, administration, and clearly defined scoring rules"
+        ]
+      }
+    ]
+  }
+}

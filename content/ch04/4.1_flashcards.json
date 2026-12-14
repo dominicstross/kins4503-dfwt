@@ -1,0 +1,90 @@
+{
+  "chapterId": "4.1",
+  "title": "Synthesis, Storage, and Secretion of Hormones",
+  "cards": [
+    {
+      "id": "4.1-01",
+      "tag": "Endocrine Foundations",
+      "reference": "Section 4.1",
+      "front": "What are <b>hormones</b>, <b>endocrine glands</b>, and <b>neuroendocrinology</b>?",
+      "back": "<ul><li><b>Hormones:</b> Chemical messengers or signal molecules synthesized, stored, and released into the blood by endocrine glands and certain other cells.</li><li><b>Endocrine glands:</b> Body structures specialized for synthesizing, storing, and releasing hormones into the blood.</li><li><b>Neuroendocrinology:</b> The study of the interactions between the nervous system and the endocrine system (including neurons secreting neurotransmitters with hormonal functions).</li></ul>"
+    },
+    {
+      "id": "4.1-02",
+      "tag": "Glandular Stimulation",
+      "reference": "Section 4.1",
+      "front": "How do the <b>adrenal medulla</b> and <b>adrenal cortex</b> differ in location, stimulus, and primary hormone?",
+      "back": "<ul><li><b>Adrenal medulla (internal part):</b> Stimulated by <i>direct neural stimulation</i> from the brain to release <b>epinephrine</b> (plus norepinephrine and proenkephalin fragments such as peptide F).</li><li><b>Adrenal cortex (outer part):</b> Stimulated by a <i>chemical/hormonal signal</i>—<b>adrenocorticotropic hormone (ACTH)</b> from the pituitary gland—to synthesize and secrete <b>cortisol</b> (and other glucocorticoids/mineralocorticoids).</li></ul>"
+    },
+    {
+      "id": "4.1-03",
+      "tag": "Receptor Localization",
+      "reference": "Section 4.1",
+      "front": "Where are hormone-specific receptors located for <b>peptide hormones</b> versus <b>steroid and thyroid hormones</b>?",
+      "back": "<ul><li><b>Peptide hormones:</b> Receptors are located on the <b>surface</b> of target tissue cells.</li><li><b>Steroid hormones and thyroid hormones:</b> Receptors are located in the <b>cytosol</b> of target tissue cells.</li></ul>"
+    },
+    {
+      "id": "4.1-04",
+      "tag": "Pituitary Hormones (Table 4.1)",
+      "reference": "Section 4.1",
+      "front": "List the seven <b>anterior pituitary gland</b> hormones and the two <b>posterior pituitary gland</b> hormones from Table 4.1.",
+      "back": "<ul><li><b>Anterior pituitary:</b> Growth hormone(s) (GH), adrenocorticotropic hormone, beta-endorphin, thyroid-stimulating hormone, follicle-stimulating hormone, luteinizing hormone, and prolactin.</li><li><b>Posterior pituitary:</b> Antidiuretic hormone (ADH) and oxytocin.</li></ul>"
+    },
+    {
+      "id": "4.1-05",
+      "tag": "Metabolic & Calcium Hormones (Table 4.1)",
+      "reference": "Section 4.1",
+      "front": "Contrast <b>insulin</b> vs. <b>glucagon</b> and <b>calcitonin</b> vs. <b>parathyroid hormone</b> (Table 4.1).",
+      "back": "<ul><li><b>Insulin (pancreas):</b> Reduces blood glucose via cellular uptake, promotes glycogen storage, suppresses fat oxidation and gluconeogenesis, and supports protein synthesis.</li><li><b>Glucagon (pancreas):</b> Increases blood glucose levels.</li><li><b>Calcitonin (thyroid):</b> Reduces calcium phosphate levels in blood.</li><li><b>Parathyroid hormone (parathyroids):</b> Increases blood calcium, decreases blood phosphate, and stimulates bone formation.</li></ul>"
+    },
+    {
+      "id": "4.1-06",
+      "tag": "Catabolic vs. Anabolic Hormones",
+      "reference": "Section 4.1",
+      "front": "Contrast the protein-metabolism actions of <b>glucocorticoids</b> (adrenal cortex) and <b>testosterone</b> (testes).",
+      "back": "<ul><li><b>Glucocorticoids (cortisol, cortisone):</b> <i>Catabolic and anti-anabolic</i>—promote protein breakdown, inhibit amino acid incorporation into proteins, stimulate gluconeogenesis, suppress immune cell function, and promote fat oxidation.</li><li><b>Testosterone:</b> <i>Anabolic and anticatabolic</i>—promotes amino acid incorporation into proteins, inhibits protein breakdown, and maintains male sex characteristics.</li></ul>"
+    },
+    {
+      "id": "4.1-07",
+      "tag": "Local Secretion Mechanisms",
+      "reference": "Section 4.1",
+      "front": "Distinguish <b>intracrine</b>, <b>autocrine</b>, and <b>paracrine</b> hormone secretion.",
+      "back": "<ul><li><b>Intracrine:</b> Cell releases a hormone to act upon the cell itself via <i>intracellular receptors</i> (no blood entry).</li><li><b>Autocrine:</b> Cell releases a hormone to act upon the cell itself via <i>membrane receptors</i> (no blood entry).</li><li><b>Paracrine:</b> Cell releases a hormone to interact with <i>adjacent cells</i> without moving into the blood circulation.</li></ul>"
+    },
+    {
+      "id": "4.1-08",
+      "tag": "Local Muscle Signaling",
+      "reference": "Section 4.1",
+      "front": "How is <b>insulin-like growth factor I (IGF-I)</b> an example of non-circulatory signaling in skeletal muscle?",
+      "back": "<b>IGF-I</b> can be produced inside the muscle fiber when stimulated by <b>mechanical force production</b> or by <b>growth hormone(s)</b> interacting with the muscle cell, acting locally without ever entering the blood circulation."
+    },
+    {
+      "id": "4.1-09",
+      "tag": "Binding Proteins",
+      "reference": "Section 4.1",
+      "front": "What are the three circulatory functions of blood <b>binding proteins</b>, and when are bound hormones active?",
+      "back": "<ul><li><b>Carries:</b> Both peptide hormones and steroid hormones.</li><li><b>Functions:</b> (1) Act as storage sites within the circulation, (2) help fight degradation of the hormone, and (3) extend its half-life.</li><li><b>Activity status:</b> Most hormones are <i>not active</i> unless separated (<b>free</b>) from their specific binding protein.</li></ul>"
+    },
+    {
+      "id": "4.1-10",
+      "tag": "SHBG Signaling",
+      "reference": "Section 4.1",
+      "front": "How can <b>sex hormone–binding globulin (SHBG)</b> exert a direct biological action of its own?",
+      "back": "<b>SHBG</b>—the binding protein for testosterone and estrogen—can bind directly to specific <b>membrane receptors</b> and initiate activation of a <b>cyclic adenosine monophosphate (cAMP)</b> signaling pathway."
+    },
+    {
+      "id": "4.1-11",
+      "tag": "Size Principle & Training Demands",
+      "reference": "Section 4.1",
+      "front": "How does the <b>size principle</b> govern hormonal and physiological responses during resistance exercise?",
+      "back": "<ul><li>The entire physiological and hormonal cascade results from activating <b>motor units</b> to create movement (the <b>size principle</b>).</li><li>The amount of <b>muscle tissue activated</b> dictates which systems respond and their magnitude—e.g., 3 sets of 10 at 80% 1RM <b>squats</b> (2 min rest) elicit a much higher heart rate than identical <b>bicep curls</b>, and a 5-set 5RM workout imposes different demands than a 1-set 25-RM workout.</li></ul>"
+    },
+    {
+      "id": "4.1-12",
+      "tag": "Physiological Roles & Target Tissues",
+      "reference": "Section 4.1",
+      "front": "What are the four major physiological roles of hormones, and which tissues besides skeletal muscle support resistance training adaptations?",
+      "back": "<ul><li><b>Four roles:</b> (1) Regulation of reproduction, (2) maintenance of the internal environment (homeostasis), (3) energy production, utilization, and storage, and (4) growth and development (acting independently or dependently).</li><li><b>Key tissues:</b> Alongside skeletal muscle, <b>bone</b>, <b>connective tissue</b>, <b>kidney</b>, and <b>liver</b> are equally important to adaptive changes with resistance training.</li></ul>"
+    }
+  ]
+}

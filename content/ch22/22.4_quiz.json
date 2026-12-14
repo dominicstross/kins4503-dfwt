@@ -1,0 +1,1083 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When selecting an exercise load during injury rehabilitation, which set of factors must the strength and conditioning professional consider?",
+        "opts": [
+          "The phase of healing, the athlete type, and the plane of movement",
+          "Only the athlete's subjective pain rating and chronological age",
+          "Maximal 1RM testing scores from the previous competitive season",
+          "The athlete's resting heart rate and body mass index"
+        ],
+        "correct": 0,
+        "rationale": "Textbook Section 22.4 specifies that choosing a level of loading that provides neither too much nor too little stress requires considering the phase of healing, athlete type (e.g., professional basketball center vs. amateur cross-country runner), and the plane of movement."
+      },
+      {
+        "id": 2,
+        "q": "During which movement is the medial collateral ligament (MCL) of the knee subjected to the greatest mechanical stress?",
+        "opts": [
+          "Sagittal-plane flexion during deep squatting",
+          "Frontal-plane valgus stress during terminal knee extension",
+          "Transverse-plane internal rotation during hip abduction",
+          "Isometric plantarflexion during seated heel raises"
+        ],
+        "correct": 1,
+        "rationale": "The medial collateral ligament of the knee is subject to the greatest stress when loaded in the frontal plane (valgus stress) during terminal knee extension; therefore, frontal-plane valgus movements should be avoided during early healing phases."
+      },
+      {
+        "id": 3,
+        "q": "Who is responsible for establishing the specific range-of-motion, strength, or activity objectives required for an athlete to progress from one phase of healing to the next?",
+        "opts": [
+          "The athlete and the sport coach exclusively",
+          "The strength and conditioning professional working independently",
+          "The team physician, athletic trainer, physical therapist, or a combination of these professionals",
+          "The team nutritionist and sport psychologist"
+        ],
+        "correct": 2,
+        "rationale": "Section 22.4 states that it is the responsibility of the team physician, athletic trainer, physical therapist, or a combination of these professionals to establish progression guidelines based on range of motion, strength, or activity."
+      },
+      {
+        "id": 4,
+        "q": "What is the primary treatment goal during the inflammatory response phase of tissue healing?",
+        "opts": [
+          "Maximize hypertrophy of Type I collagen fibers through heavy eccentric loading",
+          "Prevent disruption of new tissue and maximize protection of injured structures",
+          "Restore sport-specific running velocity using high-intensity plyometrics",
+          "Eliminate all inflammatory cells immediately so repair can be bypassed"
+        ],
+        "correct": 1,
+        "rationale": "The primary goal during the inflammatory response phase is to prevent disruption of new tissue (maximal protection of injured structures), preventing prolonged inflammation and disruption of new blood vessel and collagen production."
+      },
+      {
+        "id": 5,
+        "q": "Which physical agents (modalities) are listed in Section 22.4 as primary treatment options during the inflammatory response phase to minimize tissue damage and decrease acute pain?",
+        "opts": [
+          "Ice, compression, elevation, and electrical stimulation",
+          "Heat packs, deep tissue massage, and maximal-effort isokinetics",
+          "High-load eccentric resistance and mini-trampoline balance drills",
+          "Foam rolling, static stretching, and sprint interval training"
+        ],
+        "correct": 0,
+        "rationale": "Relative rest and physical agents including ice, compression, elevation, and electrical stimulation are primary treatment options during the inflammatory response phase to minimize tissue damage and decrease acute pain (though efficacy results have been mixed)."
+      },
+      {
+        "id": 6,
+        "q": "If movement of an injured limb is not contraindicated during the inflammatory response phase, which exercises are permissible for a knee injury?",
+        "opts": [
+          "Frontal-plane valgus cutting drills at full speed",
+          "Isolated hip abduction and rotation exercises that do not stress the knee",
+          "Maximal-load leg extensions and plyometric depth jumps",
+          "Unilateral weighted squats on a balance board"
+        ],
+        "correct": 1,
+        "rationale": "When movement of the injured limb is not contraindicated, isolated exercises targeting areas proximal and distal to the injured area (such as hip abduction and rotation exercises following a knee injury) are permissible provided they do not stress the injured area."
+      },
+      {
+        "id": 7,
+        "q": "Following a glenohumeral joint injury, which proximal exercise example is permissible during the inflammatory response phase if it does not stress the injured area?",
+        "opts": [
+          "Heavy barbell bench press",
+          "Scapula stabilizing exercises",
+          "Overhead plyometric medicine ball throws",
+          "Maximal-effort behind-the-neck presses"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.4 specifically cites scapula stabilizing exercises following a glenohumeral joint injury as an example of permissible isolated proximal exercises, provided movement of the injured limb is not contraindicated and does not stress the injury site."
+      },
+      {
+        "id": 8,
+        "q": "Why is controlled therapeutic stress necessary during tissue healing despite the rule not to overstress healing tissue?",
+        "opts": [
+          "It completely prevents the inflammatory response from occurring",
+          "It optimizes collagen matrix formation without damaging new structures",
+          "It replaces the need for cardiorespiratory conditioning",
+          "It allows the athlete to skip the fibroblastic repair phase"
+        ],
+        "correct": 1,
+        "rationale": "Controlled therapeutic stress is necessary to optimize collagen matrix formation, whereas too much stress can damage new structures and significantly slow the athlete's return to competition."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately reflect the two foundational prefaces to injury rehabilitation treatment? (Select all that apply)",
+        "opts": [
+          "Healing tissue must not be overstressed during rehabilitation",
+          "Controlled therapeutic stress is necessary to optimize collagen matrix formation",
+          "An exercise load appropriate for a professional basketball center is also appropriate for an amateur cross-country runner",
+          "The athlete must meet specific objectives (ROM, strength, or activity) to progress between phases",
+          "Each athlete progresses at an identical, fixed timeline regardless of individual response"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Healing tissue must not be overstressed, controlled therapeutic stress optimizes collagen matrix formation, and athletes must meet specific criteria-based objectives to progress. Load must be tailored to athlete type (a basketball center's load may overload a cross-country runner), and each athlete progresses uniquely."
+      },
+      {
+        "id": 2,
+        "q": "During the inflammatory response phase, which training strategies are appropriate once maximal protection of the injured structures is ensured? (Select all that apply)",
+        "opts": [
+          "General aerobic and anaerobic training that does not stress the injury",
+          "Resistance training of the uninjured extremities",
+          "Direct heavy resistance exercise of the injured tissue",
+          "Upper-extremity exercises for an athlete with a lower-extremity injury",
+          "Single-leg exercises performed with the uninvolved limb"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3,
+          4
+        ],
+        "rationale": "During the inflammatory response phase, exercise directly involving or stressing the injured area is not recommended. Instead, maintaining musculoskeletal and cardiorespiratory health via general aerobic/anaerobic training, resistance training of uninjured extremities, upper-body work for lower-body injuries, and single-leg work on the uninvolved limb is appropriate."
+      },
+      {
+        "id": 3,
+        "q": "Which modalities are cited in Section 22.4 as primary treatment options during the inflammatory response phase? (Select all that apply)",
+        "opts": [
+          "Ice",
+          "Compression",
+          "Elevation",
+          "Electrical stimulation",
+          "Maximal velocity plyometrics"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 22.4 identifies relative rest and physical agents including ice, compression, elevation, and electrical stimulation as primary treatment options during the inflammatory response phase."
+      },
+      {
+        "id": 4,
+        "q": "Which considerations must guide load selection during tissue healing? (Select all that apply)",
+        "opts": [
+          "Phase of healing",
+          "Athlete type",
+          "Plane of movement",
+          "Ignoring proximal and distal musculature until full recovery"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Choosing an optimal load requires considering the phase of healing, athlete type, and plane of movement. Proximal and distal musculature should be trained when not contraindicated and non-stressful to the injury."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An exercise that provides too little tissue loading during the maturation–remodeling phase may provide too much loading during the inflammatory response phase.",
+        "ans": true,
+        "feedback": "True. Tissue tolerance depends on the phase of healing; newly damaged tissue in the inflammatory response phase cannot tolerate loads that would be subthreshold during later remodeling."
+      },
+      {
+        "id": 2,
+        "q": "During the inflammatory response phase, exercise directly involving and stressing the injured area is recommended to accelerate blood vessel formation.",
+        "ans": false,
+        "feedback": "False. Passive rest of the injured area is initially necessary to protect damaged tissue from additional injury; exercise directly involving or stressing the injured area is not recommended during this phase."
+      },
+      {
+        "id": 3,
+        "q": "Research on the efficacy of ice, compression, elevation, and electrical stimulation during the inflammatory response phase has shown mixed results.",
+        "ans": true,
+        "feedback": "True. Section 22.4 explicitly notes that although these modalities are primary treatment options to minimize tissue damage and decrease acute pain, results on their efficacy have been mixed."
+      },
+      {
+        "id": 4,
+        "q": "For an athlete with an acute medial collateral ligament (MCL) injury, frontal-plane valgus movements should be avoided during early healing phases and included in some form during later phases.",
+        "ans": true,
+        "feedback": "True. Because the MCL experiences peak stress under frontal-plane valgus loading during terminal knee extension, such movements are avoided early and gradually reintroduced in later phases."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During tissue healing, **controlled therapeutic stress** is necessary to optimize **collagen matrix** formation without damaging new structures.",
+        "targets": [
+          "controlled therapeutic stress",
+          "collagen matrix"
+        ],
+        "optionsBank": [
+          "controlled therapeutic stress",
+          "collagen matrix",
+          "maximal overload",
+          "adipose tissue",
+          "passive immobilization"
+        ],
+        "hint": "Think about the balance between too much and too little mechanical loading and the structural protein network being formed."
+      },
+      {
+        "id": 2,
+        "statement": "Because the **medial collateral ligament** is subjected to the greatest stress under **valgus stress** in the frontal plane during terminal knee extension, frontal-plane movements are avoided in early healing phases.",
+        "targets": [
+          "medial collateral ligament",
+          "valgus stress"
+        ],
+        "optionsBank": [
+          "medial collateral ligament",
+          "valgus stress",
+          "anterior cruciate ligament",
+          "varus stress",
+          "patellar tendon"
+        ],
+        "hint": "Recall the knee ligament stressed by medial-opening frontal-plane loading."
+      },
+      {
+        "id": 3,
+        "statement": "During the inflammatory response phase, **maximal protection** of the injured structures is the primary goal, while **uninjured extremities** can undergo resistance training.",
+        "targets": [
+          "maximal protection",
+          "uninjured extremities"
+        ],
+        "optionsBank": [
+          "maximal protection",
+          "uninjured extremities",
+          "maximal hypertrophy",
+          "injured ligaments",
+          "ballistic plyometrics"
+        ],
+        "hint": "Focus on safeguarding the acute injury site while maintaining fitness elsewhere."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An intercollegiate soccer midfielder is 48 hours post-acute Grade II right MCL sprain (inflammatory response phase). How should the strength and conditioning professional structure training while respecting tissue protection?",
+        "model": "First, consult the athletic trainer or team physician regarding specific indications and contraindications. Because maximal protection of the injured knee is the primary goal, avoid any exercise directly involving or stressing the injured area—especially frontal-plane valgus loading during terminal knee extension. Maintain systemic musculoskeletal and cardiorespiratory fitness through upper-extremity resistance training, single-leg exercises with the uninvolved left limb, and non-stressful aerobic/anaerobic conditioning. If not contraindicated and non-stressful to the knee, isolated proximal hip abduction and rotation exercises may also be permissible.",
+        "criteria": [
+          "Consults athletic trainer/physician for indications and contraindications.",
+          "Avoids direct stress on the injured knee and specifically frontal-plane valgus loading.",
+          "Prescribes upper-extremity, uninvolved-limb, and cardiorespiratory maintenance training.",
+          "Notes permissible proximal hip abduction/rotation work only if non-stressful and not contraindicated."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why choosing an exercise load during rehabilitation cannot rely on a one-size-fits-all prescription, referencing the three factors outlined in Section 22.4.",
+        "model": "Optimal loading must provide controlled therapeutic stress—neither too much (which damages new structures and delays return) nor too little (which fails to optimize collagen matrix formation). To achieve this balance, the practitioner must consider: (1) the phase of healing, because a load that is insufficient during maturation–remodeling may overstress tissue during the inflammatory phase; (2) athlete type, because a load that under-stimulates a professional basketball center could overload an amateur cross-country runner; and (3) plane of movement, such as avoiding frontal-plane valgus stress early in an MCL injury before reintroducing it later.",
+        "criteria": [
+          "Explains the balance of controlled therapeutic stress (neither too much nor too little).",
+          "Identifies phase of healing with a phase-based loading contrast.",
+          "Identifies athlete type using individual capacity differences.",
+          "Identifies plane of movement and tissue-specific directional stress."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "How long can repair of the weakened injury site take during the fibroblastic repair phase when the proper amount of restorative stress is applied?",
+        "opts": [
+          "Up to 48 hours",
+          "Up to 8 weeks (or longer if too much or too little stress is applied)",
+          "Exactly 6 months",
+          "At least 2 years"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.4 states that repair of the weakened injury site can take up to eight weeks if the proper amount of restorative stress is applied, or longer if too much or too little stress is applied."
+      },
+      {
+        "id": 2,
+        "q": "What is the consequence of too little activity during the fibroblastic repair phase?",
+        "opts": [
+          "Newly formed collagen fibers will not optimally align and may form adhesions, preventing full motion",
+          "Type I collagen will immediately hypertrophy beyond pre-injury strength",
+          "The inflammatory response phase will restart indefinitely",
+          "Isokinetic velocity will increase automatically"
+        ],
+        "correct": 0,
+        "rationale": "While excessive load disrupts weak new collagen fibers, too little activity is also deleterious because newly formed fibers will not optimally align and may form adhesions, thereby preventing full motion."
+      },
+      {
+        "id": 3,
+        "q": "Which therapeutic modalities are continued during the fibroblastic repair phase to promote collagen synthesis, support new tissue formation, and manage pain?",
+        "opts": [
+          "Ultrasound, electrical stimulation, and ice",
+          "Maximal-effort sprinting and depth jumps",
+          "High-load barbell squats and valgus cutting",
+          "Complete cast immobilization without modalities"
+        ],
+        "correct": 0,
+        "rationale": "During the fibroblastic repair phase, ultrasound, electrical stimulation, and ice are continued in order to support and hasten new tissue formation and manage pain."
+      },
+      {
+        "id": 4,
+        "q": "What is a primary limitation of submaximal isometric exercise during the fibroblastic repair phase?",
+        "opts": [
+          "It always disrupts newly formed collagen fibers",
+          "Strength gains are joint-angle specific, occurring only at the angles used",
+          "It requires specialized constant-velocity isokinetic dynamometers",
+          "It can only be performed in an open kinetic chain"
+        ],
+        "correct": 1,
+        "rationale": "Submaximal isometric exercise maintains neuromuscular function and improves strength at low intensity without disrupting new collagen, but isometric strengthening is joint-angle specific—strength gains occur only at the angles used, so multi-angle isometrics may be needed."
+      },
+      {
+        "id": 5,
+        "q": "Why is isokinetic exercise (e.g., 60°/s or 120°/s) limited in real-world athletic application?",
+        "opts": [
+          "Sport is not performed at a single consistent speed, and most isokinetic equipment allows single-joint exercise only",
+          "It cannot be used for concentric muscle actions",
+          "It produces zero mechanical resistance at any joint angle",
+          "It is only effective for improving aerobic endurance"
+        ],
+        "correct": 0,
+        "rationale": "Isokinetic equipment provides resistance at a given constant speed (e.g., 60°/s or 120°/s). Because sport is not performed at a single consistent speed and most isokinetic equipment allows single-joint exercise only, its functional real-world transfer is limited."
+      },
+      {
+        "id": 6,
+        "q": "How does eccentric isotonic exercise compare to concentric isotonic exercise in terms of force production and energy expenditure?",
+        "opts": [
+          "Eccentric exercise allows greater force production and requires less energy expenditure",
+          "Eccentric exercise produces less force and requires greater energy expenditure",
+          "Both produce identical force and require identical energy expenditure",
+          "Eccentric exercise cannot be performed with dumbbells or barbells"
+        ],
+        "correct": 0,
+        "rationale": "Section 22.4 states that eccentric exercise allows for greater force production and requires less energy expenditure compared to concentric exercise."
+      },
+      {
+        "id": 7,
+        "q": "What is the definition of neuromuscular control in Section 22.4?",
+        "opts": [
+          "The maximal force a muscle can produce at a single joint angle",
+          "The ability of muscles to respond to afferent sensory information to maintain joint stability",
+          "The constant angular velocity produced by an isokinetic machine",
+          "The voluntary suppression of all proprioceptive reflexes during movement"
+        ],
+        "correct": 1,
+        "rationale": "Neuromuscular control is defined as the ability of muscles to respond to afferent sensory information (proprioception) to maintain joint stability."
+      },
+      {
+        "id": 8,
+        "q": "Which three variables can be manipulated in a controlled environment to improve neuromuscular control following injury?",
+        "opts": [
+          "Surface stability, vision, and speed",
+          "Body mass, chronological age, and skinfold thickness",
+          "Ultrasound frequency, ice duration, and compression wrap tension",
+          "1RM load, rest interval, and lactate threshold"
+        ],
+        "correct": 0,
+        "rationale": "Exercises to improve neuromuscular control following injury can be manipulated through alterations in surface stability (e.g., mini-trampolines, balance boards, stability balls), vision (eyes closed), and speed (increasing movement velocity)."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe treatment goals during the fibroblastic repair phase? (Select all that apply)",
+        "opts": [
+          "Prevent excessive muscle atrophy and joint deterioration of the injured area",
+          "Avoid active resistive exercise involving the damaged tissue to protect weak new collagen",
+          "Introduce early protected motion to hasten optimal collagen alignment and prevent adhesions",
+          "Maintain muscular and cardiorespiratory function in uninjured areas of the body",
+          "Immediately initiate maximal-velocity sprinting on hard surfaces"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The fibroblastic repair phase balances preventing atrophy and joint deterioration with protecting weak new collagen fibers. Active resistive exercise of the damaged tissue is avoided, early protected motion prevents adhesions and aligns fibers, and uninjured areas maintain muscular and cardiorespiratory function."
+      },
+      {
+        "id": 2,
+        "q": "Which forms of resistance are classified under isotonic exercise in Section 22.4? (Select all that apply)",
+        "opts": [
+          "Gravity (bodyweight exercises without equipment)",
+          "Dumbbells",
+          "Barbells",
+          "Weight stack machines",
+          "Constant-velocity isokinetic dynamometers"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Isotonic exercise uses constant external resistance, including gravity, dumbbells, barbells, and weight stack machines. Isokinetic equipment provides constant-speed accommodating resistance and is a separate category."
+      },
+      {
+        "id": 3,
+        "q": "Which anatomical structures contain sensory receptors that generate proprioceptive afferent information? (Select all that apply)",
+        "opts": [
+          "Skin",
+          "Muscles",
+          "Tendons",
+          "Ligaments and joint capsule",
+          "Cortical bone marrow exclusively"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Proprioception occurs in response to stimulation of sensory receptors in skin, muscles, tendons, ligaments, and the joint capsule, contributing to conscious and unconscious efferent control of posture, balance, stability, and position sense."
+      },
+      {
+        "id": 4,
+        "q": "Which equipment examples are used to create unstable surfaces for neuromuscular control training during rehabilitation? (Select all that apply)",
+        "opts": [
+          "Mini-trampolines",
+          "Balance boards",
+          "Stability balls",
+          "Leg extension weight stacks"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Mini-trampolines, balance boards, and stability balls are specifically cited as tools to create unstable surfaces for upper- and lower-extremity neuromuscular control training (e.g., squats and push-ups on uneven surfaces)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During the fibroblastic repair phase, early protected motion hastens the optimal alignment of collagen fibers and promotes improved tissue mobility.",
+        "ans": true,
+        "feedback": "True. Early protected motion provides low-load stress that guides collagen alignment and prevents adhesions that would otherwise restrict joint motion."
+      },
+      {
+        "id": 2,
+        "q": "In isotonic exercise, the internal force required to move a constant external resistance remains identical throughout every degree of the range of motion.",
+        "ans": false,
+        "feedback": "False. While external resistance is constant in isotonic exercise, the amount of force required to move the resistance varies depending primarily on joint angle and the length of each agonist muscle."
+      },
+      {
+        "id": 3,
+        "q": "Performing balance exercises with the eyes closed removes visual input to further challenge proprioception and neuromuscular control.",
+        "ans": true,
+        "feedback": "True. Removing visual input by closing the eyes forces greater reliance on somatosensory proprioceptive receptors to maintain posture and joint stability."
+      },
+      {
+        "id": 4,
+        "q": "After an injury, neuromuscular control is typically preserved at normal baseline levels even when strength and flexibility are impaired.",
+        "ans": false,
+        "feedback": "False. Section 22.4 explicitly states that after an injury, neuromuscular control, like strength and flexibility, is usually impaired."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During the fibroblastic repair phase, too little activity can cause newly formed collagen fibers to form **adhesions**, whereas **early protected motion** hastens optimal fiber alignment.",
+        "targets": [
+          "adhesions",
+          "early protected motion"
+        ],
+        "optionsBank": [
+          "adhesions",
+          "early protected motion",
+          "neovascularization",
+          "maximal plyometrics",
+          "complete immobilization"
+        ],
+        "hint": "Think about what restricts joint motion when tissue is under-stimulated and the low-load strategy that prevents it."
+      },
+      {
+        "id": 2,
+        "statement": "Because **isometric exercise** produces strength gains that are **joint-angle specific**, athletes may need to perform contractions at multiple angles when indicated.",
+        "targets": [
+          "isometric exercise",
+          "joint-angle specific"
+        ],
+        "optionsBank": [
+          "isometric exercise",
+          "joint-angle specific",
+          "isokinetic exercise",
+          "velocity specific",
+          "ballistic stretching"
+        ],
+        "hint": "Recall the static contraction mode whose strength adaptations do not transfer widely across other joint angles."
+      },
+      {
+        "id": 3,
+        "statement": "**Neuromuscular control** is the ability of muscles to respond to afferent sensory information, known as **proprioception**, to maintain joint stability.",
+        "targets": [
+          "Neuromuscular control",
+          "proprioception"
+        ],
+        "optionsBank": [
+          "Neuromuscular control",
+          "proprioception",
+          "Phagocytosis",
+          "catabolism",
+          "hypertrophy"
+        ],
+        "hint": "Connect the motor stability response with the sensory input from skin, muscles, tendons, ligaments, and joint capsules."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare isometric, isokinetic, and isotonic exercise strategies during the fibroblastic repair phase, noting one key clinical advantage and one limitation for each.",
+        "model": "Submaximal isometric exercise maintains neuromuscular function and improves strength at low intensity without disrupting weak new collagen, but its gains are joint-angle specific, requiring multiple angles. Isokinetic exercise provides accommodating resistance at a constant preset speed (e.g., 60°/s or 120°/s) to concentrate on a specific muscle or joint, but sport does not occur at a single constant speed and most machines are single-joint only, limiting functional transfer. Isotonic exercise (concentric and eccentric against gravity, dumbbells, barbells, or machines) allows athlete-controlled movement speed and progressive loading—with eccentric actions yielding greater force at lower energy cost—but internal force varies with joint angle and agonist muscle length, requiring slower speeds for acute injuries.",
+        "criteria": [
+          "Isometric: low-intensity neuromuscular maintenance without collagen disruption; joint-angle specificity limitation.",
+          "Isokinetic: targeted single-joint constant-speed resistance; limited functional transfer to variable-speed sport.",
+          "Isotonic: progressive concentric/eccentric loading (greater eccentric force, lower energy cost); varying force with joint angle/muscle length and speed modulation."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "How can a strength and conditioning professional progressively challenge impaired neuromuscular control during the fibroblastic repair phase using a cross-country runner recovering from an ankle sprain as an example?",
+        "model": "Because neuromuscular control (muscle response to proprioceptive afferent input from skin, muscles, tendons, ligaments, and joint capsule) is impaired after injury, the practitioner can manipulate three variables in a controlled environment: (1) surface stability, progressing from level ground to mini-trampolines, balance boards, or stability balls during exercises like squats; (2) vision, having the athlete perform balance drills with eyes closed to remove visual feedback; and (3) speed, gradually increasing movement velocity as control improves. This prepares the runner to adjust dynamically to uneven terrain.",
+        "criteria": [
+          "Defines neuromuscular control and proprioceptive sensory input.",
+          "Identifies surface stability manipulation with concrete equipment examples.",
+          "Identifies vision manipulation (eyes closed).",
+          "Identifies speed manipulation in a controlled environment."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary treatment goal during the maturation–remodeling phase?",
+        "opts": [
+          "Strict passive rest with zero mechanical loading",
+          "Optimizing tissue function while transitioning to return to play or activity",
+          "Preventing initial edema formation using compression wraps only",
+          "Avoiding all sport-specific movements until two years post-injury"
+        ],
+        "correct": 1,
+        "rationale": "The primary goal during the maturation–remodeling phase is optimizing tissue function while transitioning to return to play or activity through progressive, sport-specific mechanical loading."
+      },
+      {
+        "id": 2,
+        "q": "According to Figure 22.3 (profile of a typical soft tissue injury response), why are athletes tempted to do 'too much too soon' during the maturation–remodeling phase?",
+        "opts": [
+          "Pain levels decrease well before tissue healing is complete",
+          "Tissue strength exceeds 150% of pre-injury levels during repair",
+          "Collagen synthesis stops completely as soon as pain resolves",
+          "Patient-reported outcome forms prohibit objective strength testing"
+        ],
+        "correct": 0,
+        "rationale": "Figure 22.3 illustrates that pain levels (blue line) often decrease well before tissue healing (purple line) is complete, which may lead athletes to inappropriately believe adequate tissue healing has occurred and it is safe to resume full activity."
+      },
+      {
+        "id": 3,
+        "q": "Which set of criteria is typically included in predetermined return-to-play objectives during the maturation–remodeling phase?",
+        "opts": [
+          "Range of motion, strength, functional testing, and patient-reported outcome forms",
+          "Only the athlete's subjective absence of pain at rest",
+          "Chronological weeks elapsed since injury alone",
+          "Skinfold thickness and 12-minute run scores exclusively"
+        ],
+        "correct": 0,
+        "rationale": "Return-to-play decisions should be based on normal tissue healing time frames and criteria-based progression with predetermined objectives, usually including range of motion, strength, functional testing, and patient-reported function using established patient-reported outcome forms."
+      },
+      {
+        "id": 4,
+        "q": "In the sample progression for a sprinter recovering from a hamstring muscle strain, what is the final stage listed in Section 22.4?",
+        "opts": [
+          "Submaximal multi-angle isometrics",
+          "Rapid isotonic strengthening",
+          "Passive ultrasound and ice",
+          "Single-leg hip sled at less than 90° flexion"
+        ],
+        "correct": 1,
+        "rationale": "Section 22.4 outlines a hamstring strain progression for a sprinter moving from hamstring flexibility to eccentric strength, concentric strength, dynamic stretching, and finally to rapid isotonic strengthening."
+      },
+      {
+        "id": 5,
+        "q": "Which statement best defines a closed kinetic chain (CKC) exercise?",
+        "opts": [
+          "An exercise in which the terminal joint is free to move without resistance",
+          "An exercise involving two or more sequential joints in which the terminal joint meets considerable resistance restraining free motion",
+          "Any single-joint exercise performed on an isokinetic dynamometer",
+          "Any upper-extremity exercise performed with dumbbells while seated"
+        ],
+        "correct": 1,
+        "rationale": "A closed kinetic chain exercise involves the collective effort of two or more sequential joints in which the terminal joint meets with considerable resistance that prohibits or restrains its free motion (i.e., the distal joint segment is stationary, as in a squat)."
+      },
+      {
+        "id": 6,
+        "q": "Which exercise is an example of an open kinetic chain (OKC) exercise that allows greater concentration on an isolated joint or muscle?",
+        "opts": [
+          "Barbell back squat",
+          "Leg (knee) extension exercise",
+          "Closed-chain push-up",
+          "Stance-phase ground contact during sprinting"
+        ],
+        "correct": 1,
+        "rationale": "An open kinetic chain exercise uses successively arranged joints in which the terminal joint is free to move. The leg (knee) extension exercise allows the feet and lower legs to move freely, concentrating on the quadriceps at the knee joint."
+      },
+      {
+        "id": 7,
+        "q": "How do closed and open kinetic chain movements occur during sprinting?",
+        "opts": [
+          "Sprinting is exclusively a closed kinetic chain activity",
+          "Sprinting is exclusively an open kinetic chain activity",
+          "Both occur simultaneously: the ground-contact leg is closed kinetic chain while the airborne leg is open kinetic chain",
+          "Neither kinetic chain applies to linear running"
+        ],
+        "correct": 2,
+        "rationale": "Most activities involve both closed and open kinetic chain movements. In sprinting, while one lower extremity is on the ground (closed kinetic chain), the other is in the air (open kinetic chain), meaning both types occur simultaneously."
+      },
+      {
+        "id": 8,
+        "q": "What are two primary advantages of closed kinetic chain exercises cited in Section 22.4?",
+        "opts": [
+          "Complete elimination of joint compression and isolation of a single muscle",
+          "Increased joint stability and functional movement patterns where joints work in concert",
+          "Constant angular velocity and zero requirement for neuromuscular control",
+          "Total avoidance of hip and ankle musculature during lower-body lifts"
+        ],
+        "correct": 1,
+        "rationale": "Closed kinetic chain exercises have several advantages, including increased joint stability and functional movement patterns, because during sport activity joints work in concert with adjacent joints and surrounding musculature."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which examples of functionally specific training are highlighted in the maturation–remodeling phase? (Select all that apply)",
+        "opts": [
+          "Joint angle–specific strengthening",
+          "Velocity-specific muscle activity",
+          "Closed kinetic chain exercises",
+          "Exercises designed to further enhance neuromuscular control",
+          "Complete passive rest of the recovering limb"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Examples of functionally specific training during maturation–remodeling include joint angle–specific strengthening, velocity-specific muscle activity, closed kinetic chain exercises, and exercises that further enhance neuromuscular control."
+      },
+      {
+        "id": 2,
+        "q": "Which components are included in predetermined criteria-based return-to-play objectives? (Select all that apply)",
+        "opts": [
+          "Range of motion measures",
+          "Strength measures",
+          "Functional testing",
+          "Established patient-reported outcome forms",
+          "Disregarding tissue healing time frames once pain disappears"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Criteria-based return-to-play progression combines normal tissue healing time frames with predetermined objectives: range of motion, strength, functional testing, and patient-reported function using established patient-reported outcome forms."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately contrast the squat and the leg (knee) extension exercises in Section 22.4? (Select all that apply)",
+        "opts": [
+          "The squat is a closed kinetic chain exercise with the feet fixed to the floor",
+          "The leg extension is an open kinetic chain exercise where the feet and lower legs move freely",
+          "The leg extension allows greater concentration on the quadriceps at the knee joint",
+          "The squat relies on muscle activity at the hip and ankle joints in addition to the knee",
+          "Closed kinetic chain exercises exist only for the lower extremity"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The squat (CKC) fixes the feet to the floor and engages the hip, knee, and ankle, whereas the leg extension (OKC) lets the lower leg move freely to isolate the quadriceps. Closed kinetic chain upper-extremity exercises also exist (Figure 22.5b)."
+      },
+      {
+        "id": 4,
+        "q": "Which exercises are cited as examples of velocity-specific exercise during later rehabilitation? (Select all that apply)",
+        "opts": [
+          "Manually resisted strengthening",
+          "Plyometric training",
+          "Speed training",
+          "Low-load static immobilization"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 22.4 explicitly identifies manually resisted strengthening, plyometric training, and speed training as examples of velocity-specific exercise."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Progressive tissue loading during the maturation–remodeling phase promotes improved collagen fiber alignment and fiber hypertrophy.",
+        "ans": true,
+        "feedback": "True. Progressive mechanical loading stimulates the newly formed collagen fibers to hypertrophy and align along the lines of stress."
+      },
+      {
+        "id": 2,
+        "q": "In a typical soft tissue injury response, complete tissue healing usually occurs before pain levels decrease.",
+        "ans": false,
+        "feedback": "False. As shown in Figure 22.3, pain levels often decrease well before tissue healing is complete, which can tempt athletes to resume full activity prematurely."
+      },
+      {
+        "id": 3,
+        "q": "Closed kinetic chain exercises exist for the upper extremity as well as the lower extremity.",
+        "ans": true,
+        "feedback": "True. Section 22.4 notes that although closed kinetic chain exercises are commonly viewed as lower-extremity exercises, closed-chain upper-extremity exercises exist as well (Figure 22.5b)."
+      },
+      {
+        "id": 4,
+        "q": "Open kinetic chain exercises are never appropriate during athletic rehabilitation.",
+        "ans": false,
+        "feedback": "False. Because most sport activities combine both closed and open kinetic chain movements (such as sprinting), and OKC exercises allow isolated strengthening of specific joints or muscles, OKC exercises can be an equally appropriate choice in certain situations."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Because **pain levels** often decrease well before **tissue healing** is complete, athletes may be tempted to do 'too much too soon' during the maturation–remodeling phase.",
+        "targets": [
+          "pain levels",
+          "tissue healing"
+        ],
+        "optionsBank": [
+          "pain levels",
+          "tissue healing",
+          "blood pressure",
+          "glycogen synthesis",
+          "joint laxity"
+        ],
+        "hint": "Refer to the divergence between the blue and purple lines in Figure 22.3."
+      },
+      {
+        "id": 2,
+        "statement": "In a **closed kinetic chain** exercise, the terminal joint meets considerable resistance restraining free motion, whereas in an **open kinetic chain** exercise the terminal joint is free to move.",
+        "targets": [
+          "closed kinetic chain",
+          "open kinetic chain"
+        ],
+        "optionsBank": [
+          "closed kinetic chain",
+          "open kinetic chain",
+          "isokinetic chain",
+          "isometric loop",
+          "static reflex"
+        ],
+        "hint": "Distinguish fixed-distal-segment multi-joint exercises from free-distal-segment exercises."
+      },
+      {
+        "id": 3,
+        "statement": "For a sprinter recovering from a hamstring strain, progression moves from flexibility to eccentric strength, concentric strength, dynamic stretching, and finally **rapid isotonic** strengthening to match **velocity-specific** sport demands.",
+        "targets": [
+          "rapid isotonic",
+          "velocity-specific"
+        ],
+        "optionsBank": [
+          "rapid isotonic",
+          "velocity-specific",
+          "slow isometric",
+          "joint-angle fixed",
+          "passive modality"
+        ],
+        "hint": "Think about matching the high movement speeds required by sprinting."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Why is relying solely on pain resolution dangerous for return-to-play decisions, and what objective framework should the sports medicine team use instead?",
+        "model": "As illustrated in Figure 22.3, pain levels typically decrease well before biological tissue healing is complete. Relying on pain alone tempts the athlete to do 'too much too soon,' risking re-injury to incompletely remodeled collagen. Instead, return-to-play decisions should be based on normal tissue healing time frames combined with a criteria-based progression using predetermined objectives: range of motion, strength, functional testing, and patient-reported function via established patient-reported outcome forms, supported by clear team communication.",
+        "criteria": [
+          "Explains the lag between pain reduction and complete tissue healing (Figure 22.3).",
+          "Identifies the risk of doing 'too much too soon' / re-injury.",
+          "Lists normal healing time frames and criteria-based progression.",
+          "Includes ROM, strength, functional testing, and patient-reported outcome forms."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare closed kinetic chain (CKC) and open kinetic chain (OKC) exercises using examples from Section 22.4, and explain why both may be appropriate in a rehabilitation program.",
+        "model": "A closed kinetic chain exercise involves two or more sequential joints where the terminal joint meets considerable resistance restraining free motion (e.g., a squat with feet fixed to the floor, or upper-extremity closed-chain drills). CKC exercises enhance joint stability and functional multi-joint coordination (engaging hip, knee, and ankle in a squat). An open kinetic chain exercise uses successively arranged joints where the terminal joint is free to move (e.g., leg/knee extension), allowing isolated concentration on a specific joint or muscle such as the quadriceps. Both are valuable because most sport activities—like sprinting, where the stance leg is CKC and the swing leg is OKC—combine both chains simultaneously, and targeted isolation is sometimes clinically needed.",
+        "criteria": [
+          "Defines CKC accurately with an example (squat or upper-extremity CKC) and advantages (stability, multi-joint function).",
+          "Defines OKC accurately with an example (leg extension) and advantage (isolated muscle/joint focus).",
+          "Explains that sport movements like sprinting combine both CKC and OKC simultaneously."
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to the Rehabilitation and Reconditioning Goals and Strategies summary, which exercise option is prescribed for the injured area during the inflammatory response phase?",
+        "opts": [
+          "Submaximal isometric exercise",
+          "No active exercise for the injured area",
+          "Closed kinetic chain squats",
+          "Velocity-specific plyometrics"
+        ],
+        "correct": 1,
+        "rationale": "The summary explicitly states 'No active exercise for the injured area' during the inflammatory response phase; treatment focuses on relative rest, passive modalities, and maintaining uninjured systems."
+      },
+      {
+        "id": 2,
+        "q": "Which two overarching goals define the fibroblastic repair phase in the summary guidelines?",
+        "opts": [
+          "Prevent excessive muscle atrophy and joint deterioration of the injured area, and maintain neuromusculoskeletal and cardiorespiratory function",
+          "Apply maximal frontal-plane valgus stress and omit all modalities",
+          "Achieve complete return to unrestricted competition and cease balance training",
+          "Eliminate all collagen synthesis and induce tissue catabolism"
+        ],
+        "correct": 0,
+        "rationale": "The summary lists two core goals for the fibroblastic repair phase: (1) prevention of excessive muscle atrophy and joint deterioration of the injured area, and (2) maintenance of function of the neuromusculoskeletal and cardiorespiratory systems."
+      },
+      {
+        "id": 3,
+        "q": "Which combination of exercise options belongs specifically to the fibroblastic repair phase summary?",
+        "opts": [
+          "Submaximal isometric, isokinetic, and isotonic exercise; balance and proprioceptive training activities",
+          "No active exercise for any body part",
+          "High-velocity sprinting and maximal-effort depth jumps",
+          "Return-to-play tournament peaking exclusively"
+        ],
+        "correct": 0,
+        "rationale": "For the fibroblastic repair phase, the summary lists submaximal isometric, isokinetic, and isotonic exercise alongside balance and proprioceptive training activities."
+      },
+      {
+        "id": 4,
+        "q": "What is the primary tissue-level goal of the maturation–remodeling phase in the summary guidelines?",
+        "opts": [
+          "Prevention of new tissue disruption via complete immobilization",
+          "Optimization of tissue function",
+          "Suppression of macrophage phagocytosis",
+          "Induction of acute edema"
+        ],
+        "correct": 1,
+        "rationale": "The summary identifies 'Optimization of tissue function' and 'Progressive loading of the neuromusculoskeletal and cardiorespiratory systems as indicated' as the goals of the maturation–remodeling phase."
+      },
+      {
+        "id": 5,
+        "q": "Which exercise options are listed in the summary for the maturation–remodeling phase?",
+        "opts": [
+          "Joint angle–specific strengthening, velocity-specific muscle activity, closed and open kinetic chain exercises, and proprioceptive training activities",
+          "Relative rest and passive modalities only",
+          "Complete avoidance of progressive loading",
+          "Upper-extremity exercises only, regardless of injury site"
+        ],
+        "correct": 0,
+        "rationale": "The maturation–remodeling phase summary lists joint angle–specific strengthening, velocity-specific muscle activity, closed and open kinetic chain exercises, and proprioceptive training activities."
+      },
+      {
+        "id": 6,
+        "q": "Which system's function must be maintained across ALL three phases of rehabilitation and reconditioning?",
+        "opts": [
+          "The cardiorespiratory system and surrounding/uninjured neuromusculoskeletal systems",
+          "Only the injured ligament or tendon",
+          "Only the upper-extremity musculature",
+          "None—all systemic training is suspended until remodeling ends"
+        ],
+        "correct": 0,
+        "rationale": "Across all three phases, the summary emphasizes maintaining (and in remodeling, progressively loading) the function of the cardiorespiratory and neuromusculoskeletal systems."
+      },
+      {
+        "id": 7,
+        "q": "What caveat introduces the Rehabilitation and Reconditioning Goals and Strategies summary?",
+        "opts": [
+          "All athletes must follow the exact same fixed-day protocol",
+          "Although general goals and approaches are listed, rehabilitation and reconditioning programs must be individualized",
+          "Only professional athletes require phase-based progression",
+          "Modalities replace the need for progressive exercise"
+        ],
+        "correct": 1,
+        "rationale": "The summary explicitly begins by stating: 'Although rehabilitation and reconditioning programs must be individualized, the following are lists of general goals and approaches for each phase.'"
+      },
+      {
+        "id": 8,
+        "q": "How does proprioceptive training differ between the fibroblastic repair phase and the maturation–remodeling phase?",
+        "opts": [
+          "It is introduced as balance and proprioceptive training in the repair phase and continued/progressed as appropriate in the maturation–remodeling phase",
+          "It is prohibited during repair and only begins after return to competition",
+          "It is performed only during the inflammatory response phase",
+          "It is discontinued once open kinetic chain exercises begin"
+        ],
+        "correct": 0,
+        "rationale": "Balance and proprioceptive training activities are introduced during the fibroblastic repair phase and continued and progressed as appropriate during the maturation–remodeling phase."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which strategies are listed for the inflammatory response phase in the Section 22.4 summary? (Select all that apply)",
+        "opts": [
+          "Prevention of new tissue disruption and prolonged inflammation using relative rest and passive modalities",
+          "Maintenance of function of the cardiorespiratory and surrounding neuromusculoskeletal systems",
+          "No active exercise for the injured area",
+          "Joint angle–specific high-velocity strengthening of the injured area"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The inflammatory response phase summary includes preventing new tissue disruption/prolonged inflammation via relative rest and passive modalities, maintaining cardiorespiratory and surrounding neuromusculoskeletal function, and no active exercise for the injured area."
+      },
+      {
+        "id": 2,
+        "q": "Which exercise options are listed for the maturation–remodeling phase in the summary? (Select all that apply)",
+        "opts": [
+          "Joint angle–specific strengthening",
+          "Velocity-specific muscle activity",
+          "Closed and open kinetic chain exercises",
+          "Proprioceptive training activities",
+          "Total cessation of progressive loading"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four options (joint angle–specific strengthening, velocity-specific muscle activity, closed and open kinetic chain exercises, and proprioceptive training activities) are listed under the maturation–remodeling phase."
+      },
+      {
+        "id": 3,
+        "q": "Which principles apply across the three-phase summary framework? (Select all that apply)",
+        "opts": [
+          "Programs must be individualized despite general phase guidelines",
+          "Cardiorespiratory and neuromusculoskeletal systems are maintained or progressively loaded in every phase",
+          "Active loading of the injured area progresses from none (inflammation) to submaximal controlled work (repair) to progressive sport-specific loading (remodeling)",
+          "Pain elimination is the sole criterion for advancing phases"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Programs must be individualized, systemic fitness is preserved/progressed throughout, and mechanical stress on the injured site advances progressively across phases. Pain elimination alone is never sufficient."
+      },
+      {
+        "id": 4,
+        "q": "Which exercise types are included under the fibroblastic repair phase summary? (Select all that apply)",
+        "opts": [
+          "Submaximal isometric exercise",
+          "Isokinetic exercise",
+          "Isotonic exercise",
+          "Balance and proprioceptive training activities",
+          "Full-speed competitive scrimmages"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "The fibroblastic repair phase summary lists submaximal isometric, isokinetic, and isotonic exercise, plus balance and proprioceptive training activities."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In the inflammatory response phase, passive modalities and relative rest are paired with complete cessation of cardiorespiratory training for the entire body.",
+        "ans": false,
+        "feedback": "False. Even in the inflammatory response phase, maintaining function of the cardiorespiratory and surrounding neuromusculoskeletal systems is a core goal using non-stressful training."
+      },
+      {
+        "id": 2,
+        "q": "Rehabilitation and reconditioning programs must be individualized even when using general phase-by-phase goals and strategies.",
+        "ans": true,
+        "feedback": "True. Section 22.4 emphasizes that each athlete responds and progresses uniquely, so general phase guidelines must be individualized."
+      },
+      {
+        "id": 3,
+        "q": "Both closed and open kinetic chain exercises are listed as possible exercise options during the maturation–remodeling phase.",
+        "ans": true,
+        "feedback": "True. The maturation–remodeling phase summary explicitly lists 'Closed and open kinetic chain exercises.'"
+      },
+      {
+        "id": 4,
+        "q": "Submaximal isometric, isokinetic, and isotonic exercises are first listed as possible options for the injured area during the fibroblastic repair phase.",
+        "ans": true,
+        "feedback": "True. No active exercise is recommended for the injured area during the inflammatory phase; submaximal isometric, isokinetic, and isotonic options begin in the fibroblastic repair phase."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During the inflammatory response phase, **relative rest** and passive modalities prevent new tissue disruption, and **no active exercise** is performed for the injured area.",
+        "targets": [
+          "relative rest",
+          "no active exercise"
+        ],
+        "optionsBank": [
+          "relative rest",
+          "no active exercise",
+          "velocity-specific sprinting",
+          "maximal eccentric loading",
+          "closed kinetic chain squats"
+        ],
+        "hint": "Focus on protecting acute tissue while resting the injury site."
+      },
+      {
+        "id": 2,
+        "statement": "During the fibroblastic repair phase, the goals are to prevent excessive **muscle atrophy** and **joint deterioration** while maintaining systemic function.",
+        "targets": [
+          "muscle atrophy",
+          "joint deterioration"
+        ],
+        "optionsBank": [
+          "muscle atrophy",
+          "joint deterioration",
+          "neovascularization",
+          "hypertrophy",
+          "cardiac arrest"
+        ],
+        "hint": "Think about the two structural losses caused by disuse during tissue repair."
+      },
+      {
+        "id": 3,
+        "statement": "During the maturation–remodeling phase, the primary goal is **optimization** of tissue function through **progressive loading** of the neuromusculoskeletal and cardiorespiratory systems.",
+        "targets": [
+          "optimization",
+          "progressive loading"
+        ],
+        "optionsBank": [
+          "optimization",
+          "progressive loading",
+          "immobilization",
+          "detraining",
+          "inflammation"
+        ],
+        "hint": "Recall the final phase's transition toward full return to play."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Summarize how the treatment goals and exercise options for an injured knee progress sequentially across all three phases in the Section 22.4 summary.",
+        "model": "In the inflammatory response phase, the goal is preventing new tissue disruption and prolonged inflammation using relative rest and passive modalities, with no active exercise for the injured knee while maintaining cardiorespiratory and surrounding neuromusculoskeletal function. In the fibroblastic repair phase, the goal shifts to preventing excessive muscle atrophy and joint deterioration while maintaining systemic function, introducing submaximal isometric, isokinetic, and isotonic exercises plus balance and proprioceptive training. In the maturation–remodeling phase, the goal is optimizing tissue function through progressive loading as indicated, incorporating joint angle–specific strengthening, velocity-specific muscle activity, closed and open kinetic chain exercises, and progressed proprioceptive training.",
+        "criteria": [
+          "Accurately states inflammatory phase goals, modalities, and no active exercise for the injured site.",
+          "Accurately states fibroblastic repair goals (prevent atrophy/joint deterioration) and submaximal/proprioceptive options.",
+          "Accurately states maturation–remodeling goal (optimize tissue function) and progressive/specific exercise options."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why does the Section 22.4 summary emphasize maintaining cardiorespiratory and surrounding neuromusculoskeletal function in every phase rather than focusing exclusively on the injured joint?",
+        "model": "Section 22.4 notes that a quick return to function relies on the health of all other body tissues—specifically the power, strength, and endurance of musculoskeletal tissues and the function of the cardiorespiratory system. Maintaining systemic fitness in uninjured extremities and surrounding musculature prevents widespread deconditioning during local tissue protection, allowing the athlete to transition more smoothly and safely back to sport demands once the injured tissue heals.",
+        "criteria": [
+          "Connects rapid return to function with the health of uninjured body tissues.",
+          "Identifies maintenance of musculoskeletal power, strength, endurance, and cardiorespiratory function.",
+          "Explains how systemic maintenance prevents deconditioning and supports safe return to play."
+        ]
+      }
+    ]
+  }
+}

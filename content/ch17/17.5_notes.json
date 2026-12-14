@@ -1,0 +1,57 @@
+[
+  {
+    "index": 1,
+    "heading": "Mechanical Work, Volume-Load, and Rep-Volume",
+    "bullets": [
+      "Load is the weight assigned to a set, while mechanical work equals force multiplied by displacement (distance)",
+      "Volume-load (weight x repetitions summed across a session) reflects mechanical work and metabolic stress better than repetition-volume alone",
+      "System mass volume-load includes athlete plus external mass (e.g., 80 kg athlete + 40 kg jump squat x 4 x 3 = 1,440 kg)",
+      "Dividing volume-load by rep-volume yields average weight per repetition, approximating mechanical and metabolic power output (true intensity)"
+    ],
+    "transcript": "Welcome to Section 17.5 on Step 5 of Resistance Training Program Design: Training Load and Repetitions. Load most simply refers to the amount of weight assigned to an exercise set and is often characterized as the most critical aspect of a resistance training program. To plan training variation and avoid the exhaustion phase of Selye's General Adaptation Syndrome associated with overtraining, we must quantify mechanical work—defined as the product of force and displacement. While lifting a 100-unit barbell 2 vertical distance units for 15 repetitions equals 3,000 concentric mechanical work units, strength and conditioning professionals typically use volume-load, which is 1,500 units here, calculated by multiplying each weight lifted by its repetitions and summing across the session. When the athlete's body mass moves—such as an 80-kilogram athlete performing four sets of three loaded jump squats with 40 kilograms—we use system mass volume-load, totaling 1,440 kilograms. Crucially, volume-load is unaffected by set-and-rep schemes like 15 sets of 1 or 3 sets of 5, whereas dividing volume-load by repetition-volume gives the average weight lifted per repetition, approximating true intensity. Next, let's examine how load relates to the number of repetitions performed."
+  },
+  {
+    "index": 2,
+    "heading": "Load–Repetition Relationship and %1RM Guidelines",
+    "bullets": [
+      "Repetitions are inversely related to load lifted; 1-repetition maximum (1RM) is the heaviest weight lifted once with proper technique",
+      "A repetition maximum (RM) is the most weight lifted with maximal effort for a specified repetition count (e.g., 60 kg for a 10RM back squat)",
+      "Table 17.7 maps %1RM to repetitions (100% = 1 rep), though research shows a curvilinear rather than linear relationship",
+      "%1RM tables are guidelines only: accuracy is highest above 75% 1RM and under 10 reps, varying by training status, muscle size, sets, and machines vs. free weights"
+    ],
+    "transcript": "The number of repetitions an athlete can perform is inversely related to the load lifted: heavier weights allow fewer repetitions. Load is commonly expressed either as a percentage of a 1-repetition maximum, or 1RM—the greatest weight lifted with proper technique for one repetition—or as a repetition maximum, such as a 10RM of 60 kilograms in the back squat, which assumes true maximal effort. Table 17.7 outlines the relationship between %1RM and repetitions, starting at 100% for 1 repetition. However, %1RM–repetition tables should be used only as guidelines rather than rigid prescriptions. Research shows the true relationship is curvilinear rather than linear; resistance-trained athletes often exceed predicted repetitions, especially on lower-body core exercises; multiple sets require load reductions compared with single-set predictions; machine exercises allow more repetitions than free weights; and large muscle areas yield more repetitions than small ones. In fact, Hoeger and colleagues found subjects could perform two to three times more repetitions than predicted. The strongest accuracy occurs above 75% 1RM and below 10 repetitions—yet assigning loads from a tested 1RM remains more accurate than estimating 1RM from submaximal loads. Next, let's review how we test 1RM and multiple-RM loads."
+  },
+  {
+    "index": 3,
+    "heading": "1RM, Multiple-RM, and Goal-Repetition Testing",
+    "bullets": [
+      "Practitioners can directly test 1RM, estimate 1RM from a multiple-RM test (e.g., 10RM), or test multiple-RM at the planned goal repetitions",
+      "Direct 1RM testing suits intermediate or advanced athletes on core exercises with stable technique (avoiding exercises like the bent-over row)",
+      "10RM testing uses half-size load increments (Figure 17.1) over 3–5 sets (Table 17.8: 300 lb 10RM = 400 lb 1RM); power lifts stay at <=5 reps",
+      "Goal-repetition multiple-RM testing eliminates calculations, while assistance exercises should use >=8RM to limit joint and connective tissue stress"
+    ],
+    "transcript": "To gather the data needed to assign training loads, you have three assessment options: directly testing a 1RM, estimating a 1RM from a multiple-RM test, or testing a multiple-RM based on the program's goal repetitions. Direct 1RM testing is reserved for intermediate or advanced resistance-trained athletes with solid technique experience, using core exercises whose large muscle groups handle heavy loads—while avoiding lifts like the bent-over row where weaker lower-back stabilizers fatigue and compromise validity. Using Figure 17.1, relative percentage increments adapt better than fixed absolute jumps across stronger and weaker athletes. When maximal testing isn't warranted, 10RM testing is a safe secondary option using roughly half-size increments over three to five sets, then projecting 1RM via Table 17.8—where a 300-pound 10RM estimates a 400-pound 1RM—or prediction equations, which are most accurate at 10RM or heavier, while power exercises should not exceed five repetitions per set. Finally, multiple-RM testing at goal repetitions skips estimation altogether, keeping assistance exercises at 8RM or lighter to protect joints and connective tissues. Next, let's connect these test results to specific training goals."
+  },
+  {
+    "index": 4,
+    "heading": "Assigning Load and Repetitions by Training Goal",
+    "bullets": [
+      "Needs analysis sets the primary training goal (Figure 17.2), mapped across the RM continuum (Figure 17.3) with blended physiological outcomes",
+      "Table 17.9 links goals to %1RM and reps: strength requires >=85% 1RM for <=6 reps (e.g., 220 lb bench 1RM -> 4 reps at ~90% = ~200 lb)",
+      "Per the force–velocity curve, peak power in non-weightlifting throws/jump squats occurs at 0%–30% 1RM (Smith machine or power rack)",
+      "Heavily loaded weightlifting derivatives use 75%–90% 1RM (80%–90% 1–2 reps single-effort; 75%–85% 3–5 reps multiple-effort; <=5 reps, not true RMs)"
+    ],
+    "transcript": "Once your needs analysis establishes the primary training goal, you can assign loads and repetitions using the RM continuum, %1RM, or goal-repetition testing. As Figure 17.3 illustrates, low-multiple RMs emphasize strength and power, moderate RMs target hypertrophy, and high-multiple RMs develop muscular endurance, though outcomes always blend along the continuum. Using Tables 17.7 and 17.9, if an athlete's bench press 1RM is 220 pounds and the goal is strength, they need at least 85% 1RM for six or fewer repetitions; assigning four repetitions corresponds to roughly 90% 1RM, or 200 pounds, fine-tuned by observing lifting ease. For power training, the force–velocity curve reminds us that 1RM lifts are slow and reduce power output. Non-weightlifting power drills like bench press throws or jump squats peak at 0% to 30% 1RM—often using a Smith machine or power rack for safety—whereas weightlifting movements like the snatch and clean use 75% to 90% 1RM, increasing power output by 5% to 10% below 1RM and up to twofold at 90% 1RM in squats and deadlifts. Single-effort events use 80% to 90% for 1 to 2 reps, while multiple-effort sports use 75% to 85% for 3 to 5 reps—never true RMs, since technique degrades before muscular failure. Next, let's examine load variation and progression."
+  },
+  {
+    "index": 5,
+    "heading": "Training Load Variation and the 2-for-2 Rule",
+    "bullets": [
+      "Lifting maximal RMs every session risks overtraining; vary %1RM across the week on power and other core exercises",
+      "In a 3-day strength schedule, Monday is heavy (full RM), Wednesday is light (80% of Monday), and Friday is medium (90% of Monday) at equal reps",
+      "Under the conservative 2-for-2 rule, add weight next session if the athlete completes >=2 extra reps on the last set for two consecutive workouts",
+      "Use Table 17.10 by strength level and body area—or relative increases of 2.5% to 10%—to scale load progression safely"
+    ],
+    "transcript": "To close Section 17.5, let's look at how we vary and progress training loads over time. Even experienced athletes cannot tolerate lifting full repetition maximums on every set of every workout without risking overtraining. To manage physiological stress while maintaining frequency and volume, coaches vary %1RM loads on power and other core exercises across the week. In a three-day strength program, Monday serves as the heavy day with full repetition maximums, Wednesday becomes a light day at 80% of Monday's loads, and Friday serves as a medium day at 90% of Monday's loads—holding goal repetitions constant even if the athlete could do more. This heavy–light structure adapts easily to two-day or four-day upper–lower splits and pairs well with light and heavy sport conditioning days. Finally, as athletes adapt, we apply progressive overload conservatively using the 2-for-2 rule: if an athlete performs two or more repetitions above their assigned goal on the last set in two consecutive workouts—such as hitting 12 reps on the third set of 3 by 10 bench presses twice in a row—increase the load next session. Use Table 17.10 by body area and strength status, or relative increases of 2.5% to 10%, to keep progression safe and steady."
+  }
+]

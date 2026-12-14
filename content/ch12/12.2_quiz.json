@@ -1,0 +1,545 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why must strength and conditioning professionals use consistent testing terminology?",
+        "opts": [
+          "To eliminate the need for posttests at the end of a training cycle",
+          "To communicate clearly with athletes and colleagues",
+          "To replace laboratory assessments with subjective coaching opinions",
+          "To standardize athlete body weight across different sports"
+        ],
+        "correct": 1,
+        "rationale": "Section 12.2 states that strength and conditioning professionals should use consistent terminology to communicate clearly with athletes and colleagues."
+      },
+      {
+        "id": 2,
+        "q": "Which term is defined as a procedure for assessing ability in a particular endeavor?",
+        "opts": [
+          "Evaluation",
+          "Measurement",
+          "Test",
+          "Normative standard"
+        ],
+        "correct": 2,
+        "rationale": "A test is defined as a procedure for assessing ability in a particular endeavor. Measurement is collecting test data, and evaluation is analyzing test results to make decisions."
+      },
+      {
+        "id": 3,
+        "q": "Which characteristic distinguishes a field test from a laboratory test?",
+        "opts": [
+          "It is performed away from the laboratory and does not require extensive training or expensive equipment",
+          "It is administered only after the training period ends",
+          "It requires invasive physiological sampling and specialized metabolic carts",
+          "It eliminates the need to collect test data or record scores"
+        ],
+        "correct": 0,
+        "rationale": "A field test is a test used to assess ability that is performed away from the laboratory and does not require extensive training or expensive equipment."
+      },
+      {
+        "id": 4,
+        "q": "What is the definition of measurement in the context of athletic testing?",
+        "opts": [
+          "The process of analyzing test results to make program modifications",
+          "The process of collecting test data",
+          "A periodic reevaluation conducted during training",
+          "A test administered before training begins"
+        ],
+        "correct": 1,
+        "rationale": "Measurement is defined as the process of collecting test data. Analyzing those results to make decisions is evaluation."
+      },
+      {
+        "id": 5,
+        "q": "A strength and conditioning coach reviews an athlete's vertical jump and 40-yard sprint results to decide whether the current training program is helping achieve training goals or needs modification. Which process is the coach performing?",
+        "opts": [
+          "Measurement",
+          "Field testing",
+          "Evaluation",
+          "Pretesting"
+        ],
+        "correct": 2,
+        "rationale": "Evaluation is the process of analyzing test results for the purpose of making decisions—such as determining whether a training program is effective or whether modifications are needed."
+      },
+      {
+        "id": 6,
+        "q": "During a combine, an assistant records an athlete's 1RM bench press load and pro agility time on a clipboard without interpreting the scores. Which term best describes this action?",
+        "opts": [
+          "Evaluation",
+          "Measurement",
+          "Formative evaluation",
+          "Program modification"
+        ],
+        "correct": 1,
+        "rationale": "Recording raw test scores is measurement—the process of collecting test data—whereas analyzing those results to make decisions constitutes evaluation."
+      },
+      {
+        "id": 7,
+        "q": "Which statement accurately describes the relationship between measurement and evaluation?",
+        "opts": [
+          "Measurement and evaluation are identical terms that can be used interchangeably",
+          "Evaluation must occur before any test or measurement is administered",
+          "Measurement collects test data, whereas evaluation analyzes those test results to make decisions",
+          "Measurement is only used in laboratory tests, whereas evaluation is only used in field tests"
+        ],
+        "correct": 2,
+        "rationale": "Measurement is the process of collecting test data, while evaluation is the process of analyzing test results for the purpose of making decisions."
+      },
+      {
+        "id": 8,
+        "q": "A high school coach wants to assess horizontal power on a grass practice field using a tape measure and minimal staff training. Which assessment category does this represent?",
+        "opts": [
+          "Field test",
+          "Laboratory evaluation",
+          "Formative measurement",
+          "Clinical diagnostic assay"
+        ],
+        "correct": 0,
+        "rationale": "A field test is performed away from the laboratory and does not require extensive training or expensive equipment."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are defining characteristics of a field test? (Select all that apply)",
+        "opts": [
+          "Used to assess ability",
+          "Performed away from the laboratory",
+          "Does not require extensive training",
+          "Does not require expensive equipment",
+          "Administered exclusively after a training cycle concludes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "A field test is defined as a test used to assess ability that is performed away from the laboratory and does not require extensive training or expensive equipment. It is not restricted to post-training administration."
+      },
+      {
+        "id": 2,
+        "q": "Which of the following statements accurately reflect the textbook's example of evaluation? (Select all that apply)",
+        "opts": [
+          "It involves analyzing test results for the purpose of making decisions",
+          "A coach examines the results of physical performance tests",
+          "It determines whether the athlete's training program is effective in helping achieve training goals",
+          "It determines whether modifications in the training program are needed",
+          "It refers solely to operating a stopwatch or scale during testing"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Evaluation is analyzing test results to make decisions, illustrated by a coach examining physical performance test results to determine if the training program is effective or needs modification. Operating a stopwatch or scale is measurement."
+      },
+      {
+        "id": 3,
+        "q": "Who benefits from strength and conditioning professionals using consistent testing terminology? (Select all that apply)",
+        "opts": [
+          "Athletes",
+          "Colleagues",
+          "Only laboratory researchers",
+          "Only medical physicians"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Section 12.2 explicitly states that consistent terminology helps strength and conditioning professionals communicate clearly with athletes and colleagues."
+      },
+      {
+        "id": 4,
+        "q": "Which pairs correctly match a testing term with its core action? (Select all that apply)",
+        "opts": [
+          "Test — assessing ability in a particular endeavor",
+          "Measurement — collecting test data",
+          "Evaluation — analyzing test results to make decisions",
+          "Field test — conducting invasive laboratory blood panels"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "A test assesses ability in an endeavor, measurement collects test data, and evaluation analyzes test results for decision-making. Field tests are performed away from the laboratory without expensive equipment."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Measurement and evaluation are synonymous terms describing the collection of test data.",
+        "ans": false,
+        "feedback": "False. Measurement is the process of collecting test data, whereas evaluation is the process of analyzing test results for the purpose of making decisions."
+      },
+      {
+        "id": 2,
+        "q": "A field test is performed away from the laboratory and does not require extensive training or expensive equipment.",
+        "ans": true,
+        "feedback": "True. That is the exact textbook definition of a field test."
+      },
+      {
+        "id": 3,
+        "q": "Consistent testing terminology helps strength and conditioning professionals communicate clearly with both athletes and colleagues.",
+        "ans": true,
+        "feedback": "True. Clear communication with athletes and colleagues is the stated purpose of using consistent testing terminology."
+      },
+      {
+        "id": 4,
+        "q": "Analyzing physical performance test results to decide whether a training program needs modification is an example of measurement.",
+        "ans": false,
+        "feedback": "False. Analyzing test results to make decisions about program effectiveness or modifications is evaluation, not measurement."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "A **test** is a procedure for assessing ability in a particular endeavor, whereas a **field test** is performed away from the laboratory without extensive training or expensive equipment.",
+        "targets": [
+          "test",
+          "field test"
+        ],
+        "optionsBank": [
+          "test",
+          "field test",
+          "measurement",
+          "evaluation",
+          "posttest",
+          "pretest"
+        ],
+        "hint": "Distinguish the general assessment procedure from the practical non-laboratory version."
+      },
+      {
+        "id": 2,
+        "statement": "The process of collecting test data is called **measurement**, while analyzing test results to make decisions is called **evaluation**.",
+        "targets": [
+          "measurement",
+          "evaluation"
+        ],
+        "optionsBank": [
+          "measurement",
+          "evaluation",
+          "pretest",
+          "midtest",
+          "field test",
+          "staleness"
+        ],
+        "hint": "One term covers data collection and the other covers decision-making analysis."
+      },
+      {
+        "id": 3,
+        "statement": "Strength and conditioning professionals use consistent terminology to communicate clearly with **athletes** and **colleagues**.",
+        "targets": [
+          "athletes",
+          "colleagues"
+        ],
+        "optionsBank": [
+          "athletes",
+          "colleagues",
+          "spectators",
+          "legislators",
+          "manufacturers",
+          "equipment"
+        ],
+        "hint": "Identify the two groups named in the opening sentence of Section 12.2."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Distinguish between measurement and evaluation using a practical strength and conditioning example.",
+        "model": "Measurement is the process of collecting test data, whereas evaluation is the process of analyzing test results for the purpose of making decisions. For example, timing an athlete's sprint or recording a vertical jump score is measurement; examining those physical performance test results to decide whether the training program is effectively helping achieve training goals or requires modification is evaluation.",
+        "criteria": [
+          "Defines measurement as the process of collecting test data",
+          "Defines evaluation as analyzing test results for the purpose of making decisions",
+          "Provides a clear applied example separating data collection from program-level decision-making"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain what a field test is and why consistent testing terminology matters in an athletic program.",
+        "model": "A field test is a test used to assess ability that is performed away from the laboratory and does not require extensive training or expensive equipment. Using consistent testing terminology—clearly distinguishing tests, field tests, measurements, and evaluations—allows strength and conditioning professionals to communicate clearly and accurately with both athletes and colleagues.",
+        "criteria": [
+          "Defines field test as assessing ability away from the laboratory",
+          "Notes that a field test does not require extensive training or expensive equipment",
+          "Identifies clear communication with athletes and colleagues as the purpose of consistent terminology"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary purpose of a pretest?",
+        "opts": [
+          "To determine the success of a completed training program",
+          "To determine the athlete's initial basic ability levels before training begins",
+          "To collect post-season normative data after detraining",
+          "To replace formative evaluation during the competitive season"
+        ],
+        "correct": 1,
+        "rationale": "A pretest is administered before the beginning of training to determine the athlete's initial basic ability levels so the coach can design the program in keeping with the athlete's initial training level and overall program objectives."
+      },
+      {
+        "id": 2,
+        "q": "How does a pretest guide initial program design?",
+        "opts": [
+          "It allows the coach to design the training program in keeping with the athlete's initial training level and overall program objectives",
+          "It proves that the completed training program achieved all objectives",
+          "It prevents the need for any midtests during the training period",
+          "It measures only laboratory metabolic variables"
+        ],
+        "correct": 0,
+        "rationale": "Section 12.2 states that a pretest allows the coach to design the training program in keeping with the athlete's initial training level and the overall program objectives."
+      },
+      {
+        "id": 3,
+        "q": "When is a midtest administered, and what is its purpose?",
+        "opts": [
+          "Before training begins, to establish baseline ability levels",
+          "One or more times during the training period, to assess progress and modify the program as needed to maximize benefit",
+          "Only after the training period ends, to evaluate overall program success",
+          "Only when an athlete experiences an acute injury"
+        ],
+        "correct": 1,
+        "rationale": "A midtest is a test administered one or more times during the training period to assess progress and modify the program as needed to maximize benefit."
+      },
+      {
+        "id": 4,
+        "q": "What is formative evaluation based on?",
+        "opts": [
+          "Posttests administered after the training period concludes",
+          "Midtests administered during the training, usually at regular intervals",
+          "Pretests administered prior to any physical conditioning",
+          "Subjective coach impressions without test data"
+        ],
+        "correct": 1,
+        "rationale": "Formative evaluation is defined as periodic reevaluation based on midtests administered during the training, usually at regular intervals."
+      },
+      {
+        "id": 5,
+        "q": "Which psychological and physical benefit results from regular modification of the training program based on formative evaluation?",
+        "opts": [
+          "It eliminates the need for a posttest",
+          "It keeps the training program fresh and interesting and helps avoid physical and mental staleness",
+          "It guarantees maximal strength gains without progressive overload",
+          "It replaces the need for individualized athlete adjustments"
+        ],
+        "correct": 1,
+        "rationale": "Regular modification of the training program based on formative evaluation keeps the training program fresh and interesting and helps avoid physical and mental staleness."
+      },
+      {
+        "id": 6,
+        "q": "Beyond monitoring individual progress and adjusting the training program, what else does formative evaluation allow a coach to do?",
+        "opts": [
+          "Evaluate different training methods and collect normative data",
+          "Bypass pretesting for incoming athletes",
+          "Eliminate all field tests from the program",
+          "Diagnose clinical eating disorders"
+        ],
+        "correct": 0,
+        "rationale": "Formative evaluation enables monitoring progress and individualizing program adjustments, and it also allows evaluation of different training methods and collection of normative data."
+      },
+      {
+        "id": 7,
+        "q": "Which test is administered after the training period to determine the success of the training program in achieving the training objectives?",
+        "opts": [
+          "Pretest",
+          "Midtest",
+          "Posttest",
+          "Field screening"
+        ],
+        "correct": 2,
+        "rationale": "A posttest is a test administered after the training period to determine the success of the training program in achieving the training objectives."
+      },
+      {
+        "id": 8,
+        "q": "What is the correct chronological order of temporal testing across a training program?",
+        "opts": [
+          "Midtest, pretest, posttest",
+          "Pretest, midtest (formative evaluation), posttest",
+          "Posttest, midtest, pretest",
+          "Formative evaluation, pretest, posttest"
+        ],
+        "correct": 1,
+        "rationale": "Testing begins before training with a pretest, continues during training with one or more midtests (supporting periodic formative evaluation), and concludes after training with a posttest."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are functions or benefits of formative evaluation? (Select all that apply)",
+        "opts": [
+          "Monitoring the athlete's progress",
+          "Adjusting the training program according to the athlete's individual needs",
+          "Evaluating different training methods",
+          "Collecting normative data",
+          "Helping avoid physical and mental staleness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five items are explicitly listed in Section 12.2 as functions and benefits of formative evaluation based on regular midtests."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe a pretest? (Select all that apply)",
+        "opts": [
+          "Administered before the beginning of training",
+          "Determines the athlete's initial basic ability levels",
+          "Allows the coach to design the program in keeping with initial training level and overall program objectives",
+          "Administered after the training period to determine program success"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "A pretest is given before training begins to determine initial basic ability levels and guide program design relative to initial training level and overall objectives. Determining success after training is the role of the posttest."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe a midtest? (Select all that apply)",
+        "opts": [
+          "Administered one or more times during the training period",
+          "Used to assess progress during training",
+          "Used to modify the program as needed to maximize benefit",
+          "Forms the basis for periodic formative evaluation",
+          "Administered only after the entire training period has ended"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "A midtest is administered one or more times during the training period to assess progress, modify the program to maximize benefit, and support periodic formative evaluation."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately contrast a pretest and a posttest? (Select all that apply)",
+        "opts": [
+          "A pretest occurs before the beginning of training",
+          "A posttest occurs after the training period",
+          "A pretest determines initial basic ability levels for program design",
+          "A posttest determines the success of the training program in achieving training objectives"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements accurately reflect the textbook definitions and purposes of pretests and posttests."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "A pretest is administered after the training period to determine whether training objectives were achieved.",
+        "ans": false,
+        "feedback": "False. A pretest is administered before training begins to determine initial basic ability levels; a posttest is administered after the training period to determine program success."
+      },
+      {
+        "id": 2,
+        "q": "Formative evaluation is periodic reevaluation based on midtests administered during training, usually at regular intervals.",
+        "ans": true,
+        "feedback": "True. Formative evaluation uses regular midtests to monitor progress, individualize adjustments, evaluate training methods, and collect normative data."
+      },
+      {
+        "id": 3,
+        "q": "Regularly modifying a training program based on formative evaluation helps keep the program fresh and interesting and helps avoid physical and mental staleness.",
+        "ans": true,
+        "feedback": "True. Section 12.2 explicitly highlights avoiding physical and mental staleness as a key benefit of regular program modification based on formative evaluation."
+      },
+      {
+        "id": 4,
+        "q": "A midtest can be administered only once during a training period.",
+        "ans": false,
+        "feedback": "False. A midtest is administered one or more times during the training period to assess progress and modify the program as needed."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "A **pretest** is administered before the beginning of training to determine initial basic ability levels, whereas a **posttest** is administered after the training period to determine program success.",
+        "targets": [
+          "pretest",
+          "posttest"
+        ],
+        "optionsBank": [
+          "pretest",
+          "posttest",
+          "midtest",
+          "measurement",
+          "field test",
+          "staleness"
+        ],
+        "hint": "Match the beginning-of-training and end-of-training assessments."
+      },
+      {
+        "id": 2,
+        "statement": "Periodic reevaluation based on **midtests** administered at regular intervals during training is known as **formative evaluation**.",
+        "targets": [
+          "midtests",
+          "formative evaluation"
+        ],
+        "optionsBank": [
+          "midtests",
+          "formative evaluation",
+          "pretests",
+          "posttests",
+          "field tests",
+          "measurements"
+        ],
+        "hint": "Identify the interim test and the ongoing evaluation process built upon it."
+      },
+      {
+        "id": 3,
+        "statement": "Formative evaluation allows coaches to evaluate different training methods, collect **normative data**, and avoid physical and mental **staleness**.",
+        "targets": [
+          "normative data",
+          "staleness"
+        ],
+        "optionsBank": [
+          "normative data",
+          "staleness",
+          "field tests",
+          "pretests",
+          "equipment",
+          "posttests"
+        ],
+        "hint": "Recall the reference dataset collected and the fatigue/boredom state avoided through regular modification."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how pretest, midtest, and posttest function together across a complete training cycle.",
+        "model": "A pretest is administered before training begins to determine the athlete's initial basic ability levels, enabling the coach to design the program in keeping with the athlete's initial training level and overall program objectives. A midtest is administered one or more times during the training period to assess progress and modify the program as needed to maximize benefit. Finally, a posttest is administered after the training period to determine the success of the training program in achieving the training objectives.",
+        "criteria": [
+          "Explains pretest timing (before training) and purpose (initial ability levels and program design)",
+          "Explains midtest timing (one or more times during training) and purpose (assess progress and modify program)",
+          "Explains posttest timing (after training) and purpose (determine success in achieving training objectives)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe formative evaluation and list four specific benefits it provides to a strength and conditioning program.",
+        "model": "Formative evaluation is periodic reevaluation based on midtests administered during training, usually at regular intervals. It enables coaches to: (1) monitor the athlete's progress, (2) adjust the training program according to the athlete's individual needs, (3) evaluate different training methods and collect normative data, and (4) keep the training program fresh and interesting to help avoid physical and mental staleness.",
+        "criteria": [
+          "Defines formative evaluation as periodic reevaluation based on regular midtests during training",
+          "Identifies monitoring progress and individualizing program adjustments",
+          "Includes evaluating different training methods, collecting normative data, and avoiding physical and mental staleness"
+        ]
+      }
+    ]
+  }
+}

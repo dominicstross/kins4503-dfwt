@@ -1,0 +1,535 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 8.2, what must athletes learn to best manage in order to perform effectively?",
+        "opts": [
+          "Their mental and physical energy levels",
+          "Only their maximal aerobic capacity",
+          "Their opponents' pre-game routines",
+          "Their post-competition nutritional intake"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.2 states that in order for athletes to perform effectively, they need to learn how to best manage their mental and physical energy levels. The other options are not stated as the core requirement in Section 8.2."
+      },
+      {
+        "id": 2,
+        "q": "Which four negative states are explicitly identified as depleting an athlete's energy in Section 8.2?",
+        "opts": [
+          "Boredom, fatigue, hunger, and soreness",
+          "Worry, anger, frustration, and anxiety",
+          "Pride, overconfidence, apathy, and grief",
+          "Confusion, exhaustion, doubt, and fear"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 explicitly lists worry, anger, frustration, or anxiety as the states through which athletes deplete energy. The remaining options list states not specified in that passage."
+      },
+      {
+        "id": 3,
+        "q": "What happens to an athlete's attention and self-confidence when they deplete energy through worry, anger, frustration, or anxiety?",
+        "opts": [
+          "Greater likelihood of distraction and decreased self-confidence",
+          "Improved selective attention and elevated self-confidence",
+          "Unchanged attention with increased physical stamina",
+          "Enhanced composure and reduced distraction"
+        ],
+        "correct": 0,
+        "rationale": "Athletes who deplete energy through worry, anger, frustration, or anxiety experience a greater likelihood of distraction and decreased self-confidence, alongside having less physical energy when they really need to perform."
+      },
+      {
+        "id": 4,
+        "q": "Beyond distraction and lower self-confidence, what physical consequence occurs when athletes deplete energy through worry, anger, frustration, or anxiety?",
+        "opts": [
+          "They experience immediate muscle hypertrophy",
+          "They have less physical energy for when they really need to perform",
+          "They gain higher maximal anaerobic power",
+          "They recover faster between competitive sets"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 explicitly notes that athletes who deplete energy through worry, anger, frustration, or anxiety have less physical energy for when they really need to perform."
+      },
+      {
+        "id": 5,
+        "q": "How is mental energy generated, maintained, depleted, and refreshed according to Section 8.2?",
+        "opts": [
+          "Strictly through dietary carbohydrate loading",
+          "Via our emotions",
+          "Solely through passive physical rest",
+          "Exclusively through external coach feedback"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 states directly that mental energy is generated, maintained, depleted, and refreshed via our emotions."
+      },
+      {
+        "id": 6,
+        "q": "How does Section 8.2 define emotions?",
+        "opts": [
+          "Permanent personality traits fixed before adulthood",
+          "Temporary feeling states that occur in response to events and have both physiological and psychological components",
+          "Purely cognitive thoughts that lack any physiological component",
+          "Long-term mood disorders unrelated to competitive events"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 defines emotions as temporary feeling states that occur in response to events and that have both physiological and psychological components."
+      },
+      {
+        "id": 7,
+        "q": "What primarily determines whether emotions have beneficial or detrimental effects on human performance?",
+        "opts": [
+          "Whether the sport is individual or team-based",
+          "Often how the emotions get interpreted",
+          "The athlete's chronological age",
+          "The duration of the pre-game warm-up"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 explains that emotions affect mental and physical energy and therefore can have both beneficial and detrimental effects on human performance, often depending on how they get interpreted."
+      },
+      {
+        "id": 8,
+        "q": "What critical skill for any performer is emphasized as the takeaway of managing energy depletion in Section 8.2?",
+        "opts": [
+          "Avoiding all emotional experiences before competition",
+          "The ability to maintain self-control and manage energy in a performance environment",
+          "Eliminating physiological arousal completely during training",
+          "Relying exclusively on physical conditioning to mask anxiety"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 concludes its opening paragraph by stating that the ability to maintain self-control and manage energy in a performance environment is a critical skill for any performer."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are explicitly listed as ways athletes deplete energy in Section 8.2? (Select all that apply)",
+        "opts": [
+          "Worry",
+          "Anger",
+          "Frustration",
+          "Anxiety",
+          "Excitement"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.2 states that athletes deplete energy through worry, anger, frustration, or anxiety. Excitement is listed later as a beneficial emotional effect."
+      },
+      {
+        "id": 2,
+        "q": "Which outcomes occur when athletes deplete energy through worry, anger, frustration, or anxiety? (Select all that apply)",
+        "opts": [
+          "Greater likelihood of distraction",
+          "Decreased self-confidence",
+          "Less physical energy for when they really need to perform",
+          "Reinforced commitment levels"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Depleting energy through worry, anger, frustration, or anxiety leads to a greater likelihood of distraction, decreased self-confidence, and less physical energy when needed. Reinforced commitment is a beneficial effect of emotions."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe emotions according to Section 8.2? (Select all that apply)",
+        "opts": [
+          "They are temporary feeling states occurring in response to events",
+          "They have both physiological and psychological components",
+          "They generate, maintain, deplete, and refresh mental energy",
+          "They have only beneficial effects on human performance"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Emotions are temporary feeling states in response to events with both physiological and psychological components that generate, maintain, deplete, and refresh mental energy, and can have both beneficial and detrimental effects."
+      },
+      {
+        "id": 4,
+        "q": "Which actions describe what emotions do to mental energy in Section 8.2? (Select all that apply)",
+        "opts": [
+          "Generate mental energy",
+          "Maintain mental energy",
+          "Deplete mental energy",
+          "Refresh mental energy"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.2 states verbatim that mental energy is generated, maintained, depleted, and refreshed via our emotions."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Athletes who deplete energy through worry, anger, frustration, or anxiety have less physical energy for when they really need to perform.",
+        "ans": true,
+        "feedback": "True. Mental energy depletion through negative states directly reduces the physical energy available when athletes need to perform."
+      },
+      {
+        "id": 2,
+        "q": "Emotions are permanent personality states that possess only psychological components.",
+        "ans": false,
+        "feedback": "False. Section 8.2 defines emotions as temporary feeling states that occur in response to events and have both physiological and psychological components."
+      },
+      {
+        "id": 3,
+        "q": "The ability to maintain self-control and manage energy in a performance environment is a critical skill for any performer.",
+        "ans": true,
+        "feedback": "True. Because worry, anger, frustration, and anxiety cause distraction, lower confidence, and reduce physical energy, maintaining self-control and managing energy is critical."
+      },
+      {
+        "id": 4,
+        "q": "Whether emotions have beneficial or detrimental effects on performance is completely independent of how they are interpreted.",
+        "ans": false,
+        "feedback": "False. Section 8.2 states that emotions can have both beneficial and detrimental effects on human performance, often depending on how they get interpreted."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Athletes who deplete energy through worry, anger, frustration, or anxiety experience a greater likelihood of **distraction** and decreased **self-confidence**.",
+        "targets": [
+          "distraction",
+          "self-confidence"
+        ],
+        "optionsBank": [
+          "distraction",
+          "self-confidence",
+          "composure",
+          "commitment",
+          "excitement"
+        ],
+        "hint": "Identify the two psychological consequences of energy depletion listed in the opening paragraph."
+      },
+      {
+        "id": 2,
+        "statement": "**Emotions** are temporary feeling states that occur in response to events and that have both **physiological** and psychological components.",
+        "targets": [
+          "Emotions",
+          "physiological"
+        ],
+        "optionsBank": [
+          "Emotions",
+          "physiological",
+          "composure",
+          "permanent",
+          "tactical"
+        ],
+        "hint": "Recall the formal textbook definition of emotions and their two components."
+      },
+      {
+        "id": 3,
+        "statement": "Mental energy is generated, maintained, **depleted**, and **refreshed** via our emotions.",
+        "targets": [
+          "depleted",
+          "refreshed"
+        ],
+        "optionsBank": [
+          "depleted",
+          "refreshed",
+          "ignored",
+          "eliminated",
+          "suppressed"
+        ],
+        "hint": "Remember the four verbs describing how emotions influence mental energy."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate sprinter spends the hour before finals visibly worried and frustrated about a false start in the preliminary round. Using Section 8.2, explain the three performance costs of this energy depletion.",
+        "model": "According to Section 8.2, depleting energy through worry and frustration produces three direct costs: (1) a greater likelihood of distraction during the race, (2) decreased self-confidence, and (3) less physical energy available when the sprinter really needs to perform. Maintaining self-control and managing mental and physical energy is therefore critical.",
+        "criteria": [
+          "Identifies greater likelihood of distraction",
+          "Identifies decreased self-confidence",
+          "Identifies having less physical energy when needed for performance"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Define emotions as presented in Section 8.2 and explain how they influence both mental energy and performance outcomes.",
+        "model": "Section 8.2 defines emotions as temporary feeling states that occur in response to events and possess both physiological and psychological components. Emotions generate, maintain, deplete, and refresh mental energy, and because they affect both mental and physical energy, they can have either beneficial or detrimental effects on performance—often depending on how they get interpreted.",
+        "criteria": [
+          "Defines emotions as temporary feeling states occurring in response to events",
+          "Notes both physiological and psychological components",
+          "Explains that emotions generate, maintain, deplete, and refresh mental energy and depend on interpretation"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Section 8.2, when are emotions beneficial to athletic performance?",
+        "opts": [
+          "When they get us excited, cause us to feel motivated, elevate confidence, and reinforce commitment levels",
+          "When they make the athlete feel completely flat and detached from the event",
+          "When the athlete loses control of anger during a difficult match",
+          "When they eliminate all physiological arousal before competition"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.2 states that emotions are beneficial when they get us excited, cause us to feel motivated, elevate confidence in ourselves, and reinforce our commitment levels."
+      },
+      {
+        "id": 2,
+        "q": "Which terms does Section 8.2 use to describe a performer experiencing too much or too little emotion?",
+        "opts": [
+          "Overtrained or detrained",
+          "Too 'amped up' or 'too flat'",
+          "Over-motivated or under-committed",
+          "Hyper-confident or under-skilled"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 states that emotion can be detrimental when there is either too much or too little—described as a performer being too 'amped up' or 'too flat'."
+      },
+      {
+        "id": 3,
+        "q": "Which example does Section 8.2 give for losing control of emotions and ceasing to function effectively in a performance environment?",
+        "opts": [
+          "An athlete who feels excited before a championship",
+          "An athlete who cannot control his or her anger or frustration",
+          "An athlete who reinforces commitment after a loss",
+          "An athlete who elevates confidence during warm-ups"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 explicitly cites an athlete who cannot control his or her anger or frustration as an example of losing emotional control and ceasing to function effectively."
+      },
+      {
+        "id": 4,
+        "q": "How is the ideal performance state generated according to Section 8.2?",
+        "opts": [
+          "Suppressing all emotion so mental energy stays at zero",
+          "Tapping into emotions to generate or elevate energy while maintaining a sense of control over them",
+          "Maximizing emotional intensity regardless of self-control",
+          "Focusing solely on physical conditioning without mental tools"
+        ],
+        "correct": 1,
+        "rationale": "Section 8.2 states that training athletes to tap into their emotions to generate or elevate energy, while maintaining a sense of control over those emotions so as not to let them interfere with performance, is a key toward generating the ideal performance state."
+      },
+      {
+        "id": 5,
+        "q": "What must an athlete prevent emotions from doing when tapping into them to elevate energy?",
+        "opts": [
+          "Interfering with performance",
+          "Generating excitement",
+          "Reinforcing commitment",
+          "Elevating self-confidence"
+        ],
+        "correct": 0,
+        "rationale": "Athletes must maintain a sense of control over their emotions so as not to let them interfere with performance."
+      },
+      {
+        "id": 6,
+        "q": "Which mental tools does Section 8.2 state coaches should arm athletes with to help them maintain composure?",
+        "opts": [
+          "Tools to combat inappropriate thoughts, enhance confidence, and reinforce motivation and commitment",
+          "Tools to avoid all competitive evaluation and public scrutiny",
+          "Tools to become 'too flat' prior to every competition",
+          "Tools to suppress excitement and commitment"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.2 concludes that by arming athletes with mental tools to combat inappropriate thoughts, enhance confidence, and reinforce motivation and commitment, coaches provide many of the skills necessary to maintain composure."
+      },
+      {
+        "id": 7,
+        "q": "Why should coaches NOT aim to eliminate emotions entirely in athletes?",
+        "opts": [
+          "Because athletes need emotions to generate or elevate energy and feel excited, motivated, confident, and committed",
+          "Because emotions have no effect on physical energy",
+          "Because losing control of anger improves strength output",
+          "Because 'too flat' performers consistently outperform excited performers"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.2 explains that emotions generate and elevate mental energy and are beneficial when they create excitement, motivation, confidence, and commitment; the goal is controlled activation, not elimination."
+      },
+      {
+        "id": 8,
+        "q": "Which quality is directly supported when coaches provide mental tools to combat inappropriate thoughts, enhance confidence, and reinforce motivation and commitment?",
+        "opts": [
+          "Composure",
+          "Muscle hypertrophy",
+          "Detraining",
+          "Distraction"
+        ],
+        "correct": 0,
+        "rationale": "Section 8.2 states that arming athletes with those mental tools provides many of the skills necessary to allow the athlete to maintain composure."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "According to Section 8.2, which are beneficial effects of emotions on performance? (Select all that apply)",
+        "opts": [
+          "Getting us excited",
+          "Causing us to feel motivated",
+          "Elevating confidence in ourselves",
+          "Reinforcing our commitment levels",
+          "Making a performer 'too flat'"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Emotions are beneficial when they get us excited, cause us to feel motivated, elevate confidence, and reinforce commitment levels. Being 'too flat' is detrimental."
+      },
+      {
+        "id": 2,
+        "q": "When can emotion be detrimental to performance according to Section 8.2? (Select all that apply)",
+        "opts": [
+          "When there is too much emotion (too 'amped up')",
+          "When there is too little emotion ('too flat')",
+          "When we lose control of our emotions (e.g., anger or frustration)",
+          "When emotions reinforce our commitment levels"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 8.2 identifies two detrimental conditions: too much or too little emotion (too 'amped up' or 'too flat'), and losing control of emotions such as anger or frustration."
+      },
+      {
+        "id": 3,
+        "q": "Which two elements must be combined to generate the ideal performance state? (Select all that apply)",
+        "opts": [
+          "Tapping into emotions to generate or elevate energy",
+          "Maintaining a sense of control over emotions so they do not interfere with performance",
+          "Eliminating all excitement before competition",
+          "Ignoring inappropriate thoughts without addressing them"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Generating the ideal performance state requires both tapping into emotions to generate/elevate energy and maintaining a sense of control so emotions do not interfere with performance."
+      },
+      {
+        "id": 4,
+        "q": "Which mental tools do coaches provide to help athletes maintain composure? (Select all that apply)",
+        "opts": [
+          "Tools to combat inappropriate thoughts",
+          "Tools to enhance confidence",
+          "Tools to reinforce motivation",
+          "Tools to reinforce commitment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 8.2 explicitly lists arming athletes with mental tools to combat inappropriate thoughts, enhance confidence, and reinforce motivation and commitment to allow them to maintain composure."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Emotion can be detrimental to performance when a performer is either too 'amped up' or 'too flat.'",
+        "ans": true,
+        "feedback": "True. Section 8.2 notes that emotion is detrimental when there is either too much ('amped up') or too little ('too flat')."
+      },
+      {
+        "id": 2,
+        "q": "To achieve the ideal performance state, athletes must suppress all emotions so they feel neither excited nor motivated.",
+        "ans": false,
+        "feedback": "False. Athletes should tap into their emotions to generate or elevate energy while maintaining control so emotions do not interfere with performance."
+      },
+      {
+        "id": 3,
+        "q": "An athlete who cannot control his or her anger or frustration may cease to function effectively in a performance environment.",
+        "ans": true,
+        "feedback": "True. Section 8.2 uses uncontrolled anger or frustration as the specific example of losing emotional control and ceasing to function effectively."
+      },
+      {
+        "id": 4,
+        "q": "Arming athletes with tools to combat inappropriate thoughts, enhance confidence, and reinforce motivation and commitment helps them maintain composure.",
+        "ans": true,
+        "feedback": "True. Section 8.2 states that these mental tools provide many of the skills necessary for an athlete to maintain composure."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Emotion can be detrimental when there is either too much or too little, such as a performer being too **amped up** or **too flat**.",
+        "targets": [
+          "amped up",
+          "too flat"
+        ],
+        "optionsBank": [
+          "amped up",
+          "too flat",
+          "composed",
+          "confident",
+          "motivated"
+        ],
+        "hint": "Recall the two colloquial phrases in Section 8.2 describing excessive or insufficient emotion."
+      },
+      {
+        "id": 2,
+        "statement": "Training athletes to tap into emotions to generate or elevate **energy** while maintaining a sense of **control** helps generate the ideal performance state.",
+        "targets": [
+          "energy",
+          "control"
+        ],
+        "optionsBank": [
+          "energy",
+          "control",
+          "distraction",
+          "frustration",
+          "apathy"
+        ],
+        "hint": "Identify the two balanced requirements for the ideal performance state."
+      },
+      {
+        "id": 3,
+        "statement": "Mental tools that combat inappropriate thoughts, enhance **confidence**, and reinforce motivation and commitment help athletes maintain **composure**.",
+        "targets": [
+          "confidence",
+          "composure"
+        ],
+        "optionsBank": [
+          "confidence",
+          "composure",
+          "anger",
+          "worry",
+          "distraction"
+        ],
+        "hint": "Recall the final sentence of Section 8.2 connecting coaching tools to performance poise."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the beneficial and detrimental effects of emotion on athletic performance as described in Section 8.2.",
+        "model": "Emotions are beneficial when they get athletes excited, make them feel motivated, elevate self-confidence, and reinforce commitment levels. Conversely, emotions become detrimental when there is too much or too little emotion (being too 'amped up' or 'too flat') or when the athlete loses control of emotions such as anger or frustration and ceases to function effectively.",
+        "criteria": [
+          "Lists beneficial effects: excitement, motivation, elevated confidence, reinforced commitment",
+          "Identifies magnitude imbalance: too much ('amped up') or too little ('too flat')",
+          "Identifies loss of emotional control (e.g., anger or frustration) impairing function"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how coaches can help athletes achieve the ideal performance state and maintain composure.",
+        "model": "Coaches help athletes reach the ideal performance state by training them to tap into their emotions to generate or elevate energy while maintaining control over those emotions so they do not interfere with performance. Specifically, arming athletes with mental tools to combat inappropriate thoughts, enhance confidence, and reinforce motivation and commitment provides the skills needed to maintain composure.",
+        "criteria": [
+          "Explains tapping into emotions to generate/elevate energy plus maintaining control",
+          "Notes preventing emotions from interfering with performance",
+          "Identifies mental tools: combating inappropriate thoughts, enhancing confidence, reinforcing motivation and commitment for composure"
+        ]
+      }
+    ]
+  }
+}

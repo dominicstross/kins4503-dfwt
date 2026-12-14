@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "4",
+    "section": "4.7",
+    "ch": "4",
+    "mod": "4.7",
+    "moduleTitle": "4.7 Hormonal Changes in Peripheral Blood"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Biocompartment Monitoring and Interpreting Concentration Changes",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Biocompartment Monitoring Beyond Peripheral Blood</h2><p>Monitoring changes in hormone concentrations in peripheral blood provides valuable insight into the physical stress of a workout on the human body. However, peripheral blood is only one biocompartment that can be monitored, and blood hormone data must be interpreted in the context of all other processes stimulating skeletal muscle and protein synthesis, including neural factors and the branched-chain amino acid <strong>leucine</strong>. Although hormone concentrations are most commonly determined from blood samples drawn from athletes at various stages of exercise and training, investigators can also measure hormones directly in the fluid surrounding the muscle or within the muscle tissue itself.</p><p>Interpreting blood hormone concentrations can be tricky because circulating levels represent only one piece of the overall hormonal response puzzle. Even so, blood measurements provide a meaningful indication of the status or responses of the endocrine glands, as well as the functional status of physiological mechanisms controlled by the hormone. Crucially, peripheral blood hormone concentrations do <strong>not</strong> reveal the status of the various target-cell receptor populations or the actual biological effects occurring inside the cell. Nevertheless, it is typically assumed that large increases in circulating hormone concentration indicate higher probabilities for interactions with target-tissue receptors.</p><h2>Interpreting Increases vs. Decreases in Blood Hormones</h2><p>There is little doubt that an increase in circulatory hormone concentrations—in the absence of a plasma volume reduction—indicates an increased release of that hormone from the endocrine glands. Yet the ultimate physiological outcome of this glandular release still depends on the &ldquo;status&rdquo; of the receptor in the target tissue: specifically, whether the hormonal signal can be realized inside the cell through binding to its receptor and translating that signal to the nuclear DNA machinery or other intracellular targets such as the <strong>mTOR pathway</strong>.</p><p>Decreases in peripheral blood hormone concentrations are considerably more difficult to interpret than increases because a drop in circulating levels can reflect several distinct physiological fates: higher uptake of the hormone into target tissue receptors, greater degradation of the hormone, decreased secretion of the hormone by the endocrine gland, or some combination of these processes.</p><table class=\"data-table\"><thead><tr><th>Circulating Blood Change</th><th>Primary Physiological Interpretation</th><th>Key Caveat for Exercise Scientists</th></tr></thead><tbody><tr><td><strong>Increase</strong> (without plasma volume reduction)</td><td>Indicates increased hormone release from the endocrine glands and higher probability of receptor interaction</td><td>Does not reveal receptor population status; outcome depends on receptor binding and intracellular signaling (e.g., DNA machinery, mTOR pathway)</td></tr><tr><td><strong>Decrease</strong></td><td>May indicate higher uptake into target tissue receptors, greater hormone degradation, decreased gland secretion, or a combination</td><td>Ambiguous without receptor, clearance, and secretion data; cannot be assumed to mean reduced gland activity alone</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>When reviewing blood hormone panels from athletes across a training block, avoid treating peripheral blood values as a direct measure of muscle anabolism. A transient drop in circulating hormone concentration after heavy lifting could reflect rapid uptake by upregulated muscle receptors rather than endocrine suppression, while an acute spike only raises interaction probability if the target receptor and intracellular mTOR/DNA machinery are responsive.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Physiological Modifiers and Protocol-Linked Responses",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Non-Glandular Mechanisms Shaping Peripheral Hormone Levels</h2><p>In addition to direct changes in hormone secretion, uptake, and degradation, five distinct physiological mechanisms contribute in varying degrees to the observed changes in peripheral blood hormone concentrations during and after exercise: (1) <strong>circadian pattern</strong> (time-of-day rhythmicity), (2) <strong>fluid volume shifts</strong> (exercise tends to push fluid from the blood into the intercellular compartment, concentrating circulating solutes), (3) <strong>tissue clearance rates</strong> (the time a hormone spends in a given tissue), (4) <strong>venous pooling of blood</strong>, and (5) <strong>hormone interactions with binding proteins</strong>.</p><p>These mechanisms interact dynamically to establish a given concentration of a hormone in the blood. That concentration, in turn, influences the potential for interaction with receptors in target tissue and their subsequent secondary effects, ultimately leading to the final effect of the hormone on a cell. Because so many variables converge on the same blood sample, determining the specific effects of exercise on hormones requires considering multiple interpretations rather than relying on a single-factor explanation.</p><table class=\"data-table\"><thead><tr><th>Physiological Mechanism</th><th>How It Influences Peripheral Blood Measurements</th></tr></thead><tbody><tr><td><strong>Circadian pattern</strong></td><td>Baseline hormone secretion fluctuates across the 24-hour cycle, requiring standardized sampling times</td></tr><tr><td><strong>Fluid volume shifts</strong></td><td>Exercise pushes fluid from the blood into the intercellular compartment, altering plasma volume and apparent hormone concentration</td></tr><tr><td><strong>Tissue clearance rates</strong></td><td>The time a hormone spends within a tissue alters how rapidly it is cleared from peripheral circulation</td></tr><tr><td><strong>Venous pooling of blood</strong></td><td>Changes in venous blood distribution affect circulating hormone sampling and delivery kinetics</td></tr><tr><td><strong>Binding protein interactions</strong></td><td>Carrier proteins regulate free vs. bound hormone fractions, degradation resistance, and receptor availability</td></tr></tbody></table><h2>Protocol Specificity and Gains Without Blood Hormone Spikes</h2><p>A foundational principle of resistance training endocrinology is that an acute increase in hormonal concentrations in the blood is <strong>not a prerequisite</strong> for seeing gains in muscle size or strength. Instead, an acute elevation in circulating hormones represents an increased activation for hormonal release by the endocrine gland involved. Ultimately, hormone responses are tightly linked to the characteristics of the resistance exercise protocol, reflecting the specific demands placed on activated skeletal muscle.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Do not design resistance training programs solely to chase acute spikes in peripheral blood hormones, because blood hormone elevations are not required for hypertrophy or strength gains. Instead, standardize testing times to control for circadian patterns, account for exercise-induced plasma volume shifts, and focus on selecting resistance exercise protocol characteristics (load, volume, rest, and muscle mass recruited) that directly drive local and systemic adaptation.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Biocompartment",
+      "def": "A distinct physiological sampling space—such as peripheral blood, the fluid surrounding skeletal muscle, or within the muscle itself—in which hormone concentrations can be monitored."
+    },
+    {
+      "term": "Leucine",
+      "def": "A branched-chain amino acid that acts alongside neural factors and hormonal signals as one of the processes stimulating muscle and protein synthesis."
+    },
+    {
+      "term": "mTOR pathway",
+      "def": "An intracellular signaling target to which receptor-mediated hormonal signals can be translated to regulate muscle protein synthesis."
+    },
+    {
+      "term": "Fluid volume shifts",
+      "def": "The exercise-induced movement of fluid from the blood into the intercellular compartment, which can concentrate blood solutes and affect apparent peripheral hormone concentrations."
+    },
+    {
+      "term": "Tissue clearance rates",
+      "def": "The time a hormone spends in a tissue and the rate at which it is cleared from circulation, influencing observed peripheral blood hormone concentrations."
+    },
+    {
+      "term": "Circadian pattern",
+      "def": "Time-of-day biological rhythmicity in hormone secretion that contributes to observed peripheral blood hormone concentrations."
+    }
+  ]
+}

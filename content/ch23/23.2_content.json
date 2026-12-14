@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "23",
+    "section": "23.2",
+    "ch": "23",
+    "mod": "23.2",
+    "moduleTitle": "23.2 Existing Strength and Conditioning Facilities"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Modifying an Existing Facility & Committee Structure",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Modifying an Existing Strength and Conditioning Facility</h2><p>Modifying an existing strength and conditioning facility shares many core similarities with designing a brand-new facility from scratch, with one defining structural distinction: the process omits building a physical structure from the ground up. Even without ground-up construction, modifying an existing facility is not always a quick or simple undertaking; in some cases, remodeling, reconfiguring, or upgrading an established training space remains a long, deliberate process requiring organized oversight. As referenced in <strong>Figure 23.2</strong>, the textbook outlines the main steps involved in modifying an existing facility so that program leadership can manage transitions systematically.</p><h3>Committee Formation and Membership Adjustments</h3><p>Just as a multidisciplinary planning committee guides the creation of a new facility, a committee can also be formed when modifying an existing strength and conditioning facility. However, because the project does not involve constructing a new building from the ground up, certain external construction specialists—specifically a <strong>contractor</strong> and an <strong>architect</strong>—may not be necessary on the modification committee. Removing unnecessary ground-up construction roles streamlines decision-making while preserving structured planning for layout, equipment, and operational standards.</p><table class=\"data-table\"><thead><tr><th>Planning Dimension</th><th>New Facility Design</th><th>Existing Facility Modification</th></tr></thead><tbody><tr><td><strong>Structural Scope</strong></td><td>Built from the ground up</td><td>No ground-up building process required</td></tr><tr><td><strong>Timeline</strong></td><td>Long planning and construction timeline</td><td>Can still be a long process in some cases</td></tr><tr><td><strong>Planning Committee</strong></td><td>Includes contractor, architect, designers, lawyers, and users</td><td>Committee can be formed; contractor and architect may not be necessary</td></tr><tr><td><strong>Reference Framework</strong></td><td>Four-phase new facility design process</td><td>Main steps outlined in Figure 23.2</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>When stepping into an existing weight room that needs reorganization or equipment upgrades, avoid treating the project as an informal weekend rearrange. Forming a focused modification committee—without needing to retain an architect or contractor unless structural work is required—ensures that space changes align with long-term program goals and athlete safety.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Staffing Continuity, Standards, and Equipment Assessment",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 1,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Hiring Processes and Staff Continuity</h2><p>An existing strength and conditioning facility may also operate under a different hiring process than a newly built facility. Whereas a new facility recruits and hires an entirely new staff during its preoperation phase, an existing facility often has established personnel already in place. In many situations, strength and conditioning professionals continue to work in the same facility even when a change of ownership or management occurs.</p><h3>Maintaining Standards, Education, and Staff Development</h3><p>Regardless of whether staff members are newly hired or retained across an ownership or management transition, operational quality cannot be allowed to drift. Even when strength and conditioning professionals remain in the same facility under new leadership, there should still be a deliberate, ongoing focus on four core pillars: <strong>standards</strong>, <strong>education</strong>, <strong>professionalism</strong>, and <strong>staff development</strong>. Maintaining these expectations ensures consistent coaching quality and safe facility supervision over time.</p><h3>Evaluating Existing Equipment Across All Athletes and Teams</h3><p>A central responsibility during facility modification and ongoing management is equipment evaluation. As emphasized in the section's <strong>Key Point</strong>, the strength and conditioning professional should assess existing equipment based on the needs of <strong>all athletes and teams</strong> who use the facility. Evaluating equipment against the full multi-team user base—rather than a single sport or personal preference—ensures the modified space supports every athlete who trains there.</p><table class=\"data-table\"><thead><tr><th>Operational Pillar</th><th>Key Consideration in an Existing Facility</th></tr></thead><tbody><tr><td><strong>Hiring &amp; Continuity</strong></td><td>May use a different hiring process; professionals often remain through ownership or management changes</td></tr><tr><td><strong>Organizational Culture</strong></td><td>Must maintain focus on standards, education, professionalism, and staff development</td></tr><tr><td><strong>Equipment Assessment</strong></td><td>Must evaluate existing equipment against the needs of all athletes and teams using the facility</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>When inheriting an existing facility after a leadership or ownership change, conduct a complete inventory of racks, bars, platforms, and conditioning machines before purchasing or removing gear. Map every piece of existing equipment directly to the training needs of all teams sharing the floor, and pair any facility updates with structured staff development so all coaches uphold unified standards.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Existing Facility Modification",
+      "def": "The process of updating or altering an established strength and conditioning facility, which is similar to designing a new facility minus the process of building from the ground up."
+    },
+    {
+      "term": "Modification Committee",
+      "def": "A planning group formed to oversee modifications to an existing facility, in which members such as a contractor and architect may not be necessary."
+    },
+    {
+      "term": "Contractor and Architect",
+      "def": "Construction and design professionals required for ground-up new facility builds who may not be necessary on a committee modifying an existing facility."
+    },
+    {
+      "term": "Staff Continuity",
+      "def": "The continuation of strength and conditioning professionals working in the same existing facility despite a change of ownership or management."
+    },
+    {
+      "term": "Standards, Education, Professionalism, and Staff Development",
+      "def": "The four core operational priorities that must remain a focus in an existing facility regardless of staffing continuity or changes in ownership or management."
+    },
+    {
+      "term": "Existing Equipment Assessment",
+      "def": "The responsibility of the strength and conditioning professional to evaluate current facility equipment based on the needs of all athletes and teams who use the facility."
+    },
+    {
+      "term": "Figure 23.2",
+      "def": "The textbook figure that outlines the main steps in modifying an existing strength and conditioning facility."
+    }
+  ]
+}

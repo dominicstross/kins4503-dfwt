@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "16",
+    "section": "16.6",
+    "ch": "16",
+    "mod": "16.6",
+    "moduleTitle": "16.6 Unilateral Training"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Unilateral Training, Bilateral Deficit, and Bilateral Facilitation",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Unilateral Versus Bilateral Training Interventions</h2><p>Strength and conditioning programs can incorporate either <strong>unilateral</strong> or <strong>bilateral</strong> training interventions, and both approaches can be applied to either the upper body or the lower body depending on the targeted training outcomes. Common lower body unilateral exercises include <strong>lunges</strong>, <strong>step-ups</strong>, and the <strong>single-leg squat</strong>—an exercise also referred to as the <strong>Bulgarian split squat</strong>. Because the single-leg squat isolates one leg, it is widely integrated into the preparation of athletes across numerous sports.</p><p>Unilateral exercises are typically integrated into resistance training programs with varying degrees of emphasis to accomplish two primary goals: (1) to reduce <strong>bilateral asymmetries</strong> between limbs and (2) to serve as a <strong>rehabilitation tool</strong> for injured athletes.</p><h2>Bilateral Deficit Versus Bilateral Facilitation</h2><p>A central physiological rationale for selecting unilateral or bilateral training methods lies in the neuromuscular contrast between the <strong>bilateral deficit</strong> and <strong>bilateral facilitation</strong>:</p><ul><li><strong>Bilateral Deficit:</strong> A phenomenon characterized by asymmetries in force production between unilateral and bilateral movements. Unilateral training methods are often prescribed specifically to reduce a bilateral deficit.</li><li><strong>Bilateral Facilitation:</strong> A phenomenon observed during bilateral movements in which there is an increase in voluntary activation of the agonist muscle group.</li></ul><table class=\"data-table\"><thead><tr><th>Neuromuscular Phenomenon</th><th>Primary Mechanism</th><th>Typical Population</th><th>Strength Programming Implication</th></tr></thead><tbody><tr><td><strong>Bilateral Facilitation</strong></td><td>Increased voluntary activation of the agonist muscle group during bilateral movements</td><td>Trained or stronger individuals</td><td>Should not rely on unilateral methods for maximal strength development</td></tr><tr><td><strong>Bilateral Deficit</strong></td><td>Asymmetries in force production between unilateral and bilateral movements</td><td>Untrained, injured, or weaker athletes</td><td>Unilateral training methods may be useful for developing strength and reducing asymmetries</td></tr></tbody></table><h2>Population-Specific Training Recommendations</h2><p>Training status and injury history directly govern whether unilateral or bilateral exercises are appropriate for strength development. Research demonstrates that <strong>trained or stronger individuals</strong> tend to exhibit <strong>bilateral facilitation</strong> during bilateral exercises. Because bilateral movements elicit greater voluntary agonist activation in this population, trained individuals should <strong>not</strong> use unilateral methods for the development of strength.</p><p>Conversely, <strong>untrained, injured, or weaker athletes</strong> tend to exhibit a <strong>bilateral deficit</strong>. For these populations, unilateral training methods—such as lunges, step-ups, and Bulgarian split squats—may be useful for developing strength, reducing bilateral asymmetries, and supporting rehabilitation.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Match unilateral versus bilateral exercise selection to the athlete's training status and clinical profile. Reserve bilateral movements as the primary driver of strength development in trained, stronger athletes who demonstrate bilateral facilitation, while deploying unilateral exercises like lunges, step-ups, and single-leg (Bulgarian split) squats to develop strength, address bilateral asymmetries, and guide rehabilitation in untrained, weaker, or injured athletes exhibiting a bilateral deficit.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Unilateral training",
+      "def": "A resistance training intervention performed with a single limb (upper or lower body), such as lunges, step-ups, or the single-leg squat, often used to reduce bilateral asymmetries or as a rehabilitation tool."
+    },
+    {
+      "term": "Bilateral training",
+      "def": "A resistance training intervention performed simultaneously with both limbs (upper or lower body)."
+    },
+    {
+      "term": "Single-leg squat (Bulgarian split squat)",
+      "def": "A common lower body unilateral exercise that isolates one leg and is typically used in the preparation of athletes from numerous sports."
+    },
+    {
+      "term": "Bilateral asymmetries",
+      "def": "Differences or imbalances between limbs that unilateral exercises are integrated into training programs to reduce."
+    },
+    {
+      "term": "Bilateral deficit",
+      "def": "Asymmetries in force production between unilateral and bilateral movements; typically exhibited by untrained, injured, or weaker athletes."
+    },
+    {
+      "term": "Bilateral facilitation",
+      "def": "An increase in voluntary activation of the agonist muscle group during bilateral movements; typically exhibited by trained or stronger individuals."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "chapterId": "20.1",
+  "title": "20.1 Factors Related to Aerobic Endurance Performance",
+  "cards": [
+    {
+      "id": "20.1-01",
+      "tag": "Program Design Principles",
+      "reference": "Section 20.1",
+      "front": "What is <b>training specificity</b> in aerobic endurance conditioning?",
+      "back": "<b>Training specificity</b> refers to the distinct adaptations to physiological systems that arise from a training program. A training effect is strictly limited to the physiological systems used and overloaded during training (specifically the <i>respiratory</i>, <i>cardiovascular</i>, and <i>musculoskeletal</i> systems)."
+    },
+    {
+      "id": "20.1-02",
+      "tag": "Program Design Principles",
+      "reference": "Section 20.1",
+      "front": "What is the principle of <b>overload</b>, and which three variables are most often manipulated to achieve it?",
+      "back": "<b>Overload</b> requires exercising a physiological system at a level beyond that to which it is presently accustomed. Once tissues adapt, a greater overload is required. The three primary variables manipulated are:<ul><li><b>Exercise frequency</b></li><li><b>Exercise duration</b></li><li><b>Exercise intensity</b></li></ul>"
+    },
+    {
+      "id": "20.1-03",
+      "tag": "Program Design Steps",
+      "reference": "Section 20.1",
+      "front": "List the <b>five-step sequence</b> for designing an aerobic endurance training program.",
+      "back": "<ul><li><b>Step 1:</b> Exercise mode</li><li><b>Step 2:</b> Training frequency</li><li><b>Step 3:</b> Training intensity</li><li><b>Step 4:</b> Exercise duration</li><li><b>Step 5:</b> Exercise progression</li></ul>"
+    },
+    {
+      "id": "20.1-04",
+      "tag": "Maximal Aerobic Capacity",
+      "reference": "Section 20.1",
+      "front": "Why is a high <b>maximal aerobic capacity (VO<sub>2</sub>max)</b> necessary for success in aerobic endurance events?",
+      "back": "As the duration of an aerobic endurance event increases, the proportion of total energy demand met by aerobic metabolism increases. A high correlation exists between <b>VO<sub>2</sub>max</b> and performance in aerobic endurance events."
+    },
+    {
+      "id": "20.1-05",
+      "tag": "Maximal Aerobic Capacity",
+      "reference": "Section 20.1",
+      "front": "Besides VO<sub>2</sub>max, what <b>four physiological factors</b> may be equally or more important for aerobic endurance performance?",
+      "back": "<ul><li>A high <b>lactate threshold</b></li><li>Good <b>exercise economy</b></li><li>High efficiency in using <b>fat as a fuel source</b></li><li>A high percentage of <b>Type I muscle fibers</b></li></ul>"
+    },
+    {
+      "id": "20.1-06",
+      "tag": "High-Intensity Interval Training",
+      "reference": "Section 20.1",
+      "front": "How may <b>high-intensity interval training (HIIT)</b> improve performance in already highly trained endurance athletes?",
+      "back": "Rather than chasing marginal gains in VO<sub>2</sub>max, HIIT may improve:<ul><li><b>Peak power output</b></li><li><b>Ventilatory threshold</b></li><li><b>Hydrogen ion (H<sup>+</sup>) buffering</b></li><li><b>Utilization of fat as a fuel source</b></li></ul>"
+    },
+    {
+      "id": "20.1-07",
+      "tag": "Lactate Threshold",
+      "reference": "Section 20.1",
+      "front": "How is the <b>lactate threshold</b> defined?",
+      "back": "The <b>lactate threshold</b> is the speed of movement or percentage of VO<sub>2</sub>max at which a specific blood lactate concentration is observed, or the point at which blood lactate concentration begins to increase above resting levels."
+    },
+    {
+      "id": "20.1-08",
+      "tag": "Lactate Threshold",
+      "reference": "Section 20.1",
+      "front": "What is the <b>maximal lactate steady state (MLSS)</b>, and how does its predictive value compare to VO<sub>2</sub>max and lactate threshold?",
+      "back": "The <b>maximal lactate steady state (MLSS)</b> is the exercise intensity at which maximal lactate production equals maximal lactate clearance within the body. It is considered by many researchers to be a <i>better indicator of aerobic endurance performance</i> than either VO<sub>2</sub>max or the lactate threshold."
+    },
+    {
+      "id": "20.1-09",
+      "tag": "Lactate Threshold Training",
+      "reference": "Section 20.1",
+      "front": "What training stimulus is required to maximize improvements in <b>lactate threshold</b> and <b>MLSS</b>?",
+      "back": "Aerobic endurance athletes must conduct some training at <b>elevated levels of blood and muscle lactate</b> to maximize improvements in their lactate threshold or maximal lactate steady state."
+    },
+    {
+      "id": "20.1-10",
+      "tag": "Exercise Economy",
+      "reference": "Section 20.1",
+      "front": "Define <b>exercise economy</b> and state its broader physiological benefit from Section 20.1.",
+      "back": "<b>Exercise economy</b> is a measure of the energy cost of activity at a given exercise velocity (athletes with high economy expend less energy to maintain a given speed). <i>Key Point:</i> An improvement in exercise economy can enhance both <b>VO<sub>2</sub>max</b> and the <b>lactate threshold</b>."
+    },
+    {
+      "id": "20.1-11",
+      "tag": "Running & Swimming Economy",
+      "reference": "Section 20.1",
+      "front": "What biomechanical characteristics improve <b>exercise economy</b> in <b>running</b> versus <b>swimming</b>?",
+      "back": "<ul><li><b>Running:</b> Better performers exhibit a <i>slightly shorter stride length</i> and <i>greater stride frequency</i> compared to less successful runners.</li><li><b>Swimming:</b> Elite swimmers use less oxygen at any given velocity; the most profound improvement comes from more efficient <i>stroke mechanics</i>.</li></ul>"
+    },
+    {
+      "id": "20.1-12",
+      "tag": "Cycling Economy",
+      "reference": "Section 20.1",
+      "front": "Which three factors affect <b>exercise economy during cycling</b>, and how?",
+      "back": "Cycling economy is affected by <b>body mass size</b>, <b>cycling velocity</b>, and <b>aerodynamic positioning</b>. Increases in body mass, cycling velocity, and an inefficient body position generate greater <i>wind resistance</i>, which decreases exercise economy."
+    }
+  ]
+}

@@ -1,0 +1,832 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which combination of psychiatric comorbidities is specifically noted in the textbook as having a high prevalence among individuals with eating disorders?",
+        "opts": [
+          "Anxiety disorders, mood disorders (such as depression), impulse-control disorders, and substance abuse disorders",
+          "Schizophrenia, dissociative identity disorder, panic disorder, and narcissistic personality disorder",
+          "Obsessive-compulsive personality disorder, bipolar I disorder, agoraphobia, and sleepwalking",
+          "Attention-deficit/hyperactivity disorder, specific phobias, somatic symptom disorder, and conversion disorder"
+        ],
+        "correct": 0,
+        "rationale": "Section 10.3 states that individuals with eating disorders have a high prevalence of other psychiatric disorders, specifically citing anxiety disorders, mood disorders such as depression, impulse-control disorders, and substance abuse disorders."
+      },
+      {
+        "id": 2,
+        "q": "Which athletic populations are identified as being more prone to disordered eating and eating disorders compared with nonathlete controls?",
+        "opts": [
+          "Athletes in team ball sports, powerlifting, and recreational swimming",
+          "Athletes in weight-class sports (wrestling), leanness-emphasizing sports (cross-country running), and aesthetic sports (gymnastics)",
+          "Athletes in throwing events, golf, and collegiate baseball",
+          "Athletes in American football linemen positions, shot put, and archery"
+        ],
+        "correct": 1,
+        "rationale": "The textbook highlights that athletes in sports with weight classes (such as wrestling), sports emphasizing leanness (such as cross-country running), and aesthetic sports (such as gymnastics) may be more prone to disordered eating and eating disorders."
+      },
+      {
+        "id": 3,
+        "q": "How does disordered eating differ from a clinical eating disorder according to Section 10.3?",
+        "opts": [
+          "Disordered eating involves only binge episodes without purging, whereas eating disorders require purging",
+          "Disordered eating occurs exclusively in male athletes, whereas eating disorders occur exclusively in females",
+          "Individuals with disordered eating exhibit behaviors like restrictive eating, fasting, or diet pill use but do not meet full diagnostic criteria for an eating disorder",
+          "Disordered eating carries a higher mortality rate than anorexia nervosa"
+        ],
+        "correct": 2,
+        "rationale": "Signs of disordered eating include restrictive eating, fasting, skipping meals, and taking diet pills, laxatives, or diuretics, but those with disordered eating do not meet the full diagnostic criteria for an eating disorder."
+      },
+      {
+        "id": 4,
+        "q": "Which set of behaviors is described as typical ritualistic behavior in individuals with anorexia nervosa?",
+        "opts": [
+          "Eating rapidly in secret until uncomfortably full and hiding wrappers",
+          "Repeated weighing, cutting food into small pieces, and carefully portioning food",
+          "Chewing and spitting regurgitated food after meals",
+          "Consuming nonnutritive substances such as clay, chalk, or laundry starch"
+        ],
+        "correct": 1,
+        "rationale": "People with anorexia nervosa typically engage in ritualistic behaviors including repeated weighing, cutting food into small pieces, and carefully portioning their food."
+      },
+      {
+        "id": 5,
+        "q": "What distinguishes the two subtypes of anorexia nervosa?",
+        "opts": [
+          "The early-onset type versus the adult-onset type",
+          "The restricting type (no regular binge eating or purging) versus the binge-eating or purging type (regularly engages in binge eating or purging)",
+          "The athletic type versus the non-athletic type",
+          "The mild osteopenia type versus the severe cardiovascular type"
+        ],
+        "correct": 1,
+        "rationale": "Anorexia nervosa has two subtypes: the restricting type, which does not regularly binge eat or purge, and the binge-eating or purging type, which regularly engages in binge eating or purging."
+      },
+      {
+        "id": 6,
+        "q": "Based on older (pre-2013) diagnostic criteria, what is the average age of onset and lifetime prevalence in females and males for anorexia nervosa?",
+        "opts": [
+          "Onset age 25; lifetime prevalence 3.5% females and 2.0% males",
+          "Onset age 20; lifetime prevalence 0.6% overall",
+          "Onset age 19; lifetime prevalence 0.9% females and 0.3% males",
+          "Onset age 15; lifetime prevalence 2.5% females and 1.0% males"
+        ],
+        "correct": 2,
+        "rationale": "Under older criteria, the average age of onset for anorexia nervosa is 19 years old, with lifetime prevalence of 0.9% in females and 0.3% in males (and only 33.8% in treatment)."
+      },
+      {
+        "id": 7,
+        "q": "Among all mental health disorders, how does anorexia nervosa rank in terms of mortality?",
+        "opts": [
+          "It has the lowest mortality rate among eating disorders",
+          "It has the highest mortality rate among all mental health disorders",
+          "It has a lower mortality rate than binge-eating disorder",
+          "It is rarely associated with mortality unless combined with substance abuse"
+        ],
+        "correct": 1,
+        "rationale": "Section 10.3 explicitly notes that among all mental health disorders, anorexia nervosa has the highest mortality rate."
+      },
+      {
+        "id": 8,
+        "q": "What is 'lanugo' as listed among the physical symptoms of anorexia nervosa?",
+        "opts": [
+          "Yellowish discoloration of the skin",
+          "Thinning of the bones leading to osteopenia",
+          "Growth of fine hair all over the body",
+          "Swelling of the salivary glands in the neck and jaw"
+        ],
+        "correct": 2,
+        "rationale": "The symptom list for anorexia nervosa defines lanugo as the growth of fine hair all over the body."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are signs of disordered eating mentioned in Section 10.3? (Select all that apply)",
+        "opts": [
+          "Restrictive eating",
+          "Fasting and skipping meals",
+          "Taking diet pills, laxatives, or diuretics",
+          "Consuming clay or laundry starch for 1 month",
+          "Regurgitating and reswallowing food"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Signs of disordered eating specifically listed in Section 10.3 include restrictive eating, fasting, skipping meals, and taking diet pills, laxatives, or diuretics. Clay/laundry starch characterizes pica, and regurgitation characterizes rumination disorder."
+      },
+      {
+        "id": 2,
+        "q": "Which cardiovascular and systemic symptoms are associated with anorexia nervosa? (Select all that apply)",
+        "opts": [
+          "Low blood pressure, slowed breathing and pulse",
+          "Damage to the structure and function of the heart",
+          "Drop in internal body temperature, causing a person to feel cold all the time",
+          "Multiorgan failure and brain damage",
+          "Swollen salivary glands in the neck and jaw area"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Anorexia nervosa symptoms include low blood pressure, slowed breathing and pulse, structural and functional heart damage, brain damage, multiorgan failure, and a drop in internal body temperature. Swollen salivary glands are listed under bulimia nervosa."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe the epidemiology and treatment of anorexia nervosa under older diagnostic criteria? (Select all that apply)",
+        "opts": [
+          "Average age of onset is 19 years old",
+          "Only 33.8% of those with anorexia nervosa are in treatment",
+          "Lifetime prevalence is 0.9% in females and 0.3% in males",
+          "Prevalence rates may decrease with the 2013 revised diagnostic criteria",
+          "Affected individuals typically recognize the seriousness of their illness"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Under older criteria, average onset is 19 years, 33.8% are in treatment, and lifetime prevalence is 0.9% in females and 0.3% in males. Prevalence rates may go up (not down) with the 2013 revised criteria, and individuals do not recognize the seriousness of their illness."
+      },
+      {
+        "id": 4,
+        "q": "Which skeletal, hematologic, and integumentary symptoms appear in the textbook's list of anorexia nervosa complications? (Select all that apply)",
+        "opts": [
+          "Thinning of the bones (osteopenia or osteoporosis)",
+          "Brittle hair and nails",
+          "Dry and yellowish skin",
+          "Mild anemia and muscle wasting and weakness",
+          "Worn tooth enamel from stomach acid"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Osteopenia/osteoporosis, brittle hair and nails, dry and yellowish skin, mild anemia, and muscle wasting and weakness are all listed for anorexia nervosa. Worn tooth enamel from stomach acid is a symptom of bulimia nervosa."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Eating disorders affect only women and typically appear exclusively during adolescence.",
+        "ans": false,
+        "feedback": "False. Section 10.3 states that eating disorders are serious mental health disorders that can affect both men and women and can appear at any point in life."
+      },
+      {
+        "id": 2,
+        "q": "People with anorexia nervosa place great emphasis on their weight or shape yet do not recognize the seriousness of their illness.",
+        "ans": true,
+        "feedback": "True. A core clinical feature of anorexia nervosa is putting great emphasis on weight or shape while failing to recognize the seriousness of the illness."
+      },
+      {
+        "id": 3,
+        "q": "Athletes who exhibit signs of disordered eating automatically meet the full diagnostic criteria for a clinical eating disorder.",
+        "ans": false,
+        "feedback": "False. Those with disordered eating engage in subclinical behaviors (such as restrictive eating, fasting, or taking diet pills) but do not meet the full diagnostic criteria for an eating disorder."
+      },
+      {
+        "id": 4,
+        "q": "Anorexia nervosa can cause severe constipation, lethargy, and infertility.",
+        "ans": true,
+        "feedback": "True. Severe constipation, lethargy/sluggishness/feeling tired all the time, and infertility are all listed among the physical symptoms of anorexia nervosa."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Athletes in sports with **weight classes** (such as wrestling), sports that emphasize **leanness** (such as cross-country running), and **aesthetic** sports (such as gymnastics) may be more prone to disordered eating and eating disorders.",
+        "targets": [
+          "weight classes",
+          "leanness",
+          "aesthetic"
+        ],
+        "optionsBank": [
+          "weight classes",
+          "leanness",
+          "aesthetic",
+          "contact collision",
+          "powerlifting",
+          "recreational"
+        ],
+        "hint": "Three high-risk athletic sport categories identified in Section 10.3."
+      },
+      {
+        "id": 2,
+        "statement": "Anorexia nervosa is characterized by a **distorted body image** and an intense fear of **gaining weight**, leading to excessive **calorie restriction** and severe weight loss.",
+        "targets": [
+          "distorted body image",
+          "gaining weight",
+          "calorie restriction"
+        ],
+        "optionsBank": [
+          "distorted body image",
+          "gaining weight",
+          "calorie restriction",
+          "sensory avoidance",
+          "electrolyte loading",
+          "binge eating"
+        ],
+        "hint": "Core psychological and behavioral drivers of anorexia nervosa."
+      },
+      {
+        "id": 3,
+        "statement": "The two subtypes of anorexia nervosa are the **restricting** type, which does not regularly binge eat or purge, and the **binge-eating or purging** type, which regularly engages in those behaviors.",
+        "targets": [
+          "restricting",
+          "binge-eating or purging"
+        ],
+        "optionsBank": [
+          "restricting",
+          "binge-eating or purging",
+          "rumination",
+          "avoidant",
+          "compensatory"
+        ],
+        "hint": "The two formal DSM subtypes of anorexia nervosa."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate cross-country runner frequently skips team meals, weighs herself multiple times per day, and cuts her food into tiny pieces before eating. Explain why this athlete is at elevated risk, distinguish disordered eating from anorexia nervosa, and describe the role of a multidisciplinary team.",
+        "model": "Cross-country running emphasizes leanness, placing this athlete in a high-risk sport category alongside weight-class and aesthetic sports. Skipping meals and fasting are signs of disordered eating, which does not yet meet full diagnostic criteria for an eating disorder, whereas repeated weighing, cutting food into small pieces, and careful portioning are classic ritualistic behaviors seen in anorexia nervosa (characterized by distorted body image and intense fear of weight gain). Because eating disorders are multifactorial diseases with high psychiatric comorbidity and the highest mortality rate among mental health disorders in anorexia nervosa, the strength and conditioning professional must refer the athlete through an established multidisciplinary referral network of psychological, medical, and nutrition experts.",
+        "criteria": [
+          "Identifies cross-country running as a leanness-emphasizing high-risk sport",
+          "Distinguishes subclinical disordered eating (skipping meals) from anorexia nervosa ritualistic behaviors (repeated weighing, cutting food into small pieces)",
+          "Explains the need for a multidisciplinary team approach (psychological, medical, nutrition specialists)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how anorexia nervosa affects the cardiovascular, skeletal, and endocrine/reproductive systems according to Section 10.3.",
+        "model": "Anorexia nervosa causes severe multisystem physiological damage. In the cardiovascular system, it leads to low blood pressure, slowed breathing and pulse, and structural and functional damage to the heart. In the skeletal system, it causes thinning of the bones, resulting in osteopenia or osteoporosis. In the endocrine and reproductive systems, it produces infertility alongside a drop in internal body temperature (causing the individual to feel cold all the time) and can progress to multiorgan failure.",
+        "criteria": [
+          "Cites cardiovascular effects: low blood pressure, slowed pulse/breathing, and heart structure/function damage",
+          "Cites skeletal effects: bone thinning (osteopenia or osteoporosis)",
+          "Cites endocrine/systemic effects: infertility, drop in internal body temperature, or multiorgan failure"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Under the DSM-5 criteria described in Section 10.3, what is the minimum frequency and duration of uncontrolled binge-eating episodes required for binge-eating disorder?",
+        "opts": [
+          "At least twice a week for 6 months",
+          "At least once a week for a period of 3 weeks",
+          "At least once a month for 1 year",
+          "At least once a week for a period of 3 months"
+        ],
+        "correct": 1,
+        "rationale": "Section 10.3 states that binge-eating disorder is characterized by repeated episodes occurring at least once a week for a period of 3 weeks (whereas bulimia nervosa specifies once a week for 3 months)."
+      },
+      {
+        "id": 2,
+        "q": "How many of the five listed behavioral indicators must be associated with binge-eating episodes in binge-eating disorder?",
+        "opts": [
+          "One or more",
+          "Two or more",
+          "Three or more",
+          "All five"
+        ],
+        "correct": 2,
+        "rationale": "The binge-eating episodes in binge-eating disorder are associated with three or more of the five listed indicators (eating rapidly, eating until uncomfortably full, eating when not physically hungry, eating alone out of embarrassment, and feeling disgusted/depressed/guilty afterward)."
+      },
+      {
+        "id": 3,
+        "q": "Why are individuals with binge-eating disorder often overweight or obese (and linked to morbid obesity, BMI > 40)?",
+        "opts": [
+          "They engage in intense exercise that increases muscle mass above BMI 40",
+          "Their binge-eating episodes are not followed by compensatory purging",
+          "They consume nonnutritive substances that block intestinal absorption",
+          "They experience severe dehydration that triggers fluid retention"
+        ],
+        "correct": 1,
+        "rationale": "Because binge-eating episodes in binge-eating disorder are not followed by purging (as occurs in bulimia nervosa), affected individuals are often overweight or obese, and lifetime prevalence is associated with morbid obesity (BMI > 40)."
+      },
+      {
+        "id": 4,
+        "q": "What are the lifetime prevalence and average age of onset for binge-eating disorder (based on pre-2013 criteria)?",
+        "opts": [
+          "0.9% women, 0.3% men; onset age 19",
+          "0.6% overall; onset age 20",
+          "3.5% women, 2.0% men; onset age 25",
+          "5.0% women, 1.0% men; onset age 30"
+        ],
+        "correct": 2,
+        "rationale": "For binge-eating disorder, lifetime prevalence is 2.0% for men and 3.5% for women, average age of onset is 25 years old, and 43.6% receive treatment over a lifetime."
+      },
+      {
+        "id": 5,
+        "q": "Which set of compensatory purging behaviors is listed for bulimia nervosa?",
+        "opts": [
+          "Self-induced vomiting, intense exercise, laxative use, or diuretic use",
+          "Fasting, cutting food into small pieces, and repeated weighing",
+          "Chewing and spitting regurgitated food without swallowing",
+          "Eating nonnutritive substances such as clay or ice"
+        ],
+        "correct": 0,
+        "rationale": "In bulimia nervosa, purging follows binge eating and may include self-induced vomiting, intense exercise, laxative use, or diuretic use."
+      },
+      {
+        "id": 6,
+        "q": "What is the typical body weight profile of individuals with bulimia nervosa compared with anorexia nervosa?",
+        "opts": [
+          "Severely underweight with BMI below 16",
+          "More likely to be normal weight rather than underweight",
+          "Uniformly morbidly obese with BMI > 40",
+          "Always below the 5th percentile for weight"
+        ],
+        "correct": 1,
+        "rationale": "People with bulimia nervosa are more likely to be normal weight as opposed to underweight, even though they are unhappy with their weight and body and fear weight gain."
+      },
+      {
+        "id": 7,
+        "q": "What are the average age of onset, lifetime prevalence, and treatment rate for bulimia nervosa (under older criteria)?",
+        "opts": [
+          "Onset age 19, prevalence 0.9%, 33.8% in treatment",
+          "Onset age 25, prevalence 3.5%, 43.6% in treatment",
+          "Onset age 20, prevalence 0.6%, 43.2% in treatment",
+          "Onset age 22, prevalence 1.5%, 60.0% in treatment"
+        ],
+        "correct": 2,
+        "rationale": "Section 10.3 reports an average age of onset of 20 years old, a lifetime prevalence of 0.6%, and only 43.2% receiving treatment for bulimia nervosa."
+      },
+      {
+        "id": 8,
+        "q": "Which life-threatening complication of bulimia nervosa results from abnormal levels of sodium, calcium, potassium, and other minerals due to purging?",
+        "opts": [
+          "Lanugo growth",
+          "Heart attack from electrolyte imbalance",
+          "Intestinal obstruction from nonfood items",
+          "Brain stem herniation"
+        ],
+        "correct": 1,
+        "rationale": "Symptoms of bulimia nervosa include electrolyte imbalance (too low or too high levels of sodium, calcium, potassium, and other minerals), which can lead to a heart attack."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are among the five behavioral indicators associated with binge-eating episodes in binge-eating disorder? (Select all that apply)",
+        "opts": [
+          "Eating much more rapidly than normal",
+          "Eating until feeling uncomfortably full",
+          "Eating large amounts of food when not feeling physically hungry",
+          "Eating alone because of embarrassment by how much one is eating",
+          "Self-induced vomiting immediately after meals"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four of the first options—along with feeling disgusted with oneself, depressed, or very guilty afterward—are the five behavioral indicators of binge-eating disorder. Self-induced vomiting is a purging behavior of bulimia nervosa, not binge-eating disorder."
+      },
+      {
+        "id": 2,
+        "q": "Which oral and upper gastrointestinal symptoms are specifically listed for bulimia nervosa? (Select all that apply)",
+        "opts": [
+          "Chronically inflamed and sore throat",
+          "Swollen salivary glands in the neck and jaw area",
+          "Worn tooth enamel and increasingly sensitive, decaying teeth from stomach acid",
+          "Acid reflux disorder and other gastrointestinal problems",
+          "Growth of fine hair all over the body (lanugo)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Chronically inflamed/sore throat, swollen salivary glands in the neck and jaw, worn tooth enamel from stomach acid, and acid reflux disorder are all listed symptoms of bulimia nervosa. Lanugo is a symptom of anorexia nervosa."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately compare binge-eating disorder and bulimia nervosa? (Select all that apply)",
+        "opts": [
+          "Both involve consuming significantly more food in a discrete period than most people would eat",
+          "Bulimia nervosa includes compensatory purging, whereas binge-eating disorder does not",
+          "Binge-eating disorder was previously categorized under 'eating disorder not otherwise specified' before DSM-5",
+          "Under older criteria, both had fewer than half of affected individuals receiving treatment (43.6% and 43.2%)",
+          "Both require a body mass index below 18.5 kg/m^2 for diagnosis"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Both disorders feature uncontrolled binge eating and under-50% treatment rates (43.6% and 43.2%), differ by the presence/absence of purging, and binge-eating disorder gained its own DSM-5 category. Neither requires underweight BMI."
+      },
+      {
+        "id": 4,
+        "q": "Which systemic consequences of purging in bulimia nervosa are listed in Section 10.3? (Select all that apply)",
+        "opts": [
+          "Intestinal distress and irritation from laxative abuse",
+          "Severe dehydration from purging of fluids",
+          "Electrolyte imbalance (sodium, calcium, potassium) that can lead to heart attack",
+          "Osteopenia and lanugo",
+          "Intestinal obstruction from clay ingestion"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Laxative-induced intestinal distress, severe dehydration, and electrolyte imbalances leading to heart attack are listed for bulimia nervosa. Osteopenia/lanugo are listed for anorexia nervosa, and intestinal obstruction from clay is associated with pica."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Binge-eating disorder was previously categorized under 'eating disorder not otherwise specified' before receiving its own category in DSM-5.",
+        "ans": true,
+        "feedback": "True. Previously categorized under 'eating disorder not otherwise specified,' binge-eating disorder has its own category in the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition."
+      },
+      {
+        "id": 2,
+        "q": "In bulimia nervosa, binging and purging episodes occur at least once a week for a period of 3 weeks.",
+        "ans": false,
+        "feedback": "False. In bulimia nervosa, binging and purging occur at least once a week for a period of 3 months (whereas binge-eating disorder specifies at least once a week for 3 weeks)."
+      },
+      {
+        "id": 3,
+        "q": "People with binge-eating disorder may feel embarrassed, guilty, or disgusted with their behavior and hide it by eating alone.",
+        "ans": true,
+        "feedback": "True. Eating alone due to embarrassment and feeling disgusted, depressed, or very guilty afterward are core behavioral indicators of binge-eating disorder."
+      },
+      {
+        "id": 4,
+        "q": "Because people with bulimia nervosa purge after binge episodes, they are almost always severely underweight.",
+        "ans": false,
+        "feedback": "False. Section 10.3 notes that people with bulimia nervosa are more likely to be normal weight as opposed to underweight."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Binge-eating disorder is characterized by repeated episodes of uncontrolled binge eating occurring at least once a week for **3 weeks**, and is associated with **morbid obesity** (BMI > 40) because episodes are not followed by **purging**.",
+        "targets": [
+          "3 weeks",
+          "morbid obesity",
+          "purging"
+        ],
+        "optionsBank": [
+          "3 weeks",
+          "morbid obesity",
+          "purging",
+          "3 months",
+          "underweight",
+          "lanugo"
+        ],
+        "hint": "Duration criterion, BMI link, and absent compensatory behavior in binge-eating disorder."
+      },
+      {
+        "id": 2,
+        "statement": "In bulimia nervosa, purging follows binge eating and may include **self-induced vomiting**, **intense exercise**, laxative use, or **diuretic** use at least once a week for 3 months.",
+        "targets": [
+          "self-induced vomiting",
+          "intense exercise",
+          "diuretic"
+        ],
+        "optionsBank": [
+          "self-induced vomiting",
+          "intense exercise",
+          "diuretic",
+          "enteral feeding",
+          "fasting",
+          "pica"
+        ],
+        "hint": "Compensatory purging methods in bulimia nervosa."
+      },
+      {
+        "id": 3,
+        "statement": "Exposure to stomach acid from vomiting in bulimia nervosa causes **swollen salivary glands** in the neck and jaw area, **worn tooth enamel**, and **acid reflux** disorder.",
+        "targets": [
+          "swollen salivary glands",
+          "worn tooth enamel",
+          "acid reflux"
+        ],
+        "optionsBank": [
+          "swollen salivary glands",
+          "worn tooth enamel",
+          "acid reflux",
+          "brittle nails",
+          "osteopenia",
+          "hypothermia"
+        ],
+        "hint": "Upper GI and oral signs of repeated vomiting in bulimia nervosa."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare binge-eating disorder and bulimia nervosa across compensatory behaviors, frequency/duration criteria, typical weight status, and epidemiology.",
+        "model": "Both disorders involve recurrent episodes of consuming significantly more food in a discrete period than customary while feeling a lack of control. However, binge-eating disorder has no compensatory purging, requires episodes at least once a week for 3 weeks (with 3+ of 5 behavioral indicators), and frequently leads to overweight or obesity (associated with BMI > 40); its lifetime prevalence is 2.0% in men and 3.5% in women, average onset is 25 years, and 43.6% receive treatment. By contrast, bulimia nervosa pairs binge eating with compensatory purging (self-induced vomiting, intense exercise, laxatives, or diuretics) at least once a week for 3 months; individuals are more likely to be normal weight, average onset is 20 years, lifetime prevalence is 0.6%, and 43.2% receive treatment.",
+        "criteria": [
+          "Contrasts absence of purging (binge-eating disorder) with purging methods (bulimia nervosa)",
+          "States frequency/duration: once/week for 3 weeks (BED) vs. once/week for 3 months (BN)",
+          "Contrasts typical weight profile (overweight/obese vs. normal weight) and cites onset/prevalence data"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why bulimia nervosa can be medically dangerous even when an athlete maintains a normal body weight, citing at least four specific physical complications.",
+        "model": "Even at a normal body weight, repeated purging in bulimia nervosa causes serious local and systemic damage. Vomiting exposes the upper GI tract and mouth to stomach acid, producing a chronically inflamed and sore throat, swollen salivary glands in the neck and jaw area, worn tooth enamel with sensitive/decaying teeth, and acid reflux disorder. Laxative abuse causes intestinal distress and irritation, while fluid purging leads to severe dehydration and dangerous electrolyte imbalances (abnormal sodium, calcium, and potassium levels) that can trigger a heart attack.",
+        "criteria": [
+          "Notes that normal body weight can mask the disorder",
+          "Identifies oral/upper GI damage (sore throat, swollen salivary glands, worn tooth enamel, acid reflux)",
+          "Identifies systemic dangers (severe dehydration, laxative intestinal distress, and electrolyte imbalance leading to heart attack)"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which three primary drivers can characterize avoidant/restrictive food intake disorder (ARFID)?",
+        "opts": [
+          "Intense fear of weight gain, distorted body image, and ritualistic weighing",
+          "Lack of interest in eating or food, avoidance based on sensory characteristics of food, or concern about aversive consequences of eating",
+          "Uncontrolled binge eating, guilt, and eating alone",
+          "Ingestion of clay, chalk, or cigarette butts for at least 1 month"
+        ],
+        "correct": 1,
+        "rationale": "ARFID is an eating or feeding disturbance marked by apparent lack of interest in eating or food, avoidance based on the sensory characteristics of food, or concern about aversive consequences of eating."
+      },
+      {
+        "id": 2,
+        "q": "How does ARFID differ from anorexia nervosa and bulimia nervosa regarding body weight or shape?",
+        "opts": [
+          "ARFID involves a severe fear of gaining weight above BMI 25",
+          "In ARFID, there is no evidence of a disturbance in the way in which one's body weight or shape is experienced",
+          "ARFID requires compensatory exercise after every meal",
+          "ARFID occurs only in individuals with morbid obesity"
+        ],
+        "correct": 1,
+        "rationale": "Section 10.3 specifies that in ARFID, the eating disturbance does not occur exclusively during anorexia nervosa or bulimia nervosa, and there is no evidence of a disturbance in the way one's body weight or shape is experienced."
+      },
+      {
+        "id": 3,
+        "q": "What is the minimum duration of eating nonnutritive substances required for a diagnosis of pica?",
+        "opts": [
+          "At least 1 week",
+          "At least 3 weeks",
+          "At least 1 month",
+          "At least 3 months"
+        ],
+        "correct": 2,
+        "rationale": "People with pica eat nonnutritive substances (such as clay, laundry starch, ice, cigarette butts, hair, or chalk) for a period of at least 1 month."
+      },
+      {
+        "id": 4,
+        "q": "Which blood test is specifically recommended for individuals presenting with pica?",
+        "opts": [
+          "Fasting lipid panel for LDL cholesterol",
+          "Testing for anemia, because pica is associated with iron deficiency",
+          "Serum testosterone-to-cortisol ratio",
+          "Oral glucose tolerance test"
+        ],
+        "correct": 1,
+        "rationale": "Because pica is associated with iron deficiency, testing for anemia is recommended alongside monitoring for electrolyte/metabolic disorders, intestinal obstruction, and tooth enamel wear."
+      },
+      {
+        "id": 5,
+        "q": "Which behavior defines rumination disorder?",
+        "opts": [
+          "Cutting food into tiny pieces and weighing every portion",
+          "Chewing, reswallowing, or spitting of regurgitated food, unrelated to any medical condition, for at least 1 month",
+          "Consuming large amounts of food in a discrete period followed by laxative abuse",
+          "Avoiding food due to fear of choking or aversive consequences"
+        ],
+        "correct": 1,
+        "rationale": "Rumination disorder involves chewing, reswallowing, or spitting of regurgitated food, unrelated to any medical condition, for at least 1 month."
+      },
+      {
+        "id": 6,
+        "q": "What is the ethical responsibility of the strength and conditioning professional regarding an athlete suspected of having an eating disorder?",
+        "opts": [
+          "Diagnose the specific eating disorder using DSM-5 criteria and design a meal plan",
+          "Treat the athlete privately without involving physicians or family",
+          "Be mindful of signs and symptoms and assist the athlete in attaining a proper diagnosis from a qualified physician and treatment from a qualified treatment team",
+          "Mandate immediate weight gain and suspend the athlete until BMI exceeds 20"
+        ],
+        "correct": 2,
+        "rationale": "It is not the responsibility of the S&C professional to treat or diagnose an eating disorder; rather, their ethical responsibility is to recognize symptoms and assist the athlete in attaining proper diagnosis from a qualified physician and treatment from a qualified treatment team."
+      },
+      {
+        "id": 7,
+        "q": "Why should an S&C professional avoid diagnosing an eating disorder solely from amenorrhea or abnormal eating patterns?",
+        "opts": [
+          "Amenorrhea only occurs in bulimia nervosa, never in anorexia nervosa",
+          "Abnormal eating patterns and amenorrhea alone are not indicative of an eating disorder",
+          "Amenorrhea is always caused by pica and iron deficiency",
+          "Only blood pressure readings can confirm an eating disorder"
+        ],
+        "correct": 1,
+        "rationale": "Section 10.3 explicitly cautions that abnormal eating patterns and amenorrhea alone are not indicative of an eating disorder, and a qualified specialist should be contacted when behavior is concerning."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following is one of the five Eating Disorder Resources listed at the end of Section 10.3?",
+        "opts": [
+          "National Eating Disorders Association (www.nationaleatingdisorders.org)",
+          "American College of Sports Medicine Nutrition Board",
+          "Institute of Medicine Hydration Council",
+          "International Olympic Committee Diploma Registry"
+        ],
+        "correct": 0,
+        "rationale": "The five listed resources are the National Eating Disorders Association, International Association of Eating Disorders Professionals, The Renfrew Center Foundation, National Association of Anorexia Nervosa and Associated Disorders, Inc., and Remuda Ranch."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are diagnostic manifestations of persistent failure to meet nutritional/energy needs in ARFID? (Select all that apply)",
+        "opts": [
+          "Significant weight loss (or failure to achieve expected weight gain or faltering growth in children)",
+          "Significant nutritional deficiency",
+          "Dependence on enteral feeding or oral nutritional supplements",
+          "Marked interference with psychosocial functioning",
+          "Recurrent self-induced vomiting at least once a week for 3 months"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four of the first options are the exact manifestations of ARFID listed in Section 10.3. Recurrent self-induced vomiting is a criterion for bulimia nervosa."
+      },
+      {
+        "id": 2,
+        "q": "Which nonnutritive substances and medical complications are associated with pica? (Select all that apply)",
+        "opts": [
+          "Clay, laundry starch, ice, cigarette butts, hair, or chalk",
+          "Electrolyte and metabolic disorders",
+          "Intestinal obstruction",
+          "Wearing away of tooth enamel and gastrointestinal problems",
+          "Growth of fine body hair (lanugo)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Pica involves eating nonnutritive substances (clay, laundry starch, ice, cigarette butts, hair, chalk) and can cause electrolyte/metabolic disorders, intestinal obstruction, tooth enamel wear, and GI problems. Lanugo is associated with anorexia nervosa."
+      },
+      {
+        "id": 3,
+        "q": "Which exclusion criteria must be met for a diagnosis of ARFID? (Select all that apply)",
+        "opts": [
+          "The disturbance is not better explained by lack of available food or a culturally sanctioned practice",
+          "The disturbance does not occur exclusively during anorexia nervosa or bulimia nervosa",
+          "There is no evidence of a disturbance in how body weight or shape is experienced",
+          "The disturbance is not attributable to a concurrent medical condition or better explained by another mental disorder",
+          "The individual must have a BMI above 30 kg/m^2"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four exclusion criteria are explicitly stated for ARFID in Section 10.3."
+      },
+      {
+        "id": 4,
+        "q": "Which organizations are listed in the Section 10.3 Eating Disorder Resources box? (Select all that apply)",
+        "opts": [
+          "National Eating Disorders Association (www.nationaleatingdisorders.org)",
+          "International Association of Eating Disorders Professionals (www.iaedp.com)",
+          "The Renfrew Center Foundation (www.renfrewcenter.com)",
+          "National Association of Anorexia Nervosa and Associated Disorders, Inc. (www.anad.org)",
+          "Remuda Ranch (www.remudaranch.com)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five organizations and their corresponding websites are listed in the Eating Disorder Resources section of Section 10.3."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In ARFID, the eating disturbance must be accompanied by an intense fear of gaining weight or a distorted body image.",
+        "ans": false,
+        "feedback": "False. ARFID explicitly shows no evidence of a disturbance in the way in which one's body weight or shape is experienced."
+      },
+      {
+        "id": 2,
+        "q": "Rumination disorder can occur alongside other eating issues or disorders, provided the regurgitation behavior is unrelated to any medical condition and lasts at least 1 month.",
+        "ans": true,
+        "feedback": "True. Rumination involves chewing, reswallowing, or spitting of regurgitated food unrelated to any medical condition for at least 1 month and can occur alongside other eating issues or disorders."
+      },
+      {
+        "id": 3,
+        "q": "It is the responsibility of the strength and conditioning professional to formally diagnose and treat eating disorders in athletes.",
+        "ans": false,
+        "feedback": "False. The S&C professional is not responsible for diagnosing or treating eating disorders; their ethical responsibility is to recognize symptoms and refer the athlete to a qualified physician and treatment team."
+      },
+      {
+        "id": 4,
+        "q": "Abnormal eating patterns and amenorrhea alone are sufficient to confirm an eating disorder diagnosis.",
+        "ans": false,
+        "feedback": "False. Section 10.3 notes that abnormal eating patterns and amenorrhea alone are not indicative of an eating disorder; a qualified professional should evaluate concerning behavior."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "ARFID is manifested by persistent failure to meet nutritional or energy needs without any disturbance in **body weight or shape**, driven by lack of interest, **sensory characteristics** of food, or concern about **aversive consequences** of eating.",
+        "targets": [
+          "body weight or shape",
+          "sensory characteristics",
+          "aversive consequences"
+        ],
+        "optionsBank": [
+          "body weight or shape",
+          "sensory characteristics",
+          "aversive consequences",
+          "purging",
+          "caloric surplus",
+          "iron deficiency"
+        ],
+        "hint": "Core drivers and body-image distinction of ARFID."
+      },
+      {
+        "id": 2,
+        "statement": "People with **pica** eat nonnutritive substances such as clay, laundry starch, or ice for at least **1 month**, and testing for **anemia** is recommended due to its link with iron deficiency.",
+        "targets": [
+          "pica",
+          "1 month",
+          "anemia"
+        ],
+        "optionsBank": [
+          "pica",
+          "1 month",
+          "anemia",
+          "rumination",
+          "3 months",
+          "hyponatremia"
+        ],
+        "hint": "Feeding disorder involving nonnutritive substances and its hematologic screen."
+      },
+      {
+        "id": 3,
+        "statement": "The strength and conditioning professional is not responsible for **treating** or **diagnosing** an eating disorder, but must recognize symptoms and **refer** athletes to a qualified physician and treatment team.",
+        "targets": [
+          "treating",
+          "diagnosing",
+          "refer"
+        ],
+        "optionsBank": [
+          "treating",
+          "diagnosing",
+          "refer",
+          "prescribing",
+          "punishing",
+          "weighing"
+        ],
+        "hint": "Scope of practice and ethical duty of the S&C professional."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Distinguish ARFID, pica, and rumination disorder in terms of primary eating/feeding behavior, duration or diagnostic exclusions, and key clinical risks.",
+        "model": "ARFID is an eating or feeding disturbance driven by lack of interest in food, sensory avoidance, or fear of aversive consequences, leading to significant weight loss/faltering growth, nutritional deficiency, enteral/oral supplement dependence, or psychosocial interference—without body weight/shape disturbance and not explained by food scarcity, cultural practice, or another medical/mental disorder. Pica involves eating nonnutritive substances (clay, laundry starch, ice, cigarette butts, hair, chalk) for at least 1 month, risking electrolyte/metabolic disorders, intestinal obstruction, tooth enamel wear, GI issues, and iron-deficiency anemia (warranting anemia testing). Rumination disorder involves chewing, reswallowing, or spitting regurgitated food for at least 1 month unrelated to any medical condition and may coexist with other eating disorders.",
+        "criteria": [
+          "Accurately defines ARFID (drivers, manifestations, and absence of body-shape disturbance)",
+          "Accurately defines pica (>=1 month nonnutritive substances, GI/obstruction/enamel risks, anemia testing)",
+          "Accurately defines rumination disorder (>=1 month chewing/reswallowing/spitting regurgitated food unrelated to medical condition)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline the ethical scope of practice for a strength and conditioning professional when an athlete shows abnormal eating patterns or amenorrhea, and name three national eating disorder resources from Section 10.3.",
+        "model": "It is not the responsibility of the strength and conditioning professional to diagnose or treat an eating disorder. Instead, their ethical responsibility is to recognize the symptoms of eating disorders and signs of disordered eating—while remembering that abnormal eating patterns and amenorrhea alone do not confirm an eating disorder—and to assist the athlete in obtaining a proper diagnosis from a qualified physician and treatment from a qualified multidisciplinary treatment team. Relevant resources include the National Eating Disorders Association (www.nationaleatingdisorders.org), the International Association of Eating Disorders Professionals (www.iaedp.com), The Renfrew Center Foundation (www.renfrewcenter.com), the National Association of Anorexia Nervosa and Associated Disorders, Inc. (www.anad.org), and Remuda Ranch (www.remudaranch.com).",
+        "criteria": [
+          "States that S&C professionals must NOT diagnose or treat eating disorders",
+          "Explains the ethical duty to recognize symptoms and refer to a qualified physician and treatment team (noting abnormal eating/amenorrhea alone are not diagnostic)",
+          "Lists at least three accurate organizations from the Section 10.3 Eating Disorder Resources box"
+        ]
+      }
+    ]
+  }
+}

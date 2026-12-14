@@ -1,0 +1,667 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to Isaac Newton's second law as presented in Section 2.3, resistive force associated with accelerating the body or a sport implement is calculated as:",
+        "opts": [
+          "Mass divided by acceleration",
+          "Mass multiplied by acceleration",
+          "Velocity multiplied by displacement",
+          "Work divided by time"
+        ],
+        "correct": 1,
+        "rationale": "Equation 2.1 states that Force = Mass x Acceleration. Mass divided by acceleration is incorrect, velocity multiplied by displacement does not yield force, and work divided by time defines power."
+      },
+      {
+        "id": 2,
+        "q": "Why may strength scores from isometric or low-speed resistance tests fail to predict performance in high-velocity sports?",
+        "opts": [
+          "Isometric tests measure muscle volume rather than cross-sectional area",
+          "Individuals differ in their ability to exert force at different movement velocities",
+          "Low-speed tests only evaluate eccentric muscle actions",
+          "High-velocity sports do not involve Newton's second law"
+        ],
+        "correct": 1,
+        "rationale": "Because of individual differences in the ability to exert force at different velocities, static or low-speed strength scores vary in predictive ability when force is required at high velocity."
+      },
+      {
+        "id": 3,
+        "q": "In physics, what are the standard International System of Units (SI) for work and power, respectively?",
+        "opts": [
+          "Newtons (N) and radians (rad)",
+          "Kilograms force (kgf) and newtons (N)",
+          "Joules (J) and watts (W)",
+          "Watts (W) and joules (J)"
+        ],
+        "correct": 2,
+        "rationale": "In the SI system, work is measured in joules (J, or N·m) and power is measured in watts (W, or J/s)."
+      },
+      {
+        "id": 4,
+        "q": "An athlete lifts a 100 kg barbell vertically through 2 m for 10 repetitions in 40 s, accelerating upward at 2 m/s^2 (gravity = 9.8 m/s^2). What is the positive work performed?",
+        "opts": [
+          "15,600 J",
+          "19,600 J",
+          "23,600 J",
+          "590 J"
+        ],
+        "correct": 2,
+        "rationale": "Weight force is 9.8 m/s^2 x 100 kg = 980 N, and upward acceleration force is 2 m/s^2 x 100 kg = 200 N. Total force is 1,180 N. Across 10 repetitions of 2 m each, Work = 1,180 N x 2 m x 10 = 23,600 J."
+      },
+      {
+        "id": 5,
+        "q": "During the controlled lowering of a 100 kg barbell for 10 repetitions (2 m each, 2 m/s^2 downward acceleration) in 40 s, what is the calculated average negative power?",
+        "opts": [
+          "-590 W",
+          "-390 W",
+          "-200 W",
+          "-15,600 W"
+        ],
+        "correct": 1,
+        "rationale": "Removing 200 N from 980 N yields 780 N upward force over -2 m displacement x 10 repetitions = -15,600 J of negative work. Dividing -15,600 J by 40 s gives -390 W of average negative power."
+      },
+      {
+        "id": 6,
+        "q": "How does the distance component of torque (N·m) differ from the distance component of work (N·m)?",
+        "opts": [
+          "Torque uses displacement in feet, whereas work uses meters",
+          "Torque measures linear path length, whereas work measures moment arm length",
+          "Torque uses the perpendicular moment arm, whereas work uses displacement along the line of action of the force",
+          "There is no difference; both represent identical physical quantities"
+        ],
+        "correct": 2,
+        "rationale": "Torque's distance component is the length of the moment arm perpendicular to the force's line of action, whereas work's distance component is displacement along the line of action of the force."
+      },
+      {
+        "id": 7,
+        "q": "Why does Olympic weightlifting have a substantially higher mechanical power component than powerlifting?",
+        "opts": [
+          "Powerlifting uses isometric contractions exclusively",
+          "Olympic weightlifting involves higher movement velocities with heavy weights",
+          "Powerlifting bars are lighter than Olympic weightlifting bars",
+          "Powerlifting does not involve vertical displacement"
+        ],
+        "correct": 1,
+        "rationale": "Power is the product of force and velocity. Although powerlifting involves high forces, its movement speeds are relatively low compared with Olympic weightlifting."
+      },
+      {
+        "id": 8,
+        "q": "Which athletic scenario best exemplifies the importance of low-velocity strength and power?",
+        "opts": [
+          "A badminton player making rapid stroke adjustments with a lightweight racket",
+          "Offensive and defensive American football linemen pushing against each other's mass and force",
+          "A sprinter swinging the arms during top-speed running",
+          "A tennis player snapping the wrist during a serve"
+        ],
+        "correct": 1,
+        "rationale": "Opposing football linemen slow each other's movement velocity through muscular force and body mass inertia, making low-velocity strength and power critical."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately describe SI unit conversions from Table 2.1? (Select all that apply)",
+        "opts": [
+          "Multiply pounds (lb) by 4.448 to get newtons (N)",
+          "Multiply inches (in.) by 0.3048 to get meters (m)",
+          "Multiply feet (ft) by 0.3048 to get meters (m)",
+          "Multiply degrees (°) by 0.01745 to get radians (rad)",
+          "Multiply kilograms force (kgf) by 4.448 to get newtons (N)"
+        ],
+        "correctArray": [0, 2, 3],
+        "rationale": "Per Table 2.1, lb x 4.448 = N, ft x 0.3048 = m, and degrees x 0.01745 = rad. Inches are multiplied by 0.02540 and kgf is multiplied by 9.807."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately characterize negative work and negative power? (Select all that apply)",
+        "opts": [
+          "They occur during eccentric muscle actions such as lowering a weight or decelerating",
+          "Negative work refers to work performed on a muscle rather than by a muscle",
+          "Muscles perform negative work by destroying potential energy during lifting",
+          "Force is exerted in the direction opposite to the direction the weight is moving"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Negative work and power arise during eccentric actions when force opposes movement direction; the weight's potential energy performs work on the athlete's muscle."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following are valid ways to express or calculate mechanical power? (Select all that apply)",
+        "opts": [
+          "Work divided by time",
+          "Force multiplied by velocity in the direction of force",
+          "Force multiplied by displacement",
+          "Object velocity multiplied by force in the direction of travel",
+          "Torque multiplied by angular displacement"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Power equals Work / Time (Equation 2.3) or Force x Velocity (aligned). Force x Displacement equals linear work, and Torque x Angular displacement equals rotational work."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately distinguish strength from power? (Select all that apply)",
+        "opts": [
+          "Strength is the capacity to exert force at any given velocity",
+          "Power is the mathematical product of force and velocity at whatever speed",
+          "Strength applies only to slow speeds, whereas power applies only to high speeds",
+          "If any two of force, velocity, and power are known, the third can be calculated"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Both strength and power reflect the ability to exert force at a given velocity; associating strength strictly with slow speeds and power strictly with high speeds is inaccurate."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "All sports involve acceleration of the body and, in some sports, of an implement as well.",
+        "ans": true,
+        "feedback": "Sports universally involve acceleration (change in velocity per unit time) of the body and, in implement sports like baseball, javelin, or tennis, of the implement as well."
+      },
+      {
+        "id": 2,
+        "q": "One radian (rad) is equal to approximately 36.0 degrees.",
+        "ans": false,
+        "feedback": "One radian equals 180° / pi = 57.3° (where pi = 3.14), not 36.0°."
+      },
+      {
+        "id": 3,
+        "q": "In Equation 2.4, rotational work is calculated by multiplying torque by angular displacement.",
+        "ans": true,
+        "feedback": "Rotational work equals Torque x Angular displacement (Equation 2.4), and rotational power is then calculated as Work / Time (Equation 2.3)."
+      },
+      {
+        "id": 4,
+        "q": "Outside of the scientific realm, power is loosely defined as 'explosive strength,' which is identical to its strict physics definition.",
+        "ans": false,
+        "feedback": "'Explosive strength' is a loose nonscientific phrase; in physics, power is strictly defined as the time rate of doing work (Work / Time) or Force x Velocity."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In the International System of Units, linear **work** is measured in **joules**, whereas **power** is measured in **watts**.",
+        "targets": ["work", "joules", "power", "watts"],
+        "optionsBank": ["work", "joules", "power", "watts", "newtons", "radians", "torque"],
+        "hint": "Recall the SI units for Energy/Work (N·m) and Rate of Work (J/s)."
+      },
+      {
+        "id": 2,
+        "statement": "When lowering a barbell under control, **eccentric** muscle actions occur and the weight's **potential energy** performs work **on** the athlete.",
+        "targets": ["eccentric", "potential energy", "on"],
+        "optionsBank": ["eccentric", "potential energy", "on", "concentric", "kinetic energy", "by"],
+        "hint": "Think about the energy stored in an elevated barbell and which muscle action controls its descent."
+      },
+      {
+        "id": 3,
+        "statement": "According to Newton's second law, **force** equals **mass** multiplied by **acceleration**.",
+        "targets": ["force", "mass", "acceleration"],
+        "optionsBank": ["force", "mass", "acceleration", "velocity", "displacement", "inertia"],
+        "hint": "Refer to Equation 2.1 linking resistive force and change in velocity per unit time."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A strength coach wants to evaluate an elite badminton player's readiness and relies exclusively on a 1RM back squat and an isometric mid-thigh pull. Critique this testing plan using Section 2.3 principles.",
+        "model": "Relying solely on low-speed (1RM) or isometric tests poorly predicts performance in a high-velocity sport like badminton. Because individuals differ in their ability to exert force at different velocities, strength is the capacity to exert force at any given velocity, and badminton strokes involve minimal inertial resistance (lightweight racket and arm) at very high movement speeds. The coach should incorporate testing across multiple loads and higher velocities to assess high-velocity strength and power specific to the sport.",
+        "criteria": [
+          "Identifies individual differences in force production across velocities",
+          "Explains why isometric/low-speed tests have limited predictive validity for high-velocity movements",
+          "Connects badminton's low inertial resistance to the need for high-velocity strength and power testing"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why a powerlifter performing a heavy 1RM deadlift may produce less mechanical power than an Olympic weightlifter performing a heavy clean, even though the deadlift load is heavier.",
+        "model": "Mechanical power is the mathematical product of force and velocity (Power = Force x Velocity). Although the powerlifter generates very high force against a heavier barbell, the movement velocity is relatively slow. Conversely, the Olympic weightlifter moves a heavy weight at a much higher velocity, resulting in a substantially greater product of force and velocity (higher mechanical power).",
+        "criteria": [
+          "States the scientific formula Power = Force x Velocity",
+          "Contrasts powerlifting's high force/low velocity with Olympic weightlifting's high velocity with heavy loads",
+          "Concludes why mechanical power output is higher in Olympic weightlifting"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which two mechanisms of neural control directly determine maximal muscle force output?",
+        "opts": [
+          "Pennation angle and resting sarcomere length",
+          "Motor unit recruitment and rate coding",
+          "Muscle volume and tendon moment arm",
+          "Concentric velocity and eccentric soreness"
+        ],
+        "correct": 1,
+        "rationale": "Neural control governs maximal force output by determining which and how many motor units are recruited (recruitment) and how rapidly they fire (rate coding)."
+      },
+      {
+        "id": 2,
+        "q": "Why are rapid strength gains during the first few weeks of resistance training primarily attributed to neural adaptations?",
+        "opts": [
+          "Muscle cross-sectional area doubles within the first week",
+          "The brain learns how to generate more force from a given amount of contractile tissue",
+          "Pennation angle immediately drops to 0°",
+          "Actin and myosin filaments lengthen permanently"
+        ],
+        "correct": 1,
+        "rationale": "Early-phase strength increases occur largely through neural adaptations as the brain learns to recruit more/larger motor units and increase firing rate from existing contractile tissue before slower hypertrophy develops."
+      },
+      {
+        "id": 3,
+        "q": "All else being equal, maximal muscle force is directly proportional to which anatomical property?",
+        "opts": [
+          "Total muscle volume",
+          "Total muscle length",
+          "Muscle cross-sectional area (CSA)",
+          "Body height"
+        ],
+        "correct": 2,
+        "rationale": "Maximal force is proportional to muscle cross-sectional area (16-100 N/cm^2) rather than muscle volume or length."
+      },
+      {
+        "id": 4,
+        "q": "How does a greater angle of pennation affect muscle function when cross-sectional area is held constant?",
+        "opts": [
+          "Increases sarcomeres in series and increases maximal shortening velocity",
+          "Packs more sarcomeres in parallel and fewer in series, favoring force over maximal shortening velocity",
+          "Eliminates crossbridge formation at resting length",
+          "Prevents eccentric muscle actions"
+        ],
+        "correct": 1,
+        "rationale": "Pennate muscles with greater pennation angles have more sarcomeres in parallel and fewer in series, enhancing force production while lowering maximal shortening velocity compared with nonpennate muscles."
+      },
+      {
+        "id": 5,
+        "q": "At what muscle length is maximal force capability achieved, and why?",
+        "opts": [
+          "Fully shortened, because actin filaments overlap maximally",
+          "Fully stretched, because passive tension peaks",
+          "At resting length, because actin and myosin overlap to provide the maximum number of potential crossbridge sites",
+          "At 90° of joint flexion regardless of sarcomere overlap"
+        ],
+        "correct": 2,
+        "rationale": "At resting length, actin and myosin filaments lie next to each other with optimal overlap, maximizing available crossbridge sites (Figure 2.12)."
+      },
+      {
+        "id": 6,
+        "q": "According to A.V. Hill's classic force-velocity relationship, how does concentric force capability change as contraction velocity increases?",
+        "opts": [
+          "It increases linearly",
+          "It remains constant across all speeds",
+          "It declines nonlinearly, with the steepest drop over the lower range of movement speeds",
+          "It increases up to 90°/s and then drops to zero"
+        ],
+        "correct": 2,
+        "rationale": "A.V. Hill showed that concentric force capability declines as contraction velocity increases, with a nonlinear curve whose steepest decline occurs over lower movement speeds (Figure 2.13)."
+      },
+      {
+        "id": 7,
+        "q": "During a vertical jump, how does swinging the arms upward at takeoff enhance lower-body force production?",
+        "opts": [
+          "It eliminates gravity acting on the torso",
+          "It exerts downward force at the shoulders, slowing hip and knee extensor shortening so they generate higher forces for longer",
+          "It shifts the quadriceps into isometric relaxation",
+          "It reduces the angle of pennation to 0°"
+        ],
+        "correct": 1,
+        "rationale": "Swinging the arms upward exerts a downward reaction force at the shoulders, slowing upward body movement and forcing hip and knee extensors to contract more slowly—allowing greater force production along the force-velocity curve."
+      },
+      {
+        "id": 8,
+        "q": "During isokinetic eccentric exercise, how does maximal torque capability behave as joint angular velocity increases?",
+        "opts": [
+          "It declines steadily from 0°/s upward",
+          "It increases until approximately 90°/s (1.57 rad/s), after which it declines gradually",
+          "It remains lower than concentric torque at all velocities",
+          "It drops to zero above 60°/s"
+        ],
+        "correct": 1,
+        "rationale": "Unlike concentric exercise, eccentric maximal torque increases with angular velocity up to ~90°/s (1.57 rad/s) before declining gradually, producing the greatest overall muscle force."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors increase muscle force output through neural control? (Select all that apply)",
+        "opts": [
+          "Recruiting more motor units",
+          "Recruiting larger motor units",
+          "Increasing the firing rate (rate coding) of motor units",
+          "Decreasing muscle cross-sectional area"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Neural control increases force when more motor units are involved, larger motor units are recruited, or motor unit firing rate is faster."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe muscle fiber arrangement and pennation? (Select all that apply)",
+        "opts": [
+          "Maximally contracting muscles generate 23 to 145 psi (16-100 N/cm^2) of CSA",
+          "Few human muscles have angles of pennation exceeding 15°",
+          "Angle of pennation increases as a muscle shortens",
+          "Angle of pennation is fixed genetically and cannot be modified by training"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Muscle force ranges from 16-100 N/cm^2 (23-145 psi), most pennation angles are <=15°, and pennation angle increases during shortening. Pennation angle is modifiable through training."
+      },
+      {
+        "id": 3,
+        "q": "Why does the amount of torque exerted about a joint vary throughout the joint's range of motion? (Select all that apply)",
+        "opts": [
+          "Changes in force versus muscle length (crossbridge overlap)",
+          "Changing leverage from dynamic geometry of muscles, tendons, and internal joint structures",
+          "Exercise type (e.g., isotonic, isometric) and contraction speed",
+          "Constant moment arm length across all joint angles"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Joint torque varies across ROM due to the length-tension relationship, dynamic internal leverage geometry, exercise type, joint/muscles used, and contraction speed."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe the three basic types of muscle action? (Select all that apply)",
+        "opts": [
+          "In concentric action, contractile force exceeds resistive force and the muscle shortens",
+          "In eccentric action, contractile force is less than resistive force and the muscle lengthens",
+          "In isometric action, contractile force equals resistive force and muscle length does not change",
+          "'Contraction' accurately describes both lengthening and isometric actions"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "'Muscle action' is preferred over 'contraction' because contraction means shortening, whereas eccentric actions involve lengthening and isometric actions involve no length change."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "If two athletes of similar percent body fat but different heights have the same biceps circumference, the taller athlete's biceps will be substantially stronger because of greater muscle volume.",
+        "ans": false,
+        "feedback": "Muscle force is proportional to cross-sectional area rather than volume. Both athletes have similar biceps CSA and similar biceps strength, while the taller athlete's greater body weight reduces relative body-acceleration ability."
+      },
+      {
+        "id": 2,
+        "q": "The abdominal muscles act isometrically during a sit-up with the trunk held straight, whereas they act concentrically and eccentrically during a curl-up.",
+        "ans": true,
+        "feedback": "In a straight-trunk sit-up, the abdominals act isometrically to stabilize the trunk while hip flexors move the body; in a curl-up, the abdominals shorten concentrically on ascent and lengthen eccentrically on descent."
+      },
+      {
+        "id": 3,
+        "q": "Athletes can generate greater maximal muscle force during concentric muscle actions than during eccentric muscle actions.",
+        "ans": false,
+        "feedback": "Maximal torque capability is greatest during eccentric muscle actions (peaking around 90°/s or 1.57 rad/s), exceeding concentric force capability."
+      },
+      {
+        "id": 4,
+        "q": "Angle of pennation is strictly hereditary and cannot change with resistance training.",
+        "ans": false,
+        "feedback": "While hereditary factors influence baseline pennation, angle of pennation is modifiable through training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Maximal muscle force increases when more or larger motor units are active via **recruitment** or when their firing frequency increases via **rate coding**.",
+        "targets": ["recruitment", "rate coding"],
+        "optionsBank": ["recruitment", "rate coding", "pennation", "hypertrophy", "crossbridge"],
+        "hint": "These are the two primary mechanisms of neural control."
+      },
+      {
+        "id": 2,
+        "statement": "Muscles with a greater **angle of pennation** pack more sarcomeres in **parallel** and fewer in **series**, enhancing force production at the expense of maximal shortening velocity.",
+        "targets": ["angle of pennation", "parallel", "series"],
+        "optionsBank": ["angle of pennation", "parallel", "series", "resting length", "torque"],
+        "hint": "Consider how oblique fiber alignment arranges sarcomeres."
+      },
+      {
+        "id": 3,
+        "statement": "When an athlete leans the torso back past a concentric **sticking point** in a biceps curl, the elbow flexors operate **isometrically** or **eccentrically** to generate higher force.",
+        "targets": ["sticking point", "isometrically", "eccentrically"],
+        "optionsBank": ["sticking point", "isometrically", "eccentrically", "concentrically", "ballistically"],
+        "hint": "Think about 'cheating' movements when concentric strength is exceeded."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A novice lifter experiences rapid strength gains during the first 3 weeks of resistance training, followed by a slower rate of improvement, and feels discouraged. Explain the underlying biomechanical and physiological reason based on Section 2.3.",
+        "model": "Early strength gains in the first few weeks of resistance training are primarily driven by neural adaptations—specifically improved motor unit recruitment (recruiting more and larger motor units) and faster rate coding as the brain learns to extract more force from existing contractile tissue. Once these initial neural gains plateau, continued strength improvements rely on slower morphological mechanisms such as muscle hypertrophy (increasing cross-sectional area). Adhering to the training program will produce steady long-term progress.",
+        "criteria": [
+          "Attributes early strength gains to neural adaptations (recruitment and rate coding)",
+          "Contrasts rapid neural adaptation with slower muscle hypertrophy (cross-sectional area)",
+          "Explains why adherence leads to continued improvement despite the slower rate"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare how sarcomere arrangement differs between a highly pennated muscle and a nonpennate (fusiform/parallel) muscle of the same cross-sectional area, and state the functional trade-off.",
+        "model": "A pennate muscle aligns fibers obliquely to the tendon, packing more sarcomeres in parallel and fewer in series, which increases force-generating capacity (especially for eccentric, isometric, or low-speed concentric actions) while reducing maximal shortening velocity. A nonpennate muscle aligns fibers closer to 0° with more sarcomeres in series and fewer in parallel, favoring higher maximal shortening velocity at the expense of peak force.",
+        "criteria": [
+          "Contrasts oblique fiber alignment (sarcomeres in parallel) vs. 0° alignment (sarcomeres in series)",
+          "Identifies the force-versus-shortening-velocity trade-off",
+          "Notes that pennation angle is modifiable through training"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "If an athlete increases body mass by 15% following a training block while increasing force capability by only 10%, what happens to the athlete's ability to accelerate their body?",
+        "opts": [
+          "It increases by 5%",
+          "It remains unchanged",
+          "It decreases because the strength-to-mass ratio is reduced",
+          "It doubles due to greater muscle volume"
+        ],
+        "correct": 2,
+        "rationale": "Strength-to-mass ratio reflects the ability to accelerate the body. When mass increases (+15%) faster than force (+10%), the ratio drops and acceleration suffers."
+      },
+      {
+        "id": 2,
+        "q": "Why are smaller athletes generally stronger pound for pound than larger athletes with similar body proportions?",
+        "opts": [
+          "Smaller athletes have faster rate coding",
+          "Muscle force scales with cross-sectional area (second power of linear dimensions), whereas body mass scales with volume (third power)",
+          "Larger athletes have fewer sarcomeres in parallel",
+          "Larger athletes lack Type II muscle fibers"
+        ],
+        "correct": 1,
+        "rationale": "Contractile force is proportional to CSA (L^2), while muscle mass and body weight are proportional to volume (L^3). As body size increases, mass grows faster than strength."
+      },
+      {
+        "id": 3,
+        "q": "Why is dividing the weight lifted directly by body weight biased against larger athletes?",
+        "opts": [
+          "It assumes larger athletes have higher percent body fat",
+          "It ignores the expected geometric drop in strength-to-mass ratio as body size increases",
+          "It favors athletes over 100 kg",
+          "It only applies to eccentric lifts"
+        ],
+        "correct": 1,
+        "rationale": "Simple division by body weight assumes strength scales linearly with mass, penalizing larger athletes whose volume (L^3) naturally outpaces CSA (L^2)."
+      },
+      {
+        "id": 4,
+        "q": "In the classic allometric scaling formula for comparing lifters across weight classes, load lifted is divided by body weight raised to what power?",
+        "opts": [
+          "One-half (1/2)",
+          "Two-thirds (2/3)",
+          "Three-halves (3/2)",
+          "Second power (2)"
+        ],
+        "correct": 1,
+        "rationale": "The classic formula divides load lifted by body weight to the two-thirds power (BW^(2/3)), accounting for cross-sectional area (L^2) relative to volume (L^3)."
+      },
+      {
+        "id": 5,
+        "q": "Why might the classic BW^(2/3) formula show the highest adjusted scores for middle-weight athletes?",
+        "opts": [
+          "Middle-weight athletes have the longest moment arms",
+          "It reflects the normal bell-shaped distribution of anthropometric characteristics clustered near the population mean",
+          "Heavyweight athletes do not use the Valsalva maneuver",
+          "Lightweight athletes have lower pennation angles"
+        ],
+        "correct": 1,
+        "rationale": "Human anthropometric characteristics follow a normal bell-shaped curve clustered close to the mean, so middle-weight superiority in the classic formula may indeed be unbiased."
+      },
+      {
+        "id": 6,
+        "q": "In weight-classification sports, what is the primary objective once an athlete identifies their most competitive weight class?",
+        "opts": [
+          "Maximize body mass above the class limit",
+          "Become as strong as possible without exceeding the class weight limit",
+          "Reduce muscle cross-sectional area to lower volume",
+          "Avoid all hypertrophy training"
+        ],
+        "correct": 1,
+        "rationale": "Once an athlete finds their most competitive weight class via trial and error, the goal is to maximize strength without exceeding the upper weight limit of that class."
+      },
+      {
+        "id": 7,
+        "q": "Why are most elite gymnasts relatively short in stature?",
+        "opts": [
+          "Short stature increases muscle volume faster than cross-sectional area",
+          "Lower body mass for a given muscle cross-sectional area yields a higher strength-to-mass ratio for lifting and accelerating the body",
+          "Taller athletes cannot recruit fast-twitch motor units",
+          "Gymnastics requires low-velocity strength against external implements"
+        ],
+        "correct": 1,
+        "rationale": "A taller athlete with the same biceps CSA has greater muscle length and body weight, reducing their ability to lift and accelerate their own body in gymnastics or calisthenics."
+      },
+      {
+        "id": 8,
+        "q": "Which athletic events depend most critically on maximizing the strength-to-mass ratio?",
+        "opts": [
+          "Superheavyweight powerlifting and shot put",
+          "Sprinting, jumping, and weight-classification sports",
+          "Seated arm ergometry",
+          "Isometric grip-strength testing"
+        ],
+        "correct": 1,
+        "rationale": "Sprinting and jumping require accelerating the body against gravity/inertia, and weight-class sports pit competitors of nearly equal mass against one another."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which geometric relationships explain why strength-to-mass ratio declines as body size increases? (Select all that apply)",
+        "opts": [
+          "Maximal contractile force is proportional to muscle cross-sectional area (L^2)",
+          "Muscle mass and body weight are proportional to volume (L^3)",
+          "Body mass increases more rapidly than muscle strength as linear dimensions grow",
+          "Muscle strength scales with the cube of linear body dimensions"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Force scales with CSA (second power, L^2), while mass scales with volume (third power, L^3), causing mass to outpace strength as body size increases."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe comparing performances across weight categories? (Select all that apply)",
+        "opts": [
+          "Dividing load lifted directly by body weight is biased against larger athletes",
+          "Dividing load lifted by BW^(2/3) accounts for cross-sectional area versus volume",
+          "Dividing load lifted by BW^(2/3) favors superheavyweights over all other classes",
+          "Newer formulas were developed because the classic formula appeared to favor middle-weight athletes"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Raw load/BW penalizes larger lifters; Load/BW^(2/3) corrects for area-to-volume scaling, though newer formulas were created to address its apparent middle-weight advantage."
+      },
+      {
+        "id": 3,
+        "q": "How should a sprinter or jumper approach hypertrophy and body mass management? (Select all that apply)",
+        "opts": [
+          "Experiment with muscle mass levels to find the highest strength-to-mass ratio",
+          "Ensure force capability increases at a greater percentage than body mass",
+          "Maximize body mass regardless of force gains",
+          "Recognize that adding more mass than force reduces acceleration ability"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Sprinters and jumpers must optimize their strength-to-mass ratio so that force gains outpace mass gains, maximizing body acceleration."
+      },
+      {
+        "id": 4,
+        "q": "Which statements apply to athletes competing in weight-classification sports? (Select all that apply)",
+        "opts": [
+          "If competitors have nearly equal body mass, the strongest athlete has a decided advantage",
+          "Larger weight classes naturally exhibit lower strength-to-mass ratios than smaller classes",
+          "Trial and error helps athletes identify their most competitive weight class",
+          "Strength-to-mass ratio is irrelevant in weight-class sports"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Because larger athletes have lower strength-to-mass ratios, athletes use trial and error to select the weight class where their relative strength is highest and then maximize strength within that limit."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Smaller athletes are generally stronger pound for pound than larger athletes when body proportions are constant.",
+        "ans": true,
+        "feedback": "Because force scales with L^2 (CSA) and mass scales with L^3 (volume), smaller athletes possess a higher strength-to-mass ratio than larger athletes."
+      },
+      {
+        "id": 2,
+        "q": "If an athlete gains 10% in body mass and 15% in muscular force, their strength-to-mass ratio decreases.",
+        "ans": false,
+        "feedback": "When force (+15%) increases more than body mass (+10%), the strength-to-mass ratio increases, improving acceleration capacity."
+      },
+      {
+        "id": 3,
+        "q": "Dividing load lifted by body weight to the two-thirds power accounts for the geometric relationship between muscle cross-sectional area and body volume.",
+        "ans": true,
+        "feedback": "The classic Load / BW^(2/3) formula models CSA (L^2) relative to volume (L^3)."
+      },
+      {
+        "id": 4,
+        "q": "In weight-classification sports, an athlete should aim to exceed the upper weight limit of their class to maximize absolute strength.",
+        "ans": false,
+        "feedback": "The objective is to become as strong as possible without exceeding the weight limit of the chosen competitive weight class."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Maximal muscle contractile force is proportional to **cross-sectional area** (the **second** power of linear dimensions), whereas body mass is proportional to **volume** (the **third** power).",
+        "targets": ["cross-sectional area", "second", "volume", "third"],
+        "optionsBank": ["cross-sectional area", "second", "volume", "third", "first", "fourth", "length"],
+        "hint": "Compare surface area scaling (L^2) with 3D volume scaling (L^3)."
+      },
+      {
+        "id": 2,
+        "statement": "To equitably compare loads lifted across weight classes without penalizing heavier athletes, the classic formula divides load lifted by **body weight** raised to the **two-thirds** power.",
+        "targets": ["body weight", "two-thirds"],
+        "optionsBank": ["body weight", "two-thirds", "one-half", "muscle volume", "three-halves"],
+        "hint": "Recall the exponent derived from L^2 / L^3."
+      },
+      {
+        "id": 3,
+        "statement": "In sprinting and jumping, the **strength-to-mass ratio** directly reflects an athlete's ability to **accelerate** his or her body.",
+        "targets": ["strength-to-mass ratio", "accelerate"],
+        "optionsBank": ["strength-to-mass ratio", "accelerate", "decelerate", "pennation angle", "absolute strength"],
+        "hint": "Newton's second law links force and mass to this kinematic variable."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate long jumper completes a hypertrophy mesocycle that increases body mass by 12% while increasing lower-body force output by 8%. Evaluate this outcome for jumping performance.",
+        "model": "Although absolute force increased by 8%, body mass increased by 12%, which lowers the athlete's strength-to-mass ratio. Because jumping performance depends directly on the ability to accelerate the body against gravity, a reduced strength-to-mass ratio impairs acceleration and jumping performance. The jumper should adjust training and nutrition to maximize force production while minimizing nonfunctional mass gains.",
+        "criteria": [
+          "Calculates/identifies that mass gain (+12%) outpaced force gain (+8%), lowering strength-to-mass ratio",
+          "Explains why strength-to-mass ratio governs body acceleration in jumping",
+          "Recommends optimizing body composition/force-to-mass ratio rather than pursuing raw mass"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain geometrically why a 60 kg weightlifter who lifts 120 kg (2.0x BW) and a 120 kg weightlifter who lifts 220 kg (1.83x BW) cannot be fairly compared using raw load-to-bodyweight ratios, and show how the classic allometric formula addresses this.",
+        "model": "Raw load-to-bodyweight ratios assume strength scales linearly with mass, which penalizes larger athletes. Geometrically, muscle force scales with cross-sectional area (L^2), whereas body mass scales with volume (L^3). As body size increases, mass grows faster than strength, naturally lowering the strength-to-mass ratio. Dividing load lifted by BW^(2/3) accounts for this L^2-to-L^3 scaling relationship to provide a more equitable cross-class comparison.",
+        "criteria": [
+          "Identifies the bias in raw load/BW ratios against heavier lifters",
+          "Explains the L^2 (CSA) vs. L^3 (volume) geometric scaling law",
+          "Applies the classic Load / BW^(2/3) formula as the correction"
+        ]
+      }
+    ]
+  }
+}

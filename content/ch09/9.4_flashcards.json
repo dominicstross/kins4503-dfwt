@@ -1,0 +1,90 @@
+{
+  "chapterId": "9.4",
+  "title": "9.4 Vitamins",
+  "cards": [
+    {
+      "id": "9.4-01",
+      "tag": "Vitamin Fundamentals",
+      "reference": "Section 9.4",
+      "front": "What are <b>vitamins</b>, and how do they primarily function in human metabolism?",
+      "back": "<b>Vitamins</b> are organic substances (containing carbon atoms) needed in very small amounts for specific metabolic functions. They typically act as <b>coenzymes</b> facilitating reactions, such as B vitamins helping the body make energy from carbohydrate metabolism."
+    },
+    {
+      "id": "9.4-02",
+      "tag": "Water-Soluble Vitamins",
+      "reference": "Section 9.4",
+      "front": "Which vitamins are <b>water-soluble</b>, how are they transported and excreted, and what is the major storage exception?",
+      "back": "<ul><li><b>Classes:</b> The B vitamins and vitamin C.</li><li><b>Transport &amp; Excretion:</b> Dissolve in water, travel in the blood, and excess amounts beyond body needs are excreted in urine.</li><li><b>Storage Exception:</b> Vitamin B (cobalamin) is stored in the liver for years.</li></ul>"
+    },
+    {
+      "id": "9.4-03",
+      "tag": "Water-Soluble Vitamins",
+      "reference": "Section 9.4",
+      "front": "Does consuming excess <b>B vitamins</b> above what the body can use increase energy or improve athletic health?",
+      "back": "<b>No.</b> Although there are no known side effects from excess vitamin B consumption, consuming more than the body can use will <i>not</i> increase energy or improve health; unused amounts are excreted in urine."
+    },
+    {
+      "id": "9.4-04",
+      "tag": "Vitamin C",
+      "reference": "Section 9.4",
+      "front": "What are the key physiological roles and daily DRI/UL values for <b>vitamin C</b> in Table 9.8?",
+      "back": "<ul><li><b>Functions:</b> Promotes healthy cell development, wound healing, and infection resistance; acts as an antioxidant; converts inactive folic acid to its active form; makes iron available for hemoglobin synthesis.</li><li><b>RDA:</b> Males 15-90 mg/day; Females 15-120 mg/day.</li><li><b>UL:</b> 400-2,000 mg/day.</li></ul>"
+    },
+    {
+      "id": "9.4-05",
+      "tag": "B-Complex Vitamins",
+      "reference": "Section 9.4",
+      "front": "Distinguish the primary functions of <b>thiamin (B)</b>, <b>riboflavin (B)</b>, and <b>niacin</b>.",
+      "back": "<ul><li><b>Thiamin (B):</b> Coenzyme for carbohydrate metabolism; supports nervous system and muscle function (including the heart).</li><li><b>Riboflavin (B):</b> Coenzyme in red blood cell formation, nervous system function, and CHO/protein/fat metabolism; needed for vision and may protect against cataracts.</li><li><b>Niacin:</b> Coenzyme for CHO/protein/fat metabolism and nervous system function; high intakes can lower elevated cholesterol (UL: 10-35 mg/day).</li></ul>"
+    },
+    {
+      "id": "9.4-06",
+      "tag": "B-Complex Vitamins",
+      "reference": "Section 9.4",
+      "front": "Compare the physiological roles of <b>pyridoxine (B)</b>, <b>folate</b>, and <b>cobalamin (B)</b>.",
+      "back": "<ul><li><b>Pyridoxine (B):</b> Coenzyme for protein metabolism, nervous and immune system function, and hormone and red blood cell synthesis (UL: 30-100 mg/day).</li><li><b>Folate:</b> Needed for growth, development, and red blood cell formation; reduces neural tube birth defects and may reduce heart disease and cervical dysplasia risk (UL: 300-1,000 mcg/day).</li><li><b>Cobalamin (B):</b> Vital for blood formation and a healthy nervous system (stored in the liver for years).</li></ul>"
+    },
+    {
+      "id": "9.4-07",
+      "tag": "B-Complex Vitamins",
+      "reference": "Section 9.4",
+      "front": "What are the primary functions and Adequate Intakes (AI) of <b>biotin</b> and <b>pantothenic acid</b>?",
+      "back": "<ul><li><b>Biotin:</b> Assists in fatty acid metabolism and utilization of B vitamins (AI: Males 8-30 mcg/day; Females 8-35 mcg/day; no UL).</li><li><b>Pantothenic acid:</b> Aids in normal growth and development (AI: Males 2-5 mg/day; Females 2-7 mg/day; no UL).</li></ul>"
+    },
+    {
+      "id": "9.4-08",
+      "tag": "Fat-Soluble Vitamins",
+      "reference": "Section 9.4",
+      "front": "Which vitamins are <b>fat-soluble</b>, and how are they transported and stored?",
+      "back": "<b>Vitamins A, D, E, and K</b> are fat soluble; they are carried by fat in the blood and stored in fat tissue in the body."
+    },
+    {
+      "id": "9.4-09",
+      "tag": "Vitamin A & Carotenoids",
+      "reference": "Section 9.4",
+      "front": "Contrast <b>preformed vitamin A</b> toxicity with <b>beta-carotene</b> (and alpha-carotene / beta-cryptoxanthin).",
+      "back": "<ul><li><b>Preformed Vitamin A:</b> Necessary for vision, skin, teeth, tissues, and mucous membranes, but excess (typically from supplements) causes liver damage, <b>pseudotumor cerebri</b>, dizziness, nausea, headaches, skin irritation, joint/bone pain, coma, and death.</li><li><b>Beta-carotene:</b> Antioxidant converted into vitamin A (1 IU from food = 0.05 mcg RAE vitamin A); does <i>not</i> cause preformed toxicity and is advised as a supplement only for those at risk of deficiency.</li></ul>"
+    },
+    {
+      "id": "9.4-10",
+      "tag": "Vitamin D",
+      "reference": "Section 9.4",
+      "front": "What are the bone-related functions, DRI/UL values, and toxicity risks of <b>vitamin D</b>?",
+      "back": "<ul><li><b>Functions:</b> Aids calcium absorption, maintains blood calcium and phosphorus, and builds bone mass while preventing bone loss.</li><li><b>DRI / UL:</b> RDA 15-20 mcg (600-800 IU)/day; UL 63-100 mcg (2,500-4,000 IU)/day.</li><li><b>Toxicity:</b> Heart arrhythmias, elevated blood calcium, blood vessel and tissue calcification, and heart, blood vessel, and kidney damage.</li></ul>"
+    },
+    {
+      "id": "9.4-11",
+      "tag": "Vitamin E",
+      "reference": "Section 9.4",
+      "front": "What are the physiological roles of <b>vitamin E</b>, and what risk arises from regular excessive intake?",
+      "back": "<ul><li><b>Functions:</b> Antioxidant needed for immune functioning and metabolism; also acts as an <b>anticoagulant</b> that thins the blood.</li><li><b>Excess Risk:</b> High serum vitamin E levels are associated with increased risk of <b>hemorrhagic stroke</b>, particularly in individuals on blood thinners (UL: 200-1,000 mg or 300-1,500 IU/day).</li></ul>"
+    },
+    {
+      "id": "9.4-12",
+      "tag": "Vitamin K",
+      "reference": "Section 9.4",
+      "front": "What is the primary role of <b>vitamin K (phylloquinone)</b>, and what medication interaction occurs with excess intake?",
+      "back": "<b>Vitamin K (phylloquinone)</b> is needed for blood clotting and supports tissue and bone health (AI: Males 30-120 mcg/day; Females 30-90 mcg/day; no UL). Because it helps blood clot, excess intake can interfere with anticlotting medications such as <b>warfarin (Coumadin)</b>."
+    }
+  ]
+}

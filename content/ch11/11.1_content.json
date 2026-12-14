@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "11",
+    "section": "11.1",
+    "ch": "11",
+    "mod": "11.1",
+    "moduleTitle": "11.1 Types of Performance-Enhancing Substances"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Drugs vs. Dietary Supplements and DSHEA Regulation",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Performance-Enhancing Substance Categories and FDA Classification</h2><p>Chapter 11 examines two primary categories of performance-enhancing substances: <strong>(1) hormones and the drugs that mimic their effects</strong> and <strong>(2) dietary supplements</strong>. Endogenous hormones play distinct physiological roles in training: <strong>testosterone</strong> is integral to the adaptive response to strength and conditioning activities, whereas <strong>epinephrine</strong> is essential for energy mobilization during exercise. Distinguishing between a drug and a dietary supplement is not always intuitive—for example, <strong>caffeine</strong>, though present in everyday beverages like coffee, is classified as a drug.</p><p>This legal distinction determines whether a product requires <strong>United States Food and Drug Administration (FDA)</strong> approval for safety and effectiveness. Under FDA definitions, a <strong>drug</strong> encompasses substances that alter the body's structure or function, including compounds that stimulate hormone secretion or are administered differently from how foods are normally consumed. Conversely, if a product is not classified as a drug or marketed as having therapeutic value, FDA premarket regulations are relatively relaxed: a manufacturer can introduce a new dietary supplement without special premarket approval, and the FDA will not investigate its safety or effectiveness unless a health risk is brought to the agency's attention.</p><p>Dietary supplements are generally highly refined products that would not be confused with conventional foods and may lack positive nutritional value—which is why they are not termed <em>nutritional supplements</em>. For example, <strong>carbohydrate loading</strong> to bolster muscle glycogen stores before competition is classified as <strong>sport nutrition</strong>, whereas a tablet containing a single purified amino acid (when not promoted for medicinal properties) is classified as a <strong>dietary supplement</strong>.</p><h3>Statutory Definition and the 1994 DSHEA Framework</h3><p>In 1994, the U.S. Congress passed the <strong>Dietary Supplement Health and Education Act (DSHEA)</strong>. Under DSHEA, the FDA regulates both finished dietary supplement products and dietary ingredients under a separate regulatory framework from conventional foods and drugs. To be legally sold as a dietary supplement in the United States, a product (other than tobacco) must be intended for ingestion, cannot be advertised as a conventional food or as the sole item within a meal or diet, and must contain one or more of six statutory dietary ingredients: (a) a vitamin, (b) a mineral, (c) an herb or other botanical, (d) an amino acid, (e) a dietary substance used by humans to supplement the diet by increasing total dietary intake, or (f) a concentrate, metabolite, constituent, extract, or combination of ingredients (a) through (e).</p><p>DSHEA prohibits manufacturers and distributors from marketing <strong>adulterated</strong> or <strong>misbranded</strong> products, placing responsibility on firms to evaluate product safety and labeling prior to marketing. Companies may make claims regarding a product's effects on the body's <strong>structure and function</strong> provided they can demonstrate those statements are truthful and not misleading—a substantially less stringent standard than the effectiveness proof required for drugs.</p><table class=\"data-table\"><thead><tr><th>Classification</th><th>Premarket FDA Approval</th><th>Regulatory Standard</th><th>Example from Text</th></tr></thead><tbody><tr><td><strong>Drug</strong></td><td>Required for safety and effectiveness</td><td>Alters structure/function, stimulates hormone secretion, or non-food administration route</td><td>Caffeine; hormone-mimetic compounds</td></tr><tr><td><strong>Dietary Supplement</strong></td><td>Not required unless health risk reported</td><td>DSHEA (1994): truthful, non-misleading structure/function claims; no adulteration/misbranding</td><td>Single purified amino acid tablet</td></tr><tr><td><strong>Sport Nutrition</strong></td><td>Conventional food / nutrition practice</td><td>Dietary manipulation using food/nutrients for physiological energy or recovery</td><td>Carbohydrate loading for glycogen</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Because dietary supplements do not undergo premarket FDA efficacy or safety verification, strength and conditioning professionals must educate athletes that a supplement's presence on retail shelves does not guarantee purity, safety, or ergogenic effectiveness.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Governance of Banned Ergogenic Substances",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Criteria for Prohibiting Ergogenic Substances</h2><p>Ergogenic substances are typically banned from athletic competition when governing administrators or clinicians reach a consensus that the substance may provide an <strong>unfair competitive edge</strong> or pose a <strong>significant health risk</strong>. Crucially, prohibition does <em>not</em> require conclusive scientific proof that a substance enhances performance; an administrative or clinical agreement that it may do so or endanger health is sufficient.</p><h3>International and National Anti-Doping Governance</h3><p>Every sport's governing body publishes its own prohibited list and enforcement penalties. Globally, the most widely recognized anti-doping body is the <strong>World Anti-Doping Agency (WADA)</strong>, which oversees doping controls and establishes the banned substances list for the <strong>International Olympic Committee (IOC)</strong>. WADA standardizes and updates its prohibited list annually.</p><p>Individual nations operate affiliated anti-doping agencies—such as the <strong>United States Anti-Doping Agency (USADA)</strong> and the <strong>Australian Anti-Doping Agency (ASADA)</strong>. Notably, ASADA not only polices doping in Olympic sports but also oversees doping controls for professional sports in Australia.</p><h3>Collegiate and Professional Sport Organizations</h3><p>While the WADA list serves as the international standard, U.S. collegiate and professional leagues maintain distinct prohibited lists and penalty structures:</p><table class=\"data-table\"><thead><tr><th>Organization</th><th>Doping Governance Scope</th><th>List Alignment / Reference</th></tr></thead><tbody><tr><td><strong>World Anti-Doping Agency (WADA)</strong></td><td>International Olympic Committee &amp; global anti-doping standard</td><td>Updated annually; international benchmark</td></tr><tr><td><strong>National Hockey League (NHL)</strong></td><td>Professional ice hockey</td><td>Uses the WADA banned substances list</td></tr><tr><td><strong>National Collegiate Athletic Association (NCAA)</strong></td><td>U.S. collegiate athletics</td><td>Publishes annual NCAA Banned Drug Classes (e.g., 2013–2014 list)</td></tr><tr><td><strong>Major League Baseball (MLB)</strong></td><td>Professional baseball</td><td>Collective Bargaining Agreement (CBA) banned substance list</td></tr><tr><td><strong>National Football League (NFL)</strong></td><td>Professional American football</td><td>NFL Player Policies / Banned Substances list</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Compliance with banned substance policies is a shared obligation. Regardless of the governing body, the athlete, sport coach, strength and conditioning professional, and all support staff are responsible for verifying current annual prohibited lists for their specific organization.</p></div>"
+    },
+    {
+      "id": "p3",
+      "title": "Part 3: NCAA Banned Drug Classes and Federal Legal Penalties",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>2013–2014 NCAA Banned Drug Classes (Figure 11.1)</h2><p>Figure 11.1 details the eight banned drug classes enforced by the <strong>National Collegiate Athletic Association (NCAA)</strong> across U.S. colleges and universities (updated annually):</p><table class=\"data-table\"><thead><tr><th>Class</th><th>Banned Category</th><th>Representative Examples &amp; Key Exceptions</th></tr></thead><tbody><tr><td><strong>A</strong></td><td>Stimulants</td><td>Amphetamine (Adderall), caffeine (guarana), cocaine, ephedrine, fenfluramine (Fen), methamphetamine, methylphenidate (Ritalin), phentermine (Phen), synephrine (bitter orange), methylhexaneamine, &ldquo;bath salts&rdquo; (mephedrone). <em>Not banned:</em> <strong>phenylephrine</strong> and <strong>pseudoephedrine</strong>.</td></tr><tr><td><strong>B</strong></td><td>Anabolic Agents</td><td>3,6,17-androstenetrione, androstenedione, boldenone, clenbuterol, dehydroepiandrosterone (DHEA), epi-trenbolone, etiocholanolone, methasterone, methandienone, nandrolone, norandrostenedione, stanozolol, stenbolone, testosterone, trenbolone.</td></tr><tr><td><strong>C</strong></td><td>Alcohol and Beta-Blockers</td><td><strong>Banned for rifle only:</strong> alcohol, atenolol, metoprolol, nadolol, pindolol, propranolol, timolol.</td></tr><tr><td><strong>D</strong></td><td>Diuretics (Water Pills) and Other Masking Agents</td><td>Bumetanide, chlorothiazide, furosemide, hydrochlorothiazide, probenecid, spironolactone (canrenone), triamterene, trichlormethiazide.</td></tr><tr><td><strong>E</strong></td><td>Street Drugs</td><td>Heroin, marijuana, tetrahydrocannabinol (THC), synthetic cannabinoids (e.g., spice, K2, JWH-018, JWH-073).</td></tr><tr><td><strong>F</strong></td><td>Peptide Hormones and Analogues</td><td>Growth hormone (hGH), human chorionic gonadotropin (hCG), erythropoietin (EPO).</td></tr><tr><td><strong>G</strong></td><td>Anti-Estrogens</td><td>Anastrozole, tamoxifen, formestane, 3,17-dioxo-etiochol-1,4,6-triene (ATD).</td></tr><tr><td><strong>H</strong></td><td>Beta-2 Agonists</td><td>Bambuterol, formoterol, salbutamol, salmeterol.</td></tr></tbody></table><h3>Federal Class III Controlled Substance Penalties for Anabolic Steroids</h3><p>Beyond sport-governing bans, several performance-enhancing substances are illegal under federal and state statutes. <strong>Anabolic steroids</strong> are classified as a <strong>Class III controlled substance</strong>, carrying severe federal criminal penalties for non-medical possession and <strong>trafficking</strong> (dealing or trading in an illegal substance):</p><p>For a <strong>first drug offense of possession</strong> (other than for medical use), federal law prescribes a maximum penalty of <strong>1 year in prison</strong> and a minimum fine of <strong>US$1,000</strong>. For a <strong>first felony drug offense of trafficking</strong>, the maximum penalty escalates to <strong>5 years in prison</strong> and a fine of <strong>US$250,000</strong>. For a <strong>second felony drug offense</strong>, both the maximum imprisonment term and the maximum fine <strong>double</strong> (up to 10 years in prison and US$500,000). Individual states also impose additional fines and penalties for illegal anabolic steroid use.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Strength and conditioning staff must recognize nuances within banned lists—such as why phenylephrine and pseudoephedrine are permitted stimulants under NCAA rules, why alcohol and beta-blockers are restricted specifically to rifle competition, and that non-medical steroid possession or distribution carries federal felony exposure.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Drug (FDA Definition)",
+      "def": "A substance that changes the body's structure or function, including substances that stimulate hormone secretion or compounds administered differently from the way foods are consumed; requires FDA approval for safety and effectiveness."
+    },
+    {
+      "term": "Dietary Supplement",
+      "def": "A highly refined product (other than tobacco) intended for ingestion—not advertised as a conventional food or sole meal/diet item—containing a vitamin, mineral, herb/botanical, amino acid, dietary substance, or concentrate/metabolite/constituent/extract/combination thereof."
+    },
+    {
+      "term": "Dietary Supplement Health and Education Act (DSHEA)",
+      "def": "1994 U.S. federal legislation prohibiting adulterated or misbranded dietary supplements, requiring firms to evaluate safety and labeling premarket while permitting truthful, non-misleading structure/function claims."
+    },
+    {
+      "term": "World Anti-Doping Agency (WADA)",
+      "def": "The widely recognized international organization that oversees doping controls and establishes and annually updates the banned substances list for the International Olympic Committee (and used by organizations such as the NHL)."
+    },
+    {
+      "term": "United States Anti-Doping Agency (USADA)",
+      "def": "The WADA-affiliated national anti-doping organization overseeing doping controls in the United States."
+    },
+    {
+      "term": "Australian Anti-Doping Agency (ASADA)",
+      "def": "The WADA-affiliated agency that polices doping in Olympic sports and oversees doping controls for professional sports in Australia."
+    },
+    {
+      "term": "Ergogenic Substance Prohibition Criteria",
+      "def": "Administrative or clinical consensus that a substance may provide an unfair competitive edge or pose a significant health risk; does not require conclusive proof of performance benefit."
+    },
+    {
+      "term": "NCAA Banned Drug Classes (Figure 11.1)",
+      "def": "Eight classes of substances prohibited by the National Collegiate Athletic Association: stimulants, anabolic agents, alcohol and beta-blockers (rifle only), diuretics and masking agents, street drugs, peptide hormones and analogues, anti-estrogens, and beta-2 agonists."
+    },
+    {
+      "term": "Class III Controlled Substance",
+      "def": "Federal legal classification of anabolic steroids making non-medical possession punishable by up to 1 year in prison and a minimum US$1,000 fine on a first offense."
+    },
+    {
+      "term": "Trafficking",
+      "def": "To deal or trade in something illegal; for anabolic steroids, a first felony offense carries a maximum penalty of 5 years in prison and a US$250,000 fine, doubling on a second felony offense."
+    }
+  ]
+}

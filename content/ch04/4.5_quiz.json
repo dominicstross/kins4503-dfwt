@@ -1,0 +1,543 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Long-term (months to years) consistent heavy resistance training brings about significant adaptive responses that primarily enhance which three attributes of trained musculature?",
+        "opts": [
+          "Size, strength, and power",
+          "Flexibility, aerobic capacity, and agility",
+          "Capillary density, mitochondrial volume, and balance",
+          "Resting heart rate, stroke volume, and bone density"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.5 states that long-term (months to years) consistent heavy resistance training brings about significant adaptive responses that result in enhanced size, strength, and power of trained musculature. The other options list adaptations not highlighted as the primary three outcomes here."
+      },
+      {
+        "id": 2,
+        "q": "Upon stimulation of a motor unit by the motor cortex, which types of signals are sent from the brain and activated muscles to endocrine glands?",
+        "opts": [
+          "Mechanical, thermal, and osmotic signals",
+          "Electrical, chemical, and hormonal signals",
+          "Acoustic, vascular, and lymphatic signals",
+          "Digestive, renal, and respiratory signals"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 specifies that on stimulation of a motor unit by the motor cortex, various electrical, chemical, and hormonal signals are sent from the brain and activated muscles to a number of endocrine glands."
+      },
+      {
+        "id": 3,
+        "q": "What determines the extent of a given physiological system's involvement—including the endocrine system—during an exercise bout?",
+        "opts": [
+          "The athlete's chronological age alone",
+          "The type of exercise protocol conducted and the needs of activated muscle",
+          "The ambient temperature of the training facility",
+          "The time of day the athlete consumes dietary fat"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 emphasizes that physiological systems, including the endocrine system, are sensitive to the needs of activated muscle, and therefore the type of exercise protocol conducted determines the extent of a given system's involvement."
+      },
+      {
+        "id": 4,
+        "q": "Hormones secreted *before* a resistance exercise bout begins due to impending physiological stress represent which phenomenon?",
+        "opts": [
+          "Receptor downregulation",
+          "An anticipatory response",
+          "Submaximal detraining",
+          "Post-exercise supercompensation"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 notes that hormones are secreted before (anticipatory response), during, and after the resistance exercise bout due to the physiological stress of resistance exercise."
+      },
+      {
+        "id": 5,
+        "q": "Which hormone is cited in Section 4.5 as an example of an acute secretion that provides information regarding the amount and type of physiological stress?",
+        "opts": [
+          "Epinephrine",
+          "Calcitonin",
+          "Prolactin",
+          "Oxytocin"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.5 explicitly cites epinephrine as an example of an acute hormonal secretion providing information regarding the amount and type of physiological stress."
+      },
+      {
+        "id": 6,
+        "q": "Which hormone is cited in Section 4.5 as an example of an acute secretion that provides information regarding the metabolic demands of the exercise?",
+        "opts": [
+          "Insulin",
+          "Aldosterone",
+          "Parathyroid hormone",
+          "Melatonin"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.5 explicitly cites insulin as an example of an acute hormonal secretion providing information regarding the metabolic demands of the exercise."
+      },
+      {
+        "id": 7,
+        "q": "Acute hormonal secretions signal the need for subsequent changes in resting metabolism, such as which specific post-exercise adjustment?",
+        "opts": [
+          "Permanent cessation of glycogen storage",
+          "A change in substrate utilization",
+          "Elimination of motor unit recruitment",
+          "Loss of sarcolemmal membrane integrity"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 explains that acute hormonal secretions provide information regarding physiological stress, metabolic demands, and the need for subsequent changes in resting metabolism, such as a change in substrate utilization."
+      },
+      {
+        "id": 8,
+        "q": "How do increased anabolic hormone concentrations consequent to heavy resistance exercise support target tissues?",
+        "opts": [
+          "They act as one signal that can increase hormonal interactions with target tissues including skeletal muscle",
+          "They completely replace the need for motor cortex stimulation",
+          "They prevent all other physiological systems from responding to exercise",
+          "They eliminate the need for post-exercise recovery"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.5 states that the increase in anabolic hormone concentrations observed consequent to heavy resistance exercise is one signal that can increase hormonal interactions with various target tissues including skeletal muscle."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following time periods are explicitly identified in Section 4.5 as windows during which hormones are secreted due to the physiological stress of resistance exercise? (Select all that apply)",
+        "opts": [
+          "Before the exercise bout (anticipatory response)",
+          "During the exercise bout",
+          "After the exercise bout",
+          "Only during sleep 48 hours later",
+          "Exclusively during passive stretching"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.5 states that hormones are secreted before (anticipatory response), during, and after the resistance exercise bout due to the physiological stress of resistance exercise."
+      },
+      {
+        "id": 2,
+        "q": "According to Section 4.5, acute hormonal secretions provide information to the body regarding which of the following? (Select all that apply)",
+        "opts": [
+          "The amount and type of physiological stress (e.g., via epinephrine)",
+          "The metabolic demands of the exercise (e.g., via insulin)",
+          "The need for subsequent changes in resting metabolism (e.g., change in substrate utilization)",
+          "The exact chronological age of the lifter",
+          "The athlete's resting bone mineral density"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.5 specifies that acute hormonal secretions inform the body about the amount and type of physiological stress (e.g., epinephrine), the metabolic demands of exercise (e.g., insulin), and the need for subsequent changes in resting metabolism (e.g., change in substrate utilization)."
+      },
+      {
+        "id": 3,
+        "q": "With specific patterns of nervous system stimulation from resistance exercise, simultaneous hormonal changes occur for which specific purposes? (Select all that apply)",
+        "opts": [
+          "Meeting the demands of the exercise bout",
+          "Supporting recovery",
+          "Driving adaptation to the acute exercise stress",
+          "Preventing motor cortex activation during future sessions"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.5 states that certain hormonal changes occur simultaneously for specific purposes related to meeting the demands of the exercise bout, recovery, and adaptation to the acute exercise stress."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect the relationship between the motor cortex, activated muscle, and endocrine glands in Section 4.5? (Select all that apply)",
+        "opts": [
+          "The motor cortex stimulates a motor unit to initiate movement",
+          "Electrical, chemical, and hormonal signals travel from the brain and activated muscles to endocrine glands",
+          "Physiological systems, including the endocrine system, are sensitive to the needs of activated muscle",
+          "The endocrine system responds identically regardless of the exercise protocol conducted"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.5 explains that on stimulation of a motor unit by the motor cortex, electrical, chemical, and hormonal signals are sent from the brain and activated muscles to endocrine glands, and that the endocrine system is sensitive to the needs of activated muscle so the exercise protocol determines system involvement."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The type of exercise protocol conducted determines the extent of a given physiological system's involvement, including the endocrine system.",
+        "ans": true,
+        "feedback": "True. Section 4.5 states that physiological systems, including the endocrine system, are sensitive to the needs of activated muscle, and therefore the type of exercise protocol conducted determines the extent of a given system's involvement."
+      },
+      {
+        "id": 2,
+        "q": "Hormones are only secreted after a resistance exercise bout has concluded, never before or during the session.",
+        "ans": false,
+        "feedback": "False. Section 4.5 states that hormones are secreted before (anticipatory response), during, and after the resistance exercise bout due to the physiological stress of resistance exercise."
+      },
+      {
+        "id": 3,
+        "q": "The patterns of exercise stress and hormonal responses combine to shape the tissues' adaptive response to a specific training program.",
+        "ans": true,
+        "feedback": "True. Section 4.5 explicitly concludes that the patterns of stress and hormonal responses combine to shape the tissues' adaptive response to a specific training program."
+      },
+      {
+        "id": 4,
+        "q": "Increased anabolic hormone concentrations are the sole signal responsible for all skeletal muscle adaptations to heavy resistance training.",
+        "ans": false,
+        "feedback": "False. Section 4.5 describes the increase in anabolic hormone concentrations as *one signal* that can increase hormonal interactions with various target tissues including skeletal muscle."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Long-term (months to years) consistent heavy resistance training brings about significant adaptive responses that result in enhanced **size**, **strength**, and **power** of trained musculature.",
+        "targets": [
+          "size",
+          "strength",
+          "power"
+        ],
+        "optionsBank": [
+          "size",
+          "strength",
+          "power",
+          "flexibility",
+          "capillarity",
+          "lactate"
+        ],
+        "hint": "Three primary muscular adaptations enhanced by long-term heavy resistance training."
+      },
+      {
+        "id": 2,
+        "statement": "On stimulation of a motor unit by the **motor cortex**, electrical, chemical, and **hormonal** signals are sent from the brain and activated muscles to a number of **endocrine glands**.",
+        "targets": [
+          "motor cortex",
+          "hormonal",
+          "endocrine glands"
+        ],
+        "optionsBank": [
+          "motor cortex",
+          "hormonal",
+          "endocrine glands",
+          "cerebellum",
+          "osmotic",
+          "lymph nodes"
+        ],
+        "hint": "Brain origin of motor unit drive, non-electrical/non-chemical signal type, and target secretory organs."
+      },
+      {
+        "id": 3,
+        "statement": "Hormones are secreted before (**anticipatory response**), during, and after resistance exercise, with **epinephrine** reflecting physiological stress and **insulin** reflecting metabolic demands.",
+        "targets": [
+          "anticipatory response",
+          "epinephrine",
+          "insulin"
+        ],
+        "optionsBank": [
+          "anticipatory response",
+          "epinephrine",
+          "insulin",
+          "downregulation",
+          "calcitonin",
+          "prolactin"
+        ],
+        "hint": "Pre-exercise secretion term, stress hormone example, and metabolic demand hormone example."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain how nervous system stimulation during a heavy resistance exercise session initiates and shapes the endocrine response.",
+        "model": "When the motor cortex stimulates a motor unit to produce movement, electrical, chemical, and hormonal signals are transmitted from the brain and activated muscles to multiple endocrine glands. Because physiological systems—including the endocrine system—are sensitive to the needs of activated muscle, the specific exercise protocol determines the extent of each system's involvement. Simultaneous hormonal changes occur with specific nervous system stimulation patterns to meet the demands of the exercise bout, support recovery, and drive adaptation to acute exercise stress, combining with stress patterns to shape tissue adaptation.",
+        "criteria": [
+          "Identifies motor cortex stimulation of a motor unit as the initiating event",
+          "Notes electrical, chemical, and hormonal signals sent from the brain and activated muscles to endocrine glands",
+          "Explains that endocrine system involvement depends on the needs of activated muscle and the exercise protocol",
+          "Connects simultaneous stress and hormonal patterns to bout demands, recovery, and tissue adaptation"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the three time windows of hormone secretion around resistance exercise and the informational roles acute hormonal secretions serve.",
+        "model": "Due to the physiological stress of resistance exercise, hormones are secreted before the bout (an anticipatory response), during the bout, and after the bout. These acute hormonal secretions inform the body about the amount and type of physiological stress (e.g., via epinephrine), the metabolic demands of the exercise (e.g., via insulin), and the need for subsequent changes in resting metabolism (such as a change in substrate utilization).",
+        "criteria": [
+          "Lists all three secretion windows: before (anticipatory response), during, and after the bout",
+          "Identifies epinephrine as signaling the amount and type of physiological stress",
+          "Identifies insulin as signaling the metabolic demands of the exercise",
+          "Notes the signal for subsequent changes in resting metabolism, such as substrate utilization"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why does heavy resistance exercise create a unique physiological environment compared with aerobic endurance exercise?",
+        "opts": [
+          "It eliminates all local inflammatory processes",
+          "Heavy external loads and large muscle force requirements necessitate activating high-threshold motor units",
+          "It prevents the sarcolemma from importing nutrients",
+          "It suppresses all hormonal interactions with skeletal muscle"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 explains that the heavy external loads lifted and resultant large muscle force requirement necessitate the activation of high-threshold motor units not typically stimulated by other types of exercise such as aerobic endurance exercise."
+      },
+      {
+        "id": 2,
+        "q": "As few as how many heavy resistance exercise sessions can increase the number of androgen receptors (the receptor for testosterone) in skeletal muscle?",
+        "opts": [
+          "One or two sessions",
+          "Ten to twelve sessions",
+          "Twenty-four sessions",
+          "Fifty-two sessions"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.5 explicitly states that as few as one or two heavy resistance exercise sessions can increase the number of androgen receptors, the receptor for testosterone, in the muscle."
+      },
+      {
+        "id": 3,
+        "q": "Which membrane-level adaptation occurs in response to the large force production stress of heavy resistance exercise?",
+        "opts": [
+          "Complete blockade of amino acid transport",
+          "Alterations in the sarcolemma's ability to import nutrients",
+          "Permanent destruction of the sarcolemma",
+          "Conversion of the sarcolemma into bone matrix"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 states that among the responses to large force production stress are alterations in the sarcolemma's ability to import nutrients and in the sensitivity and number of hormone receptors in muscle cells."
+      },
+      {
+        "id": 4,
+        "q": "According to the Key Point in Section 4.5, what stimulates receptor and membrane sensitivities to anabolic factors (including hormones) to drive muscle growth and strength changes?",
+        "opts": [
+          "Passive stretching without external load",
+          "The specific force produced in activated fibers",
+          "Complete avoidance of local tissue repair",
+          "Low-intensity steady-state cycling"
+        ],
+        "correct": 1,
+        "rationale": "The Key Point in Section 4.5 states: 'The specific force produced in activated fibers stimulates receptor and membrane sensitivities to anabolic factors, including hormones, which lead to muscle growth and strength changes.'"
+      },
+      {
+        "id": 5,
+        "q": "What happens in skeletal muscle if the exercise stress from resistance training is too great?",
+        "opts": [
+          "Androgen receptor sensitivity increases indefinitely",
+          "Catabolic actions may exceed anabolic actions due to receptor binding failure or downregulation",
+          "High-threshold motor units convert into endocrine glands",
+          "Local inflammatory repair ceases to require recovery time"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 states that if the stress is too great, catabolic actions in the muscle may exceed anabolic actions as a result of, among other factors, the inability of anabolic hormones to bind to their receptors or the downregulation of receptors in the muscle tissue."
+      },
+      {
+        "id": 6,
+        "q": "The magnitude of the hormonal response (anabolic or catabolic) depends on all of the following EXCEPT:",
+        "opts": [
+          "The amount of tissue stimulated",
+          "The amount of tissue remodeling required",
+          "The amount of tissue repair required consequent to the exercise stress",
+          "The brand of resistance equipment used in the facility"
+        ],
+        "correct": 3,
+        "rationale": "Section 4.5 specifies that the magnitude of the hormonal response (anabolic or catabolic) depends on the amount of tissue stimulated, the amount of tissue remodeling, and the amount of tissue repair required consequent to the exercise stress—not equipment brand."
+      },
+      {
+        "id": 7,
+        "q": "What are androgen receptors, as defined in Section 4.5?",
+        "opts": [
+          "The receptors for insulin in liver cells",
+          "The receptors for testosterone in skeletal muscle",
+          "The receptors for epinephrine in the adrenal medulla",
+          "The receptors for thyroid hormone in bone marrow"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.5 explicitly identifies androgen receptors as 'the receptor for testosterone' in the muscle."
+      },
+      {
+        "id": 8,
+        "q": "Which programming element is described as paramount to the hormonal response to an exercise protocol?",
+        "opts": [
+          "Selection among the acute program variables",
+          "Eliminating all warm-up sets",
+          "Performing only single-joint isolation exercises",
+          "Training exclusively in a fasted state"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.5 concludes that the characteristics of the exercise stimulus—specifically the selection among the acute program variables—are paramount to the hormonal response to the exercise protocol."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which cellular and local processes are activated by the large force production stress of heavy resistance exercise? (Select all that apply)",
+        "opts": [
+          "Alterations in the sarcolemma's ability to import nutrients",
+          "Alterations in the sensitivity and number of hormone receptors in muscle cells",
+          "Local inflammatory processes related to tissue damage and repair mechanisms",
+          "Elimination of all high-threshold motor unit recruitment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.5 states that large force production stress alters the sarcolemma's ability to import nutrients, alters the sensitivity and number of hormone receptors in muscle cells, and activates local inflammatory processes related to tissue damage and repair mechanisms."
+      },
+      {
+        "id": 2,
+        "q": "When resistance exercise stress is too great, catabolic actions in muscle may exceed anabolic actions due to which factors noted in Section 4.5? (Select all that apply)",
+        "opts": [
+          "Inability of anabolic hormones to bind to their receptors",
+          "Downregulation of receptors in the muscle tissue",
+          "Excessive increase in androgen receptor sensitivity",
+          "Complete absence of any physiological stress"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Section 4.5 explicitly notes that if stress is too great, catabolic actions may exceed anabolic actions due to, among other factors, the inability of anabolic hormones to bind to their receptors or the downregulation of receptors in muscle tissue."
+      },
+      {
+        "id": 3,
+        "q": "According to Section 4.5, the magnitude of the hormonal response (anabolic or catabolic) depends on which three factors? (Select all that apply)",
+        "opts": [
+          "The amount of tissue stimulated",
+          "The amount of tissue remodeling required",
+          "The amount of tissue repair required consequent to the exercise stress",
+          "The color of the weight room flooring"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.5 states that the magnitude of the hormonal response depends on the amount of tissue stimulated, the amount of tissue remodeling, and the amount of tissue repair required consequent to the exercise stress."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about high-threshold motor units and androgen receptors are supported by Section 4.5? (Select all that apply)",
+        "opts": [
+          "Heavy external loads and large muscle force requirements necessitate activating high-threshold motor units",
+          "High-threshold motor units are not typically stimulated by aerobic endurance exercise",
+          "As few as one or two heavy resistance exercise sessions can increase muscle androgen receptor number",
+          "Androgen receptors bind cortisol rather than testosterone"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.5 confirms that heavy external loads require high-threshold motor unit activation (not typically stimulated by aerobic endurance exercise) and that 1–2 heavy resistance sessions can increase androgen receptors (the receptor for testosterone)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "High-threshold motor units activated by heavy resistance exercise are typically stimulated to the same extent during aerobic endurance exercise.",
+        "ans": false,
+        "feedback": "False. Section 4.5 states that heavy external loads and large muscle force requirements necessitate the activation of high-threshold motor units not typically stimulated by other types of exercise such as aerobic endurance exercise."
+      },
+      {
+        "id": 2,
+        "q": "As few as one or two heavy resistance exercise sessions can increase the number of androgen receptors in skeletal muscle.",
+        "ans": true,
+        "feedback": "True. Section 4.5 explicitly notes that as few as one or two heavy resistance exercise sessions can increase the number of androgen receptors (the receptor for testosterone) in the muscle."
+      },
+      {
+        "id": 3,
+        "q": "Hormonal actions are important only after an exercise session has ended, not during the exercise session itself.",
+        "ans": false,
+        "feedback": "False. Section 4.5 explicitly states that hormonal actions are important both during and after an exercise session to respond to the demands of the exercise stress."
+      },
+      {
+        "id": 4,
+        "q": "Selection among the acute program variables is paramount to the hormonal response to a resistance exercise protocol.",
+        "ans": true,
+        "feedback": "True. Section 4.5 concludes that the characteristics of the exercise stimulus—specifically the selection among the acute program variables—are paramount to the hormonal response to the exercise protocol."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Heavy external loads and large muscle force requirements necessitate the activation of **high-threshold** motor units not typically stimulated by **aerobic endurance** exercise.",
+        "targets": [
+          "high-threshold",
+          "aerobic endurance"
+        ],
+        "optionsBank": [
+          "high-threshold",
+          "aerobic endurance",
+          "low-threshold",
+          "passive stretching",
+          "flexibility"
+        ],
+        "hint": "Motor unit class required for heavy loads and the contrasting exercise modality."
+      },
+      {
+        "id": 2,
+        "statement": "As few as one or two heavy resistance exercise sessions can increase the number of **androgen receptors**, the receptor for **testosterone**, in the muscle.",
+        "targets": [
+          "androgen receptors",
+          "testosterone"
+        ],
+        "optionsBank": [
+          "androgen receptors",
+          "testosterone",
+          "insulin receptors",
+          "epinephrine",
+          "glucagon"
+        ],
+        "hint": "Rapidly upregulated receptor type and its primary steroid hormone ligand."
+      },
+      {
+        "id": 3,
+        "statement": "If exercise stress is too great, **catabolic** actions may exceed **anabolic** actions due to receptor binding failure or **downregulation** of receptors in muscle tissue.",
+        "targets": [
+          "catabolic",
+          "anabolic",
+          "downregulation"
+        ],
+        "optionsBank": [
+          "catabolic",
+          "anabolic",
+          "downregulation",
+          "permissive",
+          "upregulation",
+          "transcription"
+        ],
+        "hint": "Degradative vs. tissue-building balance and the receptor-loss mechanism."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why heavy resistance exercise produces a unique cellular environment for muscle growth compared with aerobic endurance exercise.",
+        "model": "Lifting heavy external loads requires large muscle force production, which necessitates activating high-threshold motor units that are not typically stimulated during aerobic endurance exercise. This specific force produced in activated fibers alters the sarcolemma's ability to import nutrients, increases the sensitivity and number of hormone receptors (including increasing androgen receptors after as few as one or two sessions), and activates local inflammatory processes for tissue damage and repair during recovery. Together, these alterations drive muscle growth and strength increases.",
+        "criteria": [
+          "Explains that heavy loads require large force production and high-threshold motor unit activation",
+          "Contrasts this with aerobic endurance exercise, which does not typically recruit those motor units",
+          "Identifies sarcolemmal nutrient import, receptor sensitivity/number (including 1–2 session androgen receptor increase), and local inflammatory repair",
+          "Connects the specific force in activated fibers to muscle growth and strength gains"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe how excessive exercise stress can shift post-session muscle remodeling from anabolic to catabolic, and identify the three factors governing hormonal response magnitude.",
+        "model": "If the imposed exercise stress is too great, catabolic actions in skeletal muscle may exceed anabolic actions because anabolic hormones may be unable to bind to their receptors or because receptors in the muscle tissue undergo downregulation. Overall, the magnitude of the hormonal response (anabolic or catabolic) depends on the amount of tissue stimulated, the amount of tissue remodeling, and the amount of tissue repair required consequent to the exercise stress—making the selection of acute program variables paramount.",
+        "criteria": [
+          "Explains that excessive stress can cause catabolic actions to exceed anabolic actions",
+          "Identifies inability of anabolic hormones to bind receptors and receptor downregulation as mechanisms",
+          "Lists the three magnitude determinants: amount of tissue stimulated, tissue remodeling, and tissue repair",
+          "Concludes that selection among acute program variables is paramount"
+        ]
+      }
+    ]
+  }
+}

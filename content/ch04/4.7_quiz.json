@@ -1,0 +1,537 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which statement best characterizes the role of monitoring hormone concentrations in peripheral blood during exercise and training?",
+        "opts": [
+          "Peripheral blood is the sole biocompartment that regulates skeletal muscle hypertrophy",
+          "Blood is one biocompartment that must be viewed alongside other muscle-stimulating processes such as neural factors and leucine",
+          "Blood hormone values directly measure intracellular mTOR phosphorylation rates",
+          "Peripheral blood sampling eliminates the need to consider receptor status in target tissues"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 states that peripheral blood is just one biocompartment that can be monitored and must be viewed in the context of all other processes stimulating muscle and protein synthesis, such as neural factors and the branched-chain amino acid leucine."
+      },
+      {
+        "id": 2,
+        "q": "In addition to drawing peripheral blood samples, in which two alternative biocompartments can investigators measure hormone concentrations?",
+        "opts": [
+          "Cerebrospinal fluid and synovial joint cavities",
+          "The fluid surrounding the muscle and within the muscle itself",
+          "Lymphatic nodes and arterial endothelial plaques",
+          "Bone marrow aspirates and sweat gland secretions"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 explicitly notes that besides blood samples drawn from athletes at various stages of exercise and training, hormones can also be measured in the fluid surrounding the muscle or within the muscle itself."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following is NOT revealed by measuring peripheral concentrations of hormones in the blood?",
+        "opts": [
+          "An indication of the status or responses of the endocrine glands",
+          "An indication of the functional status of mechanisms controlled by the hormone",
+          "The status of the various receptor populations or intracellular hormone effects",
+          "Evidence of endocrine gland release when concentrations rise without plasma volume loss"
+        ],
+        "correct": 2,
+        "rationale": "Section 4.7 emphasizes that peripheral concentrations of hormones in the blood do not indicate the status of the various receptor populations or the effects of a hormone within the cell."
+      },
+      {
+        "id": 4,
+        "q": "What is typically assumed when large increases in peripheral blood hormone concentrations are observed?",
+        "opts": [
+          "Target-cell receptors have been completely downregulated",
+          "Higher probabilities for interactions with target-tissue receptors exist",
+          "Plasma volume has expanded significantly during the exercise bout",
+          "Branched-chain amino acid oxidation has ceased in skeletal muscle"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 states that it is typically assumed that large increases in hormone concentration indicate higher probabilities for interactions with receptors."
+      },
+      {
+        "id": 5,
+        "q": "An increase in circulatory hormone concentrations, in the absence of a plasma volume reduction, most clearly indicates which physiological event?",
+        "opts": [
+          "An increased release of the hormone from the endocrine glands",
+          "Complete saturation of all nuclear DNA enhancers",
+          "Decreased receptor affinity in skeletal muscle fibers",
+          "Suppression of neural drive from the motor cortex"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.7 states there is little doubt that an increase in circulatory concentrations, in the absence of a plasma volume reduction, means there was an increase in release from the endocrine glands."
+      },
+      {
+        "id": 6,
+        "q": "Once an endocrine gland increases hormone release into the circulation, what determines the actual physiological outcome inside the target tissue?",
+        "opts": [
+          "The athlete's resting heart rate before the blood draw",
+          "The status of the receptor—whether the signal binds and translates to DNA machinery or intracellular targets such as the mTOR pathway",
+          "The total volume of venous blood pooled in the lower extremities",
+          "Whether the sample was drawn from an upper-body or lower-body vein"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 explains that the physiological outcome depends on the status of the receptor in the target tissue—whether the hormonal signal can be realized in the cell by binding to the receptor and translating the signal to the DNA machinery or other intracellular targets (e.g., mTOR pathway)."
+      },
+      {
+        "id": 7,
+        "q": "Why are decreases in peripheral blood hormone concentrations more difficult to interpret than increases?",
+        "opts": [
+          "Hormones cannot be measured accurately once their levels fall below baseline",
+          "A decrease may reflect higher uptake into target tissue receptors, greater degradation, decreased secretion, or a combination of these",
+          "Decreases only occur when plasma volume expands during sleep",
+          "Decreases prove that the endocrine gland has suffered permanent exhaustion"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 notes that decreases in hormonal concentrations are harder to interpret because they might indicate higher uptake into target tissue receptors, greater degradation of the hormone, decreased secretion of the hormone, or some combination of these."
+      },
+      {
+        "id": 8,
+        "q": "Which amino acid is specifically cited in Section 4.7 as another process stimulating muscle and protein synthesis alongside hormonal and neural factors?",
+        "opts": [
+          "Tyrosine",
+          "Tryptophan",
+          "Leucine",
+          "Glutamine"
+        ],
+        "correct": 2,
+        "rationale": "Section 4.7 specifically cites neural factors and the branched-chain amino acid leucine as other processes stimulating muscle and protein synthesis alongside blood hormone changes."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately describe what peripheral blood hormone concentrations can and cannot tell us? (Select all that apply)",
+        "opts": [
+          "They provide an indication of the status or responses of the endocrine glands",
+          "They indicate the functional status of mechanisms controlled by the hormone",
+          "They directly measure the number and sensitivity of target-cell receptor populations",
+          "They directly reveal the intracellular effects of a hormone inside the muscle fiber",
+          "Large increases suggest higher probabilities for interactions with receptors"
+        ],
+        "correctArray": [
+          0,
+          1,
+          4
+        ],
+        "rationale": "Peripheral blood concentrations indicate gland status/responses, functional status of hormone-controlled mechanisms, and interaction probability when large increases occur, but they do not indicate the status of receptor populations or intracellular effects."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological fates could explain a observed decrease in peripheral blood hormone concentration following exercise? (Select all that apply)",
+        "opts": [
+          "Higher uptake of the hormone into target tissue receptors",
+          "Greater degradation of the hormone",
+          "Decreased secretion of the hormone from the endocrine gland",
+          "A combination of higher uptake, greater degradation, and decreased secretion",
+          "A plasma volume reduction pushing fluid out of the bloodstream"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.7 lists four possibilities for a decrease in hormonal concentration: higher uptake into target tissue receptors, greater degradation, decreased secretion, or some combination of these. A plasma volume reduction concentrates blood solutes rather than lowering concentration."
+      },
+      {
+        "id": 3,
+        "q": "According to Section 4.7, which biocompartments and complementary factors must be considered when evaluating muscle and protein synthesis? (Select all that apply)",
+        "opts": [
+          "Peripheral blood drawn at various stages of exercise and training",
+          "Fluid surrounding the muscle",
+          "Within the muscle itself",
+          "Neural factors and the branched-chain amino acid leucine"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.7 identifies peripheral blood, interstitial fluid surrounding the muscle, and intramuscular measurements as biocompartments, and states blood data must be viewed alongside neural factors and leucine."
+      },
+      {
+        "id": 4,
+        "q": "For an exercise-induced increase in circulating hormone concentration to produce a physiological outcome in skeletal muscle, which intracellular steps must occur? (Select all that apply)",
+        "opts": [
+          "Binding of the hormone to its receptor in the target tissue",
+          "Translation of the signal to the nuclear DNA machinery",
+          "Translation of the signal to intracellular targets such as the mTOR pathway",
+          "Elimination of all circulating binding proteins in peripheral blood"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.7 states that the physiological outcome depends on the status of the receptor in the target tissue—specifically binding to the receptor and translating the signal to the DNA machinery or other intracellular targets (e.g., mTOR pathway)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Peripheral concentrations of hormones in the blood directly indicate the status of target-tissue receptor populations and intracellular hormone effects.",
+        "ans": false,
+        "feedback": "False. Section 4.7 explicitly states that peripheral concentrations of hormones in the blood do not indicate the status of the various receptor populations or the effects of a hormone within the cell."
+      },
+      {
+        "id": 2,
+        "q": "In the absence of a plasma volume reduction, an increase in circulatory hormone concentration indicates increased release from the endocrine glands.",
+        "ans": true,
+        "feedback": "True. Section 4.7 confirms there is little doubt that an increase in circulatory concentrations, without a plasma volume reduction, reflects increased release from the endocrine glands."
+      },
+      {
+        "id": 3,
+        "q": "Hormones can only be measured in peripheral blood samples and cannot be measured in the fluid surrounding the muscle or within the muscle itself.",
+        "ans": false,
+        "feedback": "False. Section 4.7 notes that one can also measure hormones in the fluid surrounding the muscle or within the muscle itself."
+      },
+      {
+        "id": 4,
+        "q": "A decrease in peripheral blood hormone concentration is easier to interpret than an increase because it always means the endocrine gland reduced secretion.",
+        "ans": false,
+        "feedback": "False. Section 4.7 explains that decreases are more difficult to interpret because they may indicate higher receptor uptake, greater hormone degradation, decreased secretion, or a combination of these."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Peripheral blood hormone data must be viewed in the context of all other processes stimulating muscle and protein synthesis, such as neural factors and the branched-chain amino acid **leucine**.",
+        "targets": [
+          "leucine"
+        ],
+        "optionsBank": [
+          "leucine",
+          "tyrosine",
+          "tryptophan",
+          "cortisol",
+          "calcitonin"
+        ],
+        "hint": "Identify the specific branched-chain amino acid named in Section 4.7."
+      },
+      {
+        "id": 2,
+        "statement": "The physiological outcome of an increased circulating hormone depends on receptor status—whether the signal binds and translates to the **DNA machinery** or intracellular targets such as the **mTOR pathway**.",
+        "targets": [
+          "DNA machinery",
+          "mTOR pathway"
+        ],
+        "optionsBank": [
+          "DNA machinery",
+          "mTOR pathway",
+          "tibial line assay",
+          "venous pooling",
+          "circadian pattern"
+        ],
+        "hint": "Recall the two intracellular targets named in Section 4.7 for realizing a receptor-bound signal."
+      },
+      {
+        "id": 3,
+        "statement": "A decrease in peripheral blood hormone concentration may reflect higher **uptake** into target tissue receptors, greater **degradation** of the hormone, or decreased secretion.",
+        "targets": [
+          "uptake",
+          "degradation"
+        ],
+        "optionsBank": [
+          "uptake",
+          "degradation",
+          "diffusion",
+          "transcription",
+          "hypertrophy"
+        ],
+        "hint": "Think of the non-secretion fates that remove hormone from peripheral blood."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A sport scientist observes a post-exercise drop in a specific anabolic hormone in an athlete's peripheral blood sample and concludes that the athlete's endocrine gland is suppressed. Critique this conclusion using Section 4.7.",
+        "model": "Concluding that endocrine gland suppression is the sole cause of a post-exercise drop in peripheral blood hormone concentration is unwarranted. According to Section 4.7, decreases in circulating hormone concentrations are difficult to interpret because they can reflect higher uptake into target tissue receptors, greater hormone degradation, decreased secretion, or a combination of these processes. Moreover, peripheral blood levels do not reveal receptor population status or intracellular effects (such as DNA machinery or mTOR pathway signaling).",
+        "criteria": [
+          "Identifies that decreases in peripheral blood hormone levels are ambiguous and harder to interpret than increases.",
+          "Lists all three competing explanations: higher target-tissue receptor uptake, greater hormone degradation, or decreased secretion (or a combination).",
+          "Notes that peripheral blood concentrations do not indicate receptor population status or intracellular effects."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why an acute rise in peripheral blood hormone concentration after resistance exercise does not guarantee a proportional intracellular anabolic response.",
+        "model": "First, an increase in peripheral blood concentration—when not caused by plasma volume reduction—indicates increased endocrine gland release and a higher probability of receptor interaction, but it does not measure target-cell receptor status. Second, the physiological outcome depends on whether the hormone binds its receptor and translates the signal to the nuclear DNA machinery or intracellular targets such as the mTOR pathway. Third, blood hormones represent only one biocompartment and operate alongside neural factors and leucine.",
+        "criteria": [
+          "Distinguishes glandular release (and plasma volume control) from actual target-tissue receptor status.",
+          "Specifies receptor binding and signal translation to DNA machinery or intracellular targets like the mTOR pathway.",
+          "Contextualizes peripheral blood as one biocompartment alongside neural factors and leucine."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which of the following is one of the five physiological mechanisms listed in Section 4.7 that contributes to observed changes in peripheral blood hormone concentrations with exercise?",
+        "opts": [
+          "Bone mineral density remodeling",
+          "Fluid volume shifts pushing fluid from the blood to the intercellular compartment",
+          "Sarcomere Z-line streaming",
+          "Myosin heavy-chain isoform switching"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 lists five mechanisms contributing to observed peripheral blood hormone changes: circadian pattern, fluid volume shifts (pushing fluid from blood to the intercellular compartment), tissue clearance rates, venous pooling of blood, and hormone interactions with binding proteins."
+      },
+      {
+        "id": 2,
+        "q": "During exercise, how do fluid volume shifts directly affect the blood compartment?",
+        "opts": [
+          "Fluid moves from the intercellular compartment into the arterial lumen, diluting hormones",
+          "Exercise tends to push fluid from the blood into the intercellular compartment",
+          "Fluid shifts eliminate all binding proteins from peripheral circulation",
+          "Fluid shifts occur only during post-exercise sleep"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 specifically notes that exercise tends to push fluid from the blood to the intercellular compartment, which alters plasma volume and contributes to observed peripheral hormone concentrations."
+      },
+      {
+        "id": 3,
+        "q": "How does Section 4.7 define 'tissue clearance rates' as a contributor to peripheral blood hormone concentrations?",
+        "opts": [
+          "The speed at which an athlete clears lactate during active recovery",
+          "The time a hormone spends in a tissue",
+          "The rate at which kidneys filter red blood cells",
+          "The number of capillaries recruited per motor unit"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 parenthetically defines tissue clearance rates as 'time spent in a tissue,' which influences observed peripheral blood hormone concentrations."
+      },
+      {
+        "id": 4,
+        "q": "What is the relationship between acute increases in blood hormone concentrations and gains in muscle size or strength?",
+        "opts": [
+          "An acute increase in blood hormones is an absolute prerequisite for any hypertrophy or strength gain",
+          "An increase in blood hormone concentrations is not a prerequisite for seeing gains in muscle size or strength",
+          "Blood hormone increases block strength gains unless paired with endurance training",
+          "Muscle hypertrophy can only occur when blood hormone concentrations remain below baseline"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 explicitly states that an increase in hormonal concentrations in the blood is not a prerequisite for seeing gains in muscle size or strength."
+      },
+      {
+        "id": 5,
+        "q": "If an increase in blood hormone concentration is not a prerequisite for muscle size or strength gains, what does it actually represent?",
+        "opts": [
+          "An increased activation for hormonal release of the endocrine gland involved",
+          "A failure of target-tissue receptors to bind circulating hormones",
+          "An artifact caused exclusively by venous pooling",
+          "Complete exhaustion of the neuromuscular junction"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.7 states that an increase in blood hormonal concentrations is not a prerequisite for gains in muscle size or strength, but does represent an increased activation for hormonal release of the endocrine gland involved."
+      },
+      {
+        "id": 6,
+        "q": "According to the Key Point of Section 4.7, what are hormone responses tightly linked to?",
+        "opts": [
+          "The athlete's resting circadian core temperature alone",
+          "The characteristics of the resistance exercise protocol",
+          "The duration of post-workout static stretching",
+          "The brand of blood-collection tubes used"
+        ],
+        "correct": 1,
+        "rationale": "The Key Point of Section 4.7 states: 'Hormone responses are tightly linked to the characteristics of the resistance exercise protocol.'"
+      },
+      {
+        "id": 7,
+        "q": "Why must an investigator consider many different interpretations when determining the specific effects of exercise on hormones?",
+        "opts": [
+          "Because circadian pattern, fluid volume shifts, tissue clearance rates, venous pooling, and binding proteins interact to produce the observed blood concentration",
+          "Because peripheral blood never contains steroid or peptide hormones during exercise",
+          "Because binding proteins destroy all hormones within seconds of secretion",
+          "Because resistance exercise suppresses all endocrine glands simultaneously"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.7 explains that circadian pattern, fluid volume shifts, tissue clearance rates, venous pooling of blood, and binding protein interactions all interact to produce a blood concentration, requiring multiple interpretations."
+      },
+      {
+        "id": 8,
+        "q": "How does the resulting peripheral blood hormone concentration influence cellular adaptation?",
+        "opts": [
+          "It bypasses target-tissue receptors completely",
+          "It influences the potential for interaction with target-tissue receptors and their secondary effects, leading to the final cellular effect",
+          "It permanently fixes the circadian pattern of the endocrine gland",
+          "It prevents fluid from leaving the intercellular compartment"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.7 states that the interacting mechanisms produce a certain concentration of a hormone in the blood, which influences the potential for interaction with receptors in target tissue and their subsequent secondary effects, leading to the final effect on a cell."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following physiological mechanisms contribute in varying degrees to observed changes in peripheral blood hormone concentrations with exercise? (Select all that apply)",
+        "opts": [
+          "Circadian pattern",
+          "Fluid volume shifts (blood to intercellular compartment)",
+          "Tissue clearance rates (time spent in a tissue)",
+          "Venous pooling of blood",
+          "Hormone interactions with binding proteins"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "rationale": "All five items are explicitly listed in Section 4.7 as physiological mechanisms contributing in varying degrees to observed changes in peripheral blood hormone concentrations with exercise."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately reflect the practical interpretation of peripheral blood hormone increases in resistance training? (Select all that apply)",
+        "opts": [
+          "They are not a prerequisite for seeing gains in muscle size or strength",
+          "They represent an increased activation for hormonal release of the endocrine gland involved",
+          "Hormone responses are tightly linked to the characteristics of the resistance exercise protocol",
+          "They guarantee maximal hypertrophy regardless of receptor status or training program"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.7 states that blood hormone increases are not a prerequisite for size/strength gains, represent increased activation for glandular release, and are tightly linked to the characteristics of the resistance exercise protocol."
+      },
+      {
+        "id": 3,
+        "q": "In Section 4.7, what downstream sequence connects the blood hormone concentration produced by interacting physiological mechanisms to the cell? (Select all that apply)",
+        "opts": [
+          "Influences the potential for interaction with receptors in target tissue",
+          "Drives subsequent secondary effects in the target tissue",
+          "Leads to the final effect of the hormone on a cell",
+          "Eliminates circadian variation permanently"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.7 traces this exact sequence: interacting mechanisms produce a blood concentration, which influences receptor interaction potential, subsequent secondary effects, and the final effect on a cell."
+      },
+      {
+        "id": 4,
+        "q": "When designing a study or athlete monitoring protocol to assess exercise-induced hormonal changes, which confounding factors from Section 4.7 should be controlled? (Select all that apply)",
+        "opts": [
+          "Time of day (circadian pattern)",
+          "Exercise-induced plasma/fluid volume shifts",
+          "Venous pooling of blood",
+          "Binding protein interactions and tissue clearance rates"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Controlling circadian pattern, fluid volume shifts, venous pooling, tissue clearance rates, and binding protein interactions is essential because all five contribute to observed peripheral blood hormone concentrations."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "An increase in hormonal concentrations in the peripheral blood is a strict prerequisite for seeing gains in muscle size or strength.",
+        "ans": false,
+        "feedback": "False. Section 4.7 explicitly states that an increase in hormonal concentrations in the blood is not a prerequisite for seeing gains in muscle size or strength."
+      },
+      {
+        "id": 2,
+        "q": "Exercise tends to push fluid from the blood into the intercellular compartment, contributing to observed changes in peripheral blood hormone concentrations.",
+        "ans": true,
+        "feedback": "True. Section 4.7 identifies fluid volume shifts—specifically exercise pushing fluid from the blood to the intercellular compartment—as one of the five mechanisms shaping peripheral blood concentrations."
+      },
+      {
+        "id": 3,
+        "q": "An increase in peripheral blood hormone concentration represents an increased activation for hormonal release of the endocrine gland involved.",
+        "ans": true,
+        "feedback": "True. Section 4.7 notes that while not a prerequisite for muscle size or strength gains, an increase in blood hormone concentration does represent increased activation for hormonal release of the involved endocrine gland."
+      },
+      {
+        "id": 4,
+        "q": "Hormone responses occur independently of the characteristics of the resistance exercise protocol.",
+        "ans": false,
+        "feedback": "False. The Key Point of Section 4.7 states that hormone responses are tightly linked to the characteristics of the resistance exercise protocol."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During exercise, **fluid volume shifts** occur because exercise tends to push fluid from the **blood** to the intercellular compartment.",
+        "targets": [
+          "fluid volume shifts",
+          "blood"
+        ],
+        "optionsBank": [
+          "fluid volume shifts",
+          "blood",
+          "sarcomere",
+          "adipose tissue",
+          "lymphatic nodes"
+        ],
+        "hint": "Recall the direction of fluid movement during exercise described in Section 4.7."
+      },
+      {
+        "id": 2,
+        "statement": "Observed peripheral blood hormone changes are shaped by circadian pattern, fluid shifts, **tissue clearance rates**, **venous pooling** of blood, and binding proteins.",
+        "targets": [
+          "tissue clearance rates",
+          "venous pooling"
+        ],
+        "optionsBank": [
+          "tissue clearance rates",
+          "venous pooling",
+          "cross-reactivity",
+          "myofibrillar splitting",
+          "glycogenolysis"
+        ],
+        "hint": "Identify the two circulatory/tissue-time mechanisms listed alongside circadian pattern and binding proteins."
+      },
+      {
+        "id": 3,
+        "statement": "An increase in blood hormone concentration is not a **prerequisite** for gains in muscle size or strength, but it represents increased activation for **hormonal release** of the endocrine gland.",
+        "targets": [
+          "prerequisite",
+          "hormonal release"
+        ],
+        "optionsBank": [
+          "prerequisite",
+          "hormonal release",
+          "downregulation",
+          "desensitization",
+          "clearance"
+        ],
+        "hint": "Recall the closing principle of Section 4.7 regarding hypertrophy/strength gains and gland activation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "List the five physiological mechanisms from Section 4.7 that contribute to observed changes in peripheral blood hormone concentrations with exercise, and explain why they complicate interpretation.",
+        "model": "The five mechanisms are: (1) circadian pattern, (2) fluid volume shifts (exercise pushes fluid from the blood into the intercellular compartment), (3) tissue clearance rates (time spent in a tissue), (4) venous pooling of blood, and (5) hormone interactions with binding proteins. Because all five interact simultaneously with gland secretion, receptor uptake, and degradation to produce a single blood concentration, researchers must consider multiple interpretations rather than assuming a concentration change reflects gland output alone.",
+        "criteria": [
+          "Names all five mechanisms: circadian pattern, fluid volume shifts, tissue clearance rates, venous pooling of blood, and hormone interactions with binding proteins.",
+          "Correctly describes fluid volume shifts (blood to intercellular compartment) and tissue clearance rates (time spent in a tissue).",
+          "Explains that their interaction requires multiple interpretations when determining exercise effects on hormones."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A coach argues that a resistance training program is ineffective unless it produces large acute spikes in peripheral blood anabolic hormones. Evaluate this claim based on Section 4.7.",
+        "model": "The coach's claim is incorrect. Section 4.7 explicitly states that an increase in hormonal concentrations in the blood is not a prerequisite for seeing gains in muscle size or strength. Instead, an acute blood hormone elevation represents increased activation for hormonal release by the endocrine gland involved, and hormone responses are tightly linked to the characteristics of the resistance exercise protocol. Muscle and protein synthesis also depend on other processes such as neural factors, leucine, and target-tissue receptor status.",
+        "criteria": [
+          "States clearly that blood hormone increases are not a prerequisite for muscle size or strength gains.",
+          "Explains what a blood hormone increase actually represents (increased activation for hormonal release of the endocrine gland).",
+          "Connects hormone responses to the characteristics of the resistance exercise protocol and non-blood drivers (neural factors, leucine, receptor status)."
+        ]
+      }
+    ]
+  }
+}

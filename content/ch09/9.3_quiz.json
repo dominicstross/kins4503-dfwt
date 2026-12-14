@@ -1,0 +1,797 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Approximately what fraction of the human body's total protein reserve exists as skeletal muscle?",
+        "opts": [
+          "Approximately 15%",
+          "Almost half (~50%)",
+          "Approximately 25%",
+          "Over 80%"
+        ],
+        "correct": 1,
+        "rationale": "Almost half of the body's protein reserve exists as skeletal muscle, whereas approximately 15% makes up structural tissues such as skin and blood, and the remainder is found in visceral tissues (liver, kidney) and bones."
+      },
+      {
+        "id": 2,
+        "q": "Which plant-based protein source is identified in Section 9.3 as containing all essential amino acids?",
+        "opts": [
+          "Rice",
+          "Almonds",
+          "Soy",
+          "Garbanzo beans"
+        ],
+        "correct": 2,
+        "rationale": "Soy is the only plant-based protein identified as containing all essential amino acids, whereas most other plant-based foods fall short in one or more essential amino acids and must be combined across the day."
+      },
+      {
+        "id": 3,
+        "q": "Which term describes food compounds or cooking-induced Maillard reaction products that reduce the digestion and absorption of amino acids?",
+        "opts": [
+          "Free amino acid pools",
+          "Antinutritional factors",
+          "Polypeptide chains",
+          "Ketoacids"
+        ],
+        "correct": 1,
+        "rationale": "Antinutritional factors are compounds that reduce the digestion and absorption of a nutrient, making it less available to the body; cooking-induced Maillard reaction browning is one example that decreases amino acid bioavailability."
+      },
+      {
+        "id": 4,
+        "q": "What is the adult (19 years and older) Recommended Dietary Allowance (RDA) for protein based on nitrogen balance studies?",
+        "opts": [
+          "0.40 g/kg body weight/day",
+          "0.80 g/kg body weight/day",
+          "1.40 g/kg body weight/day",
+          "2.10 g/kg body weight/day"
+        ],
+        "correct": 1,
+        "rationale": "The RDA for protein for men and women 19 years of age and older, based on nitrogen balance studies, is 0.80 g of good-quality protein per kilogram body weight per day."
+      },
+      {
+        "id": 5,
+        "q": "According to the Acceptable Macronutrient Distribution Range (AMDR) for adults older than 18 years, what percentage of total calories should come from protein?",
+        "opts": [
+          "5% to 20%",
+          "10% to 30%",
+          "10% to 35%",
+          "20% to 45%"
+        ],
+        "correct": 2,
+        "rationale": "The IOM AMDR for protein is 5% to 20% for children ages 1 to 3, 10% to 30% for ages 4 to 18, and 10% to 35% of total calories for adults older than 18 years."
+      },
+      {
+        "id": 6,
+        "q": "What percentage of bone volume and bone mass does protein contribute?",
+        "opts": [
+          "50% of bone volume and 33% of bone mass",
+          "33% of bone volume and 50% of bone mass",
+          "25% of bone volume and 15% of bone mass",
+          "75% of bone volume and 50% of bone mass"
+        ],
+        "correct": 0,
+        "rationale": "Protein is a key structural building block for strong bones, contributing to 50% of bone volume and 33% of bone mass, partly mediated through liver-derived IGF-I."
+      },
+      {
+        "id": 7,
+        "q": "What daily protein intake is recommended for strength athletes and athletes combining strength with aerobic endurance or anaerobic sprint training (with adequate calories)?",
+        "opts": [
+          "0.8 to 1.0 g/kg/day",
+          "1.0 to 1.2 g/kg/day",
+          "1.4 to 1.7 g/kg/day",
+          "2.8 to 3.5 g/kg/day"
+        ],
+        "correct": 2,
+        "rationale": "Strength athletes and those combining strength with aerobic endurance or anaerobic sprint training require approximately 1.4 to 1.7 g of protein per kilogram body weight per day when consuming adequate calories."
+      },
+      {
+        "id": 8,
+        "q": "Following resistance training, what range of post-exercise protein intake has been shown to maximally stimulate acute muscle protein synthesis?",
+        "opts": [
+          "5 to 10 g",
+          "20 to 48 g",
+          "60 to 90 g",
+          "100 to 120 g"
+        ],
+        "correct": 1,
+        "rationale": "After resistance training, a wide range of protein intakes—20 to 48 g—maximally stimulates acute muscle protein synthesis, depending in part on leucine content and age."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following statements accurately describe amino acid classifications in Section 9.3? (Select all that apply)",
+        "opts": [
+          "Proteins in the human body are composed of various combinations of 20 individual amino acids",
+          "Nine amino acids are essential because the body cannot manufacture them",
+          "Four amino acids can be synthesized by the body and are considered nonessential",
+          "Conditionally essential amino acids become essential during times of illness and stress",
+          "Two amino acids joined by a peptide bond are called a polypeptide"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Human proteins use 20 amino acids: 9 essential, 4 nonessential, and 8 conditionally essential (required during illness and stress). Two amino acids joined by a peptide bond form a dipeptide, whereas several form a polypeptide."
+      },
+      {
+        "id": 2,
+        "q": "Which mechanisms explain protein's multifaceted role in weight management? (Select all that apply)",
+        "opts": [
+          "Promotes satiety in a dose-dependent manner",
+          "Has the greatest thermic effect of feeding compared with carbohydrate or fat",
+          "Helps spare muscle loss during a reduced-calorie diet",
+          "Completely eliminates the need for dietary carbohydrate or fat"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Protein promotes satiety dose-dependently, exerts the highest thermic effect of feeding, and spares lean muscle mass during calorie restriction; however, excessive protein at the expense of carbohydrate and fat is not recommended."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe post-exercise protein metabolism and timing? (Select all that apply)",
+        "opts": [
+          "Both muscle protein synthesis and breakdown increase after exercise, leaving net balance negative if fasted",
+          "Muscle sensitivity to amino acids remains enhanced for up to 48 hours after an exercise bout",
+          "Consuming protein sooner after exercise produces a greater effect on acute muscle protein synthesis than waiting",
+          "Sensitivity to amino acids increases markedly in older adults compared with younger adults"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Post-exercise MPS and MPB both rise (net negative when fasted), amino acid sensitivity stays elevated up to 48 hours but declines over time (favoring prompt intake), and older adults actually experience decreased amino acid sensitivity."
+      },
+      {
+        "id": 4,
+        "q": "What happens to dietary protein consumed in excess of the amount needed for tissue synthesis? (Select all that apply)",
+        "opts": [
+          "Nitrogen is excreted as urea in the urine",
+          "Remaining ketoacids can be used directly as energy",
+          "Remaining ketoacids can be converted to carbohydrate (gluconeogenesis) or body fat",
+          "It automatically causes renal failure at intakes above 1.7 g/kg/day"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Excess protein is broken down with nitrogen excreted as urea and ketoacids used for energy, gluconeogenesis, or fat storage; intakes up to 2.8 g/kg/day did not impair renal function in healthy athletes."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During negative calorie balance, protein oxidation can rise to up to 10% of total caloric expenditure during prolonged exercise in a glycogen-depleted state.",
+        "ans": true,
+        "feedback": "True. Protein typically supplies only 1–6% of total caloric expenditure, but can contribute up to 10% during prolonged exercise in a glycogen-depleted state, increasing dietary protein needs when caloric intake drops."
+      },
+      {
+        "id": 2,
+        "q": "The Protein Digestibility Corrected Amino Acid Score (PDCAAS) accounts for how antinutritional factors within a food alter amino acid bioavailability.",
+        "ans": false,
+        "feedback": "False. While PDCAAS accounts for protein digestibility and essential amino acid profile, it does not account for how antinutritional factors within foods alter amino acid bioavailability."
+      },
+      {
+        "id": 3,
+        "q": "A low dietary protein intake of 0.7 g/kg/day suppresses intestinal calcium absorption.",
+        "ans": true,
+        "feedback": "True. Low dietary protein intake (0.7 g/kg/day) suppresses intestinal calcium absorption, whereas intakes of 0.7 to 2.1 g/kg increase both intestinal calcium absorption and urinary excretion."
+      },
+      {
+        "id": 4,
+        "q": "When establishing an athlete's nutrition plan, sports dietitians should calculate carbohydrate and fat targets first and fill remaining calories with protein.",
+        "ans": false,
+        "feedback": "False. Sports dietitians should first establish the athlete's protein intake and then add carbohydrate and fats based on total calorie needs."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During **cell turnover**, the body's **free amino acid pool** serves as the immediate and largest supplier of amino acids.",
+        "targets": [
+          "cell turnover",
+          "free amino acid pool"
+        ],
+        "optionsBank": [
+          "cell turnover",
+          "free amino acid pool",
+          "glycogenesis",
+          "Maillard reaction",
+          "atherosclerosis"
+        ],
+        "hint": "Think about the continuous breakdown and regeneration of cells and where amino acids are drawn from immediately."
+      },
+      {
+        "id": 2,
+        "statement": "Based on the AMDR, when caloric intake decreases below 2,000 kcal, protein needs increase by approximately **1%** for every **100-calorie** decrease.",
+        "targets": [
+          "1%",
+          "100-calorie"
+        ],
+        "optionsBank": [
+          "1%",
+          "100-calorie",
+          "5%",
+          "500-calorie",
+          "10%"
+        ],
+        "hint": "Recall the inverse relationship between total caloric intake and protein percentage in the AMDR."
+      },
+      {
+        "id": 3,
+        "statement": "After aerobic endurance exercise, some researchers suggest a **4:1** or **3:1** ratio of carbohydrate to protein as a general recovery guideline.",
+        "targets": [
+          "4:1",
+          "3:1"
+        ],
+        "optionsBank": [
+          "4:1",
+          "3:1",
+          "1:1",
+          "10:1",
+          "2:3"
+        ],
+        "hint": "Consider the recommended carbohydrate-to-protein ratios for endurance recovery."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate distance runner cuts daily caloric intake below 2,000 kcal to lose weight before conference championships while maintaining high mileage. Explain using Section 9.3 why her protein requirement (both in g/kg and % of calories) increases rather than decreases.",
+        "model": "When total caloric intake falls into negative calorie balance, small amounts of protein are oxidized for energy (1–6% normally, and up to 10% during prolonged exercise in a glycogen-depleted state), diverting amino acids away from replacing the free amino acid pool. Under the AMDR, protein needs rise by approximately 1% of total calories for every 100-calorie drop below 2,000 kcal. Additionally, higher protein intakes (1.8–2.7 g/kg/day on a reduced-calorie diet) help spare lean muscle mass, support bone health (IGF-I), and increase satiety and the thermic effect of feeding.",
+        "criteria": [
+          "Explains protein oxidation during negative calorie balance (1–6% normal, up to 10% in glycogen-depleted prolonged exercise)",
+          "States the inverse AMDR rule (~1% increase in protein percentage per 100-calorie drop below 2,000 kcal)",
+          "Identifies muscle-sparing benefit of higher protein intake (1.8–2.7 g/kg/day) during calorie restriction"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare how a vegan strength athlete and an omnivorous strength athlete achieve complete essential amino acid intake and optimal post-resistance-training muscle protein synthesis.",
+        "model": "An omnivorous strength athlete (target 1.4–1.7 g/kg/day) obtains all essential amino acids directly from animal-based proteins (eggs, dairy, meat, fish, poultry), which are also generally more digestible. A vegan strength athlete consumes no animal products; aside from soy (which contains all essential amino acids), most plant proteins are lower in digestibility and lack one or more essential amino acids, so the athlete must combine a variety of plant foods (legumes, vegetables, seeds, nuts, rice, whole grains) over the day. After resistance training, both athletes should consume 20 to 48 g of protein promptly (within the 48-hour enhanced sensitivity window, ideally sooner) with attention to leucine content to maximally stimulate acute muscle protein synthesis.",
+        "criteria": [
+          "Contrasts animal proteins and soy (complete essential amino acids) with other plant proteins requiring daily variety/complementation",
+          "Notes lower digestibility of plant proteins and potential processing/preparation improvements",
+          "Specifies 1.4–1.7 g/kg/day for strength athletes and 20–48 g prompt post-resistance-training intake moderated by leucine"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Why is carbohydrate technically classified as a nonessential nutrient in human physiology?",
+        "opts": [
+          "Muscles cannot oxidize glucose during exercise",
+          "The body can convert carbon skeletons of certain amino acids into glucose via gluconeogenesis",
+          "Glycogen is stored exclusively in adipose tissue",
+          "Dietary fiber provides all required cellular ATP"
+        ],
+        "correct": 1,
+        "rationale": "Carbohydrate is not strictly an essential nutrient because the body can break down the carbon skeletons of certain amino acids and convert them into glucose via gluconeogenesis."
+      },
+      {
+        "id": 2,
+        "q": "Which monosaccharide shares the same chemical formula as glucose, tastes sweeter, and causes less insulin secretion?",
+        "opts": [
+          "Galactose",
+          "Dextrose",
+          "Fructose",
+          "Maltose"
+        ],
+        "correct": 2,
+        "rationale": "Fructose has the same chemical formula as glucose with a different atomic arrangement, making it sweeter and causing less insulin secretion than other sugars."
+      },
+      {
+        "id": 3,
+        "q": "How is total body glycogen (~15 g/kg body weight) distributed between skeletal muscle and the liver?",
+        "opts": [
+          "Half in skeletal muscle and half in the liver",
+          "Three-quarters in skeletal muscle and one-quarter in the liver",
+          "One-quarter in skeletal muscle and three-quarters in the liver",
+          "95% in the liver and 5% in skeletal muscle"
+        ],
+        "correct": 1,
+        "rationale": "Human glycogen totals approximately 15 g per kilogram body weight, with three-quarters stored in skeletal muscle and the remaining quarter stored in the liver."
+      },
+      {
+        "id": 4,
+        "q": "In the glycemic index (GI) scale, what GI value is assigned to the standard reference food (white bread or glucose)?",
+        "opts": [
+          "50",
+          "55",
+          "70",
+          "100"
+        ],
+        "correct": 3,
+        "rationale": "The reference food—typically white bread or glucose—is assigned a glycemic index value of 100, with low-GI foods scoring 55 or less and high-GI foods scoring 70 or more."
+      },
+      {
+        "id": 5,
+        "q": "How is Glycemic Load (GL) calculated for a serving of food?",
+        "opts": [
+          "(GI x grams of carbohydrate per serving) / 100",
+          "(grams of carbohydrate per serving / GI) x 100",
+          "(GI + grams of fiber per serving) / 100",
+          "(2-hour glucose AUC x 100) / GI"
+        ],
+        "correct": 0,
+        "rationale": "Glycemic load equals (GI of an individual food x grams of carbohydrate per serving of food) / 100, making it a more realistic gauge of glycemic response than GI alone."
+      },
+      {
+        "id": 6,
+        "q": "What is the Dietary Reference Intake (DRI) for dietary fiber for men based on age group?",
+        "opts": [
+          "10 to 15 g/day",
+          "21 to 29 g/day",
+          "30 to 38 g/day",
+          "45 to 55 g/day"
+        ],
+        "correct": 2,
+        "rationale": "The DRI for dietary fiber is 30 to 38 g/day for men (based on age group) and 21 to 29 g/day for women (depending on age, pregnancy, and lactation)."
+      },
+      {
+        "id": 7,
+        "q": "What daily carbohydrate intake is recommended for aerobic endurance athletes training 90 minutes or more per day at 70–80% VO2max (as well as high-intensity intermittent athletes such as soccer players)?",
+        "opts": [
+          "2 to 3 g/kg/day",
+          "5 to 6 g/kg/day",
+          "8 to 10 g/kg/day",
+          "12 to 15 g/kg/day"
+        ],
+        "correct": 2,
+        "rationale": "Aerobic endurance athletes training >=90 min/day at 70–80% VO2max and high-intensity intermittent athletes (e.g., soccer players) should aim for 8 to 10 g of carbohydrate per kilogram body weight per day."
+      },
+      {
+        "id": 8,
+        "q": "Within 30 minutes after aerobic endurance training, how much higher-glycemic carbohydrate should be consumed to rapidly stimulate glycogen resynthesis?",
+        "opts": [
+          "0.25 g/kg body weight",
+          "0.5 g/kg body weight",
+          "1.5 g/kg body weight",
+          "4.0 g/kg body weight"
+        ],
+        "correct": 2,
+        "rationale": "Consuming approximately 1.5 g of higher-glycemic carbohydrate per kilogram of body weight within 30 minutes after endurance training rapidly stimulates glycogen resynthesis."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following correctly match a disaccharide with its constituent monosaccharides or source? (Select all that apply)",
+        "opts": [
+          "Sucrose = glucose + fructose (table sugar)",
+          "Lactose = glucose + galactose (found only in mammalian milk)",
+          "Maltose = glucose + glucose (starch digestion and beer fermentation)",
+          "Dextrose = galactose + fructose (found in plant cell walls)"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Sucrose (glucose + fructose), lactose (glucose + galactose), and maltose (glucose + glucose) are the three disaccharides; dextrose is an isolated isomer of glucose (a monosaccharide)."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological effects are attributed to different types of dietary fiber in Section 9.3? (Select all that apply)",
+        "opts": [
+          "Delaying gastric emptying to temporarily influence feelings of fullness",
+          "Increasing bulk and water content to reduce constipation and fecal transit time",
+          "Decreasing cholesterol absorption via soluble fibers to help lower blood cholesterol",
+          "Selectively stimulating gut bacteria growth via prebiotic dietary fibers"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four effects are documented for dietary fibers: delayed gastric emptying, increased fecal bulk/water content, reduced cholesterol absorption (soluble fibers), and prebiotic stimulation of gut bacteria."
+      },
+      {
+        "id": 3,
+        "q": "Which factors cause published Glycemic Index (GI) values for a given food to vary considerably? (Select all that apply)",
+        "opts": [
+          "Differences in testing protocols and ingredients used",
+          "Ripeness of the food",
+          "Method of food processing, cooking, and storage",
+          "Consuming the carbohydrate as part of a mixed meal or in different quantities"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "GI accuracy is limited by testing differences, ingredient variations, ripeness, processing/cooking/storage methods, and mixed-meal or quantity effects."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect carbohydrate requirements and adaptations for athletes? (Select all that apply)",
+        "opts": [
+          "Strength, sprint, and skill athletes require approximately 5 to 6 g/kg/day",
+          "High glycogen levels spare protein for fuel, helping attenuate muscle breakdown",
+          "Athletes who do not train daily can restore glycogen over 24 hours with adequate total carbohydrate",
+          "Consistent low-carbohydrate diets increase reliance on carbohydrate as an exercise fuel"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Strength/sprint/skill athletes need ~5–6 g/kg/day, high glycogen spares protein, and 24-hour total carbohydrate restores glycogen on non-daily schedules; consistent low-CHO diets actually increase reliance on fat, not carbohydrate."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Evidence consistently proves that consuming low-GI foods before exercise improves running performance compared with high-GI foods.",
+        "ans": false,
+        "feedback": "False. Research is mixed—some studies show improved time to exhaustion with low-GI pre-exercise foods, whereas others show no effect on running performance."
+      },
+      {
+        "id": 2,
+        "q": "High-GI carbohydrates are recommended during prolonged exercise for immediate energy and immediately post-exercise for rapid glycogen replenishment.",
+        "ans": true,
+        "feedback": "True. Athletes can experiment with low- and high-GI foods pre-exercise in training, while sticking with high-GI foods during exercise for immediate fuel and immediately post-exercise for rapid glycogen resynthesis."
+      },
+      {
+        "id": 3,
+        "q": "Low-GI and low-GL diets are associated with lower levels of inflammatory markers, and a low-GL diet combined with exercise improves insulin sensitivity in older, obese adults.",
+        "ans": true,
+        "feedback": "True. Observational and intervention studies link low-GI/low-GL diets with lower inflammatory markers, and combining a low-GL diet with exercise improves insulin sensitivity in older, obese adults."
+      },
+      {
+        "id": 4,
+        "q": "Athletes must consume at least 1.5 g/kg of carbohydrate within 30 minutes after training or they cannot restore muscle glycogen within 24 hours.",
+        "ans": false,
+        "feedback": "False. Athletes can consume less carbohydrate immediately post-exercise if they eat higher-carbohydrate meals/snacks every ~2 hours, and athletes who do not train daily can restore glycogen over 24 hours with adequate total intake."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "When glucose enters muscles and the liver and is not metabolized for energy, it is converted into glycogen through **glycogenesis**.",
+        "targets": [
+          "glycogenesis"
+        ],
+        "optionsBank": [
+          "glycogenesis",
+          "gluconeogenesis",
+          "atherosclerosis",
+          "oxidation",
+          "fermentation"
+        ],
+        "hint": "Name the anabolic process of synthesizing glycogen from glucose."
+      },
+      {
+        "id": 2,
+        "statement": "Low-GI foods (55 or less) elicit a smaller rise in blood glucose and **insulin** release from the **pancreas** compared with high-GI reference foods.",
+        "targets": [
+          "insulin",
+          "pancreas"
+        ],
+        "optionsBank": [
+          "insulin",
+          "pancreas",
+          "cortisol",
+          "liver",
+          "urea"
+        ],
+        "hint": "Identify the blood-glucose-lowering hormone and the organ that secretes it."
+      },
+      {
+        "id": 3,
+        "statement": "Diets low in **fiber** are associated with constipation, heart disease, **colon cancer**, and type 2 diabetes.",
+        "targets": [
+          "fiber",
+          "colon cancer"
+        ],
+        "optionsBank": [
+          "fiber",
+          "colon cancer",
+          "cholesterol",
+          "hypertension",
+          "anemia"
+        ],
+        "hint": "Recall the plant cell-wall carbohydrate and the gastrointestinal disease linked to low intake."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain why Glycemic Load (GL) is considered a more realistic gauge of glycemic response than Glycemic Index (GI), and outline how an endurance athlete should apply GI/GL before, during, and after a 2-hour training session.",
+        "model": "GI ranks foods using a fixed 25 or 50 g carbohydrate test portion over 2 hours relative to white bread or glucose (100), ignoring actual serving size and mixed-meal effects. GL multiplies GI by the actual grams of carbohydrate per serving and divides by 100, reflecting real portion impact. Because pre-exercise low-GI research is mixed, the athlete should test low- vs. high-GI pre-exercise meals during training, use high-GI carbohydrates during the 2-hour session for immediate blood glucose energy, and consume ~1.5 g/kg of higher-glycemic carbohydrate within 30 minutes post-exercise (or regular carbohydrate meals every ~2 hours) to maximize glycogenesis.",
+        "criteria": [
+          "Explains GI's fixed-portion limitation vs. GL's portion-size adjustment ((GI x g CHO)/100)",
+          "Notes mixed evidence for pre-exercise GI and recommends testing in training",
+          "Specifies high-GI carbohydrates during exercise and ~1.5 g/kg within 30 min post-exercise (or every 2 hours)"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the daily carbohydrate targets and glycogen storage physiology of a marathoner training 100 min/day at 75% VO2max versus a collegiate powerlifter.",
+        "model": "Both athletes store roughly 15 g of glycogen per kilogram body weight (~3/4 in skeletal muscle and ~1/4 in the liver). Because the marathoner trains >=90 min/day at 70–80% VO2max, he or she requires 8 to 10 g/kg/day of carbohydrate to sustain aerobic time to exhaustion and spare protein from oxidation. The powerlifter, performing strength/skill activity, requires approximately 5 to 6 g/kg/day.",
+        "criteria": [
+          "States total glycogen capacity (~15 g/kg BW) and 3/4 muscle vs. 1/4 liver distribution",
+          "Prescribes 8–10 g/kg/day for the marathoner (>=90 min/day at 70–80% VO2max)",
+          "Prescribes 5–6 g/kg/day for the strength athlete"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Approximately how much energy does 1 gram of dietary fat provide compared with 1 gram of carbohydrate or protein?",
+        "opts": [
+          "4 kcal/g vs. 9 kcal/g",
+          "7 kcal/g vs. 4 kcal/g",
+          "9 kcal/g vs. 4 kcal/g",
+          "12 kcal/g vs. 7 kcal/g"
+        ],
+        "correct": 2,
+        "rationale": "Because fatty acid chains have more carbon and hydrogen relative to oxygen, fats provide approximately 9 kcal/g, whereas carbohydrates and proteins provide approximately 4 kcal/g."
+      },
+      {
+        "id": 2,
+        "q": "Which two polyunsaturated fatty acids are considered essential because the human body cannot synthesize them?",
+        "opts": [
+          "Saturated and monounsaturated fatty acids",
+          "Omega-6 and omega-3 fatty acids",
+          "Phospholipids and sterols",
+          "Cholesterol and triglycerides"
+        ],
+        "correct": 1,
+        "rationale": "Omega-6 and omega-3 polyunsaturated fatty acids are essential and are required for healthy cell membranes, brain and nervous system development/function, and hormone production."
+      },
+      {
+        "id": 3,
+        "q": "According to in vivo studies cited in Section 9.3, approximately what percentage of plant-derived alpha-linolenic acid (ALA) is converted to EPA and DHA in adults?",
+        "opts": [
+          "~50% to EPA and ~25% to DHA",
+          "~20% to EPA and ~5% to DHA",
+          "~5% to EPA and <0.5% to DHA",
+          "~1% to EPA and ~10% to DHA"
+        ],
+        "correct": 2,
+        "rationale": "Conversion of plant-derived ALA is inefficient in adults: approximately 5% is converted to EPA and less than 0.5% is converted to DHA."
+      },
+      {
+        "id": 4,
+        "q": "Which lipoprotein subfraction consists of smaller, denser, more atherogenic particles that increase with rising carbohydrate intake?",
+        "opts": [
+          "High-density lipoproteins (HDL)",
+          "Very low-density lipoproteins (VLDL)",
+          "Chylomicrons",
+          "Free fatty acids"
+        ],
+        "correct": 1,
+        "rationale": "Very low-density lipoproteins (VLDL) are smaller, denser, and more atherogenic than larger LDL particles, and VLDL levels increase with increasing carbohydrate intake."
+      },
+      {
+        "id": 5,
+        "q": "According to Table 9.7, what is the optimal LDL cholesterol level and desirable total cholesterol level (in mg/dL)?",
+        "opts": [
+          "LDL <100 mg/dL; Total <200 mg/dL",
+          "LDL <130 mg/dL; Total <240 mg/dL",
+          "LDL 130–159 mg/dL; Total 200–239 mg/dL",
+          "LDL >190 mg/dL; Total >240 mg/dL"
+        ],
+        "correct": 0,
+        "rationale": "Table 9.7 classifies LDL cholesterol <100 mg/dL as optimal, total cholesterol <200 mg/dL as desirable, and HDL cholesterol >60 mg/dL as high (protective)."
+      },
+      {
+        "id": 6,
+        "q": "According to the 2015 Dietary Guidelines Advisory Committee, saturated fat and added sugars should each be limited to what maximum percentage of total calories?",
+        "opts": [
+          "Less than 5% saturated fat; max 5% added sugars",
+          "Less than 10% saturated fat; max 10% added sugars",
+          "Less than 15% saturated fat; max 20% added sugars",
+          "Less than 30% saturated fat; max 15% added sugars"
+        ],
+        "correct": 1,
+        "rationale": "The 2015 Dietary Guidelines Advisory Committee recommends limiting saturated fat to less than 10% of total calories (replacing with unsaturated, especially polyunsaturated fat), avoiding trans fats, and capping added sugars at 10% of total calories."
+      },
+      {
+        "id": 7,
+        "q": "Approximately how many calories are stored in fat tissue in a lean 160-pound (72 kg) runner with 4% body fat?",
+        "opts": [
+          "2,240 kcal",
+          "8,400 kcal",
+          "22,400 kcal",
+          "45,000 kcal"
+        ],
+        "correct": 2,
+        "rationale": "A lean 160 lb (72 kg) runner at 4% body fat has approximately 22,400 calories stored within fat tissue—far exceeding carbohydrate glycogen reserves."
+      },
+      {
+        "id": 8,
+        "q": "Why should alcohol be avoided in the post-exercise period according to the Macronutrient Guidelines?",
+        "opts": [
+          "It increases muscle glycogen synthesis too rapidly",
+          "It reduces muscle protein synthesis",
+          "It completely blocks fatty acid oxidation at rest",
+          "It raises HDL cholesterol above 60 mg/dL"
+        ],
+        "correct": 1,
+        "rationale": "Alcohol should be avoided in the post-exercise period because it reduces muscle protein synthesis; if consumed by legal-age non-pregnant adults, moderation is up to 1 drink/day for women and 2 drinks/day for men."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological functions does cholesterol serve in the human body? (Select all that apply)",
+        "opts": [
+          "Structural and functional component of all cell membranes",
+          "Production of bile salts and vitamin D",
+          "Production of sex hormones (estrogen, androgen, progesterone)",
+          "Production of cortisol"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Cholesterol is an essential sterol used in all cell membranes and for synthesizing bile salts, vitamin D, sex hormones (estrogen, androgen, progesterone), and cortisol."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological effects are associated with omega-3 fatty acids EPA and DHA from fatty fish? (Select all that apply)",
+        "opts": [
+          "Dose-dependent decrease in triglycerides",
+          "Small, statistically significant decrease in blood pressure (especially in the elderly)",
+          "Potential antiarrhythmic effects",
+          "Complete elimination of dietary protein requirements"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "EPA and DHA from fatty fish (salmon, herring, halibut, trout, mackerel) lower triglycerides dose-dependently, modestly reduce blood pressure (especially in older adults), and have potential antiarrhythmic effects."
+      },
+      {
+        "id": 3,
+        "q": "Which factors increase blood triglyceride levels according to Section 9.3? (Select all that apply)",
+        "opts": [
+          "High intake of refined carbohydrates",
+          "Weight gain and overweight or obesity",
+          "Excessive alcohol intake",
+          "Very-low-fat diets"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "High refined carbohydrate intake, weight gain/obesity, excessive alcohol intake, very-low-fat diets, sedentary lifestyle, smoking, genetics, and certain diseases/medications all increase triglycerides."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately describe fat metabolism during exercise? (Select all that apply)",
+        "opts": [
+          "At rest and during low-intensity exercise, a high percentage of energy comes from fatty acid oxidation",
+          "As exercise intensity increases, fuel preference shifts gradually from fat to carbohydrate",
+          "Consistent aerobic training increases skeletal muscle capacity to oxidize fatty acids",
+          "Fat stores are too small to fuel prolonged endurance sessions"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Fat oxidation dominates at rest and low intensities, shifts toward carbohydrate as intensity rises, and increases with aerobic training; body fat stores are vast (~22,400 kcal even in a lean 4% body fat runner)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The human body can synthesize saturated fatty acids endogenously, so there is no dietary requirement for saturated fatty acids.",
+        "ans": true,
+        "feedback": "True. Saturated fatty acids have no double bonds and can be manufactured by the body; therefore, there is no dietary requirement for saturated fatty acids."
+      },
+      {
+        "id": 2,
+        "q": "High-density lipoproteins (HDL) are protective against heart disease and are now the primary target of clinical lipid therapy.",
+        "ans": false,
+        "feedback": "False. Although high HDL levels (>60 mg/dL) are protective against heart disease, Section 9.3 notes that HDL is not a target of therapy (practitioners are told not to focus on HDL)."
+      },
+      {
+        "id": 3,
+        "q": "Skeletal muscle contains small stores of fat, especially in aerobically trained athletes.",
+        "ans": true,
+        "feedback": "True. While fat is stored primarily in adipose tissue, small amounts are also stored in skeletal muscle, particularly in aerobically trained athletes, and both intramuscular and circulating fatty acids fuel exercise."
+      },
+      {
+        "id": 4,
+        "q": "Moderate alcohol consumption is defined in the Macronutrient Guidelines as up to two drinks per day for women and one drink per day for men.",
+        "ans": false,
+        "feedback": "False. Moderation is defined as up to one drink per day for women and up to two drinks per day for men (legal drinking age only; avoided during pregnancy and post-exercise)."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Body fat carries and stores the fat-soluble vitamins **A, D, E, and K**, while insulating organs and regulating hormones.",
+        "targets": [
+          "A, D, E, and K"
+        ],
+        "optionsBank": [
+          "A, D, E, and K",
+          "B and C",
+          "EPA and DHA",
+          "LDL and HDL",
+          "B12 and folate"
+        ],
+        "hint": "Recall the four fat-soluble vitamins transported and stored by adipose tissue."
+      },
+      {
+        "id": 2,
+        "statement": "Olive, peanut, and canola oils are high in **monounsaturated** fatty acids, whereas soy, corn, sunflower, and safflower oils are high in **polyunsaturated** fatty acids.",
+        "targets": [
+          "monounsaturated",
+          "polyunsaturated"
+        ],
+        "optionsBank": [
+          "monounsaturated",
+          "polyunsaturated",
+          "saturated",
+          "trans",
+          "hydrogenated"
+        ],
+        "hint": "Distinguish oils with one double bond from oils with two or more double bonds."
+      },
+      {
+        "id": 3,
+        "statement": "High levels of blood cholesterol can lead to **atherosclerosis**, the hardening and narrowing of arteries caused by plaque buildup.",
+        "targets": [
+          "atherosclerosis"
+        ],
+        "optionsBank": [
+          "atherosclerosis",
+          "glycogenesis",
+          "gluconeogenesis",
+          "osteopenia",
+          "sarcopenia"
+        ],
+        "hint": "Name the arterial plaque condition linked to elevated blood cholesterol."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete avoids all fish and relies solely on flaxseeds and walnuts to meet omega-3 needs, while consuming a very-low-fat, high-refined-carbohydrate diet. Evaluate both practices using Section 9.3.",
+        "model": "Flaxseeds and walnuts supply alpha-linolenic acid (ALA), but in vivo conversion to bioactive EPA (~5%) and DHA (<0.5%) is very inefficient, so ALA foods do not substantially raise body EPA/DHA levels compared with fatty fish (salmon, herring, halibut, trout, mackerel). Meanwhile, a very-low-fat diet combined with high refined carbohydrate intake increases VLDL (small, dense, atherogenic particles) and elevates blood triglycerides, while potentially impairing absorption/storage of fat-soluble vitamins A, D, E, and K.",
+        "criteria": [
+          "Explains inefficient ALA conversion (~5% EPA, <0.5% DHA) compared with direct EPA/DHA from fatty fish",
+          "Identifies that high refined carbohydrate and very-low-fat diets raise triglycerides and VLDL",
+          "Notes dietary fat's role in carrying fat-soluble vitamins A, D, E, and K"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Summarize the Macronutrient Guidelines in Section 9.3 for an adult strength athlete regarding protein, carbohydrate, fats, and post-exercise alcohol.",
+        "model": "For protein, aim for 1.4 to 1.7 g/kg/day (or 1.8–2.7 g/kg/day if on a reduced-calorie diet) from varied seafood, lean meat/poultry, eggs, beans/peas, soy, nuts, and seeds, replacing high-solid-fat proteins. For carbohydrate, consume ~5 to 6 g/kg/day for strength/sprint/skill training, reduce added sugars (<=10% of calories) and refined grains, eat varied vegetables/fruits, and make at least half of all grains whole grains. For fats, keep saturated fat <10% of calories by substituting unsaturated (especially polyunsaturated) fats, avoid partially hydrogenated trans fats, and avoid alcohol immediately post-exercise because it reduces muscle protein synthesis (with general moderation capped at <=1 drink/day for women or <=2/day for men).",
+        "criteria": [
+          "States strength athlete protein target (1.4–1.7 g/kg/day; 1.8–2.7 g/kg/day if energy-restricted) and seafood/lean variety",
+          "States carbohydrate quality rules (<=10% added sugars, >=50% whole grains, varied produce) and ~5–6 g/kg/day target",
+          "States fat limits (<10% saturated fat, zero trans fat) and post-exercise alcohol avoidance due to reduced muscle protein synthesis"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "index": 1,
+    "heading": "Three Molecular Categories of Hormones",
+    "bullets": [
+      "Three main structural categories: steroid, polypeptide (peptide), and amine",
+      "Each category interacts with skeletal muscle cells in different ways",
+      "Chapter focuses primarily on steroid and polypeptide hormones",
+      "Catecholamines are the most prominent amine hormones involved with exercise"
+    ],
+    "transcript": "Welcome, class. Today we examine Section 4.4: Categories of Hormones. In terms of molecular structure, all hormones fall into three main categories: steroid hormones, polypeptide—or simply peptide—hormones, and amine hormones. Because their chemical structures differ, each category interacts with skeletal muscle cells in different ways. Throughout this chapter, we focus primarily on steroid and polypeptide hormones, along with the most prominent amine hormones involved with exercise—the catecholamines. Next, let's trace how fat-soluble steroid hormones cross the muscle cell membrane and activate intracellular receptors."
+  },
+  {
+    "index": 2,
+    "heading": "Steroid Diffusion and H-RC Nuclear Translocation",
+    "bullets": [
+      "Steroids include adrenal cortex (cortisol) and gonadal (testosterone, estradiol)",
+      "Fat-soluble steroids passively diffuse across the sarcolemma (plus possible transport)",
+      "Bind intracellular receptor to form a hormone–receptor complex (H-RC)",
+      "Conformational shift activates H-RC, which binds another H-RC and moves to nucleus"
+    ],
+    "transcript": "Let's start with steroid hormone interactions. Steroid hormones—which include hormones from the adrenal cortex, such as cortisol, and from the gonads, such as testosterone and estradiol—are fat soluble. Because they are fat soluble, they passively diffuse across the cell membrane, or sarcolemma, although possible transport mechanisms have also been described. Once inside the cell, the basic series of events is the same for any steroid hormone: the hormone binds with its receptor to form a hormone–receptor complex, or H-RC, causing a conformational shift in the receptor that activates it. That activated H-RC then binds to another H-RC and moves to the nucleus, where it arrives at the DNA. Next, let's see what happens at the DNA level and why transcription is only the first step."
+  },
+  {
+    "index": 3,
+    "heading": "DNA Enhancers, Figure 4.3, and Translation Limits",
+    "bullets": [
+      "H-RC opens double-stranded DNA and recognizes specific enhancers (upstream elements)",
+      "mRNA is transcribed, enters sarcoplasm, and is translated by the ribosome",
+      "Figure 4.3: testosterone (muscle) vs. dihydrotestosterone (sex-linked; 1 pathway/cell)",
+      "Genetic action ends at DNA; mRNA for actin does not guarantee sarcomere incorporation"
+    ],
+    "transcript": "Inside the nucleus, the H-RC opens the double-stranded DNA to expose transcriptional units that code for the synthesis of specific proteins. It recognizes specific enhancers—upstream regulatory elements of the gene promoted by that hormone—so that specific segment of DNA is transcribed into messenger RNA, or mRNA. The resultant mRNA then moves into the sarcoplasm, where it is translated by the ribosome into the target protein. Figure 4.3 illustrates typical steroid migration using testosterone in skeletal muscle or dihydrotestosterone in sex-linked tissues—noting that only one pathway is targeted per cell and each yields different physiological outcomes. Crucially, once the steroid hormone interacts at the genetic level, its action is completed; producing mRNA for a protein like actin does not necessarily mean it will be translated and incorporated into the sarcomere, as transcription is only the first part of protein synthesis. Next, let's examine polypeptide hormones."
+  },
+  {
+    "index": 4,
+    "heading": "Polypeptide Hormones and Secondary Messengers",
+    "bullets": [
+      "Polypeptide hormones are chains of amino acids (e.g., growth hormone, insulin)",
+      "Not fat soluble: cannot cross the cell membrane directly",
+      "Binding changes membrane receptor conformation to activate secondary messengers",
+      "Cascades affect metabolism, DNA transcription, or mRNA translation initiation"
+    ],
+    "transcript": "Unlike steroid hormones, polypeptide hormones are made up of chains of amino acids—with growth hormone and insulin serving as key examples. Because polypeptide hormones are not fat soluble, they cannot cross the cell membrane. Instead, when a polypeptide hormone binds to a membrane receptor, it induces a conformational change in the receptor that activates secondary messengers inside the cell. Those membrane receptors transmit the hormonal signal inward, where it propagates through a cascade of intracellular signaling events. In general, signaling cascades initiated by polypeptide hormones affect metabolic processes, DNA transcription, or mRNA translation initiation at the ribosome. Next, let's look at two classic polypeptide examples: insulin and growth hormone."
+  },
+  {
+    "index": 5,
+    "heading": "Insulin GLUT4 and Growth Hormone JAK/STAT (Fig. 4.4)",
+    "bullets": [
+      "Insulin signals translocation of GLUT4 from cytosol to cell membrane for glucose uptake",
+      "Figure 4.4: growth hormone binds external receptor via cytokine-activated JAK/STAT",
+      "JAK/STAT activates secondary messenger STAT (with Tyr-P = tyrosinase-related protein)",
+      "Activated STAT enters the cell nucleus to mediate hormonal gene signaling"
+    ],
+    "transcript": "Section 4.4 highlights two classic polypeptide signaling pathways. First, one of the intracellular signals from insulin induces translocation of specific glucose transporters—GLUT4—from the cytosol to the cell membrane, allowing for increased glucose uptake into the muscle fiber. Second, Figure 4.4 illustrates growth hormone interacting with the cell nucleus via the cytokine-activated Janus kinase, or JAK, and signal transducer and activator of transcription, or STAT, signaling pathway—alongside tyrosinase-related protein, abbreviated Tyr-P. Even though growth hormone binds strictly to an external membrane receptor, the secondary messenger STAT is activated and can enter the cell nucleus. The JAK/STAT pathway is used in many different hormone interactions and remains an active area of investigation. Let's close with amine hormones."
+  },
+  {
+    "index": 6,
+    "heading": "Amine Hormones and Negative Feedback Contrast",
+    "bullets": [
+      "Synthesized from tyrosine (epinephrine, norepinephrine, dopamine) or tryptophan (serotonin)",
+      "Bind to membrane receptors similarly to peptide hormones",
+      "Act via intracellular secondary messengers to relay signals",
+      "Unlike peptide hormones, amine hormones are not regulated directly via negative feedback"
+    ],
+    "transcript": "To close Section 4.4, let's examine the third molecular category: amine hormones. Amine hormones are synthesized from single amino acids—either from tyrosine, producing epinephrine, norepinephrine, and dopamine, or from tryptophan, producing serotonin. In terms of cellular signaling, amine hormones behave similarly to peptide hormones: they bind to membrane receptors and act via secondary messengers inside the target cell. However, there is one critical regulatory distinction to remember: in contrast to peptide hormones, amine hormones are not regulated directly via negative feedback. Understanding how steroid, polypeptide, and amine hormones differ in solubility, receptor location, and feedback prepares us to analyze specific endocrine responses to resistance exercise. Thank you, class!"
+  }
+]

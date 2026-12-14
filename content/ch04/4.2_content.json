@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "4",
+    "section": "4.2",
+    "ch": "4",
+    "mod": "4.2",
+    "moduleTitle": "4.2 Muscle as the Target for Hormone Interactions"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Integrated Muscle Remodeling and Neuroendocrine Immunology",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Integrated Signaling in Muscle Remodeling</h2><p>Hormonal mechanisms do not operate in isolation; rather, they function as part of an <strong>integrated signaling system</strong> that mediates metabolic and cellular changes in skeletal muscle following resistance exercise and training. Rather than attributing hypertrophy or force adaptations to a single pathway, strength and conditioning professionals must view muscle remodeling as a coordinated, multi-system biological cascade.</p><p>As established in Section 4.2, skeletal muscle remodeling progresses through a defined sequence of events:</p><table class=\"data-table\"><thead><tr><th>Remodeling Stage</th><th>Key Biological Event</th><th>Primary Mediators</th></tr></thead><tbody><tr><td><strong>1. Mechanical Disruption</strong></td><td>Disruption and damage of muscle fibers induced by resistance exercise</td><td>Mechanical loading and contractile stress</td></tr><tr><td><strong>2. Inflammatory Response</strong></td><td>Recruitment and activation of immune cells to the damaged tissue</td><td>Immune system cells (e.g., <strong>T and B cells</strong>)</td></tr><tr><td><strong>3. Protein Degradation</strong></td><td>Breakdown and clearance of damaged cellular proteins</td><td>Catabolic and proteolytic clearance mechanisms</td></tr><tr><td><strong>4. Signal Integration</strong></td><td>Hormonal and non-hormonal signal interactions coordinating repair</td><td>Hormones, <strong>growth factors</strong>, and <strong>cytokines</strong></td></tr><tr><td><strong>5. Sarcomere Synthesis</strong></td><td>Synthesis of new proteins and orderly incorporation into existing or new sarcomeres</td><td>Anabolic signaling and translational machinery</td></tr></tbody></table><h2>Neuroendocrine Immunology</h2><p>The inflammatory phase of muscle remodeling directly recruits the immune system and various immune cells—specifically <strong>T and B cells</strong>—whose activity is modulated by the endocrine system. The formal study of the connection between the <strong>neural</strong>, <strong>endocrine</strong>, and <strong>immune</strong> systems is termed <strong>neuroendocrine immunology</strong>. This discipline highlights the interdependence of all three physiological systems and underscores the integrative nature of skeletal muscle remodeling: biological adaptation to training cannot be understood by limiting analysis to a single system.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Because resistance-exercise-induced muscle remodeling depends on coordinated neural activation, endocrine signaling, and immune-mediated inflammation (via T and B cells), recovery strategies must support all three systems—avoiding excessive chronic stress that disrupts immune-endocrine balance.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Anabolic, Permissive, and Catabolic Hormone Signaling",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Contractile and Structural Protein Incorporation</h2><p>Hormones are intimately involved in regulating both <strong>protein synthesis</strong> and <strong>protein degradation</strong> mechanisms during skeletal muscle adaptation to resistance exercise. At the molecular level, muscle remodeling is completed when newly synthesized <strong>contractile proteins</strong>—specifically <strong>actin</strong> and <strong>myosin</strong>—as well as <strong>structural proteins</strong>—such as <strong>desmin</strong> and <strong>titin</strong>—are produced and orderly incorporated into the <strong>sarcomere</strong>.</p><h2>Anabolic, Permissive, and Catabolic Hormone Roles</h2><p>Multiple hormone classes interact to govern net protein balance and hypertrophy:</p><table class=\"data-table\"><thead><tr><th>Functional Classification</th><th>Specific Hormones</th><th>Primary Cellular &amp; Metabolic Actions</th></tr></thead><tbody><tr><td><strong>Anabolic Hormones</strong></td><td><strong>Insulin</strong>, <strong>insulin-like growth factors (IGFs)</strong>, <strong>testosterone</strong>, <strong>growth hormone</strong></td><td>Promote tissue building and protein synthesis; block the negative protein-metabolism effects of catabolic hormones</td></tr><tr><td><strong>Permissive Hormones</strong></td><td><strong>Thyroid hormones</strong></td><td>Allow the physiological actions of other hormones to take place</td></tr><tr><td><strong>Catabolic Hormones</strong></td><td><strong>Cortisol</strong>, <strong>progesterone</strong></td><td>Degrade cell proteins; cortisol also inactivates immune cells and blocks the <strong>Akt/mechanistic target of rapamycin (mTOR)</strong> pathway</td></tr></tbody></table><h2>Cortisol Inhibition of Akt/mTOR and Hypertrophy Context</h2><p>A key tissue-building mechanism of <strong>anabolic hormones</strong> is blocking the negative protein-metabolic effects of <strong>catabolic hormones</strong> such as <strong>cortisol</strong> and <strong>progesterone</strong>, which otherwise promote cellular protein degradation. Beyond direct protein breakdown, <strong>cortisol</strong> exerts negative effects on skeletal muscle by <strong>inactivating immune cells</strong> and by <strong>blocking signaling pathways such as the Akt/mechanistic target of rapamycin (mTOR) pathway</strong>, which is directly involved in <strong>mRNA translation initiation</strong>.</p><p>Ultimately, the interrelatedness of hormones, muscle fibers, and resulting changes in muscle fiber functional capabilities forms the basis for the adaptive influence of hormones in <strong>hypertrophy</strong>. However, Section 4.2 emphasizes that hormonal effects represent <strong>only one of the possible mechanisms</strong> driving skeletal muscle adaptation to resistance training.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Protecting the <strong>Akt/mTOR</strong> translation-initiation pathway requires managing training volume, recovery, and life stressors so that prolonged elevations in <strong>cortisol</strong> do not suppress immune cell activity or blunt contractile (actin, myosin) and structural (desmin, titin) protein synthesis.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Neuroendocrine immunology",
+      "def": "The study of the connection between the neural, endocrine, and immune systems, demonstrating their interdependence and the integrative nature of muscle remodeling."
+    },
+    {
+      "term": "Anabolic hormones",
+      "def": "Hormones that promote tissue building—such as insulin, insulin-like growth factors (IGFs), testosterone, and growth hormone—and block the negative effects of catabolic hormones on protein metabolism."
+    },
+    {
+      "term": "Permissive hormones",
+      "def": "Hormones, such as thyroid hormones, that allow the actions of other hormones to take place."
+    },
+    {
+      "term": "Catabolic hormones",
+      "def": "Hormones, such as cortisol and progesterone, that can degrade cell proteins and exert negative effects on protein metabolism."
+    },
+    {
+      "term": "Akt/mechanistic target of rapamycin (mTOR) pathway",
+      "def": "A cellular signaling pathway involved in mRNA translation initiation that can be blocked by cortisol in skeletal muscle."
+    },
+    {
+      "term": "Contractile proteins",
+      "def": "Muscle proteins—specifically actin and myosin—produced during remodeling and incorporated into the sarcomere."
+    },
+    {
+      "term": "Structural proteins",
+      "def": "Sarcomeric proteins—such as desmin and titin—produced alongside contractile proteins and incorporated into the sarcomere during muscle remodeling."
+    }
+  ]
+}

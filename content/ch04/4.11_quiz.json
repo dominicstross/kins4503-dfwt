@@ -1,0 +1,546 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which set of hormones is specifically noted in Section 4.11 as being implicated in growth, repair, pain analgesia, and exercise stress mechanisms despite having few available resistance-training data?",
+        "opts": [
+          "Testosterone, growth hormone, and IGF-I",
+          "Insulin, thyroid hormones, and beta-endorphin",
+          "Cortisol, epinephrine, and norepinephrine",
+          "Luteinizing hormone, prolactin, and peptide F"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 explicitly states that insulin, thyroid hormones, and beta-endorphin have been implicated in growth, repair, pain analgesia, and exercise stress mechanisms, with few data available on their resistance-training responses."
+      },
+      {
+        "id": 2,
+        "q": "Why are chronic training adaptations in circulating resting concentrations of insulin and thyroid hormones NOT expected in healthy individuals?",
+        "opts": [
+          "Because neither hormone interacts with skeletal muscle tissue",
+          "Because both hormones are governed by relatively tight homeostatic control in healthy individuals",
+          "Because resistance exercise completely halts pituitary and pancreatic secretion",
+          "Because binding proteins permanently degrade both hormones during exercise"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 explains that owing to the relatively tight homeostatic control of both insulin and thyroid hormone secretion in healthy individuals, chronic adaptations in circulating resting concentrations are not expected."
+      },
+      {
+        "id": 3,
+        "q": "When improvements in insulin resistance are observed in healthy individuals following resistance training, what may those changes actually reflect?",
+        "opts": [
+          "Permanent elevation of resting plasma insulin levels",
+          "Only an acute effect from the most recent exercise session",
+          "Complete downregulation of skeletal muscle insulin receptors",
+          "Conversion of T4 into beta-endorphin during sleep"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 notes that although improvements in insulin resistance occur in healthy individuals following resistance training, these changes may reflect only an acute effect from the most recent exercise session."
+      },
+      {
+        "id": 4,
+        "q": "Which longer-term insulin-related adaptations are MORE likely to occur with resistance training in healthy individuals instead of resting blood concentration changes?",
+        "opts": [
+          "24-hour secretion rates, sensitivity of the receptors, and binding interactions",
+          "Permanent suppression of pancreatic beta-cell synthesis",
+          "Conversion of insulin into a steroid hormone",
+          "Elimination of GLUT4 transporters from the sarcoplasm"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.11 states that longer-term changes such as 24-hour secretion rates, sensitivity of the receptors, and binding interactions are more likely to be affected than circulating resting concentrations."
+      },
+      {
+        "id": 5,
+        "q": "In the study by McMurray and colleagues, how did a bout of resistance exercise acutely affect thyroid hormones?",
+        "opts": [
+          "Both T3 and T4 increased dramatically and stayed elevated for 72 hours",
+          "T3 was unaffected acutely, whereas T4 (a precursor to T3) was elevated acutely and reduced during the subsequent night's sleep",
+          "T3 increased sharply during sleep while T4 was unaffected",
+          "Both T3 and T4 were permanently suppressed for 9 months"
+        ],
+        "correct": 1,
+        "rationale": "McMurray and colleagues found that T3 was not affected acutely by a bout of resistance exercise, while its precursor thyroxine (T4) was elevated acutely and reduced during the subsequent night's sleep."
+      },
+      {
+        "id": 6,
+        "q": "What did a more recent study find regarding triiodothyronine (T3) and thyroxine (T4) concentrations at 24, 48, and 72 hours after a bout of resistance exercise?",
+        "opts": [
+          "T3 peaked at 48 hours while T4 declined at 72 hours",
+          "No changes were observed in T3 or T4 concentrations at 24, 48, or 72 hours",
+          "Both T3 and T4 remained elevated by 50% through 72 hours",
+          "T4 doubled at 24 hours before disappearing at 48 hours"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 notes that a more recent study found no changes to T3 or T4 concentrations at 24, 48, or 72 hours post-exercise, indicating that any acute resistance exercise effects on thyroid hormones are brief."
+      },
+      {
+        "id": 7,
+        "q": "In long-term resistance training studies, when were transient reductions in T3 and T4 observed, and when did they return to baseline?",
+        "opts": [
+          "Reduced at 1 month (T3) and 2 months (T4); returned to baseline at 3 months",
+          "Reduced at 6 months (T3) and 3 and 5 months (T4); returned to baseline after 9 months of training",
+          "Reduced at 9 months for both hormones; never returned to baseline",
+          "Elevated at 6 months and reduced at 12 months"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 reports transient reductions in T3 at 6 months and T4 at 3 and 5 months, with both returning to baseline concentrations after 9 months of training."
+      },
+      {
+        "id": 8,
+        "q": "Despite minimal resting concentration changes, why are insulin and thyroid hormones vital for physiological adaptations to resistance training?",
+        "opts": [
+          "They directly replace testosterone at the androgen receptor",
+          "They exert permissive effects in metabolic control, amino acid synthesis, and augmentation of other hormonal release mechanisms",
+          "They prevent muscle fiber recruitment during heavy lifting",
+          "They serve exclusively as acute pain analgesics during maximal sets"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 emphasizes that although little change occurs in resting levels, these hormones have important permissive effects in metabolic control, amino acid synthesis, and augmentation of other hormonal release mechanisms."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological roles or mechanisms are attributed to insulin, thyroid hormones, and beta-endorphin in Section 4.11? (Select all that apply)",
+        "opts": [
+          "Growth",
+          "Repair",
+          "Pain analgesia",
+          "Exercise stress mechanisms",
+          "Direct inhibition of all motor unit recruitment"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "Section 4.11 explicitly states that insulin, thyroid hormones, and beta-endorphin have been implicated in growth, repair, pain analgesia, and exercise stress mechanisms."
+      },
+      {
+        "id": 2,
+        "q": "Which longer-term insulin-related parameters are more likely to adapt with resistance training in healthy individuals than resting blood concentration? (Select all that apply)",
+        "opts": [
+          "24-hour secretion rates",
+          "Sensitivity of the receptors",
+          "Binding interactions",
+          "Permanent doubling of fasting blood glucose"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.11 notes that rather than resting blood concentrations, longer-term changes such as 24-hour secretion rates, sensitivity of the receptors, and binding interactions are more likely to be affected."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately describe thyroid hormone responses to resistance exercise and training in Section 4.11? (Select all that apply)",
+        "opts": [
+          "McMurray et al. found T4 was elevated acutely and reduced during the subsequent night's sleep",
+          "A more recent study found no T3 or T4 changes at 24, 48, or 72 hours post-exercise",
+          "Transient reductions in T3 (6 months) and T4 (3 and 5 months) returned to baseline after 9 months",
+          "T3 consistently remains elevated for 72 hours after every heavy squat session"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Acute thyroid effects are brief (acute T4 rise and nocturnal drop in McMurray et al.; no changes at 24–72 h in a later study), and transient 3-, 5-, and 6-month reductions return to baseline by 9 months."
+      },
+      {
+        "id": 4,
+        "q": "Which permissive effects of insulin and thyroid hormones support physiological adaptations to resistance training? (Select all that apply)",
+        "opts": [
+          "Metabolic control",
+          "Amino acid synthesis",
+          "Augmentation of other hormonal release mechanisms",
+          "Eliminating the need for muscle fiber activation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.11 identifies metabolic control, amino acid synthesis, and augmentation of other hormonal release mechanisms as key permissive effects."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Other hormones must create an optimal physiological environment in which the primary hormonal actions can take place.",
+        "ans": true,
+        "feedback": "True. Section 4.11 states that even when one or two hormones are spotlighted, other hormones must create an optimal environment in which primary hormonal actions occur."
+      },
+      {
+        "id": 2,
+        "q": "Chronic training adaptations in circulating resting insulin and thyroid hormone concentrations are commonly expected in healthy individuals.",
+        "ans": false,
+        "feedback": "False. Owing to relatively tight homeostatic control of insulin and thyroid hormone secretion in healthy individuals, chronic adaptations in circulating resting concentrations are not expected."
+      },
+      {
+        "id": 3,
+        "q": "Thyroxine (T4) is a precursor to triiodothyronine (T3) and was shown by McMurray and colleagues to rise acutely after resistance exercise before decreasing during the subsequent night's sleep.",
+        "ans": true,
+        "feedback": "True. McMurray and colleagues found T3 was unaffected acutely, whereas its precursor T4 rose acutely and fell during the subsequent night's sleep."
+      },
+      {
+        "id": 4,
+        "q": "Transient reductions in T3 and T4 observed at 3 to 6 months of resistance training remain permanently depressed even after 9 months of training.",
+        "ans": false,
+        "feedback": "False. Transient reductions in T3 (at 6 months) and T4 (at 3 and 5 months) returned to baseline concentrations after 9 months of training."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Because of tight **homeostatic** control, chronic resting changes in insulin and thyroid hormones are not expected in healthy individuals, though **receptor** sensitivity and **24-hour** secretion rates may adapt.",
+        "targets": [
+          "homeostatic",
+          "receptor",
+          "24-hour"
+        ],
+        "optionsBank": [
+          "homeostatic",
+          "receptor",
+          "24-hour",
+          "catabolic",
+          "diurnal",
+          "epinephrine"
+        ],
+        "hint": "Think about why resting blood concentrations stay stable while cellular responsiveness shifts."
+      },
+      {
+        "id": 2,
+        "statement": "In McMurray and colleagues' study, **T3** was not affected acutely by resistance exercise, whereas its precursor **T4** rose acutely and fell during the subsequent night's **sleep**.",
+        "targets": [
+          "T3",
+          "T4",
+          "sleep"
+        ],
+        "optionsBank": [
+          "T3",
+          "T4",
+          "sleep",
+          "insulin",
+          "cortisol",
+          "recovery"
+        ],
+        "hint": "Distinguish triiodothyronine from its precursor thyroxine and note when T4 declined."
+      },
+      {
+        "id": 3,
+        "statement": "Insulin and thyroid hormones exert **permissive** effects in metabolic control, **amino acid** synthesis, and augmentation of other **hormonal** release mechanisms.",
+        "targets": [
+          "permissive",
+          "amino acid",
+          "hormonal"
+        ],
+        "optionsBank": [
+          "permissive",
+          "amino acid",
+          "hormonal",
+          "inhibitory",
+          "glycogen",
+          "adrenergic"
+        ],
+        "hint": "These supportive hormones enable optimal conditions for primary anabolic signaling."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete's blood panel shows unchanged resting insulin and thyroid hormone (T3 and T4) levels after several months of resistance training. Using Section 4.11, explain why this is expected and where meaningful adaptations actually occur.",
+        "model": "In healthy individuals, insulin and thyroid hormone secretion are under relatively tight homeostatic control, so chronic changes in circulating resting concentrations are not expected. Observed improvements in insulin resistance may reflect an acute carryover effect from the most recent exercise session, while longer-term adaptations are more likely to occur in 24-hour secretion rates, receptor sensitivity, and binding interactions. Similarly, thyroid hormone perturbations (such as acute T4 elevation and nocturnal decline, or transient 3- to 6-month reductions) are brief or temporary and return to baseline by 9 months, yet both hormone groups remain essential through permissive effects in metabolic control, amino acid synthesis, and augmentation of other hormonal release mechanisms.",
+        "criteria": [
+          "Explains tight homeostatic control of insulin and thyroid hormones in healthy individuals",
+          "Identifies acute last-session effect on insulin resistance and longer-term shifts in 24-hour secretion rates, receptor sensitivity, and binding interactions",
+          "Summarizes brief/transient T3 and T4 kinetics (return to baseline at 9 months) and their permissive roles in metabolic control, amino acid synthesis, and hormone release augmentation"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the acute, 24-to-72-hour, and 3-to-9-month thyroid hormone (T3 and T4) responses to resistance exercise and training described in Section 4.11.",
+        "model": "Acutely, McMurray and colleagues found that T3 was unaffected by a resistance exercise bout, whereas its precursor T4 rose acutely and decreased during the subsequent night's sleep. A more recent study found no changes in either T3 or T4 at 24, 48, or 72 hours post-exercise, confirming that acute resistance exercise effects on thyroid hormones are brief. Over longer-term resistance training, transient reductions in T3 were observed at 6 months and in T4 at 3 and 5 months, but both returned to baseline concentrations after 9 months of training.",
+        "criteria": [
+          "Describes McMurray et al. acute findings (unchanged T3; acute T4 rise and nocturnal sleep drop)",
+          "Notes absence of T3/T4 changes at 24, 48, and 72 hours post-exercise",
+          "States transient reductions at 3, 5, and 6 months with return to baseline by 9 months"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "According to the General Concepts in Section 4.11, which muscle fibers are subject to hormonal and training adaptations?",
+        "opts": [
+          "All muscle fibers in the body equally, regardless of exercise selection",
+          "Only muscle fibers activated by resistance training",
+          "Only Type I slow-twitch fibers during short rest intervals",
+          "Only muscle fibers in the upper body"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 states that only muscle fibers activated by resistance training are subject to adaptation, including hormonal adaptations to stress, and recruiting more fibers increases potential whole-muscle remodeling."
+      },
+      {
+        "id": 2,
+        "q": "Which combination of acute resistance training variables is recommended in Section 4.11 to acutely increase serum testosterone concentrations?",
+        "opts": [
+          "Small muscle group exercises, 30% 1RM, single set, 5-minute rest",
+          "Large muscle group exercises (deadlift, power clean, squats), 85% to 95% of 1RM, moderate to high volume, and 30–60 second rest intervals",
+          "Wrist curls, 50% 1RM, 1 set of 15, 3-minute rest",
+          "Continuous steady-state cycling for 60 minutes"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 specifies large muscle group exercises (e.g., deadlift, power clean, squats), heavy resistance (85% to 95% of 1RM), moderate to high volume (multiple sets or exercises), and short rest intervals (30–60 seconds)."
+      },
+      {
+        "id": 3,
+        "q": "Which resistance training protocol is specifically recommended in Section 4.11 to acutely increase 22 kDa growth hormone concentrations?",
+        "opts": [
+          "10RM (heavy resistance) with 3 sets of each exercise (high total work) and short 1-minute rest periods",
+          "1RM single-rep sets with 5-minute rest periods",
+          "Light 28% 7RM sets with 4-minute rest periods",
+          "Fasted single-joint isolation sets with 3-minute rest periods"
+        ],
+        "correct": 0,
+        "rationale": "Section 4.11 recommends workouts that produce higher lactate and acid-base disruptions: high intensity (10RM, or heavy resistance) with 3 sets of each exercise (high total work) and short 1-minute rest periods."
+      },
+      {
+        "id": 4,
+        "q": "Alongside high-lactate 10RM workouts, what nutritional strategy does Section 4.11 list to acutely increase 22 kDa growth hormone concentrations?",
+        "opts": [
+          "Complete fasting for 24 hours around the workout",
+          "Supplementing the diet with carbohydrate and protein before and after workouts",
+          "Consuming only sodium and water after training",
+          "Avoiding all carbohydrates for 72 hours post-workout"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 states that 22 kDa GH levels increase acutely with high-lactate 10RM/1-minute-rest workouts, carbohydrate and protein supplementation before and after workouts, or both in combination."
+      },
+      {
+        "id": 5,
+        "q": "In Section 4.11, what is the purpose of varying training protocols, shifting rest periods from short to long over time, scheduling complete rest days, and including lower-volume workouts?",
+        "opts": [
+          "To eliminate all testosterone and GH secretion permanently",
+          "To allow the adrenal gland to engage in recovery processes and prevent adrenergic exhaustion and chronic cortisol secretion",
+          "To ensure continuous adrenergic stress every single day",
+          "To prevent muscle fiber recruitment during compound lifts"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 emphasizes these recovery and variation strategies so the adrenal gland can recover, reducing stress on the adrenal medulla (preventing adrenergic exhaustion) and adrenal cortex (preventing chronic cortisol secretion)."
+      },
+      {
+        "id": 6,
+        "q": "Which endocrine gland division is protected from 'adrenergic exhaustion' when coaches vary protocols and include lower-volume workouts and rest days?",
+        "opts": [
+          "Adrenal cortex",
+          "Adrenal medulla",
+          "Thyroid gland",
+          "Anterior pituitary"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 specifies reducing stress on the adrenal medulla so as not to experience adrenergic exhaustion, while reducing stress on the adrenal cortex prevents chronic cortisol secretions."
+      },
+      {
+        "id": 7,
+        "q": "Chronic, unvaried high-volume, short-rest adrenergic stress on the adrenal cortex can lead to chronic cortisol secretions and ultimately result in:",
+        "opts": [
+          "Permanent elevation of basal T3 and T4",
+          "Nonfunctional overreaching or overtraining",
+          "Complete elimination of muscle glycogen",
+          "Immediate doubling of resting insulin"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 warns that failing to vary protocols and allow adrenal recovery prevents protection against chronic cortisol secretions and can result in nonfunctional overreaching or overtraining."
+      },
+      {
+        "id": 8,
+        "q": "How do the methods listed in Section 4.11 for increasing serum testosterone concentrations work?",
+        "opts": [
+          "Only when all four variables are performed simultaneously in a single 3-hour session",
+          "Independently or in various combinations",
+          "Only when paired with complete absence of dietary protein",
+          "Exclusively in prepubescent athletes"
+        ],
+        "correct": 1,
+        "rationale": "Section 4.11 explicitly states that serum testosterone concentrations increase acutely with use of those four methods independently or in various combinations."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which methods acutely increase serum testosterone concentrations when used independently or in combination? (Select all that apply)",
+        "opts": [
+          "Large muscle group exercises (e.g., deadlift, power clean, squats)",
+          "Heavy resistance (85% to 95% of 1RM)",
+          "Moderate to high volume (multiple sets or multiple exercises)",
+          "Short rest intervals (30–60 seconds)",
+          "Single-set low-load wrist curls with 5-minute rest"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four methods—large muscle group exercises, 85–95% 1RM, moderate-to-high volume, and 30–60 s rest intervals—acutely increase serum testosterone."
+      },
+      {
+        "id": 2,
+        "q": "Which strategies are recommended in Section 4.11 to acutely increase 22 kDa growth hormone concentrations? (Select all that apply)",
+        "opts": [
+          "10RM (heavy resistance) with 3 sets of each exercise (high total work)",
+          "Short 1-minute rest periods to drive higher lactate and acid-base disruptions",
+          "Supplementing the diet with carbohydrate and protein before and after workouts",
+          "Long 5-minute rest periods with 1-rep maximal singles only"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Section 4.11 lists high-lactate/acid-base disruption workouts (10RM, 3 sets, 1-minute rest) and pre-/post-workout carbohydrate and protein supplementation, used singly or together."
+      },
+      {
+        "id": 3,
+        "q": "Which programming safeguards optimize adrenal hormone responses and prevent maladaptation? (Select all that apply)",
+        "opts": [
+          "Varying the training protocol and rest period length from short to long over time",
+          "Providing days of complete rest",
+          "Using lower-volume workouts",
+          "Maintaining maximal high-volume, short-rest adrenergic stress daily without rest"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Varying protocols and rest lengths, scheduling complete rest days, and including lower-volume workouts allow adrenal recovery and prevent adrenergic exhaustion, chronic cortisol secretion, and nonfunctional overreaching/overtraining."
+      },
+      {
+        "id": 4,
+        "q": "Which foundational statements accurately reflect the General Concepts of manipulating the endocrine system? (Select all that apply)",
+        "opts": [
+          "The more muscle fibers recruited for an exercise, the greater the potential remodeling process in the whole muscle",
+          "Only muscle fibers activated by resistance training are subject to adaptation, including hormonal adaptations to stress",
+          "Hormonal adaptations occur equally in unactivated resting muscles",
+          "Fiber recruitment determines the extent of potential whole-muscle remodeling"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Section 4.11's General Concepts state that greater fiber recruitment increases potential whole-muscle remodeling and that only activated fibers undergo training and hormonal adaptations."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Only muscle fibers activated by resistance training are subject to adaptation, including hormonal adaptations to stress.",
+        "ans": true,
+        "feedback": "True. Section 4.11 explicitly states this activation-specificity rule under General Concepts."
+      },
+      {
+        "id": 2,
+        "q": "To acutely increase 22 kDa growth hormone concentrations, athletes should minimize blood lactate and acid-base disruptions by using 5-minute rest intervals.",
+        "ans": false,
+        "feedback": "False. Increasing 22 kDa GH requires workouts with higher lactate concentrations and acid-base disruptions—specifically 10RM, 3 sets, and short 1-minute rest periods."
+      },
+      {
+        "id": 3,
+        "q": "Varying rest period length from short to long over time helps protect both the adrenal medulla from adrenergic exhaustion and the adrenal cortex from chronic cortisol secretion.",
+        "ans": true,
+        "feedback": "True. Section 4.11 explains that protocol and rest variation, complete rest days, and lower-volume workouts protect both adrenal divisions and prevent nonfunctional overreaching or overtraining."
+      },
+      {
+        "id": 4,
+        "q": "Supplementing the diet with carbohydrate and protein before and after workouts has no effect on acute 22 kDa growth hormone concentrations.",
+        "ans": false,
+        "feedback": "False. Section 4.11 lists pre- and post-workout carbohydrate and protein supplementation as one of the two primary methods to acutely increase 22 kDa GH concentrations."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "To acutely elevate serum testosterone, use large muscle group exercises at **85% to 95%** of 1RM, moderate to high **volume**, and short **30- to 60-second** rest intervals.",
+        "targets": [
+          "85% to 95%",
+          "volume",
+          "30- to 60-second"
+        ],
+        "optionsBank": [
+          "85% to 95%",
+          "volume",
+          "30- to 60-second",
+          "28% 7RM",
+          "3-minute",
+          "aerobic"
+        ],
+        "hint": "Recall the heavy load percentage, set/exercise quantity, and short rest duration for testosterone."
+      },
+      {
+        "id": 2,
+        "statement": "To acutely elevate 22 kDa GH, pair **10RM** intensity across **3 sets** with **1-minute** rest periods to increase lactate and acid-base disruptions, or supplement with carbohydrate and protein.",
+        "targets": [
+          "10RM",
+          "3 sets",
+          "1-minute"
+        ],
+        "optionsBank": [
+          "10RM",
+          "3 sets",
+          "1-minute",
+          "1RM",
+          "1 set",
+          "5-minute"
+        ],
+        "hint": "Match the glycolytic intensity, set count, and rest interval specified for 22 kDa GH."
+      },
+      {
+        "id": 3,
+        "statement": "Varying protocols, rest lengths, complete rest days, and lower-volume workouts prevents **adrenergic** exhaustion of the adrenal medulla, chronic **cortisol** from the adrenal cortex, and nonfunctional **overreaching** or overtraining.",
+        "targets": [
+          "adrenergic",
+          "cortisol",
+          "overreaching"
+        ],
+        "optionsBank": [
+          "adrenergic",
+          "cortisol",
+          "overreaching",
+          "thyroid",
+          "insulin",
+          "hypertrophy"
+        ],
+        "hint": "Identify the medulla exhaustion state, cortex hormone, and maladaptive training outcome."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the resistance training variable prescriptions needed to acutely maximize serum testosterone versus 22 kDa growth hormone concentrations according to Section 4.11.",
+        "model": "To acutely increase serum testosterone, athletes should use large muscle group exercises (such as deadlifts, power cleans, or squats), heavy resistance of 85% to 95% of 1RM, moderate to high volume (multiple sets or exercises), and short rest intervals of 30 to 60 seconds—used independently or in combination. To acutely increase 22 kDa growth hormone, athletes should target higher lactate concentrations and acid-base disruptions using 10RM (heavy resistance) for 3 sets per exercise (high total work) with short 1-minute rest periods, and/or supplement the diet with carbohydrate and protein before and after workouts.",
+        "criteria": [
+          "Accurately states all four testosterone parameters (large muscle groups, 85–95% 1RM, moderate-to-high volume, 30–60 s rest)",
+          "Accurately states 22 kDa GH parameters (10RM, 3 sets, 1-minute rest driving lactate/acid-base disruption)",
+          "Includes carbohydrate and protein supplementation before and after workouts for 22 kDa GH"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain how a strength and conditioning coach can expose athletes to beneficial adrenergic stress while preventing adrenal exhaustion and nonfunctional overreaching.",
+        "model": "High-volume, large-muscle-group, short-rest protocols expose the body to beneficial adrenergic stress, but they must not be applied continuously without relief. To allow the adrenal gland to recover, coaches should vary the training protocol and rest period length from short to long over time, schedule days of complete rest, and incorporate lower-volume workouts. These safeguards reduce stress on the adrenal medulla to prevent adrenergic exhaustion and reduce stress on the adrenal cortex to prevent chronic cortisol secretions, thereby avoiding nonfunctional overreaching or overtraining.",
+        "criteria": [
+          "Identifies high-volume, large-muscle, short-rest workouts as the adrenergic stimulus",
+          "Lists protocol/rest variation (short to long), complete rest days, and lower-volume workouts as safeguards",
+          "Distinguishes adrenal medulla protection (preventing adrenergic exhaustion) from adrenal cortex protection (preventing chronic cortisol and overreaching/overtraining)"
+        ]
+      }
+    ]
+  }
+}
