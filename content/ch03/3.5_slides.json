@@ -1,0 +1,57 @@
+{
+  "title": "3.5: 3.5 Oxygen Uptake and the Aerobic and Anaerobic Contributions to Exercise",
+  "slides": [
+    {
+      "heading": "Oxygen Uptake and Steady-State Kinetics",
+      "description": "",
+      "bullets": [
+        "Oxygen uptake (consumption) measures respiratory intake, cardiovascular delivery, and tissue utilization",
+        "Working tissues using delivered oxygen are predominantly skeletal muscle",
+        "During low-intensity constant-power exercise, oxygen uptake rises over the first few minutes (Figure 3.9)",
+        "Steady state of uptake is reached when oxygen demand equals oxygen consumption"
+      ],
+      "image": "content/ch03/images/3.5/slide_01.webp",
+      "alt": "Oxygen Uptake and Steady-State Kinetics",
+      "transcript": "Welcome to Section 3.5 on Oxygen Uptake and the Aerobic and Anaerobic Contributions to Exercise. Let's start with what oxygen uptake—or oxygen consumption—actually measures. Rather than reflecting a single organ, it integrates three sequential physiological steps: your ability to take in oxygen through the respiratory system, deliver that oxygen to working tissues through the cardiovascular system, and use that oxygen inside the working tissues, which are predominantly skeletal muscle. Now picture an athlete beginning low-intensity exercise at a constant power output, as shown in Figure 3.9. Oxygen uptake does not jump immediately to its target level. Instead, it increases progressively over the first few minutes until the athlete reaches a steady state of uptake, where oxygen demand equals oxygen consumption. Next, let's examine what supplies the energy during those opening minutes before steady state is achieved."
+    },
+    {
+      "heading": "The Oxygen Deficit at Exercise Onset",
+      "description": "",
+      "bullets": [
+        "At exercise onset, energy demand rises immediately while the aerobic system responds slowly",
+        "Anaerobic mechanisms must supply part of the initial energy cost",
+        "This anaerobic contribution to total exercise energy cost is termed the oxygen deficit",
+        "Once steady state is reached, aerobic metabolism matches the constant energy demand"
+      ],
+      "image": "content/ch03/images/3.5/slide_02.webp",
+      "alt": "The Oxygen Deficit at Exercise Onset",
+      "transcript": "At the very start of an exercise bout, metabolic energy demand increases right away, but the aerobic system responds slowly to that initial rise in demand. Because respiratory intake, cardiovascular delivery, and mitochondrial oxygen use take a few minutes to ramp up, the body cannot wait for aerobic metabolism alone. Instead, anaerobic mechanisms must step in to supply part of the energy needed during those opening minutes. This anaerobic contribution to the total energy cost of exercise is termed the oxygen deficit. Once the aerobic system catches up and steady state is reached—meaning oxygen demand equals oxygen consumption—aerobic metabolism can sustain the constant low-intensity workload. Next, let's look at what happens to oxygen uptake after the exercise bout ends."
+    },
+    {
+      "heading": "Excess Postexercise Oxygen Consumption (EPOC)",
+      "description": "",
+      "bullets": [
+        "Postexercise oxygen uptake remains above preexercise levels depending on exercise intensity and length",
+        "Termed oxygen debt, recovery O2, or excess postexercise oxygen consumption (EPOC)",
+        "EPOC is oxygen uptake above resting values used to restore the body to the preexercise condition",
+        "Only small to moderate relationships exist between oxygen deficit and EPOC; the two are not equal"
+      ],
+      "image": "content/ch03/images/3.5/slide_03.webp",
+      "alt": "Excess Postexercise Oxygen Consumption (EPOC)",
+      "transcript": "When an athlete stops exercising, oxygen uptake does not drop straight back to resting baseline. Instead, it remains elevated above preexercise levels for a period of time that varies according to both the intensity and the length of the exercise bout. In exercise science, this elevated postexercise uptake has been called oxygen debt, recovery O2, or excess postexercise oxygen consumption—EPOC. Formally, EPOC is the oxygen uptake above resting values used to restore the body to its preexercise condition, and multiple physiological factors listed in your textbook sidebar contribute to it. Importantly, while it was once thought that postexercise oxygen uptake simply repaid the initial oxygen deficit, research shows only small to moderate relationships between the oxygen deficit and EPOC. The oxygen deficit may influence the size of EPOC, but the two are not equal. Finally, let's examine how aerobic and anaerobic contributions shift across exercise intensities and durations."
+    },
+    {
+      "heading": "Anaerobic vs. Aerobic Contributions & 60-Second Crossover",
+      "description": "",
+      "bullets": [
+        "Above maximal oxygen uptake, anaerobic mechanisms supply much of the energy for work (Figure 3.10)",
+        "Generally, as anaerobic contribution increases, sustainable exercise duration decreases",
+        "In maximal sustained cycle ergometer efforts (Table 3.5), anaerobic mechanisms are primary up to 60 seconds",
+        "After 60 seconds, aerobic metabolism becomes primary; the anaerobic share represents maximal anaerobic capacity"
+      ],
+      "image": "content/ch03/images/3.5/slide_04.webp",
+      "alt": "Anaerobic vs. Aerobic Contributions & 60-Second Crossover",
+      "transcript": "When exercise intensity rises above the maximal oxygen uptake a person can attain, as illustrated in Figure 3.10, anaerobic mechanisms must provide much of the energy for work. Across exercise intensities, there is a clear inverse relationship: generally, as the contribution of anaerobic mechanisms supporting the exercise increases, the exercise duration decreases. Table 3.5 quantifies this shift during maximal sustained efforts on a cycle ergometer. Contributions from anaerobic mechanisms are primary up to 60 seconds—and the anaerobic contribution during this type of effort represents the athlete's maximal anaerobic capacity. Beyond 60 seconds, however, aerobic metabolism becomes the primary energy-supplying mechanism. Understanding this 60-second crossover helps coaches match conditioning durations and intensities to the specific energy systems required by an athlete's sport."
+    }
+  ]
+}

@@ -820,25 +820,25 @@
         "id": 3,
         "q": "On a stationary bike, what should the knee angle of the extended leg be at the bottom of the pedal stroke?",
         "opts": [
-          "$0^\\circ$ (completely locked)",
-          "$25^\\circ$ to $30^\\circ$ slight bend",
-          "$60^\\circ$ to $75^\\circ$ bend",
-          "$90^\\circ$ bend"
+          "$0°$ (completely locked)",
+          "$25°$ to $30°$ slight bend",
+          "$60°$ to $75°$ bend",
+          "$90°$ bend"
         ],
         "correct": 1,
-        "rationale": "Seat height should be adjusted so the knee of the extended leg is slightly bent ($25^\\circ–30^\\circ$) at the bottom of the pedal stroke."
+        "rationale": "Seat height should be adjusted so the knee of the extended leg is slightly bent ($25°–30°$) at the bottom of the pedal stroke."
       },
       {
         "id": 4,
         "q": "When adjusting stationary bike handlebars, what approximate angle should the upper arm and torso form when the arms are extended downward?",
         "opts": [
-          "$30^\\circ$",
-          "$45^\\circ$",
-          "$90^\\circ$",
-          "$180^\\circ$"
+          "$30°$",
+          "$45°$",
+          "$90°$",
+          "$180°$"
         ],
         "correct": 2,
-        "rationale": "Ideally, the upper arm and torso will form an angle of approximately $90^\\circ$, with a slight bend in the elbows."
+        "rationale": "Ideally, the upper arm and torso will form an angle of approximately $90°$, with a slight bend in the elbows."
       },
       {
         "id": 5,
@@ -1097,12 +1097,12 @@
         "q": "At faster walking speeds, where should arm movement originate and what elbow angle should be maintained?",
         "opts": [
           "Originate at the wrist with 180° elbow extension",
-          "Originate at the shoulders with the elbows bent at $90^\\circ$",
+          "Originate at the shoulders with the elbows bent at $90°$",
           "Originate at the lower arm with 45° elbow bend",
           "Originate at the thoracic spine with arms crossed over the midline"
         ],
         "correct": 1,
-        "rationale": "At faster walking speeds, the arms should be bent at the elbows $90^\\circ$ with arm movement originating at the shoulders."
+        "rationale": "At faster walking speeds, the arms should be bent at the elbows $90°$ with arm movement originating at the shoulders."
       },
       {
         "id": 5,
@@ -1174,7 +1174,7 @@
         "id": 2,
         "q": "Which rules govern proper arm action in fast walking? (Select all that apply)",
         "opts": [
-          "Elbows bent at $90^\\circ$ with movement originating at the shoulders",
+          "Elbows bent at $90°$ with movement originating at the shoulders",
           "Arms swing backward and forward without crossing the body's midline",
           "Hands swing up to the nipple line in front and hip bone at the side in back",
           "Shoulders hunched tightly toward the ears"
@@ -1184,7 +1184,7 @@
           1,
           2
         ],
-        "rationale": "Fast walking uses $90^\\circ$ elbow flexion originating at the shoulders, no midline crossover, and hand swing between the nipple line and hip bone."
+        "rationale": "Fast walking uses $90°$ elbow flexion originating at the shoulders, no midline crossover, and hand swing between the nipple line and hip bone."
       },
       {
         "id": 3,

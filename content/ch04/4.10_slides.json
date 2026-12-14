@@ -1,0 +1,96 @@
+{
+  "title": "4.10: 4.10 Adrenal Hormones",
+  "slides": [
+    {
+      "heading": "Adrenal Gland Divisions: Medulla vs. Cortex",
+      "description": "",
+      "bullets": [
+        "Adrenal gland drives fight-or-flight via inner medulla and outer cortex",
+        "Medulla is stimulated directly by the nervous system for an immediate response",
+        "Cortex is stimulated by anterior pituitary ACTH to release cortisol",
+        "Medulla secretes catecholamines and peptide F (enhances immune function)"
+      ],
+      "image": "content/ch04/images/4.10/slide_01.webp",
+      "alt": "Adrenal Gland Divisions: Medulla vs. Cortex",
+      "transcript": "Welcome, class. Today we examine Section 4.10: Adrenal Hormones. The adrenal gland plays a crucial role in the fight-or-flight response and is organized into two major divisions that both respond to exercise stress: the inner adrenal medulla, at the center, and the outer adrenal cortex, forming the shell. These two divisions are activated by completely different pathways. The adrenal medulla is stimulated directly by the nervous system, producing a fast and almost immediate response, whereas the adrenal cortex is stimulated hormonally by adrenocorticotropic hormone, or ACTH, released from the anterior pituitary. The key hormones for training and conditioning are cortisol—a glucocorticoid from the adrenal cortex—alongside the catecholamines (epinephrine, norepinephrine, and dopamine) and enkephalin-containing polypeptides such as peptide F from the adrenal medulla. Because peptide F, a proenkephalin fragment, enhances immune cell functions, the adrenal medulla secretes hormones involved in both the immediate reaction to stress and subsequent recovery. Next, let's examine cortisol's metabolic role and cellular mechanisms."
+    },
+    {
+      "heading": "Cortisol: Carbohydrate Signaling, Circadian Pattern, and Catabolism",
+      "description": "",
+      "bullets": [
+        "Primary signal hormone for carbohydrate metabolism tied to muscle glycogen",
+        "Peaks in early morning and drops across the day (standardize sampling time)",
+        "Converts amino acids to carbs, raises proteolytic enzymes, inhibits synthesis",
+        "Suppresses glycogenesis and immune function; greater catabolism in Type II fibers"
+      ],
+      "image": "content/ch04/images/4.10/slide_02.webp",
+      "alt": "Cortisol: Carbohydrate Signaling, Circadian Pattern, and Catabolism",
+      "transcript": "Classically, cortisol has been labeled strictly as a catabolic hormone in skeletal muscle, but in reality it serves as a primary signal hormone for carbohydrate metabolism closely linked to muscle glycogen stores. When glycogen concentrations drop, proteins must be catabolized to produce energy and maintain blood glucose. Remember also that cortisol follows a strong circadian pattern—highest in the early morning and falling throughout the day—so sampling time must be standardized. At the cellular level, cortisol exerts four major catabolic effects: stimulating amino acid conversion to carbohydrates, increasing proteolytic enzymes, inhibiting protein synthesis, and suppressing glucose-dependent processes like glycogenesis and immune cell function. Notably, cortisol has greater catabolic effects on Type II fibers—at least partly because they contain more protein than Type I fibers—whereas Type I fibers rely more on reducing degradation to achieve hypertrophy compared with Type II fibers' dramatic increases in synthesis. Next, let's see how testosterone and insulin compete with cortisol."
+    },
+    {
+      "heading": "Nitrogen Wasting vs. Testosterone–Cortisol DNA Competition",
+      "description": "",
+      "bullets": [
+        "Disease, immobilization, or injury elevates cortisol, causing nitrogen wasting",
+        "Net loss of contractile protein leads to muscle atrophy and lower force",
+        "Anabolic testosterone and insulin counter cortisol's catabolic actions in muscle",
+        "Testosterone–receptor complexes block cortisol DNA elements to conserve protein"
+      ],
+      "image": "content/ch04/images/4.10/slide_03.webp",
+      "alt": "Nitrogen Wasting vs. Testosterone–Cortisol DNA Competition",
+      "transcript": "In clinical situations such as disease, joint immobilization, or injury, chronically elevated cortisol mediates a nitrogen-wasting effect that causes a net loss of contractile protein, muscle atrophy, and reduced force production capability. Within healthy skeletal muscle, however, cortisol does not act unopposed: the anabolic effects of testosterone and insulin directly counter cortisol's catabolic actions. At the genetic level, if a greater number of receptors bind testosterone and that hormone–receptor complex blocks the DNA genetic element to which cortisol and its receptor complex bind, muscle protein is conserved or enhanced. Conversely, if more receptors bind cortisol, protein is degraded and lost. This dynamic balance of anabolic and catabolic signaling governs the contractile protein unit and muscular strength—while acute post-exercise cortisol increases also implicate acute inflammatory mechanisms in tissue remodeling. Next, let's examine how resistance exercise protocols and training status shape cortisol responses."
+    },
+    {
+      "heading": "Resistance Exercise Cortisol Responses and Monitoring Limits",
+      "description": "",
+      "bullets": [
+        "High volume, large muscle groups, and short rest elevate cortisol and 22 kDa GH",
+        "Training adaptation disinhibits cortisol at the testis, preserving testosterone",
+        "Acute cortisol aids remodeling by clearing damaged proteins (below injury level)",
+        "Overtraining threshold >800 nmol/L and T:C ratio show limited predictive success"
+      ],
+      "image": "content/ch04/images/4.10/slide_04.webp",
+      "alt": "Resistance Exercise Cortisol Responses and Monitoring Limits",
+      "transcript": "Which workouts elicit the largest cortisol responses? Just like 22-kilodalton growth hormone, cortisol increases most dramatically when rest periods are short, large muscle groups are trained, and total work volume is high—the same acute program variables that stress anaerobic metabolism. Encouragingly, in men who have adapted to consistent training, acute cortisol increases may no longer exert negative effects because adaptation disinhibits cortisol at the level of the testis, preserving testosterone's influence on nuclear receptors. Furthermore, because muscle must be disrupted below injury levels to remodel, acute cortisol elevations help clear damaged proteins. Although practitioners track cortisol as a tissue-breakdown marker—with concentrations potentially needing to exceed 800 nanomoles per liter to flag overtraining—and use the testosterone-to-cortisol ratio, both measures have shown only limited success in predicting strength and power changes. Next, let's look at sex differences in muscle and immune cell glucocorticoid receptors."
+    },
+    {
+      "heading": "Sex Differences, Muscle Receptors, and Immune Cell Suppression",
+      "description": "",
+      "bullets": [
+        "Trained men have lower muscle glucocorticoid receptors over 70-min recovery than women",
+        "Women upregulate androgen binding over 70 min; men continually downregulate",
+        "B-cell glucocorticoid receptors upregulate pre-, during, and 1 hr post in both sexes",
+        "Cortisol inactivates B and T immune cells (B-cell suppression attenuated in women)"
+      ],
+      "image": "content/ch04/images/4.10/slide_05.webp",
+      "alt": "Sex Differences, Muscle Receptors, and Immune Cell Suppression",
+      "transcript": "Target-tissue receptor kinetics reveal striking differences between men and women as well as between muscle and immune cells. Over rest and a 70-minute post-exercise recovery window, trained men exhibit significantly lower muscle glucocorticoid receptor concentrations than women. Across that same 70-minute recovery, women initially decrease and then increase androgen binding capacity—compensating for lower circulating testosterone—while their glucocorticoid receptors were already upregulated pre-exercise, whereas men show continual androgen downregulation. Turning to the immune system, both men and women show glucocorticoid receptor upregulation on B lymphocytes before exercise as an anticipatory response, during exercise, and for one hour afterward—even though a heavy 5RM protocol raised blood cortisol in men but not women. Functionally, cortisol's primary impact on B and T cells is inactivating immune cell functions; B-cell receptor expression drops during exercise and rises in recovery to reduce B-cell activity, an effect somewhat attenuated in women. Next, let's examine catecholamines from the adrenal medulla."
+    },
+    {
+      "heading": "Catecholamines: Acute Strength, Power, and Six Muscle Functions",
+      "description": "",
+      "bullets": [
+        "Epinephrine, norepinephrine, and dopamine act as central motor stimulators",
+        "Vasodilate peripheral vessels, enhance enzymes, and boost muscle calcium release",
+        "Higher pre- and intra-workout catecholamines help maintain force output",
+        "Raise contraction rate, blood pressure, energy, blood flow, and testosterone"
+      ],
+      "image": "content/ch04/images/4.10/slide_06.webp",
+      "alt": "Catecholamines: Acute Strength, Power, and Six Muscle Functions",
+      "transcript": "Now let's shift from the adrenal cortex to the adrenal medulla and its primary hormones: the catecholamines—primarily epinephrine, along with norepinephrine and dopamine. Essential for acute strength and power expression, catecholamines act as central motor stimulators and peripheral vascular dilators while enhancing metabolic enzyme systems and calcium release in muscle, producing a classic fight-or-flight response. Men with higher catecholamine release immediately before and during a heavy resistance session are better able to maintain force output throughout the workout. Specifically, Section 4.10 lists six physiological functions of epinephrine and norepinephrine in muscle: increasing force production via central mechanisms and metabolic enzyme activity, increasing muscle contraction rate, increasing blood pressure, increasing energy availability, increasing muscle blood flow via vasodilation, and augmenting secretion rates of other hormones such as testosterone. Next, let's examine acute bodybuilding protocols, adrenal recovery, and training adaptations."
+    },
+    {
+      "heading": "Bodybuilding Stress, Adrenal Exhaustion, and Program Variation",
+      "description": "",
+      "bullets": [
+        "10RM, 3-set, 10–60 s rest routine keeps catecholamines elevated 5 min post-workout",
+        "Epinephrine correlates with lactate; adrenal recovery waits until stress stops",
+        "Training boosts maximal epinephrine capacity; reduces single bench press response",
+        "Vary protocols to enable peptide F recovery and avoid adrenal exhaustion"
+      ],
+      "image": "content/ch04/images/4.10/slide_07.webp",
+      "alt": "Bodybuilding Stress, Adrenal Exhaustion, and Program Variation",
+      "transcript": "To close Section 4.10, let's connect catecholamines to acute programming and long-term recovery. A high-intensity bodybuilding routine—10 exercises for 3 sets at 10RM with short 10- to 60-second rest intervals—keeps plasma norepinephrine, epinephrine, and dopamine elevated for five minutes into recovery, with epinephrine correlating closely with blood lactate. Crucially, adrenal recovery responses—including immune-supporting proenkephalins like peptide F—do not engage until exercise stress is removed. With chronic heavy resistance training, athletes increase their capacity to secrete epinephrine during maximal exercise while reducing epinephrine responses to a single submaximal bench press workout, underscoring epinephrine's role as one of the earliest endocrine responders. However, if training protocols are never varied, continuous adrenal activation delays recovery through secondary cortisol suppression of immune cells and proteins and can eventually cause adrenal exhaustion, diminishing catecholamine release. Varying training stress protects both recovery and long-term performance. Thank you, class!"
+    }
+  ]
+}

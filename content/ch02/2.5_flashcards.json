@@ -1,0 +1,90 @@
+{
+  "chapterId": "2.5",
+  "title": "2.5 Joint Biomechanics: Concerns in Resistance Training",
+  "cards": [
+    {
+      "id": "2.5-01",
+      "tag": "Injury Epidemiology",
+      "reference": "Section 2.5",
+      "front": "How do <b>resistance training injury rates</b> compare with other sports and physical conditioning activities?",
+      "back": "Injury rates are highest in <b>team sports</b>, intermediate in <b>running and aerobics</b>, and lowest in <b>cycling, walking, and resistance training</b> (~<b>4 injuries per 1,000 hours</b>; <b>0.35 per 100</b> collegiate football players/season, accounting for <b>0.74%</b> of in-season time loss)."
+    },
+    {
+      "id": "2.5-02",
+      "tag": "Spinal Biomechanics",
+      "reference": "Section 2.5",
+      "front": "Why are humans' <b>intervertebral disks</b> continuously loaded compared with quadrupeds, and where do most herniations occur?",
+      "back": "Humans stand upright with vertebrae stacked vertically over rubbery disks, placing disks under continuous compression (especially when lifting). <b>85% to 90%</b> of all intervertebral disk herniations occur at <b>L4–L5</b> or <b>L5–S1</b>."
+    },
+    {
+      "id": "2.5-03",
+      "tag": "Spinal Leverage",
+      "reference": "Section 2.5",
+      "front": "Why must the <b>spinal erector muscles</b> generate forces exceeding <b>10 times</b> the weight lifted during forward-inclined lifting?",
+      "back": "The erector spinae operate at an extremely low mechanical advantage because their perpendicular moment arm to the intervertebral disks is only about <b>2 inches (5 cm)</b>—far shorter than the horizontal distance from the weight to the disks."
+    },
+    {
+      "id": "2.5-04",
+      "tag": "Spinal Alignment",
+      "reference": "Section 2.5",
+      "front": "Why is a <b>neutral, moderately arched (lordotic)</b> lumbar posture preferred over a rounded or hyperextended lower back?",
+      "back": "In the natural S-shaped spine, the disks sit flat. A <b>neutral lordotic</b> posture minimizes L5/S1 compression and ligament strain while maximizing low-back muscle force. Rounding squeezes the <b>ventral</b> disk edges, and extreme arching squeezes the <b>dorsal</b> edges, increasing rupture risk."
+    },
+    {
+      "id": "2.5-05",
+      "tag": "Intra-Abdominal Pressure",
+      "reference": "Section 2.5",
+      "front": "What is the <b>\"fluid ball\"</b> mechanism, and how does it support the vertebral column?",
+      "back": "Contraction of the <b>diaphragm</b> and <b>deep abdominal muscles</b> pressurizes the virtually incompressible, fluid-filled abdominal cavity into a <b>\"fluid ball\"</b> (Figure 2.15) that braces the spine and reduces erector spinae force and disk compression."
+    },
+    {
+      "id": "2.5-06",
+      "tag": "Valsalva Maneuver",
+      "reference": "Section 2.5",
+      "front": "Why is <b>open-airway intra-abdominal pressure</b> preferred over the <b>Valsalva maneuver</b> for most resistance training?",
+      "back": "Closing the glottis in the <b>Valsalva maneuver</b> pressurizes the chest, compressing the heart, impairing venous return, transiently raising blood pressure, and risking blackout. Keeping the airway open creates the abdominal <b>\"fluid ball\"</b> reflexively without chest pressure."
+    },
+    {
+      "id": "2.5-07",
+      "tag": "Weightlifting Belts",
+      "reference": "Section 2.5",
+      "front": "What are the conservative guidelines for wearing a <b>weightlifting belt</b>?",
+      "back": "<ul><li>Do not wear a belt for exercises that do not directly stress the lower back.</li><li>Perform lighter back-stressing sets <b>beltless</b> so deep abdominals receive a training stimulus.</li><li>Reserve belts for <b>near-maximal and maximal</b> sets, or train beltless if back and abdominal strength are built gradually.</li></ul>"
+    },
+    {
+      "id": "2.5-08",
+      "tag": "Shoulder Biomechanics",
+      "reference": "Section 2.5",
+      "front": "Why is the <b>shoulder joint</b> far more prone to injury than the hip joint, and which structures stabilize it?",
+      "back": "Unlike the stable ball-and-socket hip, the shoulder's <b>glenoid cavity</b> is not a true socket and has the body's greatest ROM, placing bones, tendons, ligaments, and bursae in close proximity for <b>impingement</b>. Stability relies on the <b>glenoid labrum</b>, capsules, ligaments, pectorals, and <b>rotator cuff</b> (supraspinatus, infraspinatus, subscapularis, teres minor)."
+    },
+    {
+      "id": "2.5-09",
+      "tag": "Knee Biomechanics",
+      "reference": "Section 2.5",
+      "front": "What is the primary biomechanical role of the <b>patella</b>, and what causes <b>patellar tendinitis</b>?",
+      "back": "The <b>patella</b> holds the quadriceps tendon away from the knee axis of rotation, increasing the quadriceps <b>moment arm</b> and mechanical advantage. <b>Patellar tendinitis</b> (tenderness and swelling) is not an inherent exercise risk, but results from excessive volume and intensity without proper progression or recovery."
+    },
+    {
+      "id": "2.5-10",
+      "tag": "Knee Wraps",
+      "reference": "Section 2.5",
+      "front": "How do <b>heavy knee wraps</b> affect squat force, and what are their documented clinical risks?",
+      "back": "Heavy knee wraps add an average of <b>25 pounds (110 N)</b> to squat force via a direct <b>spring effect</b> assisting knee extension—not merely stabilization or kinesthetic cues. They lack injury-prevention evidence, can cause skin damage and <b>chondromalacia patellae</b>, and should be limited to the heaviest sets."
+    },
+    {
+      "id": "2.5-11",
+      "tag": "Elbow and Wrist Risk",
+      "reference": "Section 2.5",
+      "front": "How does <b>overhead lifting</b> risk at the elbow and wrist compare with overhead sports and powerlifting data?",
+      "back": "Overhead lifting elbow/wrist risk is <b>quite small</b> compared with throwing events, the tennis serve, gymnastics (<b>elbow dislocation</b>), or diving/wrestling/hockey (<b>traction apophysitis</b>). A study of <b>245 competitive powerlifters</b> found an extremely low incidence."
+    },
+    {
+      "id": "2.5-12",
+      "tag": "Youth Growth Plates",
+      "reference": "Section 2.5",
+      "front": "Which <b>epiphyseal growth plate</b> sites are of concern in young athletes, and should resistance training be avoided before <b>physeal closure</b>?",
+      "back": "Primary concern centers on the <b>posterior aspect of the elbow</b> and the <b>distal radius</b> (with very limited adolescent fracture data). However, most of <b>500 surveyed sports medicine experts</b> indicated avoiding resistance training before <b>physeal closure</b> is <b>not necessary</b>."
+    }
+  ]
+}

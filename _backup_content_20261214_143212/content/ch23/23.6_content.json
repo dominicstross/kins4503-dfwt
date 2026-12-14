@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "23",
+    "section": "23.6",
+    "ch": "23",
+    "mod": "23.6",
+    "moduleTitle": "23.6 Maintaining and Cleaning Surfaces and Equipment"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Facility Surfaces, Germicidal Sanitation, and Structural Checks",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Surface Sanitation, Flooring Integrity, and Overhead Fixtures</h2><p>Consistent cleaning and maintenance of all facility surfaces ensure that training equipment remains safe, functional, and visually appealing. From an operational standpoint, routine maintenance is also a cost-containment strategy: cleaning supplies and routine upkeep are substantially less expensive than replacing damaged upholstery padding, lifting platforms, or specialty flooring.</p><p>High-contact surfaces—such as bench padding and vinyl upholstery—carry the greatest risk of bacterial and microbial proliferation and must be wiped down every day or every other day using a <strong>germicidal cleaner</strong>. Crucially, any germicidal cleaner selected for a strength and conditioning facility must be effective at preventing the spread of <strong>HIV</strong> and <strong>hepatitis</strong>.</p><table class=\"data-table\"><thead><tr><th>Facility Surface / Component</th><th>Inspection &amp; Cleaning Protocol</th><th>Frequency / Safety Standard</th></tr></thead><tbody><tr><td><strong>High-Contact Padding &amp; Vinyl</strong></td><td>Wipe down with germicidal cleaner effective against HIV and hepatitis</td><td>Every day or every other day</td></tr><tr><td><strong>Nonabsorbent Floors</strong></td><td>Mop regularly to remove dust and grime buildup</td><td>Regularly</td></tr><tr><td><strong>Wood Weightlifting Platforms</strong></td><td>Inspect for splintering and cracking; clean with appropriate cleaner to prevent foot slippage</td><td>Regularly</td></tr><tr><td><strong>Tiled or Rolled Rubber Flooring</strong></td><td>Verify minimal gaps between pieces and no visible glue extruding between cracks</td><td>Regularly</td></tr><tr><td><strong>Carpeted Areas</strong></td><td>Vacuum and clean to prevent mold, mildew, or fungal growth</td><td>Regularly</td></tr><tr><td><strong>Racks, Machinery, Cables &amp; Pulleys</strong></td><td>Tighten/check floor-anchoring bolts and screws; inspect cables and pulleys for looseness or fraying</td><td>Regularly during floor cleaning</td></tr><tr><td><strong>Walls, Ceilings &amp; Corners</strong></td><td>Clean surfaces and remove dirt buildup, dust, and high-corner cobwebs</td><td>At least once every 1–2 weeks</td></tr><tr><td><strong>Windows &amp; Mirrors</strong></td><td>Inspect for cracks (replace immediately if cracked); clean with window cleaner and microfiber towel for a streak-free finish</td><td>Regularly</td></tr><tr><td><strong>Windowsills, Shelves &amp; Ceiling Equipment</strong></td><td>Dust flat edges; verify ceiling-mounted exercise equipment is tightly secured so it will not fall</td><td>Regularly</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p><strong>Key Point:</strong> Scheduling frequent maintenance and cleaning ensures safe training, protects financial investments, and maintains the strength and conditioning facility's appearance. Referring to <strong>Figure 23.5</strong> provides a structured floor, wall, and ceiling checklist when building a facility cleaning schedule.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Equipment Maintenance, Space Calculations, and Supply Storage",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Equipment Inspection, Out-of-Order Protocols, and Safety Checklists</h2><p>Facility maintenance extends beyond floors and walls to every piece of training equipment. Staff must regularly inspect machines, racks, and accessories for broken or damaged parts—especially defects that compromise mechanical functionality. When heavily used equipment is not cleaned adequately, sweat and chalk residue accumulate, creating both mechanical wear and health hazards.</p><p>Any piece of equipment that becomes nonfunctional must be immediately labeled with an <strong>&ldquo;Out of Order&rdquo;</strong> sign to prevent athlete use. If repairs will take an extended period, the broken equipment should be removed from the training floor and placed in storage. To standardize inspections, the National Strength and Conditioning Association (NSCA) provides a safety checklist for exercise facility and equipment maintenance (<strong>Figure 23.6</strong>), which guides both maintenance scheduling—organized into <strong>daily, weekly, biweekly, and monthly</strong> tasks—and facility layout safety.</p><h3>Supply Storage and Inventory Control</h3><p>All cleaning chemicals and maintenance supplies should be stored in a dedicated closet or storage room, locked if possible, and accessed only when needed. Maintenance tools must be kept inside a toolbox stored out of sight of the weight room floor. Both tools and cleaning supplies (listed in <strong>Table 23.3</strong>) should be regularly inventoried and restocked.</p><h3>Aerobic and Resistance Space Requirements (Tables 23.1 &amp; 23.2)</h3><p>Proper maintenance and safe floor circulation also depend on allocating adequate floor area per machine and lifting station, including a designated <strong>safety space cushion</strong> around benches, bars, and lifting platforms.</p><table class=\"data-table\"><thead><tr><th>Equipment / Exercise Area</th><th>Space Formula or Requirement</th><th>Example Calculation</th></tr></thead><tbody><tr><td><strong>Aerobic Equipment (Table 23.1)</strong></td><td>Bikes &amp; Stair steppers: $24\\text{ ft}^2$ ($2.2\\text{ m}^2); Skiers:6\\text{ ft}^2$ ($0.6\\text{ m}^2); Rowers:40\\text{ ft}^2$ ($3.7\\text{ m}^2); Treadmills:45\\text{ ft}^2$ ($4.2\\text{ m}^2)</td><td>Allots machine footprint plus safe movement clearance</td></tr><tr><td><strong>Prone &amp; Supine Exercises</strong><br/>(Bench press, lying triceps ext.)</td><td>(\\text{Bench length } 6\\text{--}8\\text{ ft} + 3\\text{ ft cushion}) \\times (7\\text{ ft width} + 3\\text{ ft cushion})</td><td>(6\\text{ ft} + 3\\text{ ft}) \\times (7\\text{ ft} + 3\\text{ ft}) = 90\\text{ ft}^2$ ($9\\text{ m}^2)</td></tr><tr><td><strong>Standing Exercises</strong><br/>(Biceps curl, upright row)</td><td>(\\text{Bar length } 4\\text{--}7\\text{ ft} + 6\\text{ ft double cushion}) \\times 4\\text{ ft user width}</td><td>(4\\text{ ft} + 6\\text{ ft}) \\times 4\\text{ ft} = 40\\text{ ft}^2$ ($3\\text{ m}^2)</td></tr><tr><td><strong>Standing Exercises in a Rack</strong><br/>(Back squat, shoulder press)</td><td>(\\text{Bar length } 5\\text{--}7\\text{ ft} + 6\\text{ ft double cushion}) \\times 8\\text{--}10\\text{ ft user width}</td><td>(7\\text{ ft} + 6\\text{ ft}) \\times 10\\text{ ft} = 130\\text{ ft}^2$ ($12\\text{ m}^2)</td></tr><tr><td><strong>Olympic Lifting Area</strong><br/>(Power clean)</td><td>(\\text{Platform } 8\\text{ ft} + 4\\text{ ft perimeter walkway}) \\times (8\\text{ ft} + 4\\text{ ft})</td><td>(8\\text{ ft} + 4\\text{ ft}) \\times (8\\text{ ft} + 4\\text{ ft}) = 144\\text{ ft}^2$ ($12.25\\text{ m}^2)</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Combining the NSCA safety checklist (<strong>Figure 23.6</strong>) with explicit space cushions (3\\text{ ft}$ to $6\\text{ ft}$ depending on station type) prevents both mechanical hazards and athlete collisions during peak training hours.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Germicidal Cleaner",
+      "def": "A disinfecting agent used to wipe down high-contact surfaces (such as padding and vinyl) every day or every other day to prevent microbial growth and the spread of HIV and hepatitis."
+    },
+    {
+      "term": "Nonabsorbent Floors",
+      "def": "Flooring surfaces that do not absorb moisture and should be regularly mopped to remove dust and grime buildup."
+    },
+    {
+      "term": "Wood Weightlifting Platforms",
+      "def": "Lifting surfaces that must be inspected for splintering and cracking and cleaned with an appropriate cleaner to remove dust and dirt that could cause foot slippage."
+    },
+    {
+      "term": "Out of Order Sign",
+      "def": "A warning label placed immediately on any nonfunctional equipment; if repairs take an extended time, the equipment should be removed from the floor and placed in storage."
+    },
+    {
+      "term": "NSCA Safety Checklist (Figure 23.6)",
+      "def": "The National Strength and Conditioning Association's checklist for exercise facility and equipment maintenance, covering equipment upkeep and facility layout safety."
+    },
+    {
+      "term": "Safety Space Cushion",
+      "def": "The additional clearance (3 ft for prone/supine benches, 6 ft double-wide for standing bar exercises, and 4 ft perimeter walkway for Olympic platforms) added around equipment dimensions in Table 23.2."
+    },
+    {
+      "term": "Cleaning Schedule (Figure 23.5)",
+      "def": "A structured maintenance plan specifying which floors, walls, ceilings, and equipment items are cleaned daily, weekly, biweekly, or monthly."
+    }
+  ]
+}

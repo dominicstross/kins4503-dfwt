@@ -5,13 +5,13 @@
         "id": 1,
         "q": "Which equation correctly defines Cardiac Output (Q) and its primary physiological components?",
         "opts": [
-          "Q = Stroke Volume (SV) \\times Heart Rate (HR)",
+          "Q = Stroke Volume (SV) × Heart Rate (HR)",
           "Q = End-Diastolic Volume (EDV) - End-Systolic Volume (ESV)",
           "Q = Mean Arterial Pressure (MAP) / Total Peripheral Resistance (TPR)",
           "Q = Rate-Pressure Product (RPP) / Heart Rate (HR)"
         ],
         "correct": 0,
-        "rationale": "Cardiac Output (Q) is defined as the volume of blood pumped by the heart per minute, calculated as Q = SV \\times HR. EDV minus ESV calculates stroke volume, not cardiac output directly."
+        "rationale": "Cardiac Output (Q) is defined as the volume of blood pumped by the heart per minute, calculated as Q = SV × HR. EDV minus ESV calculates stroke volume, not cardiac output directly."
       },
       {
         "id": 2,
@@ -51,7 +51,7 @@
       },
       {
         "id": 5,
-        "q": "Using the Tanaka formula [HR_max = 208 - (0.7 \\times age)], what is the estimated maximum heart rate for a 40-year-old athlete?",
+        "q": "Using the Tanaka formula [HR_max = 208 - (0.7 × age)], what is the estimated maximum heart rate for a 40-year-old athlete?",
         "opts": [
           "180 bpm",
           "184 bpm",
@@ -59,11 +59,11 @@
           "190 bpm"
         ],
         "correct": 0,
-        "rationale": "Applying the Tanaka equation: HR_max = 208 - (0.7 \\times 40) = 208 - 28 = 180 bpm. (Using traditional 220 - 40 would yield 180 bpm as well)."
+        "rationale": "Applying the Tanaka equation: HR_max = 208 - (0.7 × 40) = 208 - 28 = 180 bpm. (Using traditional 220 - 40 would yield 180 bpm as well)."
       },
       {
         "id": 6,
-        "q": "According to the Fick equation [\\dot{V}O_2 = Q \\times a-\\bar{v}O_2 difference], what does the arterial-mixed venous oxygen difference (a-\\bar{v}O_2 difference) measure?",
+        "q": "According to the Fick equation [\\dot{V}O_2 = Q × a-v̄O_2 difference], what does the arterial-mixed venous oxygen difference (a-v̄O_2 difference) measure?",
         "opts": [
           "The rate of pulmonary alveolar capillary diffusion",
           "The amount of oxygen extracted from the blood by peripheral tissues",
@@ -71,7 +71,7 @@
           "The pressure gradient between systemic arteries and veins"
         ],
         "correct": 1,
-        "rationale": "The a-\\bar{v}O_2 difference measures the difference in oxygen content between arterial blood and mixed venous blood, representing the net amount of oxygen extracted and consumed by active tissues."
+        "rationale": "The a-v̄O_2 difference measures the difference in oxygen content between arterial blood and mixed venous blood, representing the net amount of oxygen extracted and consumed by active tissues."
       },
       {
         "id": 7,
@@ -87,7 +87,7 @@
       },
       {
         "id": 8,
-        "q": "What parameter is calculated as Heart Rate (HR) \\times Systolic Blood Pressure (SBP) to estimate myocardial oxygen consumption?",
+        "q": "What parameter is calculated as Heart Rate (HR) × Systolic Blood Pressure (SBP) to estimate myocardial oxygen consumption?",
         "opts": [
           "Mean Arterial Pressure (MAP)",
           "Rate-Pressure Product (RPP)",
@@ -95,7 +95,7 @@
           "Total Peripheral Resistance (TPR)"
         ],
         "correct": 1,
-        "rationale": "Rate-Pressure Product (RPP = HR \\times SBP), also called double product, provides a direct clinical estimate of myocardial work and oxygen demand during exertion."
+        "rationale": "Rate-Pressure Product (RPP = HR × SBP), also called double product, provides a direct clinical estimate of myocardial work and oxygen demand during exertion."
       }
     ],
     "ms": [
@@ -177,9 +177,9 @@
       },
       {
         "id": 2,
-        "q": "Standard resting oxygen uptake (\\dot{V}O_2) is defined as 3.5 ml of oxygen per kilogram of body weight per minute (3.5 ml\\cdot kg^{-1}\\cdot min^{-1}), which equals 1 Metabolic Equivalent (MET).",
+        "q": "Standard resting oxygen uptake (\\dot{V}O_2) is defined as 3.5 ml of oxygen per kilogram of body weight per minute (3.5 ml· kg<sup>-1</sup>· min<sup>-1</sup>), which equals 1 Metabolic Equivalent (MET).",
         "ans": true,
-        "feedback": "True. 1 MET is universally standardized as 3.5 ml\\cdot kg^{-1}\\cdot min^{-1}, representing baseline resting oxygen consumption."
+        "feedback": "True. 1 MET is universally standardized as 3.5 ml· kg<sup>-1</sup>· min<sup>-1</sup>, representing baseline resting oxygen consumption."
       },
       {
         "id": 3,
@@ -189,7 +189,7 @@
       },
       {
         "id": 4,
-        "q": "Rate-Pressure Product (RPP = HR \\times SBP) provides a non-invasive clinical estimate of myocardial workload and myocardial oxygen consumption.",
+        "q": "Rate-Pressure Product (RPP = HR × SBP) provides a non-invasive clinical estimate of myocardial workload and myocardial oxygen consumption.",
         "ans": true,
         "feedback": "True. RPP reflects myocardial metabolic demand, as heart rate and systolic pressure dictate coronary blood flow requirements."
       }
@@ -262,7 +262,7 @@
       {
         "id": 2,
         "prompt": "Contrast the acute responses of systolic blood pressure (SBP) versus diastolic blood pressure (DBP) during progressive aerobic exercise, and define Rate-Pressure Product (RPP).",
-        "model": "Systolic blood pressure (SBP) increases linearly with exercise intensity from resting levels (110-139 mmHg) up to 220-260 mmHg at maximal exertion, driven by increased cardiac output and ventricular ejection force. Conversely, diastolic blood pressure (DBP) remains stable or drops slightly (60-89 mmHg) due to extensive vasodilation in active skeletal muscle arterioles, which decreases total peripheral resistance. Rate-Pressure Product (RPP = HR \\times SBP) measures double product to estimate myocardial work and myocardial oxygen demand.",
+        "model": "Systolic blood pressure (SBP) increases linearly with exercise intensity from resting levels (110-139 mmHg) up to 220-260 mmHg at maximal exertion, driven by increased cardiac output and ventricular ejection force. Conversely, diastolic blood pressure (DBP) remains stable or drops slightly (60-89 mmHg) due to extensive vasodilation in active skeletal muscle arterioles, which decreases total peripheral resistance. Rate-Pressure Product (RPP = HR × SBP) measures double product to estimate myocardial work and myocardial oxygen demand.",
         "criteria": [
           "Describe linear rise of SBP up to 220-260 mmHg",
           "Explain stable or slightly decreased DBP due to vasodilation",
@@ -277,13 +277,13 @@
         "id": 1,
         "q": "Which formula correctly calculates minute ventilation (\\dot{V}_E)?",
         "opts": [
-          "\\dot{V}_E = \\text{Tidal Volume (TV)} \\times \\text{Breathing Frequency } (f_b)",
-          "\\dot{V}_E = \\text{Anatomical Dead Space} \\times \\text{Breathing Frequency } (f_b)",
-          "\\dot{V}_E = \\text{Vital Capacity} - \\text{Residual Volume}",
-          "\\dot{V}_E = \\dot{V}O_2 \\times a-\\bar{v}O_2 \\text{ difference}"
+          "\\dot{V}_E = Tidal Volume (TV) × Breathing Frequency  (f_b)",
+          "\\dot{V}_E = Anatomical Dead Space × Breathing Frequency  (f_b)",
+          "\\dot{V}_E = Vital Capacity - Residual Volume",
+          "\\dot{V}_E = \\dot{V}O_2 × a-v̄O_2  difference"
         ],
         "correct": 0,
-        "rationale": "Minute ventilation (\\dot{V}_E) is the total volume of air exhaled per minute, calculated as Tidal Volume (TV) \\times Breathing Frequency (f_b)."
+        "rationale": "Minute ventilation (\\dot{V}_E) is the total volume of air exhaled per minute, calculated as Tidal Volume (TV) × Breathing Frequency (f_b)."
       },
       {
         "id": 2,
@@ -445,7 +445,7 @@
         "id": 1,
         "q": "Minute ventilation (V_E) is calculated by multiplying Tidal Volume (TV) by Breathing Frequency (f_b).",
         "ans": true,
-        "feedback": "True. V_E = TV \\times f_b is the fundamental equation for minute ventilation."
+        "feedback": "True. V_E = TV × f_b is the fundamental equation for minute ventilation."
       },
       {
         "id": 2,

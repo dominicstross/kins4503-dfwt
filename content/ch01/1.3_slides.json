@@ -1,0 +1,116 @@
+{
+  "title": "1.3: 1.3 Cardiovascular System",
+  "slides": [
+    {
+      "heading": "Cardiovascular Roles and Dual-Pump Heart",
+      "description": "",
+      "bullets": [
+        "Transports nutrients, removes metabolic waste, and regulates acid-base balance, fluids, and temperature",
+        "Heart operates as two interconnected but separate muscular pumps (Figure 1.11)",
+        "Right side pumps blood through the lungs (pulmonary circulation); left side pumps through the body (peripheral circulation)",
+        "Right and left atria deliver blood into right and left ventricles, which supply the main pumping force"
+      ],
+      "image": "content/ch01/images/1.3/slide_01.webp",
+      "alt": "Cardiovascular Roles and Dual-Pump Heart",
+      "transcript": "Welcome to Section 1.3 on the Cardiovascular System. At its core, the cardiovascular system transports nutrients to tissues and removes waste and metabolic by-products while helping regulate acid-base balance, fluids, and body temperature. Think of the heart as a muscular organ built from two interconnected yet separate pumps, as shown in Figure 1.11. The right side of the heart pumps blood through the lungs to drive the pulmonary circulation, whereas the left side pumps blood through the rest of the body to drive the peripheral circulation. Each side contains two chambers: an atrium and a ventricle. The right and left atria receive blood and deliver it into the right and left ventricles, and those thicker-walled ventricles generate the main force needed to propel blood through both circuits. Next, let's look at the one-way valves that keep blood moving forward through these four chambers."
+    },
+    {
+      "heading": "Atrioventricular and Semilunar Heart Valves",
+      "description": "",
+      "bullets": [
+        "Atrioventricular (AV) valves—tricuspid and mitral (bicuspid)—prevent ventricular-to-atrial backflow during systole",
+        "Semilunar valves—aortic and pulmonary—prevent arterial backflow into ventricles during diastole",
+        "All heart valves open and close passively without active muscular contraction",
+        "Forward pressure gradients open valves; backward pressure gradients push blood back to close them"
+      ],
+      "image": "content/ch01/images/1.3/slide_02.webp",
+      "alt": "Atrioventricular and Semilunar Heart Valves",
+      "transcript": "To make sure the heart's two pumps move blood efficiently in one direction, four valves guard the exits of the chambers. The tricuspid valve on the right and the mitral—or bicuspid—valve on the left are collectively called the atrioventricular, or AV, valves. Their job is to prevent blood from flowing backward from the ventricles into the atria during ventricular contraction, known as systole. Guarding the exits to the great vessels are the aortic valve and the pulmonary valve, collectively called the semilunar valves, which prevent backflow from the aorta and pulmonary arteries into the ventricles during ventricular relaxation, or diastole. Crucially, each valve opens and closes passively: a forward pressure gradient forces the valve open, and a backward pressure gradient pushes blood against the cusps to snap it shut. Next, let's examine the electrical conduction system that coordinates this mechanical pumping."
+    },
+    {
+      "heading": "Electrical Conduction System of the Heart",
+      "description": "",
+      "bullets": [
+        "Impulse path: SA node, internodal pathways, AV node, AV bundle, bundle branches, and Purkinje fibers (Figure 1.12)",
+        "AV node in the posterior septal wall of the right atrium delays impulses so atria empty before ventricular systole",
+        "SA node intrinsic rate (60–80 beats/min) overrides the AV node (40–60) and ventricular fibers (15–40)",
+        "Continuous SA node discharge depolarizes downstream tissues before self-excitation occurs"
+      ],
+      "image": "content/ch01/images/1.3/slide_03.webp",
+      "alt": "Electrical Conduction System of the Heart",
+      "transcript": "Mechanical contraction of the heart is controlled by a specialized electrical conduction system, illustrated in Figure 1.12. Rhythmic electrical impulses normally begin in the sinoatrial, or SA, node—the heart's intrinsic pacemaker—and spread immediately through the atrial muscle fibers and internodal pathways to the atrioventricular, or AV, node. Located in the posterior septal wall of the right atrium, the AV node and its associated fibers slightly delay the impulse before it enters the AV bundle, the left and right bundle branches, and the Purkinje fibers that activate all parts of the ventricles. That brief delay is vital because it gives the atria time to contract and empty blood into the ventricles before ventricular contraction begins. The SA node sets the pace because its intrinsic discharge rate of 60 to 80 times per minute is considerably faster than the AV node at 40 to 60 or ventricular fibers at 15 to 40, discharging those downstream membranes before self-excitation can occur. Next, let's see how the nervous system adjusts this baseline rhythm."
+    },
+    {
+      "heading": "Autonomic Regulation of Heart Rate",
+      "description": "",
+      "bullets": [
+        "Medulla cardiovascular center modulates the myocardium via sympathetic and parasympathetic nerves",
+        "Atria receive abundant sympathetic and parasympathetic fibers; ventricles receive sympathetic fibers almost exclusively",
+        "Sympathetic stimulation speeds SA node depolarization (chronotropic effect); parasympathetic stimulation slows it",
+        "Normal resting heart rate is 60–100 beats/min; bradycardia is <60 beats/min and tachycardia is >100 beats/min"
+      ],
+      "image": "content/ch01/images/1.3/slide_04.webp",
+      "alt": "Autonomic Regulation of Heart Rate",
+      "transcript": "While the myocardium has inherent rhythmicity, it is continuously fine-tuned by the cardiovascular center of the medulla through the two branches of the autonomic nervous system: sympathetic and parasympathetic. Notice the anatomical innervation difference: the atria are supplied with a large number of both sympathetic and parasympathetic neurons, whereas the ventricles receive sympathetic fibers almost exclusively. When exercise or stress demands more blood flow, sympathetic nerve stimulation accelerates depolarization of the SA node—known as the chronotropic effect—causing the heart to beat faster. Conversely, parasympathetic stimulation slows the rate of SA node discharge and reduces heart rate. Clinically and in fitness testing, a normal resting heart rate ranges from 60 to 100 beats per minute; fewer than 60 beats per minute is termed bradycardia, and more than 100 beats per minute is termed tachycardia. Next, let's connect this electrical activity to what we record on an electrocardiogram."
+    },
+    {
+      "heading": "Electrocardiogram (ECG) Waveforms and Polarity",
+      "description": "",
+      "bullets": [
+        "Depolarization reverses membrane potential (inside slightly positive, outside slightly negative) to trigger contraction",
+        "P-wave reflects atrial depolarization leading to atrial contraction",
+        "QRS complex (including the S-wave) reflects ventricular depolarization leading to ventricular contraction",
+        "T-wave reflects ventricular repolarization; atrial repolarization is masked by the larger QRS complex"
+      ],
+      "image": "content/ch01/images/1.3/slide_05.webp",
+      "alt": "Electrocardiogram (ECG) Waveforms and Polarity",
+      "transcript": "We can observe the heart's electrical events externally on an electrocardiogram, or ECG. A normal tracing displays a P-wave, a QRS complex—which includes the S-wave—and a T-wave. Both the P-wave and the QRS complex record electrical depolarization, the reversal of membrane electrical potential where the normally negative interior becomes slightly positive and the exterior becomes slightly negative, serving as the electrical stimulus for mechanical contraction. Specifically, the P-wave is generated by depolarization of the atria, resulting in atrial contraction, while the QRS complex is generated by depolarization of the ventricles, resulting in ventricular contraction. The T-wave, by contrast, records repolarization—the electrical recovery of the ventricles shortly after depolarization. Atrial repolarization also occurs, but because it coincides with ventricular depolarization, its wave is masked by the QRS complex. Next, let's follow blood as it leaves the heart and enters the vascular network."
+    },
+    {
+      "heading": "Closed-Circuit Vascular System: Arteries and Capillaries",
+      "description": "",
+      "bullets": [
+        "Central and peripheral circulations form a closed circuit of arterial (away) and venous (toward heart) vessels (Figure 1.14)",
+        "Arterioles constrict completely or dilate many times their size to regulate capillary blood flow by tissue demand",
+        "Capillaries have very thin, permeable walls facilitating exchange between blood and interstitial fluid",
+        "Capillary exchange transfers oxygen, fluid, nutrients, electrolytes, hormones, and other substances"
+      ],
+      "image": "content/ch01/images/1.3/slide_06.webp",
+      "alt": "Closed-Circuit Vascular System: Arteries and Capillaries",
+      "transcript": "Once blood is ejected from the ventricles, it travels through a single closed-circuit vascular system composed of an arterial system carrying blood away from the heart and a venous system returning blood toward the heart, as mapped in Figure 1.14. On the arterial side, small resistance vessels called arterioles play a major regulatory role: they can constrict completely or dilate many times their normal size, vastly altering blood flow into downstream capillary beds in response to the metabolic needs of working tissues. Those capillaries are the functional exchange sites of the circulation. Because capillary walls are very thin and selectively permeable, they allow oxygen, fluid, nutrients, electrolytes, hormones, and other essential substances to pass readily between the blood and the interstitial fluid surrounding the body's cells. Next, let's trace how blood returns from the capillaries back to the heart."
+    },
+    {
+      "heading": "Venous Return, Reservoir Function, and Valves",
+      "description": "",
+      "bullets": [
+        "Venules collect capillary blood and converge into progressively larger veins returning blood to the heart",
+        "Very low venous pressure allows veins to have thin yet muscular walls",
+        "High capacity to constrict or dilate enables veins to act as a variable blood reservoir",
+        "One-way valves in limb veins (such as the legs) prevent retrograde flow and maintain venous return"
+      ],
+      "image": "content/ch01/images/1.3/slide_07.webp",
+      "alt": "Venous Return, Reservoir Function, and Valves",
+      "transcript": "After passing through the capillaries, blood is collected by small venules that converge into progressively larger veins to transport blood back to the heart. Because pressure in the venous system is very low compared to the arterial side, venous walls are thin, yet they still contain smooth muscle. That thin, muscular structure allows veins to constrict or dilate to a great degree, enabling the venous system to serve as an adjustable reservoir that holds either small or large volumes of blood depending on physiological demand. In addition, certain veins—particularly those in the legs working against gravity—contain one-way valves that prevent retrograde, or backward, blood flow and help maintain steady venous return to the right atrium. Finally, let's examine the blood itself and how red blood cells carry oxygen and carbon dioxide."
+    },
+    {
+      "heading": "Blood: Oxygen Transport, Buffering, and CO2 Removal",
+      "description": "",
+      "bullets": [
+        "Paramount blood functions: delivering oxygen to tissues for cellular metabolism and removing carbon dioxide to the lungs",
+        "Hemoglobin, an iron-protein molecule in red blood cells, transports oxygen from the lungs to tissues",
+        "Hemoglobin also serves as an acid-base buffer regulating hydrogen ion concentration for cellular reaction rates",
+        "Red blood cells contain abundant carbonic anhydrase to catalyze CO2 and water reactions for CO2 removal"
+      ],
+      "image": "content/ch01/images/1.3/slide_08.webp",
+      "alt": "Blood: Oxygen Transport, Buffering, and CO2 Removal",
+      "transcript": "To wrap up Section 1.3, let's focus on the two paramount transport functions of blood: carrying oxygen from the lungs to tissues for cellular metabolism, and removing carbon dioxide—the most abundant by-product of metabolism—from the tissues back to the lungs for expiration. Oxygen transport is accomplished by hemoglobin, the specialized iron-protein molecule carried inside red blood cells. Beyond oxygen delivery, hemoglobin plays a vital second role as an acid-base buffer, regulating hydrogen ion concentration so that the rates of chemical reactions inside cells remain stable. Red blood cells—the major cellular component of blood—also contain a large quantity of the enzyme carbonic anhydrase, which catalyzes the reaction between carbon dioxide and water to facilitate efficient carbon dioxide transport and removal from the body."
+    },
+    {
+      "heading": "Slide 9",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch01/images/1.3/slide_09.webp",
+      "alt": "Slide 9"
+    }
+  ]
+}

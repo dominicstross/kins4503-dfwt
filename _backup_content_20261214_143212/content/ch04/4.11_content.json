@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "4",
+    "section": "4.11",
+    "ch": "4",
+    "mod": "4.11",
+    "moduleTitle": "4.11 Other Hormonal Considerations"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Insulin, Thyroid Hormones, and Beta-Endorphin",
+      "sampleCounts": {
+        "mcq": 8,
+        "ms": 4,
+        "tf": 4,
+        "cloze": 3,
+        "sa": 2
+      },
+      "readingHtml": "<h2>Other Hormonal Considerations: Permissive Environment and Tight Homeostasis</h2><p>Although strength and conditioning discussions frequently spotlight one or two primary hormones for a specific physiological function, a broad host of hormones is required to maintain normal body function and support adaptive responses to resistance training. Other hormones must establish an optimal physiological environment in which primary hormonal actions can occur. Specifically, hormones such as <strong>insulin</strong>, <strong>thyroid hormones</strong>, and <strong>beta-endorphin</strong> have been implicated in tissue growth, repair, pain analgesia, and exercise stress mechanisms, even though relatively few data exist regarding their specific responses and adaptations to resistance exercise or training.</p><p>In healthy individuals, both insulin and thyroid hormone secretion are governed by relatively tight homeostatic control. Consequently, chronic training adaptations in circulating resting concentrations of these hormones are not expected in healthy populations. Although improvements in insulin resistance have been observed in healthy individuals following resistance training, these improvements may reflect only an acute carryover effect from the most recent exercise session rather than a permanent shift in resting blood levels. Instead, longer-term adaptations are more likely to occur in <strong>24-hour secretion rates</strong>, <strong>sensitivity of the receptors</strong>, and <strong>binding interactions</strong>.</p><h2>Thyroid Hormone Kinetics: Acute vs. Long-Term Resistance Training</h2><p>Research examining resistance exercise and training effects on thyroid hormones in healthy individuals remains limited, but existing findings demonstrate that acute perturbations are brief and long-term resting reductions are transient:</p><table class=\"data-table\"><thead><tr><th>Timeframe / Study</th><th>Triiodothyronine (T3)</th><th>Thyroxine (T4, Precursor to T3)</th><th>Physiological Interpretation</th></tr></thead><tbody><tr><td><strong>Acute &amp; Nocturnal (McMurray et al.)</strong></td><td>Not affected acutely by a resistance exercise bout</td><td>Elevated acutely; reduced during subsequent night's sleep</td><td>Brief, transient acute shift without sustained T3 elevation</td></tr><tr><td><strong>24, 48, and 72 Hours Post-Exercise</strong></td><td>No changes observed</td><td>No changes observed</td><td>Confirms acute resistance exercise effects on thyroid hormones are brief</td></tr><tr><td><strong>Chronic Training (3–6 Months)</strong></td><td>Transient reduction observed at $6$ months</td><td>Transient reductions observed at $3$ and $5$ months</td><td>Temporary downward shift during prolonged training</td></tr><tr><td><strong>Chronic Training (9 Months)</strong></td><td>Returned to baseline concentrations</td><td>Returned to baseline concentrations</td><td>Reflects tight homeostatic regulation over long-term training</td></tr></tbody></table><p>Even though circulating concentrations of insulin and thyroid hormones show little permanent resting change in healthy individuals, these hormones are vital for physiological adaptations to resistance training because they exert <strong>permissive effects</strong> in <strong>metabolic control</strong>, <strong>amino acid synthesis</strong>, and the <strong>augmentation of other hormonal release mechanisms</strong>.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Do not expect resting blood panels of insulin or thyroid hormones (T<sub>3</sub> and T<sub>4</sub>) to show permanent baseline shifts in healthy lifters. Instead, recognize that improved insulin sensitivity after training sessions and permissive thyroid support for amino acid synthesis and metabolic control operate behind the scenes to enable primary anabolic hormones to drive muscle remodeling.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: How Athletes Can Manipulate the Endocrine System",
+      "sampleCounts": {
+        "mcq": 8,
+        "ms": 4,
+        "tf": 4,
+        "cloze": 3,
+        "sa": 2
+      },
+      "readingHtml": "<h2>General Concepts of Fiber Recruitment and Adaptation</h2><p>Athletes and coaches can purposefully manipulate acute endocrine responses through resistance training program design, provided they respect two foundational principles of muscle recruitment:</p><ul><li><strong>Extent of Remodeling:</strong> The more muscle fibers recruited for an exercise, the greater the extent of the potential remodeling process in the whole muscle.</li><li><strong>Activation Specificity:</strong> Only muscle fibers activated by resistance training are subject to adaptation, including hormonal adaptations to exercise stress.</li></ul><h2>Targeted Protocols for Testosterone, 22 kDa GH, and Adrenal Hormones</h2><table class=\"data-table\"><thead><tr><th>Target Hormonal Outcome</th><th>Prescriptive Program Variables</th><th>Physiological Rationale &amp; Safeguards</th></tr></thead><tbody><tr><td><strong>Increase Serum Testosterone Concentrations</strong></td><td>Large muscle group exercises (e.g., deadlift, power clean, squats); heavy resistance ($85\\%$ to $95\\%$ of 1RM); moderate to high volume (multiple sets or exercises); short rest intervals ($30–60\\text{ seconds})</td><td>Methods increase serum testosterone acutely when used independently or in various combinations</td></tr><tr><td><strong>Increase 22 kDa Growth Hormone Concentrations</strong></td><td>High intensity (10\\text{RM}, or heavy resistance) with3$ sets of each exercise (high total work) and short ($1\\text{-minute}) rest periods; supplement diet with carbohydrate and protein before and after workouts</td><td>Drives higher lactate concentrations and associated acid–base disruptions; effective singly or in combination with nutrition</td></tr><tr><td><strong>Optimize Adrenal Hormone Responses</strong></td><td>High volume, large muscle groups, and short rest periods to expose the body to adrenergic stress, balanced by varying protocol and rest length (short to long), complete rest days, and lower-volume workouts</td><td>Allows adrenal gland recovery, prevents adrenergic exhaustion of the adrenal medulla, prevents chronic cortisol secretion from the adrenal cortex, and avoids nonfunctional overreaching or overtraining</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>While heavy, high-volume, short-rest protocols (such as85\\%–95\\%$ 1RM or $10\\text{RM}$ with $30–60\\text{ s}$ rest) maximize acute testosterone, $22\\text{ kDa}$ growth hormone, and adrenergic responses, applying them continuously without variation risks <strong>adrenergic exhaustion</strong> and <strong>chronic cortisol secretion</strong>. Periodically shifting rest intervals from short to long, programming lower-volume sessions, and scheduling complete rest days protect recovery and prevent nonfunctional overreaching or overtraining.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Insulin",
+      "def": "A hormone implicated in growth, repair, and metabolic regulation that is under relatively tight homeostatic control in healthy individuals; resistance training may improve insulin resistance acutely from the most recent session or chronically via 24-hour secretion rates, receptor sensitivity, and binding interactions."
+    },
+    {
+      "term": "Thyroid Hormones (T3 and T4)",
+      "def": "Triiodothyronine (T3) and its precursor thyroxine (T4), which are tightly regulated in healthy individuals and exert permissive effects in metabolic control, amino acid synthesis, and augmentation of other hormonal release mechanisms."
+    },
+    {
+      "term": "Beta-Endorphin",
+      "def": "A hormone implicated in growth, repair, pain analgesia, and exercise stress mechanisms whose specific responses and adaptations to resistance training have limited data."
+    },
+    {
+      "term": "Permissive Effects",
+      "def": "Supportive physiological actions—such as those of insulin and thyroid hormones in metabolic control, amino acid synthesis, and augmenting other hormonal release mechanisms—that create an optimal environment for primary anabolic hormones."
+    },
+    {
+      "term": "Adrenergic Exhaustion",
+      "def": "Stress-induced depletion or impairment of the adrenal medulla caused by unrelieved high-volume, short-rest adrenergic training without adequate variation, lower-volume sessions, or complete rest days."
+    },
+    {
+      "term": "Nonfunctional Overreaching / Overtraining",
+      "def": "Maladaptive states resulting from excessive, unvaried training stress that prevents adrenal gland recovery and promotes chronic cortisol secretions from the adrenal cortex."
+    }
+  ]
+}

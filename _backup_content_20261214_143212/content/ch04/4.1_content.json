@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "4",
+    "section": "4.1",
+    "ch": "4",
+    "mod": "4.1",
+    "moduleTitle": "4.1 Synthesis, Storage, and Secretion of Hormones"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Endocrine Glands, Neuroendocrinology, and Hormone-Receptor Targeting",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Hormones, Endocrine Glands, and Neuroendocrinology</h2><p><b>Hormones</b> are chemical messengers or signal molecules synthesized, stored, and released into the blood by <b>endocrine glands</b>—body structures specialized for this function—as well as certain other cells. Similarly, neurons synthesize, store, and secrete <b>neurotransmitters</b>, which may also exert hormonal functions. The relatively new field of <b>neuroendocrinology</b> examines the interactions between the nervous system and the endocrine system.</p><p>Endocrine glands are typically stimulated to release hormones either by a chemical signal bound to receptors on the gland or by direct neural stimulation. Two contrasting adrenal pathways illustrate this dual control:</p><ul><li><b>Direct Neural Stimulation (Adrenal Medulla):</b> The internal part of the adrenal gland (<b>adrenal medulla</b>) releases <b>epinephrine</b> (along with norepinephrine and proenkephalin fragments such as peptide F) in response to direct neural stimulation from the brain.</li><li><b>Hormonal/Chemical Stimulation (Adrenal Cortex):</b> The outer part of the adrenal gland (<b>adrenal cortex</b>) synthesizes and secretes <b>cortisol</b> after stimulation by <b>adrenocorticotropic hormone (ACTH)</b> released from the anterior pituitary gland.</li></ul><h2>Circulatory Transport and Target-Cell Receptor Localization</h2><p>Once stimulated, endocrine glands secrete hormones into the bloodstream, which transports the chemical signal to hormone-specific receptors on or within target tissue cells. Receptor location depends on the chemical class of the hormone:</p><ul><li><b>Cell-Surface (Membrane) Receptors:</b> Target receptors for <b>peptide hormones</b> are located on the surface of the target cell.</li><li><b>Cytosolic (Intracellular) Receptors:</b> Target receptors for <b>steroid hormones</b> and <b>thyroid hormones</b> are located in the cytosol of the target tissue cells.</li></ul><h2>Endocrine Glands and Selected Hormones (Table 4.1)</h2><table class=\"data-table\"><thead><tr><th>Endocrine Gland</th><th>Hormone</th><th>Selected Physiological Actions</th></tr></thead><tbody><tr><td>Anterior pituitary gland</td><td>Growth hormone(s) (GH)</td><td>Stimulates insulin-like growth factor I secretion from the liver, protein synthesis, growth, and metabolism; other GH aggregates also have biological function and form the complex GH superfamily.</td></tr><tr><td>Anterior pituitary gland</td><td>Adrenocorticotropic hormone</td><td>Stimulates glucocorticoid secretion from the adrenal cortex.</td></tr><tr><td>Anterior pituitary gland</td><td>Beta-endorphin</td><td>Stimulates analgesia.</td></tr><tr><td>Anterior pituitary gland</td><td>Thyroid-stimulating hormone</td><td>Stimulates thyroid hormone secretion from the thyroid gland.</td></tr><tr><td>Anterior pituitary gland</td><td>Follicle-stimulating hormone</td><td>Stimulates growth of ovarian follicles and testicular seminiferous tubules; stimulates ovum and sperm production.</td></tr><tr><td>Anterior pituitary gland</td><td>Luteinizing hormone</td><td>Stimulates ovulation and sex hormone secretion in the gonads (ovaries and testes).</td></tr><tr><td>Anterior pituitary gland</td><td>Prolactin</td><td>Stimulates milk production in mammary glands; maintains corpora lutea and progesterone secretion.</td></tr><tr><td>Posterior pituitary gland</td><td>Antidiuretic hormone</td><td>Increases contraction of smooth muscle and water reabsorption by the kidneys.</td></tr><tr><td>Posterior pituitary gland</td><td>Oxytocin</td><td>Stimulates uterine contractions and release of milk by mammary glands.</td></tr><tr><td>Thyroid gland</td><td>Thyroxine</td><td>Stimulates oxidative metabolism in mitochondria and cell growth.</td></tr><tr><td>Thyroid gland</td><td>Calcitonin</td><td>Reduces calcium phosphate levels in blood.</td></tr><tr><td>Parathyroid glands</td><td>Parathyroid hormone</td><td>Increases blood calcium; decreases blood phosphate; stimulates bone formation.</td></tr><tr><td>Pancreas</td><td>Insulin</td><td>Reduces blood glucose via promotion of cellular glucose uptake; promotes glycogen storage; suppresses fat oxidation and gluconeogenesis; involved in protein synthesis.</td></tr><tr><td>Pancreas</td><td>Glucagon</td><td>Increases blood glucose levels.</td></tr><tr><td>Adrenal cortex</td><td>Glucocorticoids (cortisol, cortisone, etc.)</td><td>Catabolic and anti-anabolic: promote protein breakdown and inhibit amino acid incorporation into proteins; conserve blood glucose via gluconeogenesis; suppress immune cell function; promote fat oxidation.</td></tr><tr><td>Adrenal cortex</td><td>Mineralocorticoids (aldosterone, deoxycorticosterone, etc.)</td><td>Increase body fluids via sodium–potassium retention.</td></tr><tr><td>Adrenal medulla</td><td>Epinephrine</td><td>Increases cardiac output; increases blood sugar, glycogen breakdown, and fat metabolism.</td></tr><tr><td>Adrenal medulla</td><td>Norepinephrine</td><td>Has properties of epinephrine; also constricts blood vessels.</td></tr><tr><td>Adrenal medulla</td><td>Proenkephalin fragments (e.g., peptide F)</td><td>Enhance immune cell function and produce analgesia effects.</td></tr><tr><td>Liver</td><td>Insulin-like growth factors</td><td>Increase protein synthesis in cells.</td></tr><tr><td>Ovaries</td><td>Estradiol</td><td>Stimulates development of female sex characteristics.</td></tr><tr><td>Ovaries</td><td>Progesterone</td><td>Stimulates development of female sex characteristics and mammary glands; maintains pregnancy.</td></tr><tr><td>Testes</td><td>Testosterone</td><td>Anabolic and anticatabolic: promotes amino acid incorporation into proteins and inhibits protein breakdown; stimulates growth, development, and maintenance of male sex characteristics.</td></tr><tr><td>Heart (atrium)</td><td>Atrial peptide</td><td>Regulates sodium, potassium, and fluid volume.</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Understanding whether a hormone is triggered by direct neural drive (e.g., adrenal medulla epinephrine) or by a slower pituitary-hormonal cascade (e.g., ACTH-driven adrenal cortex cortisol) explains why catecholamines surge rapidly at exercise onset while glucocorticoid responses track sustained metabolic stress.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Non-Circulatory Signaling and Hormone-Binding Proteins",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Intracrine, Autocrine, and Paracrine Secretion Mechanisms</h2><p>Beyond classic endocrine signaling through the blood circulation, hormones can be secreted to act locally via <b>intracrine</b>, <b>autocrine</b>, and <b>paracrine</b> mechanisms without entering the bloodstream:</p><table class=\"data-table\"><thead><tr><th>Signaling Mode</th><th>Target Cell</th><th>Receptor / Pathway</th><th>Blood Entry?</th></tr></thead><tbody><tr><td><b>Endocrine</b></td><td>Distant target tissue cells</td><td>Surface (peptide) or cytosolic (steroid/thyroid)</td><td>Yes</td></tr><tr><td><b>Intracrine</b></td><td>The secreting cell itself</td><td>Intracellular receptors</td><td>No</td></tr><tr><td><b>Autocrine</b></td><td>The secreting cell itself</td><td>Membrane (cell-surface) receptors</td><td>No</td></tr><tr><td><b>Paracrine</b></td><td>Adjacent neighboring cells</td><td>Local receptors on adjacent cells</td><td>No</td></tr></tbody></table><p>An external stimulus—such as another hormone or mechanical loading—can trigger local production. For example, <b>insulin-like growth factor I (IGF-I)</b> can be produced inside a muscle fiber when stimulated by mechanical force production or by growth hormone(s) interacting with the muscle cell, acting locally via intracrine or autocrine pathways without ever entering the blood circulation.</p><h2>Binding Proteins in Circulation and Cellular Regulation</h2><p>Blood contains a variety of <b>binding proteins</b> that carry both peptide hormones and steroid hormones. These binding proteins perform three primary circulatory functions:</p><ul><li>Serve as circulating <b>storage sites</b> within the bloodstream.</li><li>Protect hormones against enzymatic <b>degradation</b>.</li><li>Extend the hormone's <b>half-life</b> in circulation.</li></ul><p>Most hormones are biologically inactive while bound and must separate (become <b>free</b>) from their specific binding protein to exert classic receptor actions. However, some hormone-binding proteins also possess direct biological activity. For instance, <b>sex hormone–binding globulin (SHBG)</b>—the binding protein for testosterone and estrogen—can bind to specific membrane receptors and initiate activation of a <b>cyclic adenosine monophosphate (cAMP)</b> signaling pathway. Thus, binding proteins act as major regulators of endocrine function both in circulation and at the cell membrane.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Local intracrine and autocrine IGF-I production inside loaded muscle fibers helps explain why mechanical tension during resistance exercise stimulates localized muscle protein synthesis independently of systemic blood hormone concentrations.</p></div>"
+    },
+    {
+      "id": "p3",
+      "title": "Part 3: Multi-Tissue Actions, Motor Unit Activation, and Physiological Roles",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Multi-Tissue Targets and Motor Unit Recruitment (Size Principle)</h2><p>Many hormones interact with multiple tissues throughout the body—for example, <b>testosterone</b> or its derivatives interact with almost every tissue. While strength and conditioning often focuses on <b>skeletal muscle</b> as the primary target of hormonal signaling, adaptive remodeling during resistance training equally depends on <b>bone</b>, <b>connective tissue</b>, <b>kidney</b>, and <b>liver</b>.</p><p>Crucially, the entire cascade of physiological events—including hormonal signaling—is initiated by the activation of motor units to produce movement according to the <b>size principle</b>. The amount of muscle tissue mass activated by an exercise dictates which physiological systems are recruited and how strongly they respond to meet the homeostatic demands of force/power production and post-exercise recovery.</p><table class=\"data-table\"><thead><tr><th>Protocol Comparison</th><th>Muscle Mass / Motor Unit Demand</th><th>Physiological &amp; Hormonal Impact</th></tr></thead><tbody><tr><td>3 sets × 10 reps at 80% 1RM Squat ($2\\text{ min}$ rest) vs. Bicep Curls</td><td>Squat recruits substantially greater total muscle tissue mass</td><td>Heart rate and systemic physiological/hormonal support are markedly higher for squats than bicep curls</td></tr><tr><td>5 sets × 5RM vs. 1 set × 25RM</td><td>Different motor unit activation patterns and total tissue stress</td><td>Distinct demands for physiological support, target gland involvement, and recovery</td></tr></tbody></table><h2>Core Physiological Roles and Interactive Flexibility</h2><p>Most hormones play multiple overlapping physiological roles across four broad domains:</p><ul><li><b>Regulation of reproduction</b></li><li><b>Maintenance of the internal environment (homeostasis)</b></li><li><b>Energy production, utilization, and storage</b></li><li><b>Growth and development</b></li></ul><p>Furthermore, hormones interact with one another in complex ways, functioning either <b>independently</b> or <b>dependently</b> depending on the physiological mechanism. This complexity and flexibility enable the endocrine system to scale its response to the exact magnitude of a physiological challenge and coordinate multiple target tissues simultaneously.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Because hormonal responses scale with activated motor unit mass, multi-joint large-muscle-mass exercises (such as squats at $80\\%\\text{ 1RM}$) impose far greater systemic cardiovascular and endocrine demands than isolated single-joint movements (such as bicep curls) performed with identical sets, reps, and rest intervals.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Hormones",
+      "def": "Chemical messengers or signal molecules synthesized, stored, and released into the blood by endocrine glands and certain other cells."
+    },
+    {
+      "term": "Endocrine glands",
+      "def": "Body structures specialized for synthesizing, storing, and releasing hormones into the blood."
+    },
+    {
+      "term": "Neuroendocrinology",
+      "def": "The study of the interactions between the nervous system and the endocrine system."
+    },
+    {
+      "term": "Intracrine secretion",
+      "def": "Secretion of a hormone by a cell to act upon the cell itself via binding to intracellular receptors, without entering the blood circulation."
+    },
+    {
+      "term": "Autocrine secretion",
+      "def": "Secretion of a hormone by a cell to act upon the cell itself via binding to membrane receptors, without entering the blood circulation."
+    },
+    {
+      "term": "Paracrine secretion",
+      "def": "Release of a hormone to interact with adjacent cells without moving into the blood circulation."
+    },
+    {
+      "term": "Binding proteins",
+      "def": "Circulating proteins in the blood that carry peptide and steroid hormones, acting as storage sites, fighting degradation, and extending hormone half-life."
+    },
+    {
+      "term": "Sex hormone–binding globulin (SHBG)",
+      "def": "The binding protein for testosterone and estrogen that can also bind to specific membrane receptors and initiate activation of a cyclic adenosine monophosphate (cAMP) pathway."
+    },
+    {
+      "term": "Size principle",
+      "def": "The recruitment of motor units to create movement, which initiates the cascade of physiological events and dictates the magnitude of physiological and hormonal responses based on activated muscle mass."
+    }
+  ]
+}

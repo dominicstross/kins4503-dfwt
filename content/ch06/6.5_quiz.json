@@ -75,7 +75,7 @@
       },
       {
         "id": 7,
-        "q": "What change occurs in exercise-induced maximal heart rate (HR_{max}) in an overtrained athlete?",
+        "q": "What change occurs in exercise-induced maximal heart rate (HR<sub>max</sub>) in an overtrained athlete?",
         "opts": [
           "Maximal heart rate increases by 15 to 20 beats/min",
           "Maximal heart rate decreases significantly",
@@ -148,7 +148,7 @@
           1,
           2
         ],
-        "rationale": "OTS reduces HRV and HR_{max}, while intensity overreaching elevates resting diastolic BP."
+        "rationale": "OTS reduces HRV and HR<sub>max</sub>, while intensity overreaching elevates resting diastolic BP."
       },
       {
         "id": 4,
@@ -244,7 +244,7 @@
       {
         "id": 2,
         "prompt": "Explain the cardiovascular shifts observed in heart rate variability (HRV), maximal heart rate, and blood pressure during overtraining.",
-        "model": "Heart rate variability (HRV) decreases as autonomic control is disrupted. Exercise-induced maximal heart rate (HR_{max}) decreases due to receptor desensitization. Excessive training intensity specifically elevates resting diastolic blood pressure without altering systolic pressure.",
+        "model": "Heart rate variability (HRV) decreases as autonomic control is disrupted. Exercise-induced maximal heart rate (HR<sub>max</sub>) decreases due to receptor desensitization. Excessive training intensity specifically elevates resting diastolic blood pressure without altering systolic pressure.",
         "criteria": [
           "State that HRV decreases with overtraining onset",
           "Explain that exercise maximal heart rate decreases",
@@ -622,7 +622,7 @@
           2,
           3
         ],
-        "rationale": "VO_2max decay stems from plasma volume loss, reduced SV, lower Q_{max}, and mitochondrial enzyme decline."
+        "rationale": "VO_2max decay stems from plasma volume loss, reduced SV, lower Q<sub>max</sub>, and mitochondrial enzyme decline."
       },
       {
         "id": 2,

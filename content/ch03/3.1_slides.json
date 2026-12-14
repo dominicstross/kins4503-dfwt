@@ -2,6 +2,14 @@
   "title": "3.1: 3.1 Essential Terminology",
   "slides": [
     {
+      "heading": "Essential Bioenergetics",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch03/images/3.1/slide_01.webp",
+      "alt": "Slide 1",
+      "transcript": "Welcome, everyone. Today we begin Chapter 3 by establishing the essential terminology of bioenergetics. When we work with athletes and exercise enthusiasts, our training prescriptions depend entirely on how the body manages energy. Bioenergetics is formally defined as the flow of energy within a biological system. Specifically, it concerns how the body takes the chemical energy stored in the molecular bonds of dietary macronutrients—carbohydrates, fats, and proteins—and converts it into biologically usable forms of energy. Notice that our muscles cannot directly use a molecule of glucose or a fatty acid to pull on an actin filament; the chemical energy locked inside those food molecules must first be broken down and transferred into a universal biological currency. That energy transfer is what enables our tissues to perform mechanical movement and biological work. As we move forward, we'll examine the chemical pathways that govern this energy conversion."
+    },
+    {
       "heading": "Bioenergetics and Biological Energy Flow",
       "description": "",
       "bullets": [
@@ -10,23 +18,9 @@
         "The primary dietary macronutrients are carbohydrates, proteins, and fats",
         "Chemical bond breakdown within macronutrients provides the energy to perform biological work"
       ],
-      "image": "content/ch03/images/3.1/slide_01.webp",
-      "alt": "Slide 1",
-      "transcript": "Welcome, everyone. Today we begin Chapter 3 by establishing the essential terminology of bioenergetics. When we work with athletes and exercise enthusiasts, our training prescriptions depend entirely on how the body manages energy. Bioenergetics is formally defined as the flow of energy within a biological system. Specifically, it concerns how the body takes the chemical energy stored in the molecular bonds of dietary macronutrients—carbohydrates, fats, and proteins—and converts it into biologically usable forms of energy. Notice that our muscles cannot directly use a molecule of glucose or a fatty acid to pull on an actin filament; the chemical energy locked inside those food molecules must first be broken down and transferred into a universal biological currency. That energy transfer is what enables our tissues to perform mechanical movement and biological work. As we move forward, we'll examine the chemical pathways that govern this energy conversion."
-    },
-    {
-      "heading": "Catabolic Versus Anabolic Metabolic Pathways",
-      "description": "",
-      "bullets": [
-        "Catabolism is the breakdown of large molecules into smaller molecules",
-        "Catabolic pathways release stored chemical energy during bond cleavage",
-        "Anabolism is the building-up process synthesizing larger molecules from smaller units",
-        "Anabolic processes utilize the energy released from catabolic reactions",
-        "Example: protein breakdown into amino acids (catabolic) versus protein synthesis (anabolic)"
-      ],
       "image": "content/ch03/images/3.1/slide_02.webp",
       "alt": "Slide 2",
-      "transcript": "Now let's distinguish between the two primary pathways of cellular energy transfer: catabolism and anabolism. Catabolism refers to the breakdown of large, complex molecules into smaller, simpler molecules. Because high-energy chemical bonds are broken, catabolic reactions are inherently associated with the release of energy. Anabolism, on the other hand, is the opposite: it is the building-up or synthesis of larger molecules from smaller molecular building blocks. Anabolic reactions do not happen spontaneously; they require an input of energy, and they acquire that energy directly from the energy released during catabolic reactions. A classic textbook example is protein turnover: when your digestive system and tissues break down whole dietary protein into individual amino acids, that is a catabolic process. Conversely, when your skeletal muscle cells take those individual amino acids and synthesize new structural contractile proteins like actin and myosin, that is an anabolic process."
+      "transcript": "Welcome, everyone. Today we begin Chapter 3 by establishing the essential terminology of bioenergetics. When we work with athletes and exercise enthusiasts, our training prescriptions depend entirely on how the body manages energy. Bioenergetics is formally defined as the flow of energy within a biological system. Specifically, it concerns how the body takes the chemical energy stored in the molecular bonds of dietary macronutrients—carbohydrates, fats, and proteins—and converts it into biologically usable forms of energy. Notice that our muscles cannot directly use a molecule of glucose or a fatty acid to pull on an actin filament; the chemical energy locked inside those food molecules must first be broken down and transferred into a universal biological currency. That energy transfer is what enables our tissues to perform mechanical movement and biological work. As we move forward, we'll examine the chemical pathways that govern this energy conversion."
     },
     {
       "heading": "Exergonic and Endergonic Chemical Reactions",

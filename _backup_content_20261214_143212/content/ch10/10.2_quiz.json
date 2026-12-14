@@ -1,0 +1,799 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Approximately what percentage of daily energy expenditure is accounted for by basal metabolic rate (BMR)?",
+        "opts": [
+          "10% to 15%",
+          "20% to 30%",
+          "65% to 70%",
+          "70% to 80%"
+        ],
+        "correct": 2,
+        "rationale": "BMR is the largest contributor to total daily energy expenditure, accounting for approximately 65% to 70% of daily energy expenditure (10% to 15% is the thermic effect of food, 20% to 30% is typical physical activity, and 70% to 80% is the RMR variance explained by fat-free mass)."
+      },
+      {
+        "id": 2,
+        "q": "Why is resting metabolic rate (RMR) typically 10% to 20% higher than basal metabolic rate (BMR)?",
+        "opts": [
+          "RMR includes maximal exercise oxygen consumption",
+          "RMR does not require an overnight fast and reflects recent food intake or earlier physical activity",
+          "RMR is measured only during deep sleep rather than supine wakefulness",
+          "RMR excludes gastrointestinal and renal energy costs"
+        ],
+        "correct": 1,
+        "rationale": "BMR requires a 12- to 14-hour overnight fast while resting supine, motionless, and awake, whereas RMR does not require an overnight fast and runs 10% to 20% higher due to recent food intake or physical activity completed earlier in the day."
+      },
+      {
+        "id": 3,
+        "q": "Approximately how much of the inter-individual difference in RMR is explained by fat-free mass?",
+        "opts": [
+          "10% to 20%",
+          "20% to 30%",
+          "50% to 60%",
+          "70% to 80%"
+        ],
+        "correct": 3,
+        "rationale": "Fat-free mass explains approximately 70% to 80% of the difference in RMR among individuals, alongside age, nutrition status, genetics, and endocrine function."
+      },
+      {
+        "id": 4,
+        "q": "Which combination of athlete and sport typically produces the HIGHEST physical activity energy cost?",
+        "opts": [
+          "Small athlete in a skill sport",
+          "Small athlete in a power sport",
+          "Large athlete performing aerobic activities for long periods",
+          "Moderate-sized athlete in a brief sprint event"
+        ],
+        "correct": 2,
+        "rationale": "The highest physical activity energy costs are seen in aerobic activities performed by large athletes for long periods of time, whereas the lowest are associated with skill and power sports performed by smaller athletes."
+      },
+      {
+        "id": 5,
+        "q": "Why is the Cunningham equation more applicable to athletes than the Harris-Benedict equation?",
+        "opts": [
+          "It omits age and sex entirely",
+          "It incorporates fat-free mass (lean body mass)",
+          "It multiplies MET values directly by waist circumference",
+          "It requires a 3-day food diary before calculation"
+        ],
+        "correct": 1,
+        "rationale": "Harris-Benedict uses sex, body weight, height, and age without accounting for muscle mass, whereas the Cunningham equation (RMR = 550 + 22(LBM)) includes fat-free mass."
+      },
+      {
+        "id": 6,
+        "q": "Using the Cunningham equation, what is the estimated RMR of an athlete with 70 kg of lean body mass (LBM)?",
+        "opts": [
+          "1,540 kcal",
+          "1,890 kcal",
+          "2,090 kcal",
+          "2,420 kcal"
+        ],
+        "correct": 2,
+        "rationale": "Substituting LBM = 70 kg into RMR = 550 + 22(LBM) yields 550 + 22(70) = 550 + 1,540 = 2,090 kcal."
+      },
+      {
+        "id": 7,
+        "q": "What is the primary pitfall of estimating daily energy requirements from a 3-day dietary intake record during weight stability?",
+        "opts": [
+          "It cannot be used with metric units",
+          "Recording food intake alters normal eating habits and people do not always record accurately",
+          "It requires 12 to 14 hours of supine fasting before each meal",
+          "It only measures the thermic effect of food"
+        ],
+        "correct": 1,
+        "rationale": "Recording food intake usually alters normal eating habits and people do not always accurately record their food intake, despite requiring at least three consecutive representative days."
+      },
+      {
+        "id": 8,
+        "q": "According to Table 10.4, what are the estimated daily calorie needs in kcal/kg for a male and female athlete at a HEAVY activity level?",
+        "opts": [
+          "Male: 38 kcal/kg; Female: 35 kcal/kg",
+          "Male: 41 kcal/kg; Female: 37 kcal/kg",
+          "Male: 50 kcal/kg; Female: 44 kcal/kg",
+          "Male: 23 kcal/kg; Female: 20 kcal/kg"
+        ],
+        "correct": 2,
+        "rationale": "Table 10.4 lists heavy activity needs as 50 kcal/kg (23 kcal/lb) for males and 44 kcal/kg (20 kcal/lb) for females."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which physiological functions are sustained by basal metabolic rate (BMR)? (Select all that apply)",
+        "opts": [
+          "Respiration",
+          "Blood circulation",
+          "Gastrointestinal and renal processing",
+          "High-intensity interval sprinting"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "BMR measures the calories required for normal body functions such as respiration, blood circulation, and gastrointestinal and renal processing, whereas exercise belongs to physical activity expenditure."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe the thermic effect of food (diet-induced thermogenesis)? (Select all that apply)",
+        "opts": [
+          "It accounts for approximately 10% to 15% of total calories burned each day",
+          "It represents the increase in energy expenditure above RMR for several hours after a meal",
+          "It includes the energy cost of digestion, absorption, metabolism, and storage of food",
+          "It accounts for 65% to 70% of daily energy expenditure"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The thermic effect of food accounts for 10% to 15% of daily calories burned and reflects post-meal digestion, absorption, metabolism, and storage above RMR; 65% to 70% corresponds to BMR."
+      },
+      {
+        "id": 3,
+        "q": "Which factors influence an athlete's daily calorie needs and BMR/RMR? (Select all that apply)",
+        "opts": [
+          "Fat-free mass and body composition",
+          "Endocrine functioning (e.g., hypo- or hyperthyroidism)",
+          "Genetics, age, and nutrition status",
+          "Growth and development in children and adolescents"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four factors—fat-free mass/body composition, endocrine functioning, genetics/age/nutrition status, and growth and development in youth—influence daily calorie needs and BMR/RMR."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about Harris-Benedict, Cunningham, and METs are correct? (Select all that apply)",
+        "opts": [
+          "Harris-Benedict multiplies predicted RMR by an activity factor from 1.2 (sedentary) to 1.9 (heavy activity)",
+          "Harris-Benedict does not account for how muscle mass affects RMR",
+          "One MET is the energy equivalent of sitting quietly",
+          "The Cunningham equation ignores lean body mass"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Harris-Benedict uses activity factors of 1.2 to 1.9 and omits muscle mass, and 1 MET equals sitting quietly; Cunningham explicitly includes lean body mass (LBM)."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Although 'calorie' is the common term used in daily practice, the technical term for dietary energy is kilocalorie.",
+        "ans": true,
+        "feedback": "True. The textbook notes that while calorie is the common term, the technical term is kilocalorie."
+      },
+      {
+        "id": 2,
+        "q": "Basal metabolic rate (BMR) is measured immediately after a large meal while the subject is standing.",
+        "ans": false,
+        "feedback": "False. BMR is measured after a 12- to 14-hour overnight fast with the subject resting supine and motionless, but awake."
+      },
+      {
+        "id": 3,
+        "q": "Physical activity is the most variable component of daily energy expenditure among individuals, typically accounting for 20% to 30% in nonathletes and considerably more in athletes.",
+        "ans": true,
+        "feedback": "True. Physical activity is the second-largest and most variable component, typically representing 20% to 30% of total expenditure and higher in athletes."
+      },
+      {
+        "id": 4,
+        "q": "According to Table 10.4, a moderately active female athlete requires an estimated 41 kcal/kg/day.",
+        "ans": false,
+        "feedback": "False. Table 10.4 lists 41 kcal/kg for moderately active males and 37 kcal/kg (17 kcal/lb) for moderately active females."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "**Basal metabolic rate (BMR)** accounts for approximately 65% to 70% of daily energy expenditure, whereas **resting metabolic rate (RMR)** is 10% to 20% higher because no overnight fast is required.",
+        "targets": [
+          "Basal metabolic rate (BMR)",
+          "resting metabolic rate (RMR)"
+        ],
+        "optionsBank": [
+          "Basal metabolic rate (BMR)",
+          "resting metabolic rate (RMR)",
+          "thermic effect of food",
+          "metabolic equivalent (MET)",
+          "Cunningham equation"
+        ],
+        "hint": "Compare the fasted supine baseline to the unfasted resting measurement."
+      },
+      {
+        "id": 2,
+        "statement": "The **Cunningham equation** estimates RMR as $550 + 22(\\text{LBM})$ because **fat-free mass** explains 70% to 80% of inter-individual RMR differences.",
+        "targets": [
+          "Cunningham equation",
+          "fat-free mass"
+        ],
+        "optionsBank": [
+          "Cunningham equation",
+          "fat-free mass",
+          "Harris-Benedict equation",
+          "adipose tissue",
+          "thermic effect of food"
+        ],
+        "hint": "This athlete-specific formula incorporates lean tissue mass."
+      },
+      {
+        "id": 3,
+        "statement": "The **thermic effect of food** (diet-induced thermogenesis) accounts for 10% to 15% of daily calories burned, while **metabolic equivalents (MET values)** express activity intensity relative to sitting quietly.",
+        "targets": [
+          "thermic effect of food",
+          "metabolic equivalents (MET values)"
+        ],
+        "optionsBank": [
+          "thermic effect of food",
+          "metabolic equivalents (MET values)",
+          "basal metabolic rate",
+          "body mass index",
+          "activity factor"
+        ],
+        "hint": "One measures post-meal digestion/storage cost; the other scales exercise intensity."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A muscular 85 kg collegiate linebacker (with 72 kg LBM) wants to estimate his daily calorie needs. Explain why you would choose the Cunningham equation over Harris-Benedict, calculate his RMR, and describe how you would estimate total daily expenditure.",
+        "model": "The Cunningham equation is preferred over Harris-Benedict because Harris-Benedict relies on sex, body weight, height, and age without accounting for muscle mass, whereas fat-free mass explains 70% to 80% of RMR differences among individuals. Using RMR = 550 + 22(LBM) with 72 kg LBM gives 550 + 22(72) = 550 + 1,584 = 2,134 kcal/day. To estimate total daily energy expenditure, multiply this RMR by an appropriate activity factor (e.g., up to 1.9 for heavy physical activity) or add activity-specific MET values.",
+        "criteria": [
+          "Explains that Harris-Benedict ignores muscle mass while fat-free mass explains 70%–80% of RMR variance",
+          "Correctly calculates Cunningham RMR = 550 + 22(72) = 2,134 kcal",
+          "Describes multiplying by an activity factor (1.2–1.9) or applying MET values for total daily expenditure"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Compare the three components of total daily energy expenditure (BMR/RMR, physical activity, and thermic effect of food) in terms of their typical percentage contributions and key physiological determinants.",
+        "model": "Basal metabolic rate (BMR) is the largest component at 65% to 70% of daily expenditure, sustaining respiration, circulation, and GI/renal processing; RMR is 10% to 20% higher due to recent food or activity and is driven largely by fat-free mass (70%–80% of variance), age, genetics, nutrition status, and thyroid function. Physical activity is the second-largest and most variable component at 20% to 30% (and higher in athletes), scaling with training frequency, intensity, duration, and nontraining activity. The thermic effect of food contributes 10% to 15% of daily calories burned for digestion, absorption, metabolism, and storage.",
+        "criteria": [
+          "Identifies BMR (65%–70%) and RMR (+10%–20%) along with fat-free mass as primary determinant",
+          "Identifies physical activity (20%–30% typical, higher in athletes) as most variable",
+          "Identifies thermic effect of food (10%–15%) as post-meal digestion/absorption/storage cost"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When should athletes schedule dietary weight-gain interventions, and what daily calorie surplus is recommended as a starting guideline?",
+        "opts": [
+          "In-season; ~1,500 additional kcal/day",
+          "Off-season; ~500 additional kcal/day",
+          "Precompetition week; ~250 additional kcal/day",
+          "Postseason active rest; ~1,000 additional kcal/day"
+        ],
+        "correct": 1,
+        "rationale": "Athletes should use the off-season (free from competition pressures) to focus on weight gain, starting with approximately 500 additional calories per day to avoid excessive fat gain."
+      },
+      {
+        "id": 2,
+        "q": "In the 8-week randomized metabolic ward overfeeding study, what percentage of excess calories was stored as lean body mass versus body fat in the normal/high-protein (15%/25%) vs. low-protein (5%) groups?",
+        "opts": [
+          "Normal/high protein: ~45% as LBM; Low protein: 95% as body fat",
+          "Normal/high protein: ~95% as LBM; Low protein: 45% as body fat",
+          "Normal/high protein: ~25% as LBM; Low protein: 50% as body fat",
+          "Both groups stored 75% of excess calories as lean body mass"
+        ],
+        "correct": 0,
+        "rationale": "Subjects overfed normal (15%) or high (25%) protein diets stored approximately 45% of excess calories as lean body mass, whereas those on the low-protein (5%) diet stored 95% of excess calories as body fat."
+      },
+      {
+        "id": 3,
+        "q": "What daily protein intake is recommended for athletes seeking to maximize lean body mass gains during a weight-gain phase?",
+        "opts": [
+          "0.8 to 1.0 g/kg/day",
+          "1.0 to 1.2 g/kg/day",
+          "1.5 to 2.0 g/kg/day",
+          "2.8 to 3.5 g/kg/day"
+        ],
+        "correct": 2,
+        "rationale": "To maximize gains in lean body mass during weight gain, athletes should consume 1.5 to 2.0 g of protein per kilogram body weight per day alongside ~500 additional kcal/day."
+      },
+      {
+        "id": 4,
+        "q": "In the 21-athlete weight-gain study, what was the effect of regular nutrition counseling versus ad libitum eating?",
+        "opts": [
+          "Counseling only improved fat mass during the 8- to 12-week phase",
+          "Counseled athletes gained more total and lean body mass during the intervention and still benefited at 12 months",
+          "Ad libitum athletes gained more lean mass due to lower protein satiety",
+          "There was no difference between groups at 12 months"
+        ],
+        "correct": 1,
+        "rationale": "Athletes receiving nutrition counseling achieved greater total and lean body mass gains during the 8- to 12-week intervention and continued to benefit after 12 months."
+      },
+      {
+        "id": 5,
+        "q": "Which two factors are the strongest predictors of successful weight loss across low-carbohydrate and low-fat diets?",
+        "opts": [
+          "Glycemic index and meal timing",
+          "Total calorie intake and dietary adherence",
+          "Ketone concentration and fasting duration",
+          "Fat-to-fiber ratio and supplement use"
+        ],
+        "correct": 1,
+        "rationale": "Research shows no difference in weight loss between low-carbohydrate and low-fat diets at matched deficits; total calorie intake and dietary adherence are the two most important predictors of success."
+      },
+      {
+        "id": 6,
+        "q": "To preserve muscle mass and lose body fat during a moderate ~500 kcal/day energy deficit, how much protein should an athlete consume?",
+        "opts": [
+          "0.8 to 1.0 g/kg body weight/day",
+          "1.2 to 1.4 g/kg body weight/day",
+          "1.8 to 2.7 g/kg body weight/day (~2.3 to 3.1 g/kg FFM/day)",
+          "3.5 to 4.2 g/kg body weight/day"
+        ],
+        "correct": 2,
+        "rationale": "Dieting athletes aiming to maintain muscle and lose fat should consume 1.8 to 2.7 g protein/kg body weight/day (or ~2.3 to 3.1 g/kg fat-free mass/day) with a moderate ~500 kcal/day deficit."
+      },
+      {
+        "id": 7,
+        "q": "Why do low-carbohydrate diets produce rapid initial weight loss that quickly rebounds when carbohydrates are reintroduced?",
+        "opts": [
+          "Glycogen is stored with 3 to 4 parts water, so depleting glycogen rapidly drops water weight",
+          "Carbohydrate restriction immediately destroys adipose tissue cells",
+          "Protein is converted into urine within 24 hours",
+          "Insulin resistance permanently doubles basal metabolic rate"
+        ],
+        "correct": 0,
+        "rationale": "Significantly reducing carbohydrates depletes glycogen stores (which hold 3 to 4 parts water), causing rapid water weight loss that rebounds once carbohydrates are reintroduced."
+      },
+      {
+        "id": 8,
+        "q": "For which populations is a low-carbohydrate diet particularly effective, despite being potentially detrimental for competitive athletes near competition?",
+        "opts": [
+          "Endurance athletes during marathon carbohydrate loading",
+          "Individuals with insulin resistance, type 2 diabetes, or overweight and obesity",
+          "Adolescent gymnasts in the week before nationals",
+          "Cross-country skiers during a 3-day stage race"
+        ],
+        "correct": 1,
+        "rationale": "Although cutting carbohydrates can impair competitive athletes during precompetition and competition phases, it is very effective for individuals with insulin resistance, type 2 diabetes, and overweight/obesity."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which strategies help an athlete achieve a controlled ~500 kcal/day surplus for lean weight gain? (Select all that apply)",
+        "opts": [
+          "Eating larger portion sizes",
+          "Increasing meal frequency",
+          "Choosing calorie-dense foods",
+          "Considering creatine monohydrate supplementation"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four strategies—larger portions, higher meal frequency, calorie-dense foods, and creatine monohydrate supplementation—support safe, effective lean body weight gain."
+      },
+      {
+        "id": 2,
+        "q": "Which mechanisms explain why higher protein intake supports long-term weight (fat) loss? (Select all that apply)",
+        "opts": [
+          "Protein increases satiety in a dose-dependent manner",
+          "Protein elevates the thermic effect of feeding compared with carbohydrate or fat",
+          "Protein spares metabolically active lean muscle tissue during caloric restriction",
+          "Protein completely eliminates the need for a calorie deficit"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Higher protein boosts dose-dependent satiety, raises the thermic effect of feeding, and spares lean muscle tissue; however, a calorie deficit is still required for weight loss."
+      },
+      {
+        "id": 3,
+        "q": "Which factors should be considered when designing a sustainable, individualized fat-loss diet? (Select all that apply)",
+        "opts": [
+          "Lifestyle habits and food preferences",
+          "Medical history (e.g., diabetes, insulin resistance)",
+          "Diet history and ongoing behavior therapy/support",
+          "Forcing every athlete onto a single standardized low-fat meal plan"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "There is no single ideal diet; sustainable plans must be individualized to lifestyle, medical history, diet history, food preferences, and ongoing behavior therapy."
+      },
+      {
+        "id": 4,
+        "q": "Which statements about protein overfeeding during weight gain are supported by the text? (Select all that apply)",
+        "opts": [
+          "High protein's strong satiety can make eating a calorie surplus challenging",
+          "Protein's increased thermic effect of feeding burns more calories during digestion",
+          "When sustained, normal/high protein directs ~45% of excess calories to lean mass rather than 95% to fat",
+          "Low-protein (5%) overfeeding stores nearly all excess calories as lean muscle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "High protein raises satiety and thermic effect, making surpluses harder to eat, yet directs ~45% of excess calories to LBM; low-protein (5%) overfeeding stores 95% of excess calories as body fat."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Clinical trials show that low-carbohydrate diets consistently produce greater long-term fat loss than low-fat diets even when total calorie intake is identical.",
+        "ans": false,
+        "feedback": "False. Studies show no difference in weight loss between low-carbohydrate and low-fat diets when calorie deficits are matched; total calories and adherence drive success."
+      },
+      {
+        "id": 2,
+        "q": "Because muscle protein synthesis is energy-expensive, caloric restriction during dieting can decrease muscle protein synthesis and cause lean tissue loss.",
+        "ans": true,
+        "feedback": "True. Dieting can decrease muscle protein synthesis and cause muscle loss unless protein intake is elevated (1.8 to 2.7 g/kg/day) alongside a moderate ~500 kcal/day deficit."
+      },
+      {
+        "id": 3,
+        "q": "Creatine monohydrate is a supplement that safely and effectively increases lean body weight in athletes pursuing weight gain.",
+        "ans": true,
+        "feedback": "True. The textbook recommends considering creatine monohydrate alongside dietary changes to safely and effectively increase lean body weight."
+      },
+      {
+        "id": 4,
+        "q": "Cutting carbohydrates is an ideal precompetition and competition strategy for all competitive athletes.",
+        "ans": false,
+        "feedback": "False. Cutting carbohydrates may be detrimental for many competitive athletes, particularly during precompetition and competition phases."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "During off-season weight gain, adding ~500 kcal/day with 1.5 to 2.0 g/kg/day of protein and **creatine monohydrate** supports **lean body mass** accretion.",
+        "targets": [
+          "creatine monohydrate",
+          "lean body mass"
+        ],
+        "optionsBank": [
+          "creatine monohydrate",
+          "lean body mass",
+          "diuretics",
+          "adipose tissue",
+          "water weight"
+        ],
+        "hint": "Pair a safe ergogenic supplement with the desired tissue outcome."
+      },
+      {
+        "id": 2,
+        "statement": "Across dieting protocols, **total calorie intake** and **dietary adherence** are the two most important predictors of successful weight loss.",
+        "targets": [
+          "total calorie intake",
+          "dietary adherence"
+        ],
+        "optionsBank": [
+          "total calorie intake",
+          "dietary adherence",
+          "glycemic index",
+          "fasting duration",
+          "water intake"
+        ],
+        "hint": "Energy balance and consistency over time outweigh specific macro ratios."
+      },
+      {
+        "id": 3,
+        "statement": "Low-carbohydrate diets cause rapid initial water loss by depleting **glycogen** (stored with 3 to 4 parts water), and are particularly effective for **insulin resistance** and type 2 diabetes.",
+        "targets": [
+          "glycogen",
+          "insulin resistance"
+        ],
+        "optionsBank": [
+          "glycogen",
+          "insulin resistance",
+          "creatine",
+          "hypothyroidism",
+          "hyperthermia"
+        ],
+        "hint": "One is the hydrated carbohydrate store; the other is impaired glucose uptake."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate wrestler wants to drop 10 lb of body fat over the off-season without losing strength or lean muscle. Outline an evidence-based fat-loss plan including calorie deficit, protein targets, and adherence principles.",
+        "model": "Recommend a moderate energy deficit of approximately 500 kcal/day rather than severe restriction. To preserve lean muscle mass despite the energy-expensive nature of muscle protein synthesis, prescribe 1.8 to 2.7 g of protein per kilogram body weight per day (or ~2.3 to 3.1 g/kg fat-free mass/day). Because total calorie intake and dietary adherence predict success more than a specific low-fat or low-carb label, tailor the diet to the wrestler's lifestyle, medical history, and food preferences, supported by ongoing behavior therapy.",
+        "criteria": [
+          "Specifies a moderate ~500 kcal/day energy deficit",
+          "Prescribes 1.8–2.7 g/kg/day protein (or 2.3–3.1 g/kg FFM) to spare lean mass",
+          "Emphasizes dietary adherence, individualization, and ongoing behavior support"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why a low-protein overfeeding diet fails to maximize lean mass gains during an off-season bulking phase, citing findings from the 8-week metabolic ward study.",
+        "model": "In the 8-week randomized metabolic ward overfeeding study, adults fed normal (15%) or high (25%) protein diets stored approximately 45% of excess calories as lean body mass, whereas subjects on a low-protein (5%) diet stored 95% of excess calories as body fat. Thus, although high protein increases satiety and the thermic effect of feeding (making a surplus harder to eat), consuming 1.5 to 2.0 g/kg/day of protein is essential so surplus calories build lean tissue rather than body fat.",
+        "criteria": [
+          "Cites 45% excess calories stored as LBM on 15%–25% protein vs. 95% stored as fat on 5% protein",
+          "Notes protein's satiety and thermic effect challenges during overfeeding",
+          "States the athletic weight-gain target of 1.5–2.0 g/kg/day protein"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What BMI ranges define overweight and obesity in adults, and what are their U.S. prevalence rates reported in the textbook?",
+        "opts": [
+          "Overweight: 22.0–24.9 kg/m²; Obesity: >=25.0 kg/m² (20% adults, 10% children)",
+          "Overweight: 25.0–29.9 kg/m²; Obesity: >=30.0 kg/m² (34.9% adults, 17% children)",
+          "Overweight: 27.0–31.9 kg/m²; Obesity: >=32.0 kg/m² (45% adults, 25% children)",
+          "Overweight: 25.0–34.9 kg/m²; Obesity: >=35.0 kg/m² (34.9% adults, 17% children)"
+        ],
+        "correct": 1,
+        "rationale": "Overweight is defined as a BMI of 25 to 29.9 kg/m² and obesity as >=30 kg/m², affecting 34.9% of adults and 17% of children in the United States."
+      },
+      {
+        "id": 2,
+        "q": "What is the recommended initial weight-loss goal for overweight and obese individuals?",
+        "opts": [
+          "5% of initial weight within 4 weeks",
+          "10% of initial weight within 6 months",
+          "20% of initial weight within 3 months",
+          "25% of initial weight within 12 months"
+        ],
+        "correct": 1,
+        "rationale": "The initial goal for weight loss in overweight and obese individuals should be 10% of initial body weight within six months."
+      },
+      {
+        "id": 3,
+        "q": "Why does BMI frequently overestimate body fat in muscular athletes?",
+        "opts": [
+          "BMI multiplies weight by 703 twice in imperial calculations",
+          "BMI measures excess weight rather than excess body fat and cannot distinguish muscle or bone from fat",
+          "Muscular athletes have lower bone mineral density",
+          "BMI uses waist circumference instead of height"
+        ],
+        "correct": 1,
+        "rationale": "BMI is a measure of excess weight rather than excess body fat because it cannot distinguish between fat and muscle or bone mass, so it overestimates body fat in muscular athletes and underestimates it in older or muscle-depleted individuals."
+      },
+      {
+        "id": 4,
+        "q": "At what waist circumference thresholds do men and women have an increased relative risk for disease?",
+        "opts": [
+          "Men >35 in. (>88 cm); Women >30 in. (>76 cm)",
+          "Men >40 in. (>102 cm); Women >35 in. (>88 cm)",
+          "Men >42 in. (>107 cm); Women >38 in. (>96 cm)",
+          "Men >38 in. (>96 cm); Women >32 in. (>81 cm)"
+        ],
+        "correct": 1,
+        "rationale": "Men have an increased relative risk for disease at a waist circumference >40 inches (>102 cm), and women at >35 inches (>88 cm)."
+      },
+      {
+        "id": 5,
+        "q": "According to Table 10.7, which BMI-for-age percentile range classifies a child as overweight (but not obese)?",
+        "opts": [
+          "Less than 5th percentile",
+          "5th percentile to less than 85th percentile",
+          "85th percentile to less than 95th percentile",
+          "Equal to or greater than the 95th percentile"
+        ],
+        "correct": 2,
+        "rationale": "In Table 10.7, <5th is underweight, 5th to <85th is healthy weight, 85th to <95th is overweight, and >=95th percentile is obese."
+      },
+      {
+        "id": 6,
+        "q": "Which body composition assessment methods should strength and conditioning professionals use instead of BMI for muscular athletes?",
+        "opts": [
+          "Waist-to-height ratio only",
+          "Skinfolds or dual-energy X-ray absorptiometry (DEXA)",
+          "Urine specific gravity (USG)",
+          "Harris-Benedict prediction"
+        ],
+        "correct": 1,
+        "rationale": "Strength and conditioning professionals should use more accurate measures such as skinfolds or dual-energy X-ray absorptiometry (DEXA) in muscular athletes."
+      },
+      {
+        "id": 7,
+        "q": "Why do obese athletes mandated by a physician to lose weight pose a special challenge?",
+        "opts": [
+          "Their basal metabolic rate cannot be measured",
+          "The goal is dictated by an external source rather than internalized, often requiring support from a mental health professional or RD",
+          "They are exempt from all cardiovascular risk factors",
+          "They cannot use DEXA or skinfold measurements"
+        ],
+        "correct": 1,
+        "rationale": "Externally mandated weight loss lacks internalized motivation; these athletes also require screening for comorbidities, depression, and binge-eating disorder, and may need a mental health professional or registered dietitian."
+      },
+      {
+        "id": 8,
+        "q": "Which organ failure is specifically linked to diuretic abuse during rapid weight loss?",
+        "opts": [
+          "Liver failure",
+          "Kidney failure",
+          "Pancreatic failure",
+          "Splenic rupture"
+        ],
+        "correct": 1,
+        "rationale": "Rapid weight loss side effects include dehydration, heat illness, electrolyte imbalances, reduced plasma/blood volume, low blood pressure, and kidney failure specifically associated with diuretic abuse, as well as fainting and death."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which morbidity risks are increased by overweight and obesity? (Select all that apply)",
+        "opts": [
+          "Hypertension, dyslipidemia, coronary heart disease, and stroke",
+          "Type 2 diabetes, sleep apnea, and osteoarthritis",
+          "Endometrial, breast, prostate, and colon cancers",
+          "Gallbladder disease and respiratory problems"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All listed conditions—cardiovascular disease, metabolic/musculoskeletal disorders, respiratory/gallbladder issues, and multiple cancers—have increased morbidity with overweight and obesity."
+      },
+      {
+        "id": 2,
+        "q": "Which potentially dangerous techniques are used by athletes attempting rapid weight loss? (Select all that apply)",
+        "opts": [
+          "Fasting and fad diets",
+          "Voluntary dehydration (diuretics, saunas, water/salt manipulation, multiple clothing layers)",
+          "Excessive spitting, self-induced vomiting, and laxative abuse",
+          "Inappropriate or excessive use of thermogenic aids"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four categories represent dangerous rapid weight loss techniques highlighted in Section 10.2."
+      },
+      {
+        "id": 3,
+        "q": "What actions should a strength and conditioning professional take when recognizing signs of rapid weight loss in an athlete? (Select all that apply)",
+        "opts": [
+          "Refer the athlete to an appropriate professional (MD or RD) and communicate concerns to coaching staff",
+          "Document the steps taken to assist the athlete for good record keeping and liability protection",
+          "Work with an MD or RD to set appropriate weight goals considering body composition, dieting, medical, and eating disorder history",
+          "Encourage sauna suits to accelerate the final 2 kg cut"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "S&C professionals must recognize symptoms, refer to MD/RD, alert coaches, document actions for liability, and help set safe goals (or reconsider weight class)—never encourage voluntary dehydration."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately reflect BMI and Table 10.5 obesity classifications? (Select all that apply)",
+        "opts": [
+          "BMI should be used as an initial screening tool rather than a diagnostic tool",
+          "Obesity Class I spans BMI 30.0 to 34.9 kg/m²",
+          "Extreme obesity (Class III) is defined as BMI >=40 kg/m²",
+          "In Table 10.5, exceeding the waist circumference cutoff raises disease risk from 'Increased' to 'High' in the Overweight category"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four statements accurately reflect BMI screening guidelines and Table 10.5 classifications."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Body mass index (BMI) is a diagnostic tool that directly measures percentage body fat.",
+        "ans": false,
+        "feedback": "False. BMI measures excess weight rather than excess body fat and should be used only as an initial screening tool, never as a diagnostic tool."
+      },
+      {
+        "id": 2,
+        "q": "In older adults or individuals who have lost muscle mass, BMI can underestimate actual body fat.",
+        "ans": true,
+        "feedback": "True. Because BMI cannot distinguish muscle from fat, it overestimates body fat in muscular athletes and underestimates body fat in older persons or those who have lost muscle."
+      },
+      {
+        "id": 3,
+        "q": "For children, BMI uses a completely different mathematical formula than the adult weight/height² calculation.",
+        "ans": false,
+        "feedback": "False. The same calculation is used for children, but interpretations use age- and sex-specific percentiles (Table 10.7)."
+      },
+      {
+        "id": 4,
+        "q": "Rapid weight loss can cause decreased plasma and blood volume, low blood pressure, electrolyte imbalances, hyperthermia, and even death in extreme cases.",
+        "ans": true,
+        "feedback": "True. Rapid weight loss carries severe physiological risks including reduced plasma/blood volume, hypotension, electrolyte imbalances, hyperthermia, kidney failure, fainting, and death."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Overweight is defined as a **body mass index (BMI)** of 25.0 to 29.9 kg/m², while **obesity** is defined as a BMI of 30 kg/m² or greater.",
+        "targets": [
+          "body mass index (BMI)",
+          "obesity"
+        ],
+        "optionsBank": [
+          "body mass index (BMI)",
+          "obesity",
+          "waist circumference",
+          "overweight",
+          "underweight"
+        ],
+        "hint": "Use the standard screening metric and the >=30 kg/m² classification."
+      },
+      {
+        "id": 2,
+        "statement": "Because BMI overestimates fat in muscular athletes, S&C professionals should use skinfolds or **dual-energy X-ray absorptiometry (DEXA)** alongside **waist circumference** cutoffs (>40 in. men, >35 in. women).",
+        "targets": [
+          "dual-energy X-ray absorptiometry (DEXA)",
+          "waist circumference"
+        ],
+        "optionsBank": [
+          "dual-energy X-ray absorptiometry (DEXA)",
+          "waist circumference",
+          "urine specific gravity",
+          "Harris-Benedict",
+          "creatine monohydrate"
+        ],
+        "hint": "One is an imaging body composition method; the other measures central adiposity."
+      },
+      {
+        "id": 3,
+        "statement": "**Rapid weight loss** via **voluntary dehydration** (diuretics, saunas, water/salt manipulation) risks lean mass loss, electrolyte imbalances, kidney failure, and death.",
+        "targets": [
+          "Rapid weight loss",
+          "voluntary dehydration"
+        ],
+        "optionsBank": [
+          "Rapid weight loss",
+          "voluntary dehydration",
+          "carbohydrate loading",
+          "dietary adherence",
+          "thermic effect"
+        ],
+        "hint": "Identify the acute weight-cutting practice and its fluid-depleting mechanism."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A 210-lb (95.3 kg), 5'10\" (1.78 m) collegiate running back has a BMI of 30.1 kg/m² and a 32-inch waist circumference. Explain why his BMI classification is misleading and how you should properly assess his body composition and health risk.",
+        "model": "His BMI of 30.1 kg/m² places him in Obesity Class I, yet BMI measures excess weight rather than excess body fat and cannot distinguish muscle or bone mass from fat—so it frequently overestimates body fat in muscular athletes. Moreover, BMI is only an initial screening tool, not a diagnostic tool, and his 32-inch waist circumference is well below the >40-inch (102 cm) male risk cutoff. To properly assess body composition, use skinfolds or dual-energy X-ray absorptiometry (DEXA), and evaluate overall health alongside blood pressure, lipids, blood glucose, and lifestyle factors.",
+        "criteria": [
+          "Explains that BMI measures excess weight, not fat, and overestimates body fat in muscular athletes",
+          "Notes BMI is a screening tool only and cites his 32-inch waist being below the >40 in. (102 cm) male cutoff",
+          "Recommends skinfolds or DEXA plus broader cardiovascular/metabolic risk screening"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "You notice a collegiate wrestler wearing multiple layers in a sauna, spitting excessively, and abusing laxatives two days before weigh-ins. Detail the physiological dangers of rapid weight loss and your exact professional responsibilities.",
+        "model": "These rapid weight loss practices risk lean body mass loss, severe dehydration, heat illness, hyperthermia, muscle cramping, dizziness, suppressed immunity, hormone imbalances, reduced muscle strength, decreased plasma and blood volume, low blood pressure, electrolyte imbalances, kidney failure (if diuretics are used), fainting, and death. As the strength and conditioning professional, I must recognize these signs, immediately refer the athlete to a medical doctor or registered dietitian, communicate concerns to the coaching staff, document all steps taken to assist the athlete for record keeping and liability protection, and collaborate with the MD/RD to set safe weight goals or reconsider the athlete's weight class.",
+        "criteria": [
+          "Identifies major physiological dangers (dehydration, hyperthermia, reduced plasma volume/BP, electrolyte imbalance, kidney failure, death)",
+          "Describes referring to an MD or RD and communicating with coaching staff",
+          "Includes documenting steps taken for liability protection and reconsidering weight class if needed"
+        ]
+      }
+    ]
+  }
+}
