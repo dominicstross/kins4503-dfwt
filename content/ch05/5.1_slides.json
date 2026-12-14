@@ -2,95 +2,143 @@
   "title": "5.1: 5.1 Neural Adaptations",
   "slides": [
     {
-      "image": "content/ch05/images/5.1/slide_01.png",
+      "heading": "Anaerobic Training Foundations & Adaptation Timeline",
+      "description": "",
+      "bullets": [
+        "Anaerobic training uses high-intensity, intermittent bouts requiring faster ATP regeneration than aerobic metabolism",
+        "Anaerobic alactic (phosphagen/creatine phosphate) system dominates sprints and plyometrics (<10 s) with 5–7 min rest",
+        "Anaerobic lactic (glycolytic) system dominates longer intervals with shorter 20–60 s rest periods under fatigue",
+        "Aerobic system supports recovery of energy stores during rest; most research spans 4 to 24 weeks of training"
+      ],
+      "image": "content/ch05/images/5.1/slide_01.webp",
       "alt": "Slide 1",
-      "heading": "Slide 1",
-      "description": "",
-      "bullets": []
+      "transcript": "Welcome to Chapter 5 on Adaptations to Anaerobic Training Programs, beginning with Section 5.1 on Neural Adaptations. Before diving into the nervous system, let's frame what anaerobic training actually demands. High-intensity, intermittent exercise requires adenosine triphosphate—ATP—to be regenerated faster than the aerobic system can supply it. To meet that demand, the body relies on two anaerobic pathways: the anaerobic alactic system, also called the phosphagen or creatine phosphate system, and the anaerobic lactic or glycolytic system. Sprints and plyometric drills lasting less than 10 seconds primarily stress the phosphagen system, using 5 to 7 minutes of rest to allow near-complete recovery. Longer anaerobic intervals lean on the glycolytic system with shorter 20- to 60-second rest intervals, training athletes to perform near-maximally under fatigue. Meanwhile, the aerobic system plays a vital supporting role by restoring energy stores between bouts. Across the early 1-to-4-week phase and the 4-to-24-week intermediate window, anaerobic training drives adaptations across the nervous, muscular, connective tissue, endocrine, and cardiovascular systems—starting first with the nervous system."
     },
     {
-      "image": "content/ch05/images/5.1/slide_02.png",
+      "heading": "Neural Adaptations & Augmented Neural Drive",
+      "description": "",
+      "bullets": [
+        "Anaerobic training drives adaptations from higher brain centers down to individual muscle fibers (Figure 5.1)",
+        "Augmented neural drive increases agonist recruitment, neuronal firing rates, and discharge synchronization",
+        "Long-term training reduces inhibitory mechanisms such as Golgi tendon organ (GTO) reflex inhibition",
+        "Neural adaptations typically occur before any structural changes in skeletal muscle become apparent"
+      ],
+      "image": "content/ch05/images/5.1/slide_02.webp",
       "alt": "Slide 2",
-      "heading": "Slide 2",
-      "description": "",
-      "bullets": []
+      "transcript": "Many anaerobic training modalities emphasize muscular speed and power, which depend heavily on optimal neural recruitment. Long-term anaerobic training elicits adaptations throughout the entire neuromuscular chain, beginning in the higher brain centers and extending down to individual muscle fibers, as illustrated in Figure 5.1. Maximizing muscular strength and power requires augmented neural drive. This increased drive stems from three primary mechanisms: greater recruitment of agonist muscles—the prime movers in an exercise—higher neuronal firing rates, and improved synchronization in the timing of neural discharge during high-intensity contractions. In addition, chronic training reduces protective inhibitory signals from proprioceptors like the Golgi tendon organs. Crucially, these neural adaptations occur before any measurable structural hypertrophy appears in skeletal muscle, explaining why beginners get significantly stronger in the first few weeks without gaining visible muscle mass. Next, let's trace where this neural drive originates in the central nervous system."
     },
     {
-      "image": "content/ch05/images/5.1/slide_03.png",
+      "heading": "Central Adaptations & Motor Cortex Drive",
+      "description": "",
+      "bullets": [
+        "Intent to produce maximal force or learn a new movement elevates primary motor cortex activity",
+        "Substantial neural changes occur in the spinal cord along descending corticospinal tracts",
+        "Anaerobic training elevates fast-twitch motor unit recruitment to support high force expression",
+        "Untrained individuals activate only ~71% of muscle tissue maximally, making electrical stimulation more effective"
+      ],
+      "image": "content/ch05/images/5.1/slide_03.webp",
       "alt": "Slide 3",
-      "heading": "Slide 3",
-      "description": "",
-      "bullets": []
+      "transcript": "Increased motor unit activation begins centrally in the higher brain centers. Simply intending to produce maximal muscular force and power—or learning a brand-new movement pattern—elevates activity in the primary motor cortex. Those central commands then travel down the spinal cord along the descending corticospinal tracts, where substantial neural adaptations also take place. With anaerobic training, the nervous system becomes much more capable of recruiting fast-twitch motor units to support high levels of force expression. Contrast that with untrained individuals or patients rehabilitating from injury: their ability to voluntarily recruit all available motor units, especially high-threshold fast-twitch units, is limited. In fact, research shows that untrained populations activate only about 71% of their muscle tissue during maximal voluntary efforts, which is why electrical stimulation can temporarily elicit greater gains than voluntary contractions in those groups. Now let's look closely at the motor unit itself and how recruitment is ordered."
     },
     {
-      "image": "content/ch05/images/5.1/slide_04.png",
+      "heading": "Motor Unit Recruitment & the Size Principle",
+      "description": "",
+      "bullets": [
+        "Motor units link an alpha motor neuron to <10 fibers (intricate muscles) or >100 fibers (large trunk/limb muscles)",
+        "Higher firing rates overlap action potentials before relaxation, summating into greater contractile strength",
+        "Size principle (Figure 5.2) recruits motor units sequentially from low- to high-threshold by twitch force",
+        "Synchronization coordinates multiple muscles in synergy and refines force timing; prior recruitment aids rerecruitment"
+      ],
+      "image": "content/ch05/images/5.1/slide_04.webp",
       "alt": "Slide 4",
-      "heading": "Slide 4",
-      "description": "",
-      "bullets": []
+      "transcript": "The functional unit of the neuromuscular system is the motor unit, consisting of an alpha motor neuron and all the muscle fibers it innervates—fewer than 10 fibers in small, intricate muscles, and over 100 fibers in large, powerful trunk and limb muscles. To produce maximal force, the nervous system combines three strategies: recruiting more motor units, increasing their firing rate so successive action potentials overlap and summate before the fiber relaxes, and synchronizing neural discharge to coordinate muscles working in synergy—though synchronization appears more critical to force timing than total force magnitude. Smaller muscles rely more on firing rate increases, whereas larger muscles depend more on recruiting additional units. Normally, recruitment follows the size principle shown in Figure 5.2: motor units are recruited in ascending order from low-threshold Type I units to high-threshold Type II units as force demands rise. Because heavy resistance training requires high force, it recruits virtually all fibers, driving hypertrophy across the muscle. Moreover, once a high-threshold motor unit has been recruited, less activation is needed to rerecruit it shortly afterward. Next, let's examine when the nervous system breaks this rule."
     },
     {
-      "image": "content/ch05/images/5.1/slide_05.png",
+      "heading": "Selective Recruitment & Hypertrophic Efficiency",
+      "description": "",
+      "bullets": [
+        "Selective recruitment inhibits low-threshold units to activate high-threshold fast-twitch units directly",
+        "Essential for ballistic movements (<0.4 s vertical jump takeoff), Olympic weightlifting, plyometrics, and agility",
+        "Muscle hypertrophy reduces the neural activation needed to lift a fixed absolute load",
+        "Ploutz et al. found 5% quadriceps hypertrophy reduced fiber activation for a set load, requiring progressive overload"
+      ],
+      "image": "content/ch05/images/5.1/slide_05.webp",
       "alt": "Slide 5",
-      "heading": "Slide 5",
-      "description": "",
-      "bullets": []
+      "transcript": "While the size principle governs most progressive force tasks, important exceptions exist. During ballistic contractions and rapid changes in force direction—such as Olympic weightlifting, plyometrics, sprinting, and agility drills—an athlete can inhibit lower-threshold slow-twitch units and directly activate higher-threshold fast-twitch motor units. This phenomenon is called selective recruitment. Consider a vertical jump: the transition from countermovement to takeoff often takes less than 0.4 seconds. There simply isn't enough time to recruit the entire slow-twitch pool first and still generate maximal angular velocity and power. Specific high-velocity training enhances this selective recruitment. At the same time, chronic hypertrophy alters recruitment efficiency. Ploutz and colleagues demonstrated that after 9 weeks of resistance training produced a 5% increase in quadriceps size, subjects needed to activate fewer muscle fibers to lift the same set load. That finding underscores why progressive overload is essential: as muscles grow, loads must increase to keep recruiting optimal amounts of tissue."
     },
     {
-      "image": "content/ch05/images/5.1/slide_06.png",
+      "heading": "Neuromuscular Junction & Reflex Potentiation",
+      "description": "",
+      "bullets": [
+        "Neuromuscular junction (NMJ) adapts in area, synapse dispersion, and nerve terminal branching with high-intensity training",
+        "Seven weeks of resistance training increases end-plate perimeter, area, and acetylcholine receptor dispersion",
+        "Myotatic (muscle spindle/stretch) reflex harnesses elastic tissue properties to boost force without extra energy",
+        "Resistance training increases reflex potentiation by 19% to 55%, with higher soleus potentiation in trained lifters"
+      ],
+      "image": "content/ch05/images/5.1/slide_06.webp",
       "alt": "Slide 6",
-      "heading": "Slide 6",
-      "description": "",
-      "bullets": []
+      "transcript": "Neural adaptations also extend down to the microscopic interface between nerve and muscle: the neuromuscular junction, or NMJ. Because studying human NMJs directly is difficult, most evidence comes from animal models. Deschenes and colleagues showed that while both high- and low-intensity running increased total NMJ area in rat soleus muscle, high-intensity training produced more dispersed, irregular synapses and greater nerve terminal branching. Similarly, seven weeks of resistance training increased end-plate perimeter length, area, and acetylcholine receptor dispersion—morphological changes that enhance neural transmission. Beyond the synapse, anaerobic training sharpens neuromuscular reflex potentiation, specifically the myotatic or stretch reflex mediated by muscle spindles. This reflex harnesses the involuntary elastic properties of muscle and connective tissue to increase both the magnitude and rate of force development without costing extra metabolic energy. Resistance training has been shown to raise reflex potentiation by 19% to 55%, with weightlifters and bodybuilders displaying greater soleus reflex potentiation than untrained individuals."
     },
     {
-      "image": "content/ch05/images/5.1/slide_07.png",
+      "heading": "Electromyography (EMG) & Adaptation Timeline",
+      "description": "",
+      "bullets": [
+        "Surface EMG monitors superficial muscles (weakened by body fat); fine-wire intramuscular EMG targets deep localized units",
+        "Early training (6–10 weeks) is dominated by neural adaptations (motor learning, coordination) without hypertrophy",
+        "Beyond 10 weeks, muscle hypertrophy contributes more to strength/power gains until accommodation occurs",
+        "Stepwise program variation, >85% 1RM loads, and power training re-engage neural adaptations and elevate EMG"
+      ],
+      "image": "content/ch05/images/5.1/slide_07.webp",
       "alt": "Slide 7",
-      "heading": "Slide 7",
-      "description": "",
-      "bullets": []
+      "transcript": "To measure neural activation in skeletal muscle, researchers rely on electromyography, or EMG. Surface EMG uses adhesive skin electrodes to monitor broad, superficial muscles, though signal strength weakens as body fat increases and cannot isolate deep muscles. In contrast, intramuscular EMG inserts needle or fine-wire electrodes directly into the muscle belly to record localized motor unit action potentials with high specificity. While EMG cannot pinpoint which exact mechanism changed, higher EMG amplitude clearly indicates greater neuromuscular activity. Using EMG, Sale and others established a classic timeline: during the first 6 to 10 weeks of training, dramatic neural adaptations—improved motor learning and coordination—drive strength gains before structural hypertrophy appears. After 10 weeks, muscle hypertrophy takes the lead until the athlete accommodates to the training load. Whenever you introduce a new training stimulus or progressive overload, however, neural adaptations surge back to help tolerate the new demand. High-intensity loads exceeding 85% of 1RM and explosive power training are particularly potent drivers of elevated posttraining EMG activity."
     },
     {
-      "image": "content/ch05/images/5.1/slide_08.png",
+      "heading": "Cross-Education, Bilateral Deficit & Cocontraction",
+      "description": "",
+      "bullets": [
+        "Cross-education: unilateral training raises contralateral untrained limb strength up to 22% (~8% avg) with higher EMG",
+        "Bilateral deficit: untrained bilateral force is less than the sum of unilateral forces, accompanied by lower EMG",
+        "Longitudinal bilateral training reduces the deficit and produces bilateral facilitation via higher agonist activation",
+        "Resistance training reduces opposing antagonist cocontraction to raise net force, while sprint/plyometric work alters timing"
+      ],
+      "image": "content/ch05/images/5.1/slide_08.webp",
       "alt": "Slide 8",
-      "heading": "Slide 8",
-      "description": "",
-      "bullets": []
+      "transcript": "Electromyography studies have also uncovered three fascinating neural phenomena. First is cross-education: when an athlete performs unilateral resistance training, the contralateral resting limb gains strength—up to 22%, with an average increase of about 8%—accompanied by higher EMG activity in that untrained limb, proving a central neural adaptation. Second is the bilateral deficit seen in untrained individuals, where the combined force of both limbs contracting together is less than the sum of each limb contracting alone, paired with lower bilateral EMG. With consistent bilateral training, that deficit disappears and often flips into bilateral facilitation, where trained athletes show greater voluntary agonist activation when both limbs work together. Finally, anaerobic training modifies antagonist cocontraction. While cocontraction protects joint stability during unfamiliar or ballistic tasks, excessive antagonist activity resists maximal force. Resistance training can reduce antagonist cocontraction, increasing net force output even without extra agonist recruitment, while sprint and plyometric training refine cocontractor timing—completing our overview of neural adaptations."
     },
     {
-      "image": "content/ch05/images/5.1/slide_09.png",
-      "alt": "Slide 9",
       "heading": "Slide 9",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.1/slide_09.webp",
+      "alt": "Slide 9"
     },
     {
-      "image": "content/ch05/images/5.1/slide_10.png",
-      "alt": "Slide 10",
       "heading": "Slide 10",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.1/slide_10.webp",
+      "alt": "Slide 10"
     },
     {
-      "image": "content/ch05/images/5.1/slide_11.png",
-      "alt": "Slide 11",
       "heading": "Slide 11",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.1/slide_11.webp",
+      "alt": "Slide 11"
     },
     {
-      "image": "content/ch05/images/5.1/slide_12.png",
-      "alt": "Slide 12",
       "heading": "Slide 12",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.1/slide_12.webp",
+      "alt": "Slide 12"
     },
     {
-      "image": "content/ch05/images/5.1/slide_13.png",
-      "alt": "Slide 13",
       "heading": "Slide 13",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.1/slide_13.webp",
+      "alt": "Slide 13"
     }
   ]
 }
