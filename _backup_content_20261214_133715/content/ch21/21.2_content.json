@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "21",
+    "section": "21.2",
+    "ch": "21",
+    "mod": "21.2",
+    "moduleTitle": "21.2 Periodization Hierarchy"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Hierarchical Framework & Long-Term Planning (Multiyear & Annual Plans)",
+      "sampleCounts": {
+        "mcq": 8,
+        "ms": 4,
+        "tf": 4,
+        "cloze": 3,
+        "sa": 2
+      },
+      "readingHtml": "<h2>Periodization Hierarchy: From Global Targets to Daily Specificity</h2><p>Periodization is a systematic means of organizing the planning of a training intervention so that the overall program is partitioned into specific, nested time periods. The hierarchical structure begins with broad, general global training targets established in the <strong>multiyear training plan</strong> or <strong>annual training plan</strong> and becomes progressively more detailed and specific as the program is developed for the <strong>macrocycle</strong>, <strong>mesocycle</strong>, and <strong>microcycle</strong> levels. Whereas the annual training plan sets the general developmental pathway for a training year, the smaller subordinate cycles establish the exact training means, methods, and modes required to achieve the athlete's primary competitive targets.</p><h3>Multiyear Training Plan ($2\\text{--}4\\text{ years}$)</h3><p>The <strong>multiyear training plan</strong> covers the longest time span ($2\\text{--}4\\text{ years}$) but represents the least detailed level within a periodized training structure. When structured across a $4\\text{-year}$ cycle, a multiyear training plan is specifically termed a <strong>quadrennial plan</strong>. Rather than prescribing daily sets, repetitions, or exercises, the multiyear plan outlines broad developmental trajectories and key annual benchmarks—for example, mapping the basic progression of a collegiate American football player from freshman to senior year with targeted developmental goals for each year of training.</p><h3>Annual Training Plan ($1\\text{ year}$)</h3><p>The multiyear training structure is subdivided into more detailed individual <strong>annual training plans</strong> ($1\\text{ year}$), which are constructed around the athlete's progression through the stages and benchmarks defined in the multiyear plan. An annual training plan can contain either a single macrocycle or multiple macrocycles depending on the competitive calendar of the sport. Each annual plan is further subdivided into distinct periods of training—specifically the <strong>preparatory</strong>, <strong>competitive</strong>, and <strong>transition</strong> periods—to establish the overarching pathway for the training year.</p><table class=\"data-table\"><thead><tr><th>Long-Term Cycle</th><th>Duration</th><th>Scope &amp; Detail Level</th><th>Key Structural Features</th></tr></thead><tbody><tr><td><strong>Multiyear plan</strong></td><td>$2\\text{--}4\\text{ years}$</td><td>Most time covered; least detailed</td><td>$4\\text{-year}$ version is termed a <strong>quadrennial plan</strong>; establishes annual developmental goals (e.g., freshman-to-senior progression)</td></tr><tr><td><strong>Annual training plan</strong></td><td>$1\\text{ year}$</td><td>More detailed than multiyear; sets general yearly pathway</td><td>Contains single or multiple macrocycles; subdivided into <strong>preparatory</strong>, <strong>competitive</strong>, and <strong>transition</strong> periods</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>When onboarding a freshman collegiate athlete, begin by establishing the $4\\text{-year}$ quadrennial benchmarks first before writing weekly workouts. Setting clear year-by-year developmental targets ensures each $1\\text{-year}$ annual plan builds logically toward senior-year peak performance rather than chasing short-term gains without long-term direction.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Intermediate Training Cycles (Macrocycles & Mesocycles)",
+      "sampleCounts": {
+        "mcq": 8,
+        "ms": 4,
+        "tf": 4,
+        "cloze": 3,
+        "sa": 2
+      },
+      "readingHtml": "<h2>Macrocycles: Aligning Training with Competitive Seasons</h2><p>A <strong>macrocycle</strong> typically lasts from several months up to $1\\text{ year}$, depending on the competitive structure of the sport, and some authors refer to the macrocycle as an annual plan. Like the annual training plan, each macrocycle is divided into <strong>preparatory</strong>, <strong>competitive</strong>, and <strong>transition</strong> periods of training. The number of macrocycles contained within an annual training plan is governed directly by the number of competitive seasons in the sport:</p><ul><li><strong>Single-Season Sports (1 Macrocycle per Year):</strong> In sports with only one competitive season, such as American football, the entire annual training plan is represented as a single macrocycle.</li><li><strong>Dual-Season Sports (2 Macrocycles per Year):</strong> In sports such as college track and field, which feature both an indoor competitive season and an outdoor competitive season, the annual training plan is divided into two distinct macrocycles.</li></ul><h2>Mesocycles: Linked Blocks of Focused Training</h2><p>Within each macrocycle are <strong>mesocycles</strong>, which are medium-sized training cycles sometimes referred to as a <strong>block of training</strong>. A mesocycle typically lasts $2\\text{--}6\\text{ weeks}$ (several weeks to months), with the most common duration being $4\\text{ weeks}$. The exact number of mesocycles scheduled within a given macrocycle depends on two primary factors: the specific training targets to be achieved and the total length of the macrocycle within the annual training plan. Structurally, each mesocycle consists of multiple individual <strong>microcycles</strong> linked together in sequence to drive targeted physiological adaptations.</p><table class=\"data-table\"><thead><tr><th>Intermediate Cycle</th><th>Duration</th><th>Common Duration</th><th>Subdivisions &amp; Sport Examples</th></tr></thead><tbody><tr><td><strong>Macrocycle</strong></td><td>Several months to $1\\text{ year}$</td><td>Up to $1\\text{ year}$ (sport-dependent)</td><td>Divided into preparatory, competitive, and transition periods; $1$ macrocycle for American football, $2$ for college track and field (indoor/outdoor)</td></tr><tr><td><strong>Mesocycle</strong></td><td>$2\\text{--}6\\text{ weeks}$</td><td>$4\\text{ weeks}$</td><td>Medium-sized training block consisting of linked microcycles; count depends on training targets and macrocycle length</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Match the macrocycle count to the athlete's competitive calendar rather than forcing a single-peak template onto multi-season sports. For collegiate track and field athletes, structure two separate macrocycles—one culminating in the indoor championships and a second culminating in the outdoor championships—and divide each into $4\\text{-week}$ mesocycle blocks targeting specific physiological priorities.</p></div>"
+    },
+    {
+      "id": "p3",
+      "title": "Part 3: Short-Term & Daily Execution (Microcycles, Training Days, & Training Sessions)",
+      "sampleCounts": {
+        "mcq": 8,
+        "ms": 4,
+        "tf": 4,
+        "cloze": 3,
+        "sa": 2
+      },
+      "readingHtml": "<h2>Microcycles: Short-Term Training Organization</h2><p>Each mesocycle is broken down into individual <strong>microcycles</strong>, which are small-sized training cycles composed of multiple workouts. According to Table 21.1, a microcycle can range from several days to $2\\text{ weeks}$ in duration, with the most common duration being $1\\text{ week}$ ($7\\text{ days}$). (Note that the chapter text also notes microcycles lasting from several days to weeks, referencing a $4\\text{-week}$ figure in the prose alongside the $1\\text{-week}$ standard in Table 21.1.) At the microcycle level, general annual goals are translated into concrete training means, methods, and exercise modes organized across specific days.</p><h2>Training Days and Training Sessions</h2><p>Within each microcycle are individual <strong>training days</strong> ($1\\text{ day}$), which are designed specifically within the context of the particular microcycle in which they occur. A single training day can include one or multiple <strong>training sessions</strong>. A <strong>training session</strong> generally consists of several hours of training. Critically, if a workout includes greater than $30\\text{ min}$ ($>30\\text{ min}$) of rest between bouts of training, those bouts are classified as comprising multiple separate training sessions rather than one continuous session.</p><table class=\"data-table\"><thead><tr><th>Period (Table 21.1)</th><th>Duration</th><th>Description</th></tr></thead><tbody><tr><td><strong>Multiyear plan</strong></td><td>$2\\text{--}4\\text{ years}$</td><td>A $4\\text{-year}$ training plan is termed a quadrennial plan.</td></tr><tr><td><strong>Annual training plan</strong></td><td>$1\\text{ year}$</td><td>Can contain single or multiple macrocycles; subdivided into preparatory, competitive, and transition periods.</td></tr><tr><td><strong>Macrocycle</strong></td><td>Several months to a year</td><td>Sometimes referred to as an annual plan; divided into preparatory, competitive, and transition periods.</td></tr><tr><td><strong>Mesocycle</strong></td><td>$2\\text{--}6\\text{ weeks}$</td><td>Medium-sized training cycle (block of training); most common duration is $4\\text{ weeks}$; consists of linked microcycles.</td></tr><tr><td><strong>Microcycle</strong></td><td>Several days to $2\\text{ weeks}$</td><td>Small-sized training cycle; most common duration is $1\\text{ week}$ ($7\\text{ days}$); composed of multiple workouts.</td></tr><tr><td><strong>Training day</strong></td><td>$1\\text{ day}$</td><td>Can include multiple training sessions; designed in the context of the particular microcycle it is in.</td></tr><tr><td><strong>Training session</strong></td><td>Several hours</td><td>Generally several hours of training; $>30\\text{ min}$ of rest between bouts comprises multiple sessions.</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>When scheduling split practices—such as a morning strength workout and an afternoon conditioning or sport practice—apply the $>30\\text{ min}$ rest rule to classify them as two distinct training sessions within a single training day. Always design each training day within the context of the $7\\text{-day}$ microcycle so fatigue and recovery are balanced across the week.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Multiyear training plan",
+      "def": "A periodized plan covering 2 to 4 years—the most time within a periodized training structure, but the least detailed—that outlines key developmental goals targeted within each year of training."
+    },
+    {
+      "term": "Quadrennial plan",
+      "def": "A 4-year multiyear training plan."
+    },
+    {
+      "term": "Annual training plan",
+      "def": "A 1-year training plan developed from the multiyear plan that can contain single or multiple macrocycles and is subdivided into preparatory, competitive, and transition periods to set the general pathway for a training year."
+    },
+    {
+      "term": "Macrocycle",
+      "def": "A training cycle lasting several months to a year (sometimes referred to as an annual plan) that is divided into preparatory, competitive, and transition periods of training."
+    },
+    {
+      "term": "Mesocycle",
+      "def": "A medium-sized training cycle lasting 2 to 6 weeks (most commonly 4 weeks), sometimes referred to as a block of training, consisting of linked microcycles."
+    },
+    {
+      "term": "Microcycle",
+      "def": "A small-sized training cycle lasting several days to 2 weeks (most commonly 1 week or 7 days in Table 21.1) that is composed of multiple workouts."
+    },
+    {
+      "term": "Training day",
+      "def": "A 1-day period designed in the context of its particular microcycle that can include one or multiple training sessions."
+    },
+    {
+      "term": "Training session",
+      "def": "A training bout generally lasting several hours; if a workout includes >30 min of rest between bouts of training, it comprises multiple sessions."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "10",
+    "section": "10.2",
+    "ch": "10",
+    "mod": "10.2",
+    "moduleTitle": "10.2 Nutrition Strategies for Altering Body Composition"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Estimating Calorie Needs and Energy Expenditure",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>1.1 Body Composition Goals and Energy Expenditure Components</h2><p>Athletes seeking to alter body composition typically aim to gain muscle, lose body fat, or achieve both—though in specific clinical scenarios such as eating disorders, an athlete may need to gain both muscle and fat. The foundational step in any body composition intervention is estimating daily calorie needs (technically <strong>kilocalories</strong>), which depend on genetics, body weight, body composition, training program, and age, as well as additional energy required for growth and development in children and adolescents.</p><p>Total daily energy expenditure comprises three primary components:</p><ul><li><strong>Basal Metabolic Rate (BMR) and Resting Metabolic Rate (RMR):</strong> BMR is the largest contributor, accounting for approximately $65\\%\\text{ to }70\\%$ of daily energy expenditure. It measures the calories needed to sustain vital physiological functions—respiration, blood circulation, and gastrointestinal and renal processing—after a $12\\text{ to }14\\text{ hour}$ overnight fast with the subject resting supine, motionless, and awake. <strong>RMR</strong> is more commonly used because it does not require an overnight fast, making it $10\\%\\text{ to }20\\%$ higher than BMR due to recent food intake or earlier physical activity. <strong>Fat-free mass</strong> explains approximately $70\\%\\text{ to }80\\%$ of the inter-individual variance in RMR, alongside age, nutrition status, genetics, and endocrine function (such as hypothyroidism or hyperthyroidism).</li><li><strong>Physical Activity Energy Expenditure:</strong> Accounting for typically $20\\%\\text{ to }30\\%$ of total daily expenditure (and considerably higher in athletes), physical activity is the most variable component. Energy cost scales with training frequency, intensity, and duration plus nontraining daily activity (e.g., washing a car, housework), peaking in aerobic activities performed by large athletes for long durations and reaching its lowest levels in skill and power sports performed by smaller athletes.</li><li><strong>Thermic Effect of Food (Diet-Induced Thermogenesis):</strong> Accounting for approximately $10\\%\\text{ to }15\\%$ of daily calories burned, this represents the postprandial rise in energy expenditure above RMR required for digestion, absorption, metabolism, and storage of nutrients.</li></ul><h2>1.2 Prediction Equations, Dietary Records, and Table 10.4</h2><p>Practitioners use several methods to estimate daily calorie requirements. The <strong>Harris-Benedict equation</strong> uses sex, body weight, height, and age to predict RMR, which is multiplied by an activity factor from $1.2$ (sedentary) to $1.9$ (heavy physical activity); however, it does not account for muscle mass. The <strong>Cunningham equation</strong> incorporates fat-free mass (lean body mass, $\\text{LBM}$), making it more applicable to athletes:</p>$$\\text{RMR} = 550 + 22(\\text{LBM})$$<p>After calculating RMR, coaches can apply an activity factor or use <strong>metabolic equivalents (MET values)</strong>, where $1\\text{ MET}$ equals the energy equivalent of sitting quietly and higher values reflect greater exercise intensity. Alternatively, motivated athletes can record dietary intake for at least 3 consecutive representative days during a period of stable body weight, though food recording often alters normal eating habits and suffers from inaccurate reporting. Table 10.4 provides a rapid field estimate of daily calorie needs by activity level.</p><table class=\"data-table\"><thead><tr><th>Activity Level</th><th>Male (kcal/lb)</th><th>Male (kcal/kg)</th><th>Female (kcal/lb)</th><th>Female (kcal/kg)</th></tr></thead><tbody><tr><td>Light</td><td>17</td><td>38</td><td>16</td><td>35</td></tr><tr><td>Moderate</td><td>19</td><td>41</td><td>17</td><td>37</td></tr><tr><td>Heavy</td><td>23</td><td>50</td><td>20</td><td>44</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Because fat-free mass accounts for $70\\%\\text{ to }80\\%$ of RMR variability, use the Cunningham equation rather than Harris-Benedict for muscular athletes, and remember that RMR measurements run $10\\%\\text{ to }20\\%$ higher than true fasted BMR.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Weight Gain, Weight (Fat) Loss, and Low-Carbohydrate Diets",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>2.1 Lean Weight Gain Strategies and Protein Overfeeding</h2><p>Weight gain interventions should be scheduled during the <strong>off-season</strong> so athletes are free from competitive pressures. To avoid excessive fat gain from overly aggressive calorie surpluses, a general starting guideline is adding approximately $500\\text{ kcal/day}$, achieved through larger portion sizes, increased meal frequency, and calorie-dense foods. Simultaneously, athletes should consume $1.5\\text{ to }2.0\\text{ g/kg/day}$ of protein to maximize lean body mass accretion. Although protein's strong satiety and high thermic effect can make eating a surplus challenging, an 8-week randomized metabolic ward overfeeding study in 16 healthy adults demonstrated its value: subjects overfed normal ($15\\%$) or high ($25\\%$) protein diets stored approximately $45\\%$ of excess calories as lean body mass, whereas those on a low-protein ($5\\%$) diet stored $95\\%$ of excess calories as body fat.</p><p>Athletes pursuing weight gain should also consider supplementing with <strong>creatine monohydrate</strong> to safely and effectively increase lean body weight. Moreover, regular counseling from a sports dietitian or advanced-degree sports nutritionist improves execution: in 21 elite athletes with heavy training loads randomized to nutrition counseling versus ad libitum eating over $8\\text{ to }12\\text{ weeks}$, the counseled group achieved greater total and lean body mass gains both during the intervention and at 12-month follow-up.</p><h2>2.2 Evidence-Based Weight (Fat) Loss</h2><p>Reducing body fat can enhance speed, endurance, and mental readiness, and is central to weight-class, weight-limited, or aesthetic sports (weightlifting, wrestling, boxing, lightweight crew, and gymnastics). Across clinical trials, no single 'ideal' diet outperforms others: low-carbohydrate and low-fat (higher-carbohydrate) diets produce equivalent weight loss when calorie intake is matched, with <strong>total calorie intake</strong> and <strong>dietary adherence</strong> serving as the two strongest predictors of success. Because caloric restriction suppresses energy-expensive muscle protein synthesis and risks lean tissue loss, dieting athletes should consume $1.8\\text{ to }2.7\\text{ g protein/kg body weight/day}$ (approximately $2.3\\text{ to }3.1\\text{ g/kg fat-free mass/day}$) alongside a moderate energy deficit of roughly $500\\text{ kcal/day}$. Long-term success requires individualized plans tailored to lifestyle, medical history (e.g., diabetes, insulin resistance), diet history, food preferences, and ongoing behavior therapy.</p><h2>2.3 Mechanisms and Limits of Low-Carbohydrate Diets</h2><p>The rapid initial weight loss seen on low-carbohydrate diets largely reflects glycogen depletion—because glycogen is stored with $3\\text{ to }4\\text{ parts water}$—and weight rebounds quickly when carbohydrates are reintroduced. Over the longer term, low-carbohydrate diets succeed primarily through reduced total calories and higher protein intake, which increases satiety in a dose-dependent manner, elevates the thermic effect of feeding, and spares metabolically active lean muscle tissue. While cutting carbohydrates can impair competitive athletes during precompetition and competition phases, it is highly effective for individuals with <strong>insulin resistance</strong>, <strong>type 2 diabetes</strong>, or overweight and obesity.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>To preserve lean muscle during a $\\approx 500\\text{ kcal/day}$ fat-loss deficit, target $1.8\\text{ to }2.7\\text{ g/kg/day}$ of protein ($2.3\\text{ to }3.1\\text{ g/kg FFM}$); during off-season lean mass gain, pair a $\\approx 500\\text{ kcal/day}$ surplus with $1.5\\text{ to }2.0\\text{ g/kg/day}$ of protein and nutrition counseling.</p></div>"
+    },
+    {
+      "id": "p3",
+      "title": "Part 3: Overweight, Obesity, BMI Assessment, and Rapid Weight Loss",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>3.1 Overweight, Obesity, and BMI Screening</h2><p>Categorized as a disease affecting $34.9\\%$ of U.S. adults and $17\\%$ of U.S. children, <strong>overweight</strong> ($\\text{BMI } 25\\text{ to }29.9\\text{ kg/m}^2$) and <strong>obesity</strong> ($\\text{BMI } \\ge 30\\text{ kg/m}^2$) elevate morbidity from hypertension, dyslipidemia, coronary heart disease, gallbladder disease, stroke, type 2 diabetes, sleep apnea, osteoarthritis, respiratory problems, and endometrial, breast, prostate, and colon cancers. Driven by gene–environment interactions (social, behavioral, cultural, metabolic, physiological, and genetic factors), obesity is treated via dietary therapy, physical activity changes, behavior therapy, pharmacotherapy, and surgery, with an initial target of $10\\%$ weight loss within 6 months.</p><p><strong>Body mass index (BMI)</strong> is calculated using either metric or imperial units:</p>$$\\text{BMI} = \\frac{\\text{Weight (kg)}}{\\text{Height (m)}^2} \\qquad \\text{BMI} = \\left[\\frac{\\text{Weight (lb)}}{\\text{Height (in.)}^2}\\right] \\times 703$$<p>BMI measures excess weight rather than excess body fat because it cannot distinguish fat from muscle or bone mass. Consequently, BMI overestimates body fat in muscular athletes and underestimates it in older adults or individuals who have lost muscle. It must serve only as an initial screening tool—never a diagnostic tool—and should be paired with <strong>waist circumference</strong> (increased relative disease risk at $>40\\text{ in.}$ [$>102\\text{ cm}$] in men and $>35\\text{ in.}$ [$>88\\text{ cm}$] in women) and cardiovascular risk factors. For muscular athletes, strength and conditioning professionals should use skinfolds or <strong>dual-energy X-ray absorptiometry (DEXA)</strong>. Children use the same BMI formula interpreted via age- and sex-specific percentiles (Table 10.7: $<5\\text{th}$ underweight, $5\\text{th to }<85\\text{th}$ healthy weight, $85\\text{th to }<95\\text{th}$ overweight, $\\ge 95\\text{th}$ obese). Obese athletes mandated externally (e.g., by a physician) to lose weight require screening for coexisting illnesses, psychological disorders (binge-eating disorder, depression), and readiness for change, often alongside a mental health professional or registered dietitian.</p><table class=\"data-table\"><thead><tr><th>Classification</th><th>Obesity Class</th><th>BMI ($\\text{kg/m}^2$)</th><th>Risk: Men $\\le 102\\text{ cm}$ / Women $\\le 88\\text{ cm}$</th><th>Risk: Men $>102\\text{ cm}$ / Women $>88\\text{ cm}$</th></tr></thead><tbody><tr><td>Underweight</td><td>—</td><td>$&lt;18.5$</td><td>—</td><td>—</td></tr><tr><td>Normal</td><td>—</td><td>$18.5\\text{–}24.9$</td><td>—</td><td>—</td></tr><tr><td>Overweight</td><td>—</td><td>$25.0\\text{–}29.9$</td><td>Increased</td><td>High</td></tr><tr><td>Obesity</td><td>I</td><td>$30.0\\text{–}34.9$</td><td>High</td><td>Very high</td></tr><tr><td>Obesity</td><td>II</td><td>$35.0\\text{–}39.9$</td><td>Very high</td><td>Very high</td></tr><tr><td>Extreme obesity</td><td>III</td><td>$\\ge 40$</td><td>Extremely high</td><td>Extremely high</td></tr></tbody></table><h2>3.2 Rapid Weight Loss Risks and Professional Duties</h2><p><strong>Rapid weight loss</strong> refers to losing weight faster than achievable through moderate caloric restriction and exercise in a short timeframe, often to make a weight class or meet coach targets. Dangerous methods include fasting, fad diets, voluntary dehydration (diuretics, saunas, water and salt manipulation, wearing multiple clothing layers), excessive spitting, self-induced vomiting, laxative abuse, and excessive thermogenic aids. Side effects span lean body mass loss, headaches, mood swings, dehydration, heat illness, muscle cramping, fatigue, dizziness, suppressed immune function, hormone imbalances, hyperthermia, reduced muscle strength, decreased plasma and blood volume, low blood pressure, electrolyte imbalances, kidney failure (from diuretic abuse), fainting, and death.</p><div class=\"callout-box\"><div class=\"callout-title\">Coaching / Sport Application</div><p>Strength and conditioning professionals must recognize rapid weight loss signs, refer athletes to a medical doctor or registered dietitian, alert the coaching staff, document all actions taken to protect against liability, and help athletes reconsider unsafe weight classes.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Kilocalorie (Calorie)",
+      "def": "The technical unit used to estimate an athlete's daily energy needs."
+    },
+    {
+      "term": "Basal Metabolic Rate (BMR)",
+      "def": "The largest contributor to daily energy expenditure (~65% to 70%), measuring calories required for vital functions (respiration, blood circulation, GI and renal processing) after a 12- to 14-hour overnight fast while resting supine, motionless, and awake."
+    },
+    {
+      "term": "Resting Metabolic Rate (RMR)",
+      "def": "A resting energy expenditure measure not requiring an overnight fast, typically 10% to 20% higher than BMR due to recent food intake or earlier physical activity."
+    },
+    {
+      "term": "Thermic Effect of Food (Diet-Induced Thermogenesis)",
+      "def": "The post-meal increase in energy expenditure above RMR (~10% to 15% of daily calories burned) for digesting, absorbing, metabolizing, and storing food."
+    },
+    {
+      "term": "Cunningham Equation",
+      "def": "An RMR prediction equation incorporating lean body mass (RMR = 550 + 22(LBM)), making it more applicable to athletes than the Harris-Benedict equation."
+    },
+    {
+      "term": "Metabolic Equivalent (MET)",
+      "def": "An estimate of caloric expenditure during activity where 1 MET equals the energy equivalent of sitting quietly."
+    },
+    {
+      "term": "Dietary Adherence",
+      "def": "The ability to stick with a diet over time; alongside total calorie intake, one of the two strongest predictors of successful weight loss."
+    },
+    {
+      "term": "Insulin Resistance",
+      "def": "A condition in which the body does not use insulin effectively, leading to glucose buildup in the blood."
+    },
+    {
+      "term": "Overweight and Obesity",
+      "def": "Weight classifications defined by a BMI of 25 to 29.9 kg/m^2 (overweight) and 30 kg/m^2 or greater (obesity)."
+    },
+    {
+      "term": "Body Mass Index (BMI)",
+      "def": "An initial screening ratio calculated from height and weight (kg/m^2 or [lb/in.^2] x 703) that measures excess weight rather than excess body fat."
+    },
+    {
+      "term": "Rapid Weight Loss",
+      "def": "Quick weight loss achieved faster than possible via lowered calorie intake and increased exercise, often via dangerous methods such as fasting, voluntary dehydration, vomiting, laxatives, or thermogenic aids."
+    }
+  ]
+}

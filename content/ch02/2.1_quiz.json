@@ -328,12 +328,12 @@
         "q": "What mathematical formula defines mechanical advantage in a skeletal lever system?",
         "opts": [
           "Resistive force divided by muscle force",
-          "Ratio of the muscle force moment arm to the resistive force moment arm ($M_m / M_r$)",
-          "Ratio of the resistive force moment arm to the muscle force moment arm ($M_r / M_m$)",
+          "Ratio of the muscle force moment arm to the resistive force moment arm (M<sub>m</sub> / M<sub>r</sub>)",
+          "Ratio of the resistive force moment arm to the muscle force moment arm (M<sub>r</sub> / M<sub>m</sub>)",
           "Muscle force multiplied by movement velocity"
         ],
         "correct": 1,
-        "rationale": "Mechanical advantage is the ratio of the moment arm through which an applied (muscle) force acts to that through which a resistive force acts ($M_m / M_r$)."
+        "rationale": "Mechanical advantage is the ratio of the moment arm through which an applied (muscle) force acts to that through which a resistive force acts (M<sub>m</sub> / M<sub>r</sub>)."
       },
       {
         "id": 6,
@@ -351,9 +351,9 @@
         "id": 7,
         "q": "Which anatomical and mechanical arrangement characterizes a first-class lever?",
         "opts": [
-          "Muscle force and resistive force act on the same side of the fulcrum with $M_m > M_r$",
+          "Muscle force and resistive force act on the same side of the fulcrum with M<sub>m</sub> > M<sub>r</sub>",
           "Muscle force and resistive force act on opposite sides of the fulcrum",
-          "Muscle force and resistive force act on the same side of the fulcrum with $M_m < M_r$",
+          "Muscle force and resistive force act on the same side of the fulcrum with M<sub>m</sub> < M<sub>r</sub>",
           "The fulcrum is located outside the musculoskeletal system"
         ],
         "correct": 1,
@@ -369,7 +369,7 @@
           "Lateral shoulder raise in the frontal plane"
         ],
         "correct": 1,
-        "rationale": "A second-class lever occurs when calf muscles work to raise the body onto the balls of the feet during plantar flexion. The ball of the foot is the fulcrum, body weight is the resistive force, and the calf muscle force acts through a longer moment arm ($M_m > M_r$)."
+        "rationale": "A second-class lever occurs when calf muscles work to raise the body onto the balls of the feet during plantar flexion. The ball of the foot is the fulcrum, body weight is the resistive force, and the calf muscle force acts through a longer moment arm (M<sub>m</sub> > M<sub>r</sub>)."
       }
     ],
     "ms": [
@@ -377,9 +377,9 @@
         "id": 1,
         "q": "Which components are required to achieve a state of rotational equilibrium in a lever system? (Select all that apply)",
         "opts": [
-          "Applied muscle torque must equal resistive torque ($F_m \\cdot M_m = F_r \\cdot M_r$)",
-          "Muscle force must always be identical in magnitude to resistive force ($F_m = F_r$)",
-          "The muscle moment arm must equal the resistive moment arm ($M_m = M_r$)",
+          "Applied muscle torque must equal resistive torque (F<sub>m</sub> · M<sub>m</sub> = F<sub>r</sub> · M<sub>r</sub>)",
+          "Muscle force must always be identical in magnitude to resistive force (F<sub>m</sub> = F<sub>r</sub>)",
+          "The muscle moment arm must equal the resistive moment arm (M<sub>m</sub> = M<sub>r</sub>)",
           "The product of muscle force and its moment arm must balance external resistive torque",
           "Movement velocity must be zero or rotational speed must be constant"
         ],
@@ -388,14 +388,14 @@
           3,
           4
         ],
-        "rationale": "For rotational equilibrium (isometric exertion or constant-speed joint rotation), applied torque must equal resistive torque: $F_m \\cdot M_m = F_r \\cdot M_r$. Forces do not need to be equal if moment arms differ."
+        "rationale": "For rotational equilibrium (isometric exertion or constant-speed joint rotation), applied torque must equal resistive torque: F<sub>m</sub> · M<sub>m</sub> = F<sub>r</sub> · M<sub>r</sub>. Forces do not need to be equal if moment arms differ."
       },
       {
         "id": 2,
         "q": "Which statements accurately describe a third-class lever arrangement? (Select all that apply)",
         "opts": [
           "Muscle force and resistive force act on the same side of the fulcrum",
-          "The muscle force acts through a moment arm shorter than that of the resistive force ($M_m < M_r$)",
+          "The muscle force acts through a moment arm shorter than that of the resistive force (M<sub>m</sub> < M<sub>r</sub>)",
           "Mechanical advantage is less than 1.0",
           "Required muscle force is smaller than the resistive force",
           "The biceps curl during elbow flexion is a classic human example"
@@ -406,7 +406,7 @@
           2,
           4
         ],
-        "rationale": "In a third-class lever, muscle force and resistive force are on the same side of the fulcrum, with $M_m < M_r$. The mechanical advantage is less than 1.0, requiring muscle force to be greater than resistive force. Biceps elbow flexion is a premier example."
+        "rationale": "In a third-class lever, muscle force and resistive force are on the same side of the fulcrum, with M<sub>m</sub> < M<sub>r</sub>. The mechanical advantage is less than 1.0, requiring muscle force to be greater than resistive force. Biceps elbow flexion is a premier example."
       },
       {
         "id": 3,
@@ -424,14 +424,14 @@
           2,
           4
         ],
-        "rationale": "Most muscles operate with short muscle moment arms relative to external resistance moment arms ($M_m < M_r$), meaning mechanical advantage is < 1.0. Consequently, internal muscle and tendon forces must be far greater than external loads. This arrangement favors range of motion and angular speed over force efficiency."
+        "rationale": "Most muscles operate with short muscle moment arms relative to external resistance moment arms (M<sub>m</sub> < M<sub>r</sub>), meaning mechanical advantage is < 1.0. Consequently, internal muscle and tendon forces must be far greater than external loads. This arrangement favors range of motion and angular speed over force efficiency."
       },
       {
         "id": 4,
         "q": "In the textbook example of elbow extension against resistance (figure 2.2), what are the mechanical values and consequences? (Select all that apply)",
         "opts": [
-          "Muscle moment arm ($M_m$) is 5 cm",
-          "Resistive moment arm ($M_r$) is 40 cm",
+          "Muscle moment arm (M<sub>m</sub>) is 5 cm",
+          "Resistive moment arm (M<sub>r</sub>) is 40 cm",
           "Calculated mechanical advantage is 0.125",
           "The muscle force must be eight times greater than the resistive force to achieve equilibrium",
           "The arrangement represents a second-class lever with mechanical advantage greater than 1.0"
@@ -442,7 +442,7 @@
           2,
           3
         ],
-        "rationale": "In figure 2.2, $M_m = 5\text{ cm}$ and $M_r = 40\text{ cm}$. Mechanical advantage is $5/40 = 0.125$. Because $M_r$ is 8 times longer than $M_m$, muscle force must be 8 times the resistive force ($F_m = 8 \\cdot F_r$). It is a first-class lever, not second-class."
+        "rationale": "In figure 2.2, M<sub>m</sub> = 5\text cm and M<sub>r</sub> = 40\text cm. Mechanical advantage is $5/40 = 0.125. BecauseM_r$ is 8 times longer than M<sub>m</sub>, muscle force must be 8 times the resistive force (F<sub>m</sub> = 8 · F<sub>r</sub>). It is a first-class lever, not second-class."
       }
     ],
     "tf": [
@@ -450,7 +450,7 @@
         "id": 1,
         "q": "In a second-class lever, the mechanical advantage is always greater than 1.0 because the muscle moment arm is longer than the resistive moment arm.",
         "ans": true,
-        "feedback": "Because muscle force acts through a moment arm longer than that of the resistive force ($M_m > M_r$), the mechanical advantage ratio ($M_m / M_r$) is greater than 1.0, meaning less muscle force is needed than resistive force."
+        "feedback": "Because muscle force acts through a moment arm longer than that of the resistive force (M<sub>m</sub> > M<sub>r</sub>), the mechanical advantage ratio (M<sub>m</sub> / M<sub>r</sub>) is greater than 1.0, meaning less muscle force is needed than resistive force."
       },
       {
         "id": 2,
@@ -486,7 +486,7 @@
           "movement speed",
           "tendon length"
         ],
-        "hint": "Mechanical advantage is the ratio of the moment arm of applied force ($M_m$) to that of resistive force ($M_r$)."
+        "hint": "Mechanical advantage is the ratio of the moment arm of applied force (M<sub>m</sub>) to that of resistive force (M<sub>r</sub>)."
       },
       {
         "id": 2,
@@ -502,7 +502,7 @@
           "fourth-class",
           "neutral"
         ],
-        "hint": "First-class levers have forces on opposite sides; second-class levers have forces on the same side with $M_m > M_r$."
+        "hint": "First-class levers have forces on opposite sides; second-class levers have forces on the same side with M<sub>m</sub> > M<sub>r</sub>."
       },
       {
         "id": 3,
@@ -525,9 +525,9 @@
       {
         "id": 1,
         "prompt": "Define mechanical advantage, and explain why most human skeletal muscles operate at a mechanical disadvantage (ratio less than 1.0) and how this relates to athletic injury risk.",
-        "model": "Mechanical advantage is the ratio of the moment arm through which an applied muscle force acts ($M_m$) to that through which an external resistive force acts ($M_r$), expressed as $M_m / M_r$. When this ratio is less than 1.0, the muscle operates at a mechanical disadvantage, meaning the muscle force must be substantially larger than the external resistive force to produce rotational equilibrium ($F_m \\cdot M_m = F_r \\cdot M_r$). Most human joints operate at a mechanical disadvantage because tendons insert close to the joint axis while external loads act further away. Consequently, internal forces within contracting muscles and tendons are routinely many times greater than the forces exerted on external objects or the ground. These extremely high internal tensile loads explain why muscles and tendons are the primary sites of acute strains and chronic overuse injuries during heavy resistance training and sport.",
+        "model": "Mechanical advantage is the ratio of the moment arm through which an applied muscle force acts (M<sub>m</sub>) to that through which an external resistive force acts (M<sub>r</sub>), expressed as M<sub>m</sub> / M<sub>r</sub>. When this ratio is less than 1.0, the muscle operates at a mechanical disadvantage, meaning the muscle force must be substantially larger than the external resistive force to produce rotational equilibrium (F<sub>m</sub> · M<sub>m</sub> = F<sub>r</sub> · M<sub>r</sub>). Most human joints operate at a mechanical disadvantage because tendons insert close to the joint axis while external loads act further away. Consequently, internal forces within contracting muscles and tendons are routinely many times greater than the forces exerted on external objects or the ground. These extremely high internal tensile loads explain why muscles and tendons are the primary sites of acute strains and chronic overuse injuries during heavy resistance training and sport.",
         "criteria": [
-          "Define mechanical advantage as the ratio of muscle moment arm to resistive moment arm ($M_m / M_r$).",
+          "Define mechanical advantage as the ratio of muscle moment arm to resistive moment arm (M<sub>m</sub> / M<sub>r</sub>).",
           "State that a ratio < 1.0 represents a mechanical disadvantage where muscle force exceeds resistive force.",
           "Explain that tendons insert close to joints, creating short muscle moment arms relative to external resistance arms.",
           "Link the resulting high internal muscle and tendon forces directly to increased risk of injury."
@@ -536,11 +536,11 @@
       {
         "id": 2,
         "prompt": "Compare and contrast the structural arrangements and mechanical advantages of first-class, second-class, and third-class levers in the human body, providing an anatomical exercise example for each.",
-        "model": "Levers are classified by the relative positions of the fulcrum ($O$), muscle force ($F_m$), and resistive force ($F_r$). In a first-class lever, muscle force and resistive force act on opposite sides of the fulcrum ($F_m - O - F_r$); an example is elbow extension during a triceps pushdown, where $M_m$ (approx. 5 cm) is shorter than $M_r$ (approx. 40 cm), yielding a mechanical advantage of 0.125 (disadvantage). In a second-class lever, both forces act on the same side of the fulcrum, with the muscle force acting through a longer moment arm than the resistive force ($M_m > M_r$); an example is a standing heel raise (plantar flexion), where the ball of the foot is the fulcrum and calf muscles lift body weight with a mechanical advantage greater than 1.0. In a third-class lever, both forces act on the same side of the fulcrum, but the muscle force acts through a shorter moment arm than the resistive force ($M_m < M_r$); an example is elbow flexion during a biceps curl, operating at a mechanical disadvantage (< 1.0).",
+        "model": "Levers are classified by the relative positions of the fulcrum (O), muscle force (F<sub>m</sub>), and resistive force (F<sub>r</sub>). In a first-class lever, muscle force and resistive force act on opposite sides of the fulcrum (F<sub>m</sub> - O - F<sub>r</sub>); an example is elbow extension during a triceps pushdown, where M<sub>m</sub> (approx. 5 cm) is shorter than M<sub>r</sub> (approx. 40 cm), yielding a mechanical advantage of 0.125 (disadvantage). In a second-class lever, both forces act on the same side of the fulcrum, with the muscle force acting through a longer moment arm than the resistive force (M<sub>m</sub> > M<sub>r</sub>); an example is a standing heel raise (plantar flexion), where the ball of the foot is the fulcrum and calf muscles lift body weight with a mechanical advantage greater than 1.0. In a third-class lever, both forces act on the same side of the fulcrum, but the muscle force acts through a shorter moment arm than the resistive force (M<sub>m</sub> < M<sub>r</sub>); an example is elbow flexion during a biceps curl, operating at a mechanical disadvantage (< 1.0).",
         "criteria": [
           "First-class lever: forces on opposite sides of fulcrum; provide triceps extension example with mechanical disadvantage.",
-          "Second-class lever: forces on same side with $M_m > M_r$; provide plantar flexion/calf raise example with mechanical advantage > 1.0.",
-          "Third-class lever: forces on same side with $M_m < M_r$; provide biceps curl example with mechanical disadvantage < 1.0.",
+          "Second-class lever: forces on same side with M<sub>m</sub> > M<sub>r</sub>; provide plantar flexion/calf raise example with mechanical advantage > 1.0.",
+          "Third-class lever: forces on same side with M<sub>m</sub> < M<sub>r</sub>; provide biceps curl example with mechanical disadvantage < 1.0.",
           "Correctly identify the mechanical advantage status (> 1.0 or < 1.0) for each class."
         ]
       }
@@ -607,7 +607,7 @@
           "The muscle can achieve higher maximum shortening velocities under heavy loads"
         ],
         "correct": 0,
-        "rationale": "A tendon inserted farther from the joint center gives the muscle force a longer moment arm ($M_m$), enabling it to produce greater rotational torque around the joint and lift heavier weights."
+        "rationale": "A tendon inserted farther from the joint center gives the muscle force a longer moment arm (M<sub>m</sub>), enabling it to produce greater rotational torque around the joint and lift heavier weights."
       },
       {
         "id": 6,
@@ -798,10 +798,10 @@
       {
         "id": 1,
         "prompt": "Explain the biomechanical mechanism by which the patella enhances quadriceps function during knee extension, and describe the functional consequences of a patellectomy.",
-        "model": "The patella functions as a anatomical spacer (sesamoid bone) that holds the quadriceps tendon away from the knee's instantaneous axis of rotation throughout the range of motion. By maintaining this physical distance, the patella prevents the tendon's line of action from falling close to the joint center, thereby preserving a longer muscle moment arm ($M_m$) and maintaining the mechanical advantage of the quadriceps group. In the absence of a patella (such as following a surgical patellectomy), the quadriceps tendon falls directly against the femoral condyles and collapses closer to the knee's center of rotation. This dramatically shortens $M_m$, reducing mechanical advantage and requiring the quadriceps to generate substantially greater internal muscle tension to overcome the same external knee flexion resistance.",
+        "model": "The patella functions as a anatomical spacer (sesamoid bone) that holds the quadriceps tendon away from the knee's instantaneous axis of rotation throughout the range of motion. By maintaining this physical distance, the patella prevents the tendon's line of action from falling close to the joint center, thereby preserving a longer muscle moment arm (M<sub>m</sub>) and maintaining the mechanical advantage of the quadriceps group. In the absence of a patella (such as following a surgical patellectomy), the quadriceps tendon falls directly against the femoral condyles and collapses closer to the knee's center of rotation. This dramatically shortens M<sub>m</sub>, reducing mechanical advantage and requiring the quadriceps to generate substantially greater internal muscle tension to overcome the same external knee flexion resistance.",
         "criteria": [
           "Identify the patella as a spacer holding the tendon away from the knee's axis of rotation.",
-          "Explain that maintaining distance preserves a longer muscle moment arm ($M_m$) and mechanical advantage.",
+          "Explain that maintaining distance preserves a longer muscle moment arm (M<sub>m</sub>) and mechanical advantage.",
           "Describe that without a patella, the tendon falls closer to the joint center of rotation.",
           "Conclude that a shortened moment arm reduces mechanical advantage, demanding higher internal quadriceps force."
         ]
@@ -809,9 +809,9 @@
       {
         "id": 2,
         "prompt": "Analyze the biological trade-off between strength and speed associated with anatomical variations in tendon insertion distance from the joint center, contrasting its impact in powerlifting versus high-velocity throwing or sprinting.",
-        "model": "Individual variation in tendon insertion sites creates a fundamental trade-off between torque production and movement velocity. When a tendon inserts farther from the joint center, the muscle force acts through a longer moment arm ($M_m$), producing greater rotational torque for any given contractile force ($\\text{Torque} = F_m \\cdot M_m$), enabling the athlete to lift heavier external weights. However, geometric constraints dictate that a muscle inserted farther from the joint must undergo greater linear shortening to rotate the joint through a given angular displacement (e.g., rotating 34° vs. 37° for an equal increment of shortening). To achieve high joint angular velocities, this muscle must contract at a much higher linear shortening speed. According to the inverse force–velocity relationship, higher shortening speeds reduce the muscle's force-generating capacity. Therefore, a farther tendon insertion is highly advantageous for slow, heavy sports like powerlifting, but disadvantageous for high-speed sports like sprinting, baseball pitching, or tennis, where closer insertions maximize angular velocity and preserve force at rapid movement cadences.",
+        "model": "Individual variation in tendon insertion sites creates a fundamental trade-off between torque production and movement velocity. When a tendon inserts farther from the joint center, the muscle force acts through a longer moment arm (M<sub>m</sub>), producing greater rotational torque for any given contractile force (Torque = F<sub>m</sub> · M<sub>m</sub>), enabling the athlete to lift heavier external weights. However, geometric constraints dictate that a muscle inserted farther from the joint must undergo greater linear shortening to rotate the joint through a given angular displacement (e.g., rotating 34° vs. 37° for an equal increment of shortening). To achieve high joint angular velocities, this muscle must contract at a much higher linear shortening speed. According to the inverse force–velocity relationship, higher shortening speeds reduce the muscle's force-generating capacity. Therefore, a farther tendon insertion is highly advantageous for slow, heavy sports like powerlifting, but disadvantageous for high-speed sports like sprinting, baseball pitching, or tennis, where closer insertions maximize angular velocity and preserve force at rapid movement cadences.",
         "criteria": [
-          "Explain that farther tendon insertion increases moment arm ($M_m$) and torque capacity for lifting heavier loads.",
+          "Explain that farther tendon insertion increases moment arm (M<sub>m</sub>) and torque capacity for lifting heavier loads.",
           "Explain the trade-off: farther insertion produces less joint rotation per unit of muscle shortening.",
           "Connect linear shortening velocity to the inverse force-velocity relationship (higher contraction speed reduces force capability).",
           "Contrast application: advantageous for slow heavy strength (powerlifting) vs. disadvantageous for high-velocity sports (sprinting, throwing, tennis)."

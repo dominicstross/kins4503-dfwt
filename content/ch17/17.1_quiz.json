@@ -65,10 +65,10 @@
         "id": 6,
         "q": "Which sequence illustrates a proper technical exercise progression for an athlete advancing in Olympic weightlifting movements?",
         "opts": [
-          "Power clean \\(\\rightarrow\\) hang power clean \\(\\rightarrow\\) front squat",
-          "Front squat \\(\\rightarrow\\) hang power clean \\(\\rightarrow\\) power clean",
-          "Back squat \\(\\rightarrow\\) push press \\(\\rightarrow\\) overhead squat",
-          "Hang power clean \\(\\rightarrow\\) power clean \\(\\rightarrow\\) front squat"
+          "Power clean \\rightarrow hang power clean \\rightarrow front squat",
+          "Front squat \\rightarrow hang power clean \\rightarrow power clean",
+          "Back squat \\rightarrow push press \\rightarrow overhead squat",
+          "Hang power clean \\rightarrow power clean \\rightarrow front squat"
         ],
         "correct": 1,
         "rationale": "As detailed in the textbook, a logical technical progression advances the athlete systematically from mastering the front squat, to learning the hang power clean, and eventually performing the full power clean."
@@ -502,7 +502,7 @@
       {
         "id": 2,
         "prompt": "Explain how establishing a physiological analysis of a sport guides the selection of targeted resistance outcomes and exercise choices.",
-        "model": "The physiological analysis identifies the primary physical qualities required for competitive success\u2014specifically categorizing priorities among maximal strength, power, hypertrophy, and local muscular endurance. By determining these priorities, the strength and conditioning professional can select exercise choices and acute training variables that directly target those pathways. For example, if the physiological analysis indicates high power and hypertrophy demands (as in shot-put or football line play), the coach selects structural multi-joint power exercises (e.g., power clean, push press) and heavy core lifts (e.g., squat, bench press) performed at loads and volumes that maximize motor unit recruitment and cross-sectional area expansion, while avoiding high-repetition endurance protocols that induce conflicting adaptations.",
+        "model": "The physiological analysis identifies the primary physical qualities required for competitive success—specifically categorizing priorities among maximal strength, power, hypertrophy, and local muscular endurance. By determining these priorities, the strength and conditioning professional can select exercise choices and acute training variables that directly target those pathways. For example, if the physiological analysis indicates high power and hypertrophy demands (as in shot-put or football line play), the coach selects structural multi-joint power exercises (e.g., power clean, push press) and heavy core lifts (e.g., squat, bench press) performed at loads and volumes that maximize motor unit recruitment and cross-sectional area expansion, while avoiding high-repetition endurance protocols that induce conflicting adaptations.",
         "criteria": [
           "Defines physiological analysis as categorizing priorities among strength, power, hypertrophy, and muscular endurance",
           "Explains how physiological priorities dictate variable selection (load, reps, exercise types)",
@@ -541,20 +541,20 @@
         "id": 3,
         "q": "According to Table 17.1, how is a 'Beginner' (untrained) athlete classified regarding resistance training background?",
         "opts": [
-          "Not training or just started (< 2\u20136 months), no or low intensity, and minimal or no technique experience",
-          "Currently training 2\u20136 months, moderate intensity, and basic technique experience",
-          "Currently training \u2265 1 year continuously, high intensity, and high technique experience",
+          "Not training or just started (< 2–6 months), no or low intensity, and minimal or no technique experience",
+          "Currently training 2–6 months, moderate intensity, and basic technique experience",
+          "Currently training ≥ 1 year continuously, high intensity, and high technique experience",
           "Currently training > 3 years intermittently, extreme intensity, and expert technique experience"
         ],
         "correct": 0,
-        "rationale": "Table 17.1 classifies a Beginner as an individual currently not training or who just started (< 2\u20136 months), with low or no training intensity, and minimal or no exercise technique experience."
+        "rationale": "Table 17.1 classifies a Beginner as an individual currently not training or who just started (< 2–6 months), with low or no training intensity, and minimal or no exercise technique experience."
       },
       {
         "id": 4,
         "q": "According to Table 17.1, what characteristics define an 'Advanced' (trained) athlete?",
         "opts": [
-          "Currently training \u2265 1 year continuously, high intensity, and high exercise technique experience",
-          "Currently training 2\u20136 months, low intensity, and basic technique experience",
+          "Currently training ≥ 1 year continuously, high intensity, and high exercise technique experience",
+          "Currently training 2–6 months, low intensity, and basic technique experience",
           "Currently training < 2 months, high intensity, and minimal technique experience",
           "Currently training 6 months intermittently, moderate intensity, and no technique experience"
         ],
@@ -644,7 +644,7 @@
           1,
           2
         ],
-        "rationale": "Table 17.1 defines Intermediate as ~2-6 months current training, moderate intensity, and basic technique experience. Continuous training \u22651 year defines Advanced; minimal technique defines Beginner."
+        "rationale": "Table 17.1 defines Intermediate as ~2-6 months current training, moderate intensity, and basic technique experience. Continuous training ≥1 year defines Advanced; minimal technique defines Beginner."
       },
       {
         "id": 3,
@@ -747,7 +747,7 @@
       {
         "id": 1,
         "prompt": "Explain how a strength and conditioning professional assesses an athlete's training status using the four exercise history factors and Table 17.1 classifications.",
-        "model": "The strength and conditioning professional evaluates four key exercise history factors: 1) Type of training program previously performed (sprint, plyometric, resistance), 2) Length of recent regular participation, 3) Level of intensity involved, and 4) Degree of exercise technique experience. Based on these factors, the athlete is categorized along the training status continuum (Table 17.1): Beginner (<2\u20136 months training, low intensity, minimal technique), Intermediate (~2\u20136 months training, moderate intensity, basic technique), or Advanced (\u22651 year continuous training, high intensity, high technique experience). This classification determines exercise selection complexity, initial loading, and progression rates.",
+        "model": "The strength and conditioning professional evaluates four key exercise history factors: 1) Type of training program previously performed (sprint, plyometric, resistance), 2) Length of recent regular participation, 3) Level of intensity involved, and 4) Degree of exercise technique experience. Based on these factors, the athlete is categorized along the training status continuum (Table 17.1): Beginner (<2–6 months training, low intensity, minimal technique), Intermediate (~2–6 months training, moderate intensity, basic technique), or Advanced (≥1 year continuous training, high intensity, high technique experience). This classification determines exercise selection complexity, initial loading, and progression rates.",
         "criteria": [
           "Lists the four exercise history factors (program type, length of participation, intensity level, technique experience)",
           "Explains Table 17.1 continuum classifications (Beginner, Intermediate, Advanced) with timeframe and intensity parameters",

@@ -243,7 +243,7 @@
       {
         "id": 2,
         "prompt": "Explain the relationship between structural exercises and power exercises, detailing the key kinematic and kinetic factors that differentiate them.",
-        "model": "All power exercises are structural exercises, but not all structural exercises are power exercises. A structural exercise is a core multijoint lift that loads the spine directly or indirectly, requiring postural stabilization of a rigid torso and neutral spine (e.g., back squat). When a structural exercise is performed very quickly or explosively, it becomes a power exercise (e.g., power clean, snatch). The differentiating kinematic factor is movement velocity, and the key kinetic factor is the rapid rate of force development (RFD) and peak power output ($P = Force \\times Velocity$).",
+        "model": "All power exercises are structural exercises, but not all structural exercises are power exercises. A structural exercise is a core multijoint lift that loads the spine directly or indirectly, requiring postural stabilization of a rigid torso and neutral spine (e.g., back squat). When a structural exercise is performed very quickly or explosively, it becomes a power exercise (e.g., power clean, snatch). The differentiating kinematic factor is movement velocity, and the key kinetic factor is the rapid rate of force development (RFD) and peak power output (P = Force × Velocity).",
         "criteria": [
           "State that power exercises are a subset of structural exercises performed at explosive velocities.",
           "Identify spinal loading and postural stabilization as common structural requirements.",
@@ -556,7 +556,7 @@
           "Seated wrist curl"
         ],
         "correct": 0,
-        "rationale": "When barbell plate inventory is limited, exercises requiring less total weight to achieve target intensity\u2014such as replacing the heavy back squat with the front squat\u2014can be substituted effectively."
+        "rationale": "When barbell plate inventory is limited, exercises requiring less total weight to achieve target intensity—such as replacing the heavy back squat with the front squat—can be substituted effectively."
       },
       {
         "id": 5,
@@ -742,7 +742,7 @@
       {
         "id": 1,
         "prompt": "Discuss the practical trade-offs a strength and conditioning coach must evaluate regarding athlete experience, equipment availability, and session time constraints when selecting exercises.",
-        "model": "When selecting exercises, a coach must weigh three key practical factors: (1) Athlete Experience: Novices lack coordination and balance, making machines or simple assistance exercises safer starting points before progressing to free weight core structural lifts. (2) Equipment Availability: Operational constraints dictate options\u2014for example, lacking revolving-sleeve barbells precludes Olympic power cleans, while plate shortages may require substituting front squats for heavier back squats. (3) Time Constraints: Time-efficient exercises (e.g., selectorized machine leg press) save setup and pin-adjustment time compared to complex free weight lifts (e.g., barbell lunges requiring plate loading and rack setup). The saved time can be reallocated to additional sets or exercises, though coaches must weigh this efficiency against lower sport specificity.",
+        "model": "When selecting exercises, a coach must weigh three key practical factors: (1) Athlete Experience: Novices lack coordination and balance, making machines or simple assistance exercises safer starting points before progressing to free weight core structural lifts. (2) Equipment Availability: Operational constraints dictate options—for example, lacking revolving-sleeve barbells precludes Olympic power cleans, while plate shortages may require substituting front squats for heavier back squats. (3) Time Constraints: Time-efficient exercises (e.g., selectorized machine leg press) save setup and pin-adjustment time compared to complex free weight lifts (e.g., barbell lunges requiring plate loading and rack setup). The saved time can be reallocated to additional sets or exercises, though coaches must weigh this efficiency against lower sport specificity.",
         "criteria": [
           "Explain athlete experience considerations (machines/assistance for novices due to lower balance demands).",
           "Detail equipment limitations (revolving sleeve necessity for Olympic lifts, front squat substitution for plate shortages).",

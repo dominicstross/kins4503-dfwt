@@ -9,801 +9,694 @@
       "unitTag": "KINS 4503",
       "chapters": [
         {
-          "num": "01",
+          "id": "ch01",
+          "number": 1,
           "title": "Chapter 1",
           "modules": [
             {
-              "id": "1.1",
-              "title": "1.1 Musculoskeletal System",
-              "href": "viewer.html?ch=01&mod=1.1"
+              "mod": "1.1",
+              "title": "1.1 Musculoskeletal System"
             },
             {
-              "id": "1.2",
-              "title": "1.2 Neuromuscular System",
-              "href": "viewer.html?ch=01&mod=1.2"
+              "mod": "1.2",
+              "title": "1.2 Neuromuscular System"
             },
             {
-              "id": "1.3",
-              "title": "1.3 Cardiovascular System",
-              "href": "viewer.html?ch=01&mod=1.3"
+              "mod": "1.3",
+              "title": "1.3 Cardiovascular System"
             },
             {
-              "id": "1.4",
-              "title": "1.4 Respiratory System",
-              "href": "viewer.html?ch=01&mod=1.4"
+              "mod": "1.4",
+              "title": "1.4 Respiratory System"
             }
           ]
         },
         {
-          "num": "02",
+          "id": "ch02",
+          "number": 2,
           "title": "Chapter 2",
           "modules": [
             {
-              "id": "2.1",
-              "title": "2.1 Skeletal Musculature",
-              "href": "viewer.html?ch=02&mod=2.1"
+              "mod": "2.1",
+              "title": "2.1 Skeletal Musculature"
             },
             {
-              "id": "2.2",
-              "title": "2.2 Anatomical Planes and Major Body Movements",
-              "href": "viewer.html?ch=02&mod=2.2"
+              "mod": "2.2",
+              "title": "2.2 Anatomical Planes and Major Body Movements"
             },
             {
-              "id": "2.3",
-              "title": "2.3 Human Strength and Power",
-              "href": "viewer.html?ch=02&mod=2.3"
+              "mod": "2.3",
+              "title": "2.3 Human Strength and Power"
             },
             {
-              "id": "2.4",
-              "title": "2.4 Sources of Resistance to Muscle Contraction",
-              "href": "viewer.html?ch=02&mod=2.4"
+              "mod": "2.4",
+              "title": "2.4 Sources of Resistance to Muscle Contraction"
             },
             {
-              "id": "2.5",
-              "title": "2.5 Joint Biomechanics: Concerns in Resistance Training",
-              "href": "viewer.html?ch=02&mod=2.5"
+              "mod": "2.5",
+              "title": "2.5 Joint Biomechanics: Concerns in Resistance Training"
             }
           ]
         },
         {
-          "num": "03",
+          "id": "ch03",
+          "number": 3,
           "title": "Chapter 3",
           "modules": [
             {
-              "id": "3.1",
-              "title": "3.1 Essential Terminology",
-              "href": "viewer.html?ch=03&mod=3.1"
+              "mod": "3.1",
+              "title": "3.1 Essential Terminology"
             },
             {
-              "id": "3.2",
-              "title": "3.2 Biological Energy Systems",
-              "href": "viewer.html?ch=03&mod=3.2"
+              "mod": "3.2",
+              "title": "3.2 Biological Energy Systems"
             },
             {
-              "id": "3.3",
-              "title": "3.3 Substrate Depletion and Repletion",
-              "href": "viewer.html?ch=03&mod=3.3"
+              "mod": "3.3",
+              "title": "3.3 Substrate Depletion and Repletion"
             },
             {
-              "id": "3.4",
-              "title": "3.4 Bioenergetic Limiting Factors in Exercise Performance",
-              "href": "viewer.html?ch=03&mod=3.4"
+              "mod": "3.4",
+              "title": "3.4 Bioenergetic Limiting Factors in Exercise Performance"
             },
             {
-              "id": "3.5",
-              "title": "3.5 Oxygen Uptake and the Aerobic and Anaerobic Contributions to Exercise",
-              "href": "viewer.html?ch=03&mod=3.5"
+              "mod": "3.5",
+              "title": "3.5 Oxygen Uptake and the Aerobic and Anaerobic Contributions to Exercise"
             },
             {
-              "id": "3.6",
-              "title": "3.6 Metabolic Specificity of Training",
-              "href": "viewer.html?ch=03&mod=3.6"
+              "mod": "3.6",
+              "title": "3.6 Metabolic Specificity of Training"
             }
           ]
         },
         {
-          "num": "04",
+          "id": "ch04",
+          "number": 4,
           "title": "Chapter 4",
           "modules": [
             {
-              "id": "4.1",
-              "title": "4.1 Synthesis, Storage, and Secretion of Hormones",
-              "href": "viewer.html?ch=04&mod=4.1"
+              "mod": "4.1",
+              "title": "4.1 Synthesis, Storage, and Secretion of Hormones"
             },
             {
-              "id": "4.2",
-              "title": "4.2 Muscle as the Target for Hormone Interactions",
-              "href": "viewer.html?ch=04&mod=4.2"
+              "mod": "4.2",
+              "title": "4.2 Muscle as the Target for Hormone Interactions"
             },
             {
-              "id": "4.3",
-              "title": "4.3 Role of Receptors in Mediating Hormonal Changes",
-              "href": "viewer.html?ch=04&mod=4.3"
+              "mod": "4.3",
+              "title": "4.3 Role of Receptors in Mediating Hormonal Changes"
             },
             {
-              "id": "4.4",
-              "title": "4.4 Categories of Hormones",
-              "href": "viewer.html?ch=04&mod=4.4"
+              "mod": "4.4",
+              "title": "4.4 Categories of Hormones"
             },
             {
-              "id": "4.5",
-              "title": "4.5 Heavy Resistance Exercise and Hormonal Increases",
-              "href": "viewer.html?ch=04&mod=4.5"
+              "mod": "4.5",
+              "title": "4.5 Heavy Resistance Exercise and Hormonal Increases"
             },
             {
-              "id": "4.6",
-              "title": "4.6 Mechanisms of Hormonal Interactions",
-              "href": "viewer.html?ch=04&mod=4.6"
+              "mod": "4.6",
+              "title": "4.6 Mechanisms of Hormonal Interactions"
             },
             {
-              "id": "4.7",
-              "title": "4.7 Hormonal Changes in Peripheral Blood",
-              "href": "viewer.html?ch=04&mod=4.7"
+              "mod": "4.7",
+              "title": "4.7 Hormonal Changes in Peripheral Blood"
             },
             {
-              "id": "4.8",
-              "title": "4.8 Adaptations in the Endocrine System",
-              "href": "viewer.html?ch=04&mod=4.8"
+              "mod": "4.8",
+              "title": "4.8 Adaptations in the Endocrine System"
             },
             {
-              "id": "4.9",
-              "title": "4.9 Primary Anabolic Hormones",
-              "href": "viewer.html?ch=04&mod=4.9"
+              "mod": "4.9",
+              "title": "4.9 Primary Anabolic Hormones"
             },
             {
-              "id": "4.10",
-              "title": "4.10 Adrenal Hormones",
-              "href": "viewer.html?ch=04&mod=4.10"
+              "mod": "4.10",
+              "title": "4.10 Adrenal Hormones"
             },
             {
-              "id": "4.11",
-              "title": "4.11 Other Hormonal Considerations",
-              "href": "viewer.html?ch=04&mod=4.11"
+              "mod": "4.11",
+              "title": "4.11 Other Hormonal Considerations"
             }
           ]
         },
         {
-          "num": "05",
+          "id": "ch05",
+          "number": 5,
           "title": "Chapter 5",
           "modules": [
             {
-              "id": "5.1",
-              "title": "5.1 Neural Adaptations",
-              "href": "viewer.html?ch=05&mod=5.1"
+              "mod": "5.1",
+              "title": "5.1 Neural Adaptations"
             },
             {
-              "id": "5.2",
-              "title": "5.2 Muscular Adaptations",
-              "href": "viewer.html?ch=05&mod=5.2"
+              "mod": "5.2",
+              "title": "5.2 Muscular Adaptations"
             },
             {
-              "id": "5.3",
-              "title": "5.3 Connective Tissue Adaptations",
-              "href": "viewer.html?ch=05&mod=5.3"
+              "mod": "5.3",
+              "title": "5.3 Connective Tissue Adaptations"
             },
             {
-              "id": "5.4",
-              "title": "5.4 Endocrine Responses and Adaptations to Anaerobic Training",
-              "href": "viewer.html?ch=05&mod=5.4"
+              "mod": "5.4",
+              "title": "5.4 Endocrine Responses and Adaptations to Anaerobic Training"
             },
             {
-              "id": "5.5",
-              "title": "5.5 Cardiovascular and Respiratory Responses to Anaerobic Exercise",
-              "href": "viewer.html?ch=05&mod=5.5"
+              "mod": "5.5",
+              "title": "5.5 Cardiovascular and Respiratory Responses to Anaerobic Exercise"
             },
             {
-              "id": "5.6",
-              "title": "5.6 Compatibility of Aerobic and Anaerobic Modes of Training",
-              "href": "viewer.html?ch=05&mod=5.6"
+              "mod": "5.6",
+              "title": "5.6 Compatibility of Aerobic and Anaerobic Modes of Training"
             },
             {
-              "id": "5.7",
-              "title": "5.7 Overtraining",
-              "href": "viewer.html?ch=05&mod=5.7"
+              "mod": "5.7",
+              "title": "5.7 Overtraining"
             },
             {
-              "id": "5.8",
-              "title": "5.8 Detraining",
-              "href": "viewer.html?ch=05&mod=5.8"
+              "mod": "5.8",
+              "title": "5.8 Detraining"
             }
           ]
         },
         {
-          "num": "06",
+          "id": "ch06",
+          "number": 6,
           "title": "Chapter 6",
           "modules": [
             {
-              "id": "6.1",
-              "title": "6.1 Acute Responses to Aerobic Exercise",
-              "href": "viewer.html?ch=06&mod=6.1"
+              "mod": "6.1",
+              "title": "6.1 Acute Responses to Aerobic Exercise"
             },
             {
-              "id": "6.2",
-              "title": "6.2 Chronic Adaptations to Aerobic Exercise",
-              "href": "viewer.html?ch=06&mod=6.2"
+              "mod": "6.2",
+              "title": "6.2 Chronic Adaptations to Aerobic Exercise"
             },
             {
-              "id": "6.3",
-              "title": "6.3 Adaptations to Aerobic Endurance Training",
-              "href": "viewer.html?ch=06&mod=6.3"
+              "mod": "6.3",
+              "title": "6.3 Adaptations to Aerobic Endurance Training"
             },
             {
-              "id": "6.4",
-              "title": "6.4 External and Individual Factors Influencing Adaptations to Aerobic Endurance Training",
-              "href": "viewer.html?ch=06&mod=6.4"
+              "mod": "6.4",
+              "title": "6.4 External and Individual Factors Influencing Adaptations to Aerobic Endurance Training"
             },
             {
-              "id": "6.5",
-              "title": "6.5 Overtraining Definition, Prevalence, Diagnosis, and Potential Markers",
-              "href": "viewer.html?ch=06&mod=6.5"
+              "mod": "6.5",
+              "title": "6.5 Overtraining Definition, Prevalence, Diagnosis, and Potential Markers"
             }
           ]
         },
         {
-          "num": "07",
+          "id": "ch07",
+          "number": 7,
           "title": "Chapter 7",
           "modules": [
             {
-              "id": "7.1",
-              "title": "7.1 Children",
-              "href": "viewer.html?ch=07&mod=7.1"
+              "mod": "7.1",
+              "title": "7.1 Children"
             },
             {
-              "id": "7.2",
-              "title": "7.2 Female Athletes",
-              "href": "viewer.html?ch=07&mod=7.2"
+              "mod": "7.2",
+              "title": "7.2 Female Athletes"
             },
             {
-              "id": "7.3",
-              "title": "7.3 Older Adults",
-              "href": "viewer.html?ch=07&mod=7.3"
+              "mod": "7.3",
+              "title": "7.3 Older Adults"
             }
           ]
         },
         {
-          "num": "08",
+          "id": "ch08",
+          "number": 8,
           "title": "Chapter 8",
           "modules": [
             {
-              "id": "8.1",
-              "title": "8.1 Role of Sport Psychology",
-              "href": "viewer.html?ch=08&mod=8.1"
+              "mod": "8.1",
+              "title": "8.1 Role of Sport Psychology"
             },
             {
-              "id": "8.2",
-              "title": "8.2 Energy Management: Arousal, Anxiety, and Stress",
-              "href": "viewer.html?ch=08&mod=8.2"
+              "mod": "8.2",
+              "title": "8.2 Energy Management: Arousal, Anxiety, and Stress"
             },
             {
-              "id": "8.3",
-              "title": "8.3 Ideal Performance State",
-              "href": "viewer.html?ch=08&mod=8.3"
+              "mod": "8.3",
+              "title": "8.3 Ideal Performance State"
             },
             {
-              "id": "8.4",
-              "title": "8.4 Influence of Arousal and Anxiety on Performance",
-              "href": "viewer.html?ch=08&mod=8.4"
+              "mod": "8.4",
+              "title": "8.4 Influence of Arousal and Anxiety on Performance"
             },
             {
-              "id": "8.5",
-              "title": "8.5 Motivation",
-              "href": "viewer.html?ch=08&mod=8.5"
+              "mod": "8.5",
+              "title": "8.5 Motivation"
             },
             {
-              "id": "8.6",
-              "title": "8.6 Attention and Focus",
-              "href": "viewer.html?ch=08&mod=8.6"
+              "mod": "8.6",
+              "title": "8.6 Attention and Focus"
             },
             {
-              "id": "8.7",
-              "title": "8.7 Psychological Techniques for Improved Performance",
-              "href": "viewer.html?ch=08&mod=8.7"
+              "mod": "8.7",
+              "title": "8.7 Psychological Techniques for Improved Performance"
             },
             {
-              "id": "8.8",
-              "title": "8.8 Enhancing Motor Skill Acquisition and Learning",
-              "href": "viewer.html?ch=08&mod=8.8"
+              "mod": "8.8",
+              "title": "8.8 Enhancing Motor Skill Acquisition and Learning"
             }
           ]
         },
         {
-          "num": "09",
+          "id": "ch09",
+          "number": 9,
           "title": "Chapter 9",
           "modules": [
             {
-              "id": "9.1",
-              "title": "9.1 Role of Sports Nutrition Professionals",
-              "href": "viewer.html?ch=09&mod=9.1"
+              "mod": "9.1",
+              "title": "9.1 Role of Sports Nutrition Professionals"
             },
             {
-              "id": "9.2",
-              "title": "9.2 Standard Nutrition Guidelines",
-              "href": "viewer.html?ch=09&mod=9.2"
+              "mod": "9.2",
+              "title": "9.2 Standard Nutrition Guidelines"
             },
             {
-              "id": "9.3",
-              "title": "9.3 Macronutrients",
-              "href": "viewer.html?ch=09&mod=9.3"
+              "mod": "9.3",
+              "title": "9.3 Macronutrients"
             },
             {
-              "id": "9.4",
-              "title": "9.4 Vitamins",
-              "href": "viewer.html?ch=09&mod=9.4"
+              "mod": "9.4",
+              "title": "9.4 Vitamins"
             },
             {
-              "id": "9.5",
-              "title": "9.5 Minerals",
-              "href": "viewer.html?ch=09&mod=9.5"
+              "mod": "9.5",
+              "title": "9.5 Minerals"
             },
             {
-              "id": "9.6",
-              "title": "9.6 Fluid and Electrolytes",
-              "href": "viewer.html?ch=09&mod=9.6"
+              "mod": "9.6",
+              "title": "9.6 Fluid and Electrolytes"
             }
           ]
         },
         {
-          "num": "10",
+          "id": "ch10",
+          "number": 10,
           "title": "Chapter 10",
           "modules": [
             {
-              "id": "10.1",
-              "title": "10.1 Precompetition, During-Event, and Postcompetition Nutrition",
-              "href": "viewer.html?ch=10&mod=10.1"
+              "mod": "10.1",
+              "title": "10.1 Precompetition, During-Event, and Postcompetition Nutrition"
             },
             {
-              "id": "10.2",
-              "title": "10.2 Nutrition Strategies for Altering Body Composition",
-              "href": "viewer.html?ch=10&mod=10.2"
+              "mod": "10.2",
+              "title": "10.2 Nutrition Strategies for Altering Body Composition"
             },
             {
-              "id": "10.3",
-              "title": "10.3 Feeding and Eating Disorders",
-              "href": "viewer.html?ch=10&mod=10.3"
+              "mod": "10.3",
+              "title": "10.3 Feeding and Eating Disorders"
             }
           ]
         },
         {
-          "num": "11",
+          "id": "ch11",
+          "number": 11,
           "title": "Chapter 11",
           "modules": [
             {
-              "id": "11.1",
-              "title": "11.1 Types of Performance-Enhancing Substances",
-              "href": "viewer.html?ch=11&mod=11.1"
+              "mod": "11.1",
+              "title": "11.1 Types of Performance-Enhancing Substances"
             },
             {
-              "id": "11.2",
-              "title": "11.2 Hormones",
-              "href": "viewer.html?ch=11&mod=11.2"
+              "mod": "11.2",
+              "title": "11.2 Hormones"
             },
             {
-              "id": "11.3",
-              "title": "11.3 Dietary Supplements",
-              "href": "viewer.html?ch=11&mod=11.3"
+              "mod": "11.3",
+              "title": "11.3 Dietary Supplements"
             }
           ]
         },
         {
-          "num": "12",
+          "id": "ch12",
+          "number": 12,
           "title": "Chapter 12",
           "modules": [
             {
-              "id": "12.1",
-              "title": "12.1 Reasons for Testing",
-              "href": "viewer.html?ch=12&mod=12.1"
+              "mod": "12.1",
+              "title": "12.1 Reasons for Testing"
             },
             {
-              "id": "12.2",
-              "title": "12.2 Testing Terminology",
-              "href": "viewer.html?ch=12&mod=12.2"
+              "mod": "12.2",
+              "title": "12.2 Testing Terminology"
             },
             {
-              "id": "12.3",
-              "title": "12.3 Evaluation of Test Quality",
-              "href": "viewer.html?ch=12&mod=12.3"
+              "mod": "12.3",
+              "title": "12.3 Evaluation of Test Quality"
             },
             {
-              "id": "12.4",
-              "title": "12.4 Test Selection",
-              "href": "viewer.html?ch=12&mod=12.4"
+              "mod": "12.4",
+              "title": "12.4 Test Selection"
             },
             {
-              "id": "12.5",
-              "title": "12.5 Test Administration",
-              "href": "viewer.html?ch=12&mod=12.5"
+              "mod": "12.5",
+              "title": "12.5 Test Administration"
             }
           ]
         },
         {
-          "num": "13",
+          "id": "ch13",
+          "number": 13,
           "title": "Chapter 13",
           "modules": [
             {
-              "id": "13.1",
-              "title": "13.1 Measuring Parameters of Athletic Performance",
-              "href": "viewer.html?ch=13&mod=13.1"
+              "mod": "13.1",
+              "title": "13.1 Measuring Parameters of Athletic Performance"
             },
             {
-              "id": "13.2",
-              "title": "13.2 Statistical Evaluation of Test Data",
-              "href": "viewer.html?ch=13&mod=13.2"
+              "mod": "13.2",
+              "title": "13.2 Statistical Evaluation of Test Data"
             }
           ]
         },
         {
-          "num": "14",
+          "id": "ch14",
+          "number": 14,
           "title": "Chapter 14",
           "modules": [
             {
-              "id": "14.1",
-              "title": "14.1 Warm-Up",
-              "href": "viewer.html?ch=14&mod=14.1"
+              "mod": "14.1",
+              "title": "14.1 Warm-Up"
             },
             {
-              "id": "14.2",
-              "title": "14.2 Flexibility",
-              "href": "viewer.html?ch=14&mod=14.2"
+              "mod": "14.2",
+              "title": "14.2 Flexibility"
             },
             {
-              "id": "14.3",
-              "title": "14.3 Types of Stretching",
-              "href": "viewer.html?ch=14&mod=14.3"
+              "mod": "14.3",
+              "title": "14.3 Types of Stretching"
             }
           ]
         },
         {
-          "num": "15",
+          "id": "ch15",
+          "number": 15,
           "title": "Chapter 15",
           "modules": [
             {
-              "id": "15.1",
-              "title": "15.1 Fundamentals of Exercise Technique",
-              "href": "viewer.html?ch=15&mod=15.1"
+              "mod": "15.1",
+              "title": "15.1 Fundamentals of Exercise Technique"
             },
             {
-              "id": "15.2",
-              "title": "15.2 Spotting Free Weight Exercises",
-              "href": "viewer.html?ch=15&mod=15.2"
+              "mod": "15.2",
+              "title": "15.2 Spotting Free Weight Exercises"
             }
           ]
         },
         {
-          "num": "16",
+          "id": "ch16",
+          "number": 16,
           "title": "Chapter 16",
           "modules": [
             {
-              "id": "16.1",
-              "title": "16.1 General Guidelines",
-              "href": "viewer.html?ch=16&mod=16.1"
+              "mod": "16.1",
+              "title": "16.1 General Guidelines"
             },
             {
-              "id": "16.2",
-              "title": "16.2 Bodyweight Training Methods",
-              "href": "viewer.html?ch=16&mod=16.2"
+              "mod": "16.2",
+              "title": "16.2 Bodyweight Training Methods"
             },
             {
-              "id": "16.3",
-              "title": "16.3 Core Stability and Balance Training Methods",
-              "href": "viewer.html?ch=16&mod=16.3"
+              "mod": "16.3",
+              "title": "16.3 Core Stability and Balance Training Methods"
             },
             {
-              "id": "16.4",
-              "title": "16.4 Variable-Resistance Training Methods",
-              "href": "viewer.html?ch=16&mod=16.4"
+              "mod": "16.4",
+              "title": "16.4 Variable-Resistance Training Methods"
             },
             {
-              "id": "16.5",
-              "title": "16.5 Nontraditional Implement Training Methods",
-              "href": "viewer.html?ch=16&mod=16.5"
+              "mod": "16.5",
+              "title": "16.5 Nontraditional Implement Training Methods"
             },
             {
-              "id": "16.6",
-              "title": "16.6 Unilateral Training",
-              "href": "viewer.html?ch=16&mod=16.6"
+              "mod": "16.6",
+              "title": "16.6 Unilateral Training"
             }
           ]
         },
         {
-          "num": "17",
+          "id": "ch17",
+          "number": 17,
           "title": "Chapter 17",
           "modules": [
             {
-              "id": "17.1",
-              "title": "17.1 Step 1: Needs Analysis",
-              "href": "viewer.html?ch=17&mod=17.1"
+              "mod": "17.1",
+              "title": "17.1 Step 1: Needs Analysis"
             },
             {
-              "id": "17.2",
-              "title": "17.2 Step 2: Exercise Selection",
-              "href": "viewer.html?ch=17&mod=17.2"
+              "mod": "17.2",
+              "title": "17.2 Step 2: Exercise Selection"
             },
             {
-              "id": "17.3",
-              "title": "17.3 Step 3: Training Frequency",
-              "href": "viewer.html?ch=17&mod=17.3"
+              "mod": "17.3",
+              "title": "17.3 Step 3: Training Frequency"
             },
             {
-              "id": "17.4",
-              "title": "17.4 Step 4: Exercise Order",
-              "href": "viewer.html?ch=17&mod=17.4"
+              "mod": "17.4",
+              "title": "17.4 Step 4: Exercise Order"
             },
             {
-              "id": "17.5",
-              "title": "17.5 Step 5: Training Load and Repetitions",
-              "href": "viewer.html?ch=17&mod=17.5"
+              "mod": "17.5",
+              "title": "17.5 Step 5: Training Load and Repetitions"
             },
             {
-              "id": "17.6",
-              "title": "17.6 Step 6: Volume",
-              "href": "viewer.html?ch=17&mod=17.6"
+              "mod": "17.6",
+              "title": "17.6 Step 6: Volume"
             },
             {
-              "id": "17.7",
-              "title": "17.7 Step 7: Rest Periods",
-              "href": "viewer.html?ch=17&mod=17.7"
+              "mod": "17.7",
+              "title": "17.7 Step 7: Rest Periods"
             }
           ]
         },
         {
-          "num": "18",
+          "id": "ch18",
+          "number": 18,
           "title": "Chapter 18",
           "modules": [
             {
-              "id": "18.1",
-              "title": "18.1 Plyometric Mechanics and Physiology",
-              "href": "viewer.html?ch=18&mod=18.1"
+              "mod": "18.1",
+              "title": "18.1 Plyometric Mechanics and Physiology"
             },
             {
-              "id": "18.2",
-              "title": "18.2 Plyometric Program Design",
-              "href": "viewer.html?ch=18&mod=18.2"
+              "mod": "18.2",
+              "title": "18.2 Plyometric Program Design"
             },
             {
-              "id": "18.3",
-              "title": "18.3 Age Considerations",
-              "href": "viewer.html?ch=18&mod=18.3"
+              "mod": "18.3",
+              "title": "18.3 Age Considerations"
             },
             {
-              "id": "18.4",
-              "title": "18.4 Plyometrics and Other Forms of Exercise",
-              "href": "viewer.html?ch=18&mod=18.4"
+              "mod": "18.4",
+              "title": "18.4 Plyometrics and Other Forms of Exercise"
             },
             {
-              "id": "18.5",
-              "title": "18.5 Safety Considerations",
-              "href": "viewer.html?ch=18&mod=18.5"
+              "mod": "18.5",
+              "title": "18.5 Safety Considerations"
             }
           ]
         },
         {
-          "num": "19",
+          "id": "ch19",
+          "number": 19,
           "title": "Chapter 19",
           "modules": [
             {
-              "id": "19.1",
-              "title": "19.1 Speed and Agility Mechanics and Terminology",
-              "href": "viewer.html?ch=19&mod=19.1"
+              "mod": "19.1",
+              "title": "19.1 Speed and Agility Mechanics and Terminology"
             },
             {
-              "id": "19.2",
-              "title": "19.2 Neurophysiological Basis for Speed",
-              "href": "viewer.html?ch=19&mod=19.2"
+              "mod": "19.2",
+              "title": "19.2 Neurophysiological Basis for Speed"
             },
             {
-              "id": "19.3",
-              "title": "19.3 Running Speed",
-              "href": "viewer.html?ch=19&mod=19.3"
+              "mod": "19.3",
+              "title": "19.3 Running Speed"
             },
             {
-              "id": "19.4",
-              "title": "19.4 Agility Performance and Change-of-Direction Ability",
-              "href": "viewer.html?ch=19&mod=19.4"
+              "mod": "19.4",
+              "title": "19.4 Agility Performance and Change-of-Direction Ability"
             },
             {
-              "id": "19.5",
-              "title": "19.5 Methods of Developing Speed",
-              "href": "viewer.html?ch=19&mod=19.5"
+              "mod": "19.5",
+              "title": "19.5 Methods of Developing Speed"
             },
             {
-              "id": "19.6",
-              "title": "19.6 Methods of Developing Agility",
-              "href": "viewer.html?ch=19&mod=19.6"
+              "mod": "19.6",
+              "title": "19.6 Methods of Developing Agility"
             },
             {
-              "id": "19.7",
-              "title": "19.7 Program Design",
-              "href": "viewer.html?ch=19&mod=19.7"
+              "mod": "19.7",
+              "title": "19.7 Program Design"
             },
             {
-              "id": "19.8",
-              "title": "19.8 Speed Development Strategies",
-              "href": "viewer.html?ch=19&mod=19.8"
+              "mod": "19.8",
+              "title": "19.8 Speed Development Strategies"
             },
             {
-              "id": "19.9",
-              "title": "19.9 Agility Development Strategies",
-              "href": "viewer.html?ch=19&mod=19.9"
+              "mod": "19.9",
+              "title": "19.9 Agility Development Strategies"
             }
           ]
         },
         {
-          "num": "20",
+          "id": "ch20",
+          "number": 20,
           "title": "Chapter 20",
           "modules": [
             {
-              "id": "20.1",
-              "title": "20.1 Factors Related to Aerobic Endurance Performance",
-              "href": "viewer.html?ch=20&mod=20.1"
+              "mod": "20.1",
+              "title": "20.1 Factors Related to Aerobic Endurance Performance"
             },
             {
-              "id": "20.2",
-              "title": "20.2 Designing an Aerobic Endurance Program",
-              "href": "viewer.html?ch=20&mod=20.2"
+              "mod": "20.2",
+              "title": "20.2 Designing an Aerobic Endurance Program"
             },
             {
-              "id": "20.3",
-              "title": "20.3 Types of Aerobic Endurance Training Programs",
-              "href": "viewer.html?ch=20&mod=20.3"
+              "mod": "20.3",
+              "title": "20.3 Types of Aerobic Endurance Training Programs"
             },
             {
-              "id": "20.4",
-              "title": "20.4 Application of Program Design to Training Seasons",
-              "href": "viewer.html?ch=20&mod=20.4"
+              "mod": "20.4",
+              "title": "20.4 Application of Program Design to Training Seasons"
             },
             {
-              "id": "20.5",
-              "title": "20.5 Special Issues Related to Aerobic Endurance Training",
-              "href": "viewer.html?ch=20&mod=20.5"
+              "mod": "20.5",
+              "title": "20.5 Special Issues Related to Aerobic Endurance Training"
             }
           ]
         },
         {
-          "num": "21",
+          "id": "ch21",
+          "number": 21,
           "title": "Chapter 21",
           "modules": [
             {
-              "id": "21.1",
-              "title": "21.1 Central Concepts Related to Periodization",
-              "href": "viewer.html?ch=21&mod=21.1"
+              "mod": "21.1",
+              "title": "21.1 Central Concepts Related to Periodization"
             },
             {
-              "id": "21.2",
-              "title": "21.2 Periodization Hierarchy",
-              "href": "viewer.html?ch=21&mod=21.2"
+              "mod": "21.2",
+              "title": "21.2 Periodization Hierarchy"
             },
             {
-              "id": "21.3",
-              "title": "21.3",
-              "href": "viewer.html?ch=21&mod=21.3"
+              "mod": "21.3",
+              "title": "Module 21.3"
             },
             {
-              "id": "21.4",
-              "title": "21.4 Applying Sport Seasons to the Periodization Periods",
-              "href": "viewer.html?ch=21&mod=21.4"
+              "mod": "21.4",
+              "title": "21.4 Applying Sport Seasons to the Periodization Periods"
             },
             {
-              "id": "21.5",
-              "title": "21.5 Undulating Versus Linear Periodization Models",
-              "href": "viewer.html?ch=21&mod=21.5"
+              "mod": "21.5",
+              "title": "21.5 Undulating Versus Linear Periodization Models"
             },
             {
-              "id": "21.6",
-              "title": "21.6 Example of an Annual Training Plan",
-              "href": "viewer.html?ch=21&mod=21.6"
+              "mod": "21.6",
+              "title": "21.6 Example of an Annual Training Plan"
             }
           ]
         },
         {
-          "num": "22",
+          "id": "ch22",
+          "number": 22,
           "title": "Chapter 22",
           "modules": [
             {
-              "id": "22.1",
-              "title": "22.1 Sports Medicine Team",
-              "href": "viewer.html?ch=22&mod=22.1"
+              "mod": "22.1",
+              "title": "22.1 Sports Medicine Team"
             },
             {
-              "id": "22.2",
-              "title": "22.2 Types of Injury",
-              "href": "viewer.html?ch=22&mod=22.2"
+              "mod": "22.2",
+              "title": "22.2 Types of Injury"
             },
             {
-              "id": "22.3",
-              "title": "22.3 Tissue Healing",
-              "href": "viewer.html?ch=22&mod=22.3"
+              "mod": "22.3",
+              "title": "22.3 Tissue Healing"
             },
             {
-              "id": "22.4",
-              "title": "22.4 Goals of Rehabilitation and Reconditioning",
-              "href": "viewer.html?ch=22&mod=22.4"
+              "mod": "22.4",
+              "title": "22.4 Goals of Rehabilitation and Reconditioning"
             },
             {
-              "id": "22.5",
-              "title": "22.5 Program Design",
-              "href": "viewer.html?ch=22&mod=22.5"
+              "mod": "22.5",
+              "title": "22.5 Program Design"
             },
             {
-              "id": "22.6",
-              "title": "22.6 Reducing Risk of Injury and Reinjury",
-              "href": "viewer.html?ch=22&mod=22.6"
+              "mod": "22.6",
+              "title": "22.6 Reducing Risk of Injury and Reinjury"
             }
           ]
         },
         {
-          "num": "23",
+          "id": "ch23",
+          "number": 23,
           "title": "Chapter 23",
           "modules": [
             {
-              "id": "23.1",
-              "title": "23.1 General Aspects of New Facility Design",
-              "href": "viewer.html?ch=23&mod=23.1"
+              "mod": "23.1",
+              "title": "23.1 General Aspects of New Facility Design"
             },
             {
-              "id": "23.2",
-              "title": "23.2 Existing Strength and Conditioning Facilities",
-              "href": "viewer.html?ch=23&mod=23.2"
+              "mod": "23.2",
+              "title": "23.2 Existing Strength and Conditioning Facilities"
             },
             {
-              "id": "23.3",
-              "title": "23.3 Assessing Athletic Program Needs",
-              "href": "viewer.html?ch=23&mod=23.3"
+              "mod": "23.3",
+              "title": "23.3 Assessing Athletic Program Needs"
             },
             {
-              "id": "23.4",
-              "title": "23.4 Designing the Strength and Conditioning Facility",
-              "href": "viewer.html?ch=23&mod=23.4"
+              "mod": "23.4",
+              "title": "23.4 Designing the Strength and Conditioning Facility"
             },
             {
-              "id": "23.5",
-              "title": "23.5 Arranging Equipment in the Strength and Conditioning Facility",
-              "href": "viewer.html?ch=23&mod=23.5"
+              "mod": "23.5",
+              "title": "23.5 Arranging Equipment in the Strength and Conditioning Facility"
             },
             {
-              "id": "23.6",
-              "title": "23.6 Maintaining and Cleaning Surfaces and Equipment",
-              "href": "viewer.html?ch=23&mod=23.6"
+              "mod": "23.6",
+              "title": "23.6 Maintaining and Cleaning Surfaces and Equipment"
             }
           ]
         },
         {
-          "num": "24",
+          "id": "ch24",
+          "number": 24,
           "title": "Chapter 24",
           "modules": [
             {
-              "id": "24.1",
-              "title": "24.1 Mission Statement and Program Goals",
-              "href": "viewer.html?ch=24&mod=24.1"
+              "mod": "24.1",
+              "title": "24.1 Mission Statement and Program Goals"
             },
             {
-              "id": "24.2",
-              "title": "24.2 Program Objectives",
-              "href": "viewer.html?ch=24&mod=24.2"
+              "mod": "24.2",
+              "title": "24.2 Program Objectives"
             },
             {
-              "id": "24.3",
-              "title": "24.3 Strength and Conditioning Performance Team",
-              "href": "viewer.html?ch=24&mod=24.3"
+              "mod": "24.3",
+              "title": "24.3 Strength and Conditioning Performance Team"
             },
             {
-              "id": "24.4",
-              "title": "24.4 Legal and Ethical Issues",
-              "href": "viewer.html?ch=24&mod=24.4"
+              "mod": "24.4",
+              "title": "24.4 Legal and Ethical Issues"
             },
             {
-              "id": "24.5",
-              "title": "24.5 Staff Policies and Activities",
-              "href": "viewer.html?ch=24&mod=24.5"
+              "mod": "24.5",
+              "title": "24.5 Staff Policies and Activities"
             },
             {
-              "id": "24.6",
-              "title": "24.6 Facility Administration",
-              "href": "viewer.html?ch=24&mod=24.6"
+              "mod": "24.6",
+              "title": "24.6 Facility Administration"
             },
             {
-              "id": "24.7",
-              "title": "24.7 Emergency Planning and Response",
-              "href": "viewer.html?ch=24&mod=24.7"
+              "mod": "24.7",
+              "title": "24.7 Emergency Planning and Response"
             }
           ]
         }

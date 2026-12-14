@@ -5,13 +5,13 @@
         "id": 1,
         "q": "Which equation correctly defines the downward gravitational force (weight) acting on an object?",
         "opts": [
-          "$F = k \\cdot v$",
-          "$F = m \\cdot a$",
-          "$F_r = k \\cdot F_n$",
-          "$F = k \\cdot x$"
+          "F = k · v",
+          "F = m · a",
+          "F<sub>r</sub> = k · F<sub>n</sub>",
+          "F = k · x"
         ],
         "correct": 1,
-        "rationale": "Equation 2.5 states $F = m \\cdot a$, where $F$ is the downward force due to gravity (weight), $m$ is mass, and $a$ is local acceleration due to gravity. The other formulas represent fluid resistance, friction, and elasticity."
+        "rationale": "Equation 2.5 states F = m · a, where F is the downward force due to gravity (weight), m is mass, and a is local acceleration due to gravity. The other formulas represent fluid resistance, friction, and elasticity."
       },
       {
         "id": 2,
@@ -109,7 +109,11 @@
           "Ease of use and quick weight selection by inserting a pin in a stack",
           "Superior simulation of real-life multijoint sport accelerations"
         ],
-        "correctArray": [0, 1, 3],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
         "rationale": "Weight-stack machines provide safety, design flexibility for hard-to-load movements, and ease of use (lower skill barrier and pin selection). Bone mineralization and real-life multijoint acceleration are free weight advantages."
       },
       {
@@ -122,7 +126,11 @@
           "Rotating the forearm upward or downward away from horizontal decreases resistive torque",
           "When the weight is directly below the elbow, resistive torque is at its maximum"
         ],
-        "correctArray": [0, 1, 3],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
         "rationale": "Weight remains constant, but horizontal moment arm peaks at horizontal forearm position, decreases above or below horizontal, and reaches zero when directly above or below the elbow."
       },
       {
@@ -134,7 +142,11 @@
           "A high bar squat increases resistive torque about the hips and reduces it about the knees",
           "A high bar squat places the bar closer to the neck, increasing resistive torque about the knees"
         ],
-        "correctArray": [0, 1, 3],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
         "rationale": "Low bar squats incline the trunk forward, increasing hip extensor torque and decreasing knee torque; high bar squats place the bar closer to the neck, increasing knee torque and reducing hip torque."
       },
       {
@@ -146,7 +158,11 @@
           "Pounds are a unit of mass, whereas kilograms are a unit of gravitational force",
           "The acceleration due to gravity varies slightly by terrestrial location"
         ],
-        "correctArray": [0, 1, 3],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
         "rationale": "Spring/electronic scales measure weight, balance scales measure mass, and local gravity varies geographically. Pounds measure force and kilograms measure mass."
       }
     ],
@@ -179,23 +195,53 @@
     "cloze": [
       {
         "id": 1,
-        "statement": "The downward force on an object from gravity is its **weight**, which equals the object's **mass** multiplied by the local acceleration due to gravity ($F = m \\cdot a$).",
-        "targets": ["weight", "mass"],
-        "optionsBank": ["weight", "mass", "inertia", "torque", "normal force", "viscosity"],
+        "statement": "The downward force on an object from gravity is its **weight**, which equals the object's **mass** multiplied by the local acceleration due to gravity (F = m · a).",
+        "targets": [
+          "weight",
+          "mass"
+        ],
+        "optionsBank": [
+          "weight",
+          "mass",
+          "inertia",
+          "torque",
+          "normal force",
+          "viscosity"
+        ],
         "hint": "Recall Equation 2.5 distinguishing gravitational force from the quantity of matter."
       },
       {
         "id": 2,
         "statement": "Because gravity acts vertically downward, the **moment arm** of a weight is always **horizontal**, and resistive torque peaks when the forearm is horizontal in an arm curl.",
-        "targets": ["moment arm", "horizontal"],
-        "optionsBank": ["moment arm", "horizontal", "vertical", "normal force", "cam", "angular velocity"],
+        "targets": [
+          "moment arm",
+          "horizontal"
+        ],
+        "optionsBank": [
+          "moment arm",
+          "horizontal",
+          "vertical",
+          "normal force",
+          "cam",
+          "angular velocity"
+        ],
         "hint": "A lever distance is always perpendicular to the vertical line of action of gravity."
       },
       {
         "id": 3,
         "statement": "In a **low bar squat**, greater forward trunk inclination brings the barbell horizontally closer to the knees and farther from the hips, shifting stress to the **hip extensors**.",
-        "targets": ["low bar squat", "hip extensors"],
-        "optionsBank": ["low bar squat", "hip extensors", "high bar squat", "knee extensors", "cam", "antagonist muscles"],
+        "targets": [
+          "low bar squat",
+          "hip extensors"
+        ],
+        "optionsBank": [
+          "low bar squat",
+          "hip extensors",
+          "high bar squat",
+          "knee extensors",
+          "cam",
+          "antagonist muscles"
+        ],
         "hint": "Consider how bar placement on the upper back alters trunk lean and joint torque."
       }
     ],
@@ -286,7 +332,7 @@
       },
       {
         "id": 6,
-        "q": "In the friction equation $F_r = k \\cdot F_n$, what does $F_n$ represent?",
+        "q": "In the friction equation F<sub>r</sub> = k · F<sub>n</sub>, what does F<sub>n</sub> represent?",
         "opts": [
           "Fluid velocity",
           "Elastic stretch distance",
@@ -294,7 +340,7 @@
           "Gravitational mass in kilograms"
         ],
         "correct": 2,
-        "rationale": "In Equation 2.6, $F_r$ is resistive force, $k$ is the coefficient of friction, and $F_n$ is the normal force pressing the objects together."
+        "rationale": "In Equation 2.6, F<sub>r</sub> is resistive force, k is the coefficient of friction, and F<sub>n</sub> is the normal force pressing the objects together."
       },
       {
         "id": 7,
@@ -332,7 +378,11 @@
           "Heavier weights can be handled in accelerative exercises than in slow exercises due to inertia",
           "Inertial force only acts vertically downward, just like gravity"
         ],
-        "correctArray": [0, 1, 3],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
         "rationale": "Explosive lifts increase early-ROM resistance, decrease late-ROM resistance during deceleration, allow heavier loads via inertia, and build accelerative capacity."
       },
       {
@@ -345,20 +395,28 @@
           "Piston velocity relative to a fluid-filled cylinder",
           "Elastic stretch distance beyond resting length"
         ],
-        "correctArray": [0, 1, 2],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
         "rationale": "Weighted sleds combine inertia (mass * acceleration) and friction (k * F_n), where k depends on surface and F_n equals gravity minus upward athlete force."
       },
       {
         "id": 3,
         "q": "Which statements accurately characterize friction-resisted exercise devices (such as belt- or brake pad-resisted cycle ergometers)? (Select all that apply)",
         "opts": [
-          "Resistance is governed by $F_r = k \\cdot F_n$",
+          "Resistance is governed by F<sub>r</sub> = k · F<sub>n</sub>",
           "They require a relatively high force to initiate movement and a relatively constant force once moving",
           "Friction resistance increases dramatically as movement speed rises",
           "Resistance is commonly adjusted by altering the normal force pressing the friction surfaces together"
         ],
-        "correctArray": [0, 1, 3],
-        "rationale": "Friction devices follow $F_r = k \\cdot F_n$, require high initial force to overcome static friction, maintain relatively constant sliding force, and adjust load via normal force."
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Friction devices follow F<sub>r</sub> = k · F<sub>n</sub>, require high initial force to overcome static friction, maintain relatively constant sliding force, and adjust load via normal force."
       },
       {
         "id": 4,
@@ -369,7 +427,11 @@
           "Altering implement load can negatively affect technique because the body needs time to adjust the motor pattern",
           "Bracketing eliminates the force-velocity relationship of muscle"
         ],
-        "correctArray": [0, 1, 2],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
         "rationale": "Bracketing uses heavier and lighter loads to train across the force-velocity curve, though load changes can temporarily disrupt motor patterns."
       }
     ],
@@ -403,22 +465,52 @@
       {
         "id": 1,
         "statement": "In a heavy power clean, strong leg, hip, and back muscles generate upward velocity so that **inertial force** carries the bar upward until **gravity** decelerates it to zero at peak height.",
-        "targets": ["inertial force", "gravity"],
-        "optionsBank": ["inertial force", "gravity", "friction", "form drag", "elasticity", "static friction"],
+        "targets": [
+          "inertial force",
+          "gravity"
+        ],
+        "optionsBank": [
+          "inertial force",
+          "gravity",
+          "friction",
+          "form drag",
+          "elasticity",
+          "static friction"
+        ],
         "hint": "Think about what keeps the bar rising after leg drive and what slows it down."
       },
       {
         "id": 2,
-        "statement": "According to $F_r = k \\cdot F_n$, it takes more force to start a weighted sled than to keep it moving because the coefficient of **static friction** exceeds the coefficient of **sliding friction**.",
-        "targets": ["static friction", "sliding friction"],
-        "optionsBank": ["static friction", "sliding friction", "surface drag", "form drag", "normal force", "elasticity"],
+        "statement": "According to F<sub>r</sub> = k · F<sub>n</sub>, it takes more force to start a weighted sled than to keep it moving because the coefficient of **static friction** exceeds the coefficient of **sliding friction**.",
+        "targets": [
+          "static friction",
+          "sliding friction"
+        ],
+        "optionsBank": [
+          "static friction",
+          "sliding friction",
+          "surface drag",
+          "form drag",
+          "normal force",
+          "elasticity"
+        ],
         "hint": "Contrast the friction coefficient before motion starts with the coefficient during motion."
       },
       {
         "id": 3,
         "statement": "The **bracketing technique** pairs heavier implements that train high force at low speed with lighter implements that train rapid acceleration, though altered loads can temporarily disrupt **motor patterns**.",
-        "targets": ["bracketing technique", "motor patterns"],
-        "optionsBank": ["bracketing technique", "motor patterns", "cam systems", "surface drag", "normal force", "static friction"],
+        "targets": [
+          "bracketing technique",
+          "motor patterns"
+        ],
+        "optionsBank": [
+          "bracketing technique",
+          "motor patterns",
+          "cam systems",
+          "surface drag",
+          "normal force",
+          "static friction"
+        ],
         "hint": "Identify the heavy/light implement method and its potential technical drawback."
       }
     ],
@@ -473,7 +565,7 @@
       },
       {
         "id": 3,
-        "q": "In a hydraulic or pneumatic fluid-resisted exercise machine governed by $F = k \\cdot v$, how does increasing the cylinder opening size affect movement?",
+        "q": "In a hydraulic or pneumatic fluid-resisted exercise machine governed by F = k · v, how does increasing the cylinder opening size affect movement?",
         "opts": [
           "It increases fluid viscosity and slows the piston down",
           "It allows the user to reach a higher movement speed before fluid resistance curtails acceleration",
@@ -499,13 +591,13 @@
         "id": 5,
         "q": "Which equation models the resistive force of an elastic component such as a band, spring, bow, or rod?",
         "opts": [
-          "$F = m \\cdot a$",
-          "$F_r = k \\cdot F_n$",
-          "$F = k \\cdot v$",
-          "$F = k \\cdot x$"
+          "F = m · a",
+          "F<sub>r</sub> = k · F<sub>n</sub>",
+          "F = k · v",
+          "F = k · x"
         ],
         "correct": 3,
-        "rationale": "Equation 2.8 defines elastic resistance as $F = k \\cdot x$, where $k$ is the elastic constant and $x$ is stretch distance beyond resting length."
+        "rationale": "Equation 2.8 defines elastic resistance as F = k · x, where k is the elastic constant and x is stretch distance beyond resting length."
       },
       {
         "id": 6,
@@ -547,7 +639,7 @@
     "ms": [
       {
         "id": 1,
-        "q": "Which factors increase the resistive force ($F = k \\cdot v$) in a hydraulic or pneumatic fluid-resisted cylinder? (Select all that apply)",
+        "q": "Which factors increase the resistive force (F = k · v) in a hydraulic or pneumatic fluid-resisted cylinder? (Select all that apply)",
         "opts": [
           "Pushing the piston faster (higher v)",
           "Decreasing the size of the cylinder opening",
@@ -555,8 +647,12 @@
           "Increasing the horizontal moment arm from a barbell",
           "Increasing the number of elastic bands"
         ],
-        "correctArray": [0, 1, 2],
-        "rationale": "In $F = k \\cdot v$, resistive force rises with higher piston velocity (v), smaller cylinder openings, or more viscous fluid."
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "In F = k · v, resistive force rises with higher piston velocity (v), smaller cylinder openings, or more viscous fluid."
       },
       {
         "id": 2,
@@ -568,7 +664,11 @@
           "They provide greater eccentric overload than free weights",
           "They are unaffected by piston velocity"
         ],
-        "correctArray": [0, 1, 2],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
         "rationale": "Fluid machines permit early acceleration, limit high-speed acceleration (not truly isokinetic), and alternate concentric agonist/antagonist actions unless equipped with an internal pump."
       },
       {
@@ -580,7 +680,11 @@
           "Aquatic pool exercise routines for older adults and pregnant women",
           "Static isometric wall sits in a weight room"
         ],
-        "correctArray": [0, 1, 2],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
         "rationale": "Water resistance governs swimming, rowing, and pool exercise routines, while air resistance affects golf, sprinting, discus throwing, and baseball pitching."
       },
       {
@@ -592,8 +696,12 @@
           "Jump-resisting bands peak in midair and increase downward landing speed and injury risk",
           "Elastic resistance requires an internal hydraulic pump to function"
         ],
-        "correctArray": [0, 1, 2],
-        "rationale": "Elastic resistance follows $F = k \\cdot x$, creating end-ROM overload mismatch, limited discrete adjustability, and increased landing velocity in jump-band setups."
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Elastic resistance follows F = k · x, creating end-ROM overload mismatch, limited discrete adjustability, and increased landing velocity in jump-band setups."
       }
     ],
     "tf": [
@@ -626,22 +734,52 @@
       {
         "id": 1,
         "statement": "Fluid resistance consists of **surface drag** from fluid friction along an object's surface and **form drag** from fluid pressing against the front or rear of the object, which depends heavily on cross-sectional area.",
-        "targets": ["surface drag", "form drag"],
-        "optionsBank": ["surface drag", "form drag", "static friction", "sliding friction", "inertia", "elasticity"],
+        "targets": [
+          "surface drag",
+          "form drag"
+        ],
+        "optionsBank": [
+          "surface drag",
+          "form drag",
+          "static friction",
+          "sliding friction",
+          "inertia",
+          "elasticity"
+        ],
         "hint": "Distinguish fluid friction along a surface from fluid pressure against the front/rear."
       },
       {
         "id": 2,
-        "statement": "In a fluid-resisted cylinder ($F = k \\cdot v$), resistance increases when the piston moves faster, the opening is **smaller**, or the fluid is more **viscous**.",
-        "targets": ["smaller", "viscous"],
-        "optionsBank": ["smaller", "viscous", "larger", "elastic", "isokinetic", "horizontal"],
+        "statement": "In a fluid-resisted cylinder (F = k · v), resistance increases when the piston moves faster, the opening is **smaller**, or the fluid is more **viscous**.",
+        "targets": [
+          "smaller",
+          "viscous"
+        ],
+        "optionsBank": [
+          "smaller",
+          "viscous",
+          "larger",
+          "elastic",
+          "isokinetic",
+          "horizontal"
+        ],
         "hint": "Consider cylinder opening size and fluid thickness."
       },
       {
         "id": 3,
-        "statement": "Because elastic resistance follows $F = k \\cdot x$, load starts low and peaks at the end of the range of motion, which opposes the **force capability** drop-off of human muscles and increases **landing speed** in band-resisted jumps.",
-        "targets": ["force capability", "landing speed"],
-        "optionsBank": ["force capability", "landing speed", "sliding friction", "surface drag", "moment arm", "angular velocity"],
+        "statement": "Because elastic resistance follows F = k · x, load starts low and peaks at the end of the range of motion, which opposes the **force capability** drop-off of human muscles and increases **landing speed** in band-resisted jumps.",
+        "targets": [
+          "force capability",
+          "landing speed"
+        ],
+        "optionsBank": [
+          "force capability",
+          "landing speed",
+          "sliding friction",
+          "surface drag",
+          "moment arm",
+          "angular velocity"
+        ],
         "hint": "Consider human muscle strength at end-ROM and what happens when airborne bands pull a jumper down."
       }
     ],

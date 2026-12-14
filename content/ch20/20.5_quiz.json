@@ -15,7 +15,7 @@
       },
       {
         "id": 2,
-        "q": "Which condition must be met for cross-training to effectively maintain $\\dot{V}\\text{O}_2\\text{max}$ in a single-event athlete?",
+        "q": "Which condition must be met for cross-training to effectively maintain \\dotVO<sub>2</sub>max in a single-event athlete?",
         "opts": [
           "Intensity must be lower than the primary mode while duration is doubled",
           "Cross-training must be performed only during the postseason",
@@ -23,7 +23,7 @@
           "Cross-training must incorporate heavy barbell resistance exercises"
         ],
         "correct": 2,
-        "rationale": "To maintain $\\dot{V}\\text{O}_2\\text{max}$, cross-training must equal the intensity and duration of the athlete's primary exercise mode."
+        "rationale": "To maintain \\dotVO<sub>2</sub>max, cross-training must equal the intensity and duration of the athlete's primary exercise mode."
       },
       {
         "id": 3,
@@ -133,7 +133,7 @@
       },
       {
         "id": 3,
-        "q": "Which factors determine whether cross-training maintains $\\dot{V}\\text{O}_2\\text{max}$ in a single-event athlete? (Select all that apply)",
+        "q": "Which factors determine whether cross-training maintains \\dotVO<sub>2</sub>max in a single-event athlete? (Select all that apply)",
         "opts": [
           "Equal exercise intensity compared to the primary mode",
           "Equal exercise duration compared to the primary mode",
@@ -144,7 +144,7 @@
           0,
           1
         ],
-        "rationale": "To maintain $\\dot{V}\\text{O}_2\\text{max}$, cross-training must be equal in both intensity and duration to the athlete's primary mode of exercise."
+        "rationale": "To maintain \\dotVO<sub>2</sub>max, cross-training must be equal in both intensity and duration to the athlete's primary mode of exercise."
       },
       {
         "id": 4,
@@ -167,7 +167,7 @@
         "id": 1,
         "q": "Cross-training improves single-event performance to the exact same magnitude as mode-specific training when intensity and duration are matched.",
         "ans": false,
-        "feedback": "False. Even when intensity and duration are matched to maintain $\\dot{V}\\text{O}_2\\text{max}$, cross-training will not improve single-event performance to the same magnitude as mode-specific training alone."
+        "feedback": "False. Even when intensity and duration are matched to maintain \\dotVO<sub>2</sub>max, cross-training will not improve single-event performance to the same magnitude as mode-specific training alone."
       },
       {
         "id": 2,
@@ -242,7 +242,7 @@
       {
         "id": 1,
         "prompt": "A collegiate distance runner develops mild tibial stress symptoms and is advised to avoid impact running for 3 weeks. Using Section 20.5 principles, explain how cross-training should be programmed to preserve aerobic fitness and note its limitation.",
-        "model": "The runner should perform non-impact cross-training modes such as cycling or swimming to maintain general conditioning and reduce overuse stress on the tibia by loading different muscle groups. To maintain $\\dot{V}\\text{O}_2\\text{max}$, the cross-training sessions must match the intensity and duration of the athlete's primary running workouts. However, cross-training will only attenuate detraining and will not improve running-specific performance to the same magnitude as running itself.",
+        "model": "The runner should perform non-impact cross-training modes such as cycling or swimming to maintain general conditioning and reduce overuse stress on the tibia by loading different muscle groups. To maintain \\dotVO<sub>2</sub>max, the cross-training sessions must match the intensity and duration of the athlete's primary running workouts. However, cross-training will only attenuate detraining and will not improve running-specific performance to the same magnitude as running itself.",
         "criteria": [
           "Identifies non-impact cross-training to distribute stress away from injured tissues",
           "States that intensity and duration must equal the primary mode to maintain VO2max",
@@ -267,7 +267,7 @@
         "id": 1,
         "q": "What is the primary objective of tapering an aerobic endurance athlete's training program prior to major competition?",
         "opts": [
-          "To maximize $\\dot{V}\\text{O}_2\\text{max}$ through unprecedented volume overload",
+          "To maximize \\dotVO<sub>2</sub>max through unprecedented volume overload",
           "To attain peak performance at the time of competition",
           "To induce controlled detraining of Type I muscle fibers",
           "To replace all carbohydrate intake with dietary fat"
@@ -301,7 +301,7 @@
       },
       {
         "id": 4,
-        "q": "Which tapering model is characterized by an abrupt and considerable reduction (normally $\\ge 50\\%$) in training volume maintained without fluctuation?",
+        "q": "Which tapering model is characterized by an abrupt and considerable reduction (normally \\ge 50%) in training volume maintained without fluctuation?",
         "opts": [
           "Linear taper",
           "Step taper",
@@ -309,7 +309,7 @@
           "Exponential overload taper"
         ],
         "correct": 1,
-        "rationale": "A step taper is typified by an abrupt and considerable reduction (normally $\\ge 50\\%$) in training volume maintained throughout the taper without fluctuation."
+        "rationale": "A step taper is typified by an abrupt and considerable reduction (normally \\ge 50%) in training volume maintained throughout the taper without fluctuation."
       },
       {
         "id": 5,
@@ -339,13 +339,13 @@
         "id": 7,
         "q": "In the classic study by Hickson and colleagues on highly trained aerobic athletes performing resistance training, what was the key finding?",
         "opts": [
-          "$\\dot{V}\\text{O}_2\\text{max}$ increased by 25% while running performance declined",
-          "Although $\\dot{V}\\text{O}_2\\text{max}$ did not improve, short-term exercise performance improved during both cycling and running",
+          "\\dotVO<sub>2</sub>max increased by 25% while running performance declined",
+          "Although \\dotVO<sub>2</sub>max did not improve, short-term exercise performance improved during both cycling and running",
           "Resistance training caused severe detraining in all endurance runners",
           "Only swimmers benefited from resistance training"
         ],
         "correct": 1,
-        "rationale": "Hickson and colleagues demonstrated that although $\\dot{V}\\text{O}_2\\text{max}$ did not improve in highly trained aerobic athletes, short-term exercise performance improved during both cycling and running."
+        "rationale": "Hickson and colleagues demonstrated that although \\dotVO<sub>2</sub>max did not improve in highly trained aerobic athletes, short-term exercise performance improved during both cycling and running."
       },
       {
         "id": 8,
@@ -391,7 +391,7 @@
           1,
           2
         ],
-        "rationale": "Resistance training promotes faster injury recovery, overuse injury prevention, and reduction of muscle imbalances, though it does not necessarily increase $\\dot{V}\\text{O}_2\\text{max}$ in already highly trained endurance athletes."
+        "rationale": "Resistance training promotes faster injury recovery, overuse injury prevention, and reduction of muscle imbalances, though it does not necessarily increase \\dotVO<sub>2</sub>max in already highly trained endurance athletes."
       },
       {
         "id": 3,
@@ -435,15 +435,15 @@
       },
       {
         "id": 2,
-        "q": "A linear taper involves an abrupt $\\ge 50\\%$ reduction in training volume on day one that stays flat throughout the taper.",
+        "q": "A linear taper involves an abrupt \\ge 50% reduction in training volume on day one that stays flat throughout the taper.",
         "ans": false,
         "feedback": "False. That describes a step taper; a linear taper is characterized by a gradual decrease in overall daily training volume."
       },
       {
         "id": 3,
-        "q": "Supplemental resistance training improves $\\dot{V}\\text{O}_2\\text{max}$ in all highly trained aerobic endurance athletes.",
+        "q": "Supplemental resistance training improves \\dotVO<sub>2</sub>max in all highly trained aerobic endurance athletes.",
         "ans": false,
-        "feedback": "False. Hickson et al. showed that $\\dot{V}\\text{O}_2\\text{max}$ did not improve in highly trained aerobic athletes, even though short-term cycling and running performance improved."
+        "feedback": "False. Hickson et al. showed that \\dotVO<sub>2</sub>max did not improve in highly trained aerobic athletes, even though short-term cycling and running performance improved."
       },
       {
         "id": 4,
@@ -506,7 +506,7 @@
       {
         "id": 1,
         "prompt": "Compare the linear, step, and progressive tapering models, and explain what happens to training volume, intensity, and frequency during a taper.",
-        "model": "A linear taper features a gradual, continuous decrease in daily training volume across the 7–28 day taper. A step taper uses an abrupt, substantial reduction (normally $\\ge 50\\%$) in volume held constant without fluctuation. A progressive taper combines both by applying a rapid 10% to 15% immediate volume drop followed by smaller, gradual tiered reductions. Across these models, training volume is systematically reduced while intensity and frequency are maintained to preserve fitness and facilitate recovery, rehydration, and glycogen restoration.",
+        "model": "A linear taper features a gradual, continuous decrease in daily training volume across the 7–28 day taper. A step taper uses an abrupt, substantial reduction (normally \\ge 50%) in volume held constant without fluctuation. A progressive taper combines both by applying a rapid 10% to 15% immediate volume drop followed by smaller, gradual tiered reductions. Across these models, training volume is systematically reduced while intensity and frequency are maintained to preserve fitness and facilitate recovery, rehydration, and glycogen restoration.",
         "criteria": [
           "Accurately defines linear, step (>=50%), and progressive (10-15% + gradual) tapers",
           "States that volume decreases while intensity and frequency are maintained",
@@ -515,8 +515,8 @@
       },
       {
         "id": 2,
-        "prompt": "Why should a strength and conditioning professional include supplemental resistance training for a competitive cyclist or distance runner, even if it does not raise $\\dot{V}\\text{O}_2\\text{max}$?",
-        "model": "Hickson and colleagues showed that even without increasing $\\dot{V}\\text{O}_2\\text{max}$ in highly trained endurance athletes, resistance training improves short-term cycling and running performance. Mikkola and colleagues similarly found that muscle endurance, explosive, and heavy resistance training improved treadmill running performance. Practically, resistance training speeds injury recovery, prevents overuse injuries, reduces muscle imbalances, and builds strength needed for hill climbing, bridging breakaway gaps, and executing a final sprint.",
+        "prompt": "Why should a strength and conditioning professional include supplemental resistance training for a competitive cyclist or distance runner, even if it does not raise \\dotVO<sub>2</sub>max?",
+        "model": "Hickson and colleagues showed that even without increasing \\dotVO<sub>2</sub>max in highly trained endurance athletes, resistance training improves short-term cycling and running performance. Mikkola and colleagues similarly found that muscle endurance, explosive, and heavy resistance training improved treadmill running performance. Practically, resistance training speeds injury recovery, prevents overuse injuries, reduces muscle imbalances, and builds strength needed for hill climbing, bridging breakaway gaps, and executing a final sprint.",
         "criteria": [
           "Cites improved short-term cycling/running performance despite unchanged VO2max",
           "Mentions injury prevention, faster recovery, and reduced muscle imbalances",
@@ -537,19 +537,19 @@
           "It drops to zero above 3,000 m"
         ],
         "correct": 2,
-        "rationale": "Contrary to popular belief, the percentage of oxygen is the same at different altitudes; what decreases is atmospheric pressure and thus the partial pressure of oxygen ($P\\text{O}_2$)."
+        "rationale": "Contrary to popular belief, the percentage of oxygen is the same at different altitudes; what decreases is atmospheric pressure and thus the partial pressure of oxygen (PO<sub>2</sub>)."
       },
       {
         "id": 2,
         "q": "Why does acute altitude exposure impair aerobic endurance performance?",
         "opts": [
-          "A drop in atmospheric pressure reduces the partial pressure of oxygen ($P\\text{O}_2$), which drives gas exchange in the lungs",
+          "A drop in atmospheric pressure reduces the partial pressure of oxygen (PO<sub>2</sub>), which drives gas exchange in the lungs",
           "Air temperature increases too rapidly",
           "Carbon dioxide percentage rises to 50%",
           "Muscle glycogen immediately disappears upon ascent"
         ],
         "correct": 0,
-        "rationale": "As altitude increases, atmospheric pressure drops, reducing $P\\text{O}_2$—the driving force for gas exchange in the lungs—and triggering compensatory physiological responses."
+        "rationale": "As altitude increases, atmospheric pressure drops, reducing PO<sub>2</sub>—the driving force for gas exchange in the lungs—and triggering compensatory physiological responses."
       },
       {
         "id": 3,
@@ -592,12 +592,12 @@
         "q": "What hypoxic dose is reported as necessary to experience an ergogenic benefit from altitude training?",
         "opts": [
           "1 hour/day for 5 days at 500 m",
-          "$\\ge 12\\text{ hours/day}$ for a minimum of 3 weeks at moderate altitude (~2,100–2,500 m)",
+          "\\ge 12 hours/day for a minimum of 3 weeks at moderate altitude (~2,100–2,500 m)",
           "4 hours/day for 1 week at 5,500 m",
           "24 hours total over 1 weekend at 1,000 m"
         ],
         "correct": 1,
-        "rationale": "To experience an ergogenic benefit, an athlete must receive a hypoxic dose of $\\ge 12\\text{ hours/day}$ for a minimum of 3 weeks at moderate altitude (approximately 2,100–2,500 m)."
+        "rationale": "To experience an ergogenic benefit, an athlete must receive a hypoxic dose of \\ge 12 hours/day for a minimum of 3 weeks at moderate altitude (approximately 2,100–2,500 m)."
       },
       {
         "id": 7,
@@ -648,7 +648,7 @@
         "opts": [
           "The percentage of oxygen remains constant",
           "Atmospheric pressure drops",
-          "Partial pressure of oxygen ($P\\text{O}_2$) decreases",
+          "Partial pressure of oxygen (PO<sub>2</sub>) decreases",
           "The percentage of oxygen drops to 5% at 2,000 m"
         ],
         "correctArray": [
@@ -656,13 +656,13 @@
           1,
           2
         ],
-        "rationale": "The oxygen percentage remains the same, while atmospheric pressure and $P\\text{O}_2$ decrease with increasing altitude."
+        "rationale": "The oxygen percentage remains the same, while atmospheric pressure and PO<sub>2</sub> decrease with increasing altitude."
       },
       {
         "id": 3,
         "q": "Which parameters characterize an effective hypoxic dose for altitude training? (Select all that apply)",
         "opts": [
-          "$\\ge 12\\text{ hours/day}$ of exposure",
+          "\\ge 12 hours/day of exposure",
           "Minimum duration of 3 weeks",
           "Moderate altitude of approximately 2,100–2,500 m",
           "Exposure limited to 30 minutes per week"
@@ -672,7 +672,7 @@
           1,
           2
         ],
-        "rationale": "An ergogenic altitude training stimulus requires $\\ge 12\\text{ hours/day}$ for at least 3 weeks at ~2,100–2,500 m."
+        "rationale": "An ergogenic altitude training stimulus requires \\ge 12 hours/day for at least 3 weeks at ~2,100–2,500 m."
       },
       {
         "id": 4,
@@ -696,7 +696,7 @@
         "id": 1,
         "q": "The percentage of oxygen in the air decreases dramatically as altitude increases above 2,000 m.",
         "ans": false,
-        "feedback": "False. The percentage of oxygen stays the same at different altitudes; atmospheric pressure and $P\\text{O}_2$ decrease."
+        "feedback": "False. The percentage of oxygen stays the same at different altitudes; atmospheric pressure and PO<sub>2</sub> decrease."
       },
       {
         "id": 2,
@@ -771,7 +771,7 @@
       {
         "id": 1,
         "prompt": "Explain the physical mechanism by which increasing altitude impairs aerobic endurance performance, addressing the common misconception about oxygen percentage.",
-        "model": "A common misconception is that the percentage of oxygen in the air decreases at altitude; in reality, the percentage of oxygen remains constant. Instead, as altitude rises, barometric atmospheric pressure drops, reducing the partial pressure of oxygen ($P\\text{O}_2$). Because $P\\text{O}_2$ is the driving force for gas exchange in the lungs, this reduction triggers compensatory physiological responses and can cause aerobic performance decrements beginning as low as 700 m.",
+        "model": "A common misconception is that the percentage of oxygen in the air decreases at altitude; in reality, the percentage of oxygen remains constant. Instead, as altitude rises, barometric atmospheric pressure drops, reducing the partial pressure of oxygen (PO<sub>2</sub>). Because PO<sub>2</sub> is the driving force for gas exchange in the lungs, this reduction triggers compensatory physiological responses and can cause aerobic performance decrements beginning as low as 700 m.",
         "criteria": [
           "Clarifies that oxygen percentage remains constant across altitudes",
           "Explains that atmospheric pressure drops, lowering partial pressure of oxygen (PO2)",
@@ -826,7 +826,7 @@
           "$90^\\circ$ bend"
         ],
         "correct": 1,
-        "rationale": "Seat height should be adjusted so the knee of the extended leg is slightly bent ($25^\\circ$–$30^\\circ$) at the bottom of the pedal stroke."
+        "rationale": "Seat height should be adjusted so the knee of the extended leg is slightly bent ($25^\\circ–30^\\circ$) at the bottom of the pedal stroke."
       },
       {
         "id": 4,

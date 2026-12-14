@@ -271,7 +271,7 @@
           "Exactly 10 years"
         ],
         "correct": 0,
-        "rationale": "Structural bone remodeling requires a prolonged time frame\u2014typically approximately 6 months or longer\u2014before increases in bone mineral density (BMD) become visible on DEXA scans."
+        "rationale": "Structural bone remodeling requires a prolonged time frame—typically approximately 6 months or longer—before increases in bone mineral density (BMD) become visible on DEXA scans."
       },
       {
         "id": 3,
@@ -579,7 +579,7 @@
           "Submaximal stretching with 1 lb"
         ],
         "correct": 0,
-        "rationale": "Heavy mechanical strain (\\(\\ge 80\\% 1\\text{RM}\\)) is mandatory to induce tendon stiffness adaptations; light loads (20% 1RM) fail to alter tendon properties."
+        "rationale": "Heavy mechanical strain (\\ge 80% 1RM) is mandatory to induce tendon stiffness adaptations; light loads (20% 1RM) fail to alter tendon properties."
       },
       {
         "id": 8,
@@ -657,7 +657,7 @@
           1,
           2
         ],
-        "rationale": "Tendon remodeling requires mechanical strain exceeding baseline thresholds (\\(\\ge 80\\% 1\\text{RM}\\)), driving cross-linking, stiffness (+15-19%), and fibroblast activity."
+        "rationale": "Tendon remodeling requires mechanical strain exceeding baseline thresholds (\\ge 80% 1RM), driving cross-linking, stiffness (+15-19%), and fibroblast activity."
       }
     ],
     "tf": [
@@ -671,7 +671,7 @@
         "id": 2,
         "q": "Light-load training at 20% 1RM is equally effective as 80% 1RM for increasing tendon stiffness and collagen cross-linking.",
         "ans": false,
-        "feedback": "Light loads (20% 1RM) fail to provide sufficient mechanical strain; heavy loads (\\(\\ge 80\\% 1\\text{RM}\\)) are required to increase tendon stiffness."
+        "feedback": "Light loads (20% 1RM) fail to provide sufficient mechanical strain; heavy loads (\\ge 80% 1RM) are required to increase tendon stiffness."
       },
       {
         "id": 3,

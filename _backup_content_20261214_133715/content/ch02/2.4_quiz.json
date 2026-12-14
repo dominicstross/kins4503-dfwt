@@ -1,0 +1,671 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which equation correctly defines the downward gravitational force (weight) acting on an object?",
+        "opts": [
+          "$F = k \\cdot v$",
+          "$F = m \\cdot a$",
+          "$F_r = k \\cdot F_n$",
+          "$F = k \\cdot x$"
+        ],
+        "correct": 1,
+        "rationale": "Equation 2.5 states $F = m \\cdot a$, where $F$ is the downward force due to gravity (weight), $m$ is mass, and $a$ is local acceleration due to gravity. The other formulas represent fluid resistance, friction, and elasticity."
+      },
+      {
+        "id": 2,
+        "q": "Which statement accurately distinguishes mass from weight in resistance training terminology?",
+        "opts": [
+          "Kilograms measure downward gravitational force, while pounds measure constant matter",
+          "Both mass and weight remain unchanged regardless of geographic location",
+          "Pounds measure force (weight), whereas kilograms measure mass, which stays constant across locations",
+          "A balance scale directly measures weight in newtons without needing equation 2.5"
+        ],
+        "correct": 2,
+        "rationale": "The pound is a unit of force (weight), whereas the kilogram designates mass, which remains constant even though weight varies with local gravitational acceleration. A balance scale determines only mass."
+      },
+      {
+        "id": 3,
+        "q": "If an 85 kg barbell were transported to the moon, how would its physical properties compare?",
+        "opts": [
+          "Its mass would drop to 14 kg while its weight remained unchanged",
+          "Its mass would remain 85 kg, but it would feel like approximately 14 kg due to lower gravitational acceleration",
+          "Both its mass and its physical dimensions would decrease proportionally",
+          "It would exert zero inertial force when accelerated horizontally"
+        ],
+        "correct": 1,
+        "rationale": "The barbell does not physically change, so its mass stays 85 kg; however, lower gravitational acceleration on the moon makes it feel like approximately 14 kg."
+      },
+      {
+        "id": 4,
+        "q": "Why is the moment arm of a weight always horizontal?",
+        "opts": [
+          "Because muscles always pull parallel to the floor",
+          "Because the barbell moves only along a horizontal track",
+          "Because gravitational force always acts vertically downward, and a moment arm is perpendicular to the force's line of action",
+          "Because joint axes only rotate in the transverse plane"
+        ],
+        "correct": 2,
+        "rationale": "A moment arm is perpendicular to the line of action of the force. Since gravity always acts vertically downward, the perpendicular moment arm of a weight is always horizontal."
+      },
+      {
+        "id": 5,
+        "q": "During a standing arm curl with a barbell, at which forearm position must the athlete exert the greatest muscle torque to support the weight?",
+        "opts": [
+          "When the arm is fully extended straight downward",
+          "When the barbell is directly above the elbow pivot point",
+          "When the forearm is horizontal",
+          "When the elbow is flexed to 15 degrees from the bottom"
+        ],
+        "correct": 2,
+        "rationale": "The horizontal distance (moment arm) from the elbow pivot to the barbell is greatest when the forearm is horizontal, producing maximal resistive torque."
+      },
+      {
+        "id": 6,
+        "q": "How does performing a low bar squat rather than a high bar squat alter resistive torque distribution?",
+        "opts": [
+          "It keeps the trunk upright, increasing resistive torque at the knees and decreasing it at the hips",
+          "Forward trunk inclination moves the bar horizontally closer to the knees and farther from the hips, shifting stress toward the gluteus and hamstrings",
+          "It eliminates resistive torque at both the hip and knee joints simultaneously",
+          "It places the barbell directly over the knee axis to maximize quadriceps torque"
+        ],
+        "correct": 1,
+        "rationale": "In a low bar squat, forward trunk inclination keeps the center of mass over the feet, bringing the bar horizontally closer to the knees and farther from the hips to stress the gluteus and hamstrings."
+      },
+      {
+        "id": 7,
+        "q": "Which statement describes a primary limitation of cam-based weight-stack machines?",
+        "opts": [
+          "They cannot be adjusted quickly using a selector pin",
+          "They generate higher inertial resistance than Olympic lifts",
+          "They require a constant, slow angular velocity to work as intended and often fail to match normal human torque patterns",
+          "They expose the lifter to a high risk of being trapped under a barbell"
+        ],
+        "correct": 2,
+        "rationale": "Cam-based machines require a constant, slow angular velocity to function as planned—which is difficult to maintain—and frequently fail to match normal human joint torque capability patterns."
+      },
+      {
+        "id": 8,
+        "q": "Which advantage is specifically associated with standing free weight exercises compared to weight-stack machines?",
+        "opts": [
+          "Lower skill and coordination requirements for beginners",
+          "Faster weight selection by inserting a pin into a stack",
+          "Whole-body weight-bearing loading that promotes greater bone mineralization and natural multijoint coordination",
+          "Reduced need for muscle stabilization during the movement"
+        ],
+        "correct": 2,
+        "rationale": "Standing free weight exercises tax a larger portion of the musculature and skeleton, promoting greater bone mineralization (helping prevent osteoporosis) and requiring natural stabilization and coordination."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are listed as advantages of weight-stack machines over free weights? (Select all that apply)",
+        "opts": [
+          "Reduced likelihood of injury from being hit by, tripping over, or being trapped under a weight",
+          "Design flexibility to resist movements difficult to load with free weights, such as lat pulldown and hip adduction/abduction",
+          "Greater whole-body bone mineralization compared to standing structural lifts",
+          "Ease of use and quick weight selection by inserting a pin in a stack",
+          "Superior simulation of real-life multijoint sport accelerations"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Weight-stack machines provide safety, design flexibility for hard-to-load movements, and ease of use (lower skill barrier and pin selection). Bone mineralization and real-life multijoint acceleration are free weight advantages."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe gravitational resistive torque during an arm curl? (Select all that apply)",
+        "opts": [
+          "The downward weight of the barbell remains constant throughout the curl",
+          "Resistive torque increases as the horizontal distance from the elbow pivot increases",
+          "Resistive torque is greatest when the barbell is directly above the elbow joint",
+          "Rotating the forearm upward or downward away from horizontal decreases resistive torque",
+          "When the weight is directly below the elbow, resistive torque is at its maximum"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Weight remains constant, but horizontal moment arm peaks at horizontal forearm position, decreases above or below horizontal, and reaches zero when directly above or below the elbow."
+      },
+      {
+        "id": 3,
+        "q": "Which of the following are true regarding the comparison of low bar and high bar back squats? (Select all that apply)",
+        "opts": [
+          "A low bar squat places the barbell as low as possible on the upper back, requiring greater forward trunk inclination",
+          "Forward trunk inclination in a low bar squat shifts stress toward the hip extensors (gluteus and hamstrings)",
+          "A high bar squat increases resistive torque about the hips and reduces it about the knees",
+          "A high bar squat places the bar closer to the neck, increasing resistive torque about the knees"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Low bar squats incline the trunk forward, increasing hip extensor torque and decreasing knee torque; high bar squats place the bar closer to the neck, increasing knee torque and reducing hip torque."
+      },
+      {
+        "id": 4,
+        "q": "Which statements accurately distinguish scales and gravitational units? (Select all that apply)",
+        "opts": [
+          "A calibrated spring or electronic scale measures actual weight (F)",
+          "A balance scale determines only an object's mass (m)",
+          "Pounds are a unit of mass, whereas kilograms are a unit of gravitational force",
+          "The acceleration due to gravity varies slightly by terrestrial location"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Spring/electronic scales measure weight, balance scales measure mass, and local gravity varies geographically. Pounds measure force and kilograms measure mass."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "It is scientifically accurate to say 'The barbell weighs 85 kg' because kilograms measure gravitational force.",
+        "ans": false,
+        "feedback": "Kilograms designate mass, whereas weight refers to downward gravitational force (measured in newtons or pounds). One should say, 'The mass of the barbell is 85 kg.'"
+      },
+      {
+        "id": 2,
+        "q": "When a barbell is held directly above the elbow pivot point during an arm curl, the resistive torque from the barbell's weight is zero.",
+        "ans": true,
+        "feedback": "Because gravity acts vertically downward, a weight positioned directly above or below the elbow pivot has a horizontal moment arm of zero, producing zero resistive torque."
+      },
+      {
+        "id": 3,
+        "q": "Free weight structural exercises such as the power clean and snatch promote greater bone mineralization than weight-stack machines, helping prevent osteoporosis later in life.",
+        "ans": true,
+        "feedback": "Standing free weight exercises load a larger portion of the body's musculature and skeleton, promoting greater bone mineralization and requiring whole-body stabilization."
+      },
+      {
+        "id": 4,
+        "q": "Rotating the cam of a Nautilus weight-stack machine from position 1 to position 2 decreases the moment arm (M) and reduces resistive torque.",
+        "ans": false,
+        "feedback": "As shown in Figure 2.14, rotating the cam from position 1 to position 2 increases the horizontal moment arm (M) of the weight stack, thereby increasing resistive torque."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "The downward force on an object from gravity is its **weight**, which equals the object's **mass** multiplied by the local acceleration due to gravity ($F = m \\cdot a$).",
+        "targets": ["weight", "mass"],
+        "optionsBank": ["weight", "mass", "inertia", "torque", "normal force", "viscosity"],
+        "hint": "Recall Equation 2.5 distinguishing gravitational force from the quantity of matter."
+      },
+      {
+        "id": 2,
+        "statement": "Because gravity acts vertically downward, the **moment arm** of a weight is always **horizontal**, and resistive torque peaks when the forearm is horizontal in an arm curl.",
+        "targets": ["moment arm", "horizontal"],
+        "optionsBank": ["moment arm", "horizontal", "vertical", "normal force", "cam", "angular velocity"],
+        "hint": "A lever distance is always perpendicular to the vertical line of action of gravity."
+      },
+      {
+        "id": 3,
+        "statement": "In a **low bar squat**, greater forward trunk inclination brings the barbell horizontally closer to the knees and farther from the hips, shifting stress to the **hip extensors**.",
+        "targets": ["low bar squat", "hip extensors"],
+        "optionsBank": ["low bar squat", "hip extensors", "high bar squat", "knee extensors", "cam", "antagonist muscles"],
+        "hint": "Consider how bar placement on the upper back alters trunk lean and joint torque."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "An athlete wants to emphasize gluteus and hamstring development during the back squat rather than maximizing quadriceps torque. Explain how barbell placement and trunk inclination should be adjusted and why this works biomechanically.",
+        "model": "The athlete should use a low bar squat by placing the barbell as low as possible on the upper back. To keep the combined center of mass of the body and barbell over the feet and avoid falling, the athlete must incline the trunk relatively far forward. Because the gravitational moment arm is always horizontal, this forward inclination moves the barbell horizontally closer to the knees (decreasing resistive torque for the quadriceps) and horizontally farther from the hips (increasing resistive torque for the gluteus and hamstring muscles).",
+        "criteria": [
+          "Identifies low bar squat placement as low as possible on the upper back.",
+          "Explains that forward trunk inclination is required to keep the center of mass over the feet.",
+          "Connects horizontal moment arm changes to decreased knee torque and increased hip extensor (gluteus/hamstring) torque."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "A novice client is hesitant to lift free weights due to fear of dropping a barbell, while a collegiate sprinter needs bone mineral density and whole-body power development. Compare how weight-stack machines and free weights serve these two individuals.",
+        "model": "For the novice client, weight-stack machines provide greater safety (reducing the risk of being hit, trapped, or tripping), require less coordination and skill, allow quick pin-based load selection, and can isolate movements that are hard to resist with free weights. For the collegiate sprinter, standing free weight and structural exercises (such as the power clean and snatch) tax a much larger portion of the musculature and skeleton, require whole-body stabilization, promote greater bone mineralization to prevent osteoporosis, and simulate natural multijoint acceleration patterns.",
+        "criteria": [
+          "Notes machine advantages for the novice: safety, ease of use/pin selection, and lower skill demand.",
+          "Notes free weight advantages for the sprinter: whole-body stabilization, bone mineralization, and natural multijoint acceleration.",
+          "Mentions structural free weight examples such as the power clean or snatch."
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Unlike gravitational force, which always acts downward, in which direction can inertial force act?",
+        "opts": [
+          "Only vertically upward",
+          "Only horizontally forward",
+          "In any direction, depending on the direction of net force and acceleration",
+          "Only perpendicular to the ground"
+        ],
+        "correct": 2,
+        "rationale": "Gravity acts solely downward, whereas inertial force (m * a) acts in any direction in which the bar or weight stack is accelerated."
+      },
+      {
+        "id": 2,
+        "q": "During a vertical barbell lift, how does inertial force affect agonist muscle resistance across the range of motion?",
+        "opts": [
+          "Resistance is less than bar weight early in the lift and greater than bar weight near lockout",
+          "Agonist muscles receive resistance greater than bar weight during initial upward acceleration and less than bar weight during late-phase deceleration",
+          "Agonist muscles experience constant resistance equal to bar weight from start to finish",
+          "Deceleration increases agonist resistance above bar weight at the very top of the lift"
+        ],
+        "correct": 1,
+        "rationale": "Initial upward acceleration adds inertial force to bar weight early in the ROM, whereas late-phase deceleration reduces agonist resistance below bar weight."
+      },
+      {
+        "id": 3,
+        "q": "How does an athlete decelerate a barbell near the end of an upward concentric lift?",
+        "opts": [
+          "By increasing upward force above bar weight",
+          "By eliminating gravitational acceleration",
+          "By reducing upward force below bar weight or pushing downward with antagonist muscles",
+          "By increasing the coefficient of static friction"
+        ],
+        "correct": 2,
+        "rationale": "Athletes decelerate the bar either by reducing upward force below bar weight (letting gravity slow it) or by pushing down with antagonist muscles."
+      },
+      {
+        "id": 4,
+        "q": "Why can an athlete handle heavier total weights in an explosive power clean than in a slow upper-body lift?",
+        "opts": [
+          "Because gravity is reduced during fast movements",
+          "Because strong leg, hip, and back muscles accelerate the bar vertically so inertia carries it upward past the point where weaker upper-body muscles could lift it slowly",
+          "Because slow lifts generate higher inertial forces than fast lifts",
+          "Because the bar's mass decreases as its velocity increases"
+        ],
+        "correct": 1,
+        "rationale": "Strong leg, hip, and back muscles impart high upward velocity so inertial momentum carries the bar upward until gravity decelerates it to zero at peak height."
+      },
+      {
+        "id": 5,
+        "q": "What is the primary mechanical purpose of the bracketing technique in shot-put training?",
+        "opts": [
+          "To eliminate all deceleration at the end of a throw",
+          "To train across the force-velocity curve using both extra-heavy implements (higher force/lower speed) and lighter implements (higher acceleration/release speed)",
+          "To replace technical throwing practice with weight-stack machines",
+          "To ensure the coefficient of sliding friction stays constant"
+        ],
+        "correct": 1,
+        "rationale": "Bracketing pairs heavier implements (higher force at lower speed) with lighter implements (faster acceleration and higher release speed), though altered loads can affect technique."
+      },
+      {
+        "id": 6,
+        "q": "In the friction equation $F_r = k \\cdot F_n$, what does $F_n$ represent?",
+        "opts": [
+          "Fluid velocity",
+          "Elastic stretch distance",
+          "The normal force pressing the two contacting surfaces together",
+          "Gravitational mass in kilograms"
+        ],
+        "correct": 2,
+        "rationale": "In Equation 2.6, $F_r$ is resistive force, $k$ is the coefficient of friction, and $F_n$ is the normal force pressing the objects together."
+      },
+      {
+        "id": 7,
+        "q": "Why does a weighted sled require more force to start moving than to keep moving at a steady speed?",
+        "opts": [
+          "Because inertial force disappears once the sled is moving",
+          "Because the coefficient of static friction is always greater than the coefficient of sliding friction",
+          "Because sliding friction increases linearly with movement speed",
+          "Because gravitational force increases as the sled accelerates"
+        ],
+        "correct": 1,
+        "rationale": "The coefficient of static friction (initiating motion) always exceeds the coefficient of sliding friction (maintaining motion)."
+      },
+      {
+        "id": 8,
+        "q": "Once a weighted sled is sliding at a constant speed on a uniform surface, how do friction resistance and power output behave if the athlete pushes at a higher constant speed?",
+        "opts": [
+          "Both friction resistance and power output decrease",
+          "Friction resistance increases proportionally with speed while power stays constant",
+          "Friction resistance stays relatively constant, whereas power output increases with speed",
+          "Both friction resistance and power output drop to zero"
+        ],
+        "correct": 2,
+        "rationale": "Sliding friction does not change with speed, whereas power output (Force * Velocity) rises with speed, and speed transitions add inertial resistance."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which statements accurately describe acceleration and deceleration in explosive resistance exercises? (Select all that apply)",
+        "opts": [
+          "Explosive lifts provide greater resistance early in the range of motion and less resistance toward the end",
+          "Olympic lifts such as the snatch and clean and jerk train high accelerations against heavy resistance",
+          "Decelerating a bar at the top of a lift increases agonist muscle resistance above bar weight",
+          "Heavier weights can be handled in accelerative exercises than in slow exercises due to inertia",
+          "Inertial force only acts vertically downward, just like gravity"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Explosive lifts increase early-ROM resistance, decrease late-ROM resistance during deceleration, allow heavier loads via inertia, and build accelerative capacity."
+      },
+      {
+        "id": 2,
+        "q": "Which factors determine the total resistance experienced when pushing a weighted sled? (Select all that apply)",
+        "opts": [
+          "Sled mass and acceleration (inertial resistance)",
+          "The coefficient of friction between the sled runners and the ground surface (e.g., sand, soil, dry or wet grass)",
+          "Net normal force pressing the sled against the ground (gravitational force minus any upward lifting force by the athlete)",
+          "Piston velocity relative to a fluid-filled cylinder",
+          "Elastic stretch distance beyond resting length"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Weighted sleds combine inertia (mass * acceleration) and friction (k * F_n), where k depends on surface and F_n equals gravity minus upward athlete force."
+      },
+      {
+        "id": 3,
+        "q": "Which statements accurately characterize friction-resisted exercise devices (such as belt- or brake pad-resisted cycle ergometers)? (Select all that apply)",
+        "opts": [
+          "Resistance is governed by $F_r = k \\cdot F_n$",
+          "They require a relatively high force to initiate movement and a relatively constant force once moving",
+          "Friction resistance increases dramatically as movement speed rises",
+          "Resistance is commonly adjusted by altering the normal force pressing the friction surfaces together"
+        ],
+        "correctArray": [0, 1, 3],
+        "rationale": "Friction devices follow $F_r = k \\cdot F_n$, require high initial force to overcome static friction, maintain relatively constant sliding force, and adjust load via normal force."
+      },
+      {
+        "id": 4,
+        "q": "Which considerations apply to the bracketing technique? (Select all that apply)",
+        "opts": [
+          "Performing a movement with heavier-than-normal resistance increases force output at lower contraction speed",
+          "Performing a movement with lighter-than-normal resistance allows more rapid acceleration and higher release speed",
+          "Altering implement load can negatively affect technique because the body needs time to adjust the motor pattern",
+          "Bracketing eliminates the force-velocity relationship of muscle"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Bracketing uses heavier and lighter loads to train across the force-velocity curve, though load changes can temporarily disrupt motor patterns."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "During an upward barbell lift, agonist muscles experience resistance equal to the bar's exact gravitational weight throughout the entire range of motion.",
+        "ans": false,
+        "feedback": "Due to inertial force (m * a), agonist muscles experience resistance greater than bar weight during initial upward acceleration and less than bar weight during late-ROM deceleration."
+      },
+      {
+        "id": 2,
+        "q": "Weighted sleds provide horizontal resistance that vertical free weights cannot directly supply.",
+        "ans": true,
+        "feedback": "Free weights rely on gravity acting downward, whereas weighted sleds use ground friction and inertia to provide horizontal resistance."
+      },
+      {
+        "id": 3,
+        "q": "Outdoor weighted sled training provides highly consistent, repeatable resistance across different weather and turf conditions.",
+        "ans": false,
+        "feedback": "The friction coefficient (k) varies across surfaces such as sand, bare soil, dry grass, and wet grass, preventing consistently repeatable outdoor resistance."
+      },
+      {
+        "id": 4,
+        "q": "In a friction-resisted device, the coefficient of static friction is always smaller than the coefficient of sliding friction.",
+        "ans": false,
+        "feedback": "The coefficient of static friction is always greater than the coefficient of sliding friction, which is why initiating movement requires more force than maintaining it."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In a heavy power clean, strong leg, hip, and back muscles generate upward velocity so that **inertial force** carries the bar upward until **gravity** decelerates it to zero at peak height.",
+        "targets": ["inertial force", "gravity"],
+        "optionsBank": ["inertial force", "gravity", "friction", "form drag", "elasticity", "static friction"],
+        "hint": "Think about what keeps the bar rising after leg drive and what slows it down."
+      },
+      {
+        "id": 2,
+        "statement": "According to $F_r = k \\cdot F_n$, it takes more force to start a weighted sled than to keep it moving because the coefficient of **static friction** exceeds the coefficient of **sliding friction**.",
+        "targets": ["static friction", "sliding friction"],
+        "optionsBank": ["static friction", "sliding friction", "surface drag", "form drag", "normal force", "elasticity"],
+        "hint": "Contrast the friction coefficient before motion starts with the coefficient during motion."
+      },
+      {
+        "id": 3,
+        "statement": "The **bracketing technique** pairs heavier implements that train high force at low speed with lighter implements that train rapid acceleration, though altered loads can temporarily disrupt **motor patterns**.",
+        "targets": ["bracketing technique", "motor patterns"],
+        "optionsBank": ["bracketing technique", "motor patterns", "cam systems", "surface drag", "normal force", "static friction"],
+        "hint": "Identify the heavy/light implement method and its potential technical drawback."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A football strength coach prescribes heavy sled pushes on dry grass in the morning and wet grass in the afternoon, noting that athletes accelerate faster in the afternoon. Explain the biomechanics of sled resistance (friction, normal force, inertia, and power) to account for this difference.",
+        "model": "A weighted sled is resisted by both friction (F_r = k * F_n) and inertia (F = m * a). The friction coefficient (k) varies with the ground surface, so wet grass lowers k compared to dry grass, reducing sliding friction and preventing consistent outdoor repeatability. Normal force (F_n) equals sled gravitational weight minus any upward lifting force applied by the athlete. Overcoming static friction requires high initial force; once moving, sliding friction stays relatively constant with speed, while power output (Force * Velocity) rises with speed and speed transitions add inertial resistance.",
+        "criteria": [
+          "Identifies both friction (F_r = k * F_n) and inertia (F = m * a) as sled resistance sources.",
+          "Explains how wet vs. dry grass alters k and why upward athlete push reduces F_n.",
+          "Contrasts static vs. sliding friction and notes that power increases with speed."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why explosive Olympic lifts (such as the power clean and snatch) alter the resistance profile across the range of motion compared to slow lifts, and why coaches still prescribe them for sprinters and throwers.",
+        "model": "In explosive lifts, high initial upward acceleration adds inertial force (m * a) to bar weight early in the range of motion, while late-ROM deceleration (via reduced upward force or antagonist action) reduces agonist resistance below bar weight near the top. Despite this less predictable resistance profile, inertia allows heavier loads to be handled and trains rapid acceleration-deceleration cycles, providing high neuromuscular specificity for sprinting and throwing sports.",
+        "criteria": [
+          "Explains higher early-ROM resistance and lower late-ROM resistance due to acceleration and deceleration.",
+          "Notes that inertia permits heavier loads (e.g., leg/hip/back drive in the power clean).",
+          "Connects accelerative training to specificity for sprinting and throwing."
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "Which two physical mechanisms constitute fluid resistance when an object moves through a liquid or gas?",
+        "opts": [
+          "Static friction and sliding friction",
+          "Surface drag and form drag",
+          "Inertia and gravitational torque",
+          "Elastic stretch and cam radius"
+        ],
+        "correct": 1,
+        "rationale": "Fluid resistance arises from surface drag (friction along the object's surface) and form drag (fluid pressing against the front or rear of the object)."
+      },
+      {
+        "id": 2,
+        "q": "Which variable has a major effect on form drag as an athlete or implement moves through water or air?",
+        "opts": [
+          "The coefficient of static friction",
+          "Cross-sectional (frontal) area",
+          "Horizontal moment arm length",
+          "Elastic resting length"
+        ],
+        "correct": 1,
+        "rationale": "Cross-sectional (frontal) area has a major effect on form drag as fluid presses against the front or rear of an object."
+      },
+      {
+        "id": 3,
+        "q": "In a hydraulic or pneumatic fluid-resisted exercise machine governed by $F = k \\cdot v$, how does increasing the cylinder opening size affect movement?",
+        "opts": [
+          "It increases fluid viscosity and slows the piston down",
+          "It allows the user to reach a higher movement speed before fluid resistance curtails acceleration",
+          "It converts the machine into a true constant-speed isokinetic device",
+          "It creates an eccentric lowering phase automatically"
+        ],
+        "correct": 1,
+        "rationale": "Enlarging the opening lowers k, allowing a higher movement speed before fluid resistance curtails acceleration. Fluid machines are not true isokinetic devices."
+      },
+      {
+        "id": 4,
+        "q": "Why do standard fluid-resisted machines without an internal pump provide suboptimal specificity for running, jumping, and throwing?",
+        "opts": [
+          "They produce excessive eccentric muscle soreness",
+          "They lack an eccentric muscle action phase, alternating concentric agonist and concentric antagonist actions instead",
+          "They force muscles to contract only isometrically",
+          "They rely entirely on downward gravitational torque"
+        ],
+        "correct": 1,
+        "rationale": "Without an internal pump, fluid machines lack an eccentric phase and alternate concentric agonist and antagonist actions, giving each muscle rest while its antagonist works."
+      },
+      {
+        "id": 5,
+        "q": "Which equation models the resistive force of an elastic component such as a band, spring, bow, or rod?",
+        "opts": [
+          "$F = m \\cdot a$",
+          "$F_r = k \\cdot F_n$",
+          "$F = k \\cdot v$",
+          "$F = k \\cdot x$"
+        ],
+        "correct": 3,
+        "rationale": "Equation 2.8 defines elastic resistance as $F = k \\cdot x$, where $k$ is the elastic constant and $x$ is stretch distance beyond resting length."
+      },
+      {
+        "id": 6,
+        "q": "What is the primary biomechanical mismatch of elastic-resisted exercise devices across a joint's range of motion?",
+        "opts": [
+          "Resistance is highest at the start and drops to zero at lockout",
+          "Resistance starts low and peaks at the end of the range of motion, opposing human muscle force capability drop-off",
+          "Resistance remains completely constant regardless of stretch distance",
+          "Resistance scales with piston velocity rather than stretch distance"
+        ],
+        "correct": 1,
+        "rationale": "Elastic resistance starts low and peaks at full stretch, whereas human muscle groups show a substantial drop-off in force capability toward the end of the ROM."
+      },
+      {
+        "id": 7,
+        "q": "When elastic bands are attached to resist vertical jumping, what occurs mechanically during the jump and landing?",
+        "opts": [
+          "Bands provide peak resistance at takeoff when the gluteus and quadriceps exert peak force",
+          "Bands provide little resistance early in the jump, peak while the jumper is airborne, and accelerate the jumper downward onto the ground",
+          "Bands slow down landing velocity and reduce impact forces",
+          "Bands eliminate gravitational acceleration during flight"
+        ],
+        "correct": 1,
+        "rationale": "Jump bands provide minimal resistance at takeoff, peak in midair, pull the jumper back down, and increase landing speed—potentially increasing injury risk."
+      },
+      {
+        "id": 8,
+        "q": "Which limitation often affects load prescription on elasticity-resisted machines?",
+        "opts": [
+          "Fluid leakage from hydraulic cylinders",
+          "Adjustability of resistance is limited by the discrete number of elastic components available",
+          "Dependence on local gravitational acceleration",
+          "Excessive static friction before movement begins"
+        ],
+        "correct": 1,
+        "rationale": "Adjustability of resistance is usually limited by the discrete number of elastic bands or springs available to keep repetitions in a target range."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which factors increase the resistive force ($F = k \\cdot v$) in a hydraulic or pneumatic fluid-resisted cylinder? (Select all that apply)",
+        "opts": [
+          "Pushing the piston faster (higher v)",
+          "Decreasing the size of the cylinder opening",
+          "Using a more viscous fluid",
+          "Increasing the horizontal moment arm from a barbell",
+          "Increasing the number of elastic bands"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "In $F = k \\cdot v$, resistive force rises with higher piston velocity (v), smaller cylinder openings, or more viscous fluid."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe fluid-resisted exercise machines? (Select all that apply)",
+        "opts": [
+          "They allow rapid acceleration early in the movement and curtail acceleration at higher speeds",
+          "They are not true isokinetic devices despite common claims",
+          "Without an internal pump, they involve alternate concentric actions of antagonistic muscle groups",
+          "They provide greater eccentric overload than free weights",
+          "They are unaffected by piston velocity"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Fluid machines permit early acceleration, limit high-speed acceleration (not truly isokinetic), and alternate concentric agonist/antagonist actions unless equipped with an internal pump."
+      },
+      {
+        "id": 3,
+        "q": "Which sports or activities are directly influenced by fluid resistance in water or air? (Select all that apply)",
+        "opts": [
+          "Swimming and rowing (water resistance)",
+          "Sprinting, golf, discus throwing, and baseball pitching (air resistance)",
+          "Aquatic pool exercise routines for older adults and pregnant women",
+          "Static isometric wall sits in a weight room"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Water resistance governs swimming, rowing, and pool exercise routines, while air resistance affects golf, sprinting, discus throwing, and baseball pitching."
+      },
+      {
+        "id": 4,
+        "q": "Which disadvantages apply to devices using elastic components (springs, bands, bows, rods)? (Select all that apply)",
+        "opts": [
+          "Resistance begins low and ends high, contradicting typical human muscle force drop-off at end-ROM",
+          "Adjustability is often limited by the number of elastic components available",
+          "Jump-resisting bands peak in midair and increase downward landing speed and injury risk",
+          "Elastic resistance requires an internal hydraulic pump to function"
+        ],
+        "correctArray": [0, 1, 2],
+        "rationale": "Elastic resistance follows $F = k \\cdot x$, creating end-ROM overload mismatch, limited discrete adjustability, and increased landing velocity in jump-band setups."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Hydraulic and pneumatic fluid-resisted exercise machines maintain a strictly constant (isokinetic) movement speed throughout every repetition.",
+        "ans": false,
+        "feedback": "Although fluid machines limit changes in velocity to an intermediate range, they are not truly isokinetic; athletes accelerate rapidly early on, and larger cylinder openings permit higher speeds."
+      },
+      {
+        "id": 2,
+        "q": "On a fluid-resisted machine without an internal pump, each muscle group rests while its antagonist contracts concentrically to return the lever arm.",
+        "ans": true,
+        "feedback": "Without an internal pump, fluid machines lack an eccentric phase, so the agonist acts concentrically in one direction and the antagonist acts concentrically on the return."
+      },
+      {
+        "id": 3,
+        "q": "Form drag is caused by fluid friction along an object's surface, whereas surface drag is caused by fluid pressing against the front or rear of the object.",
+        "ans": false,
+        "feedback": "Surface drag results from fluid friction along the object's surface, whereas form drag results from fluid pressing against the front or rear of the object."
+      },
+      {
+        "id": 4,
+        "q": "Elastic bands attached for vertical jump training provide their greatest resistance early in the takeoff when the gluteus and quadriceps exert peak force.",
+        "ans": false,
+        "feedback": "Elastic bands provide little resistance early in the jump and reach greatest resistance while the jumper is airborne, pulling the jumper down faster on landing."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Fluid resistance consists of **surface drag** from fluid friction along an object's surface and **form drag** from fluid pressing against the front or rear of the object, which depends heavily on cross-sectional area.",
+        "targets": ["surface drag", "form drag"],
+        "optionsBank": ["surface drag", "form drag", "static friction", "sliding friction", "inertia", "elasticity"],
+        "hint": "Distinguish fluid friction along a surface from fluid pressure against the front/rear."
+      },
+      {
+        "id": 2,
+        "statement": "In a fluid-resisted cylinder ($F = k \\cdot v$), resistance increases when the piston moves faster, the opening is **smaller**, or the fluid is more **viscous**.",
+        "targets": ["smaller", "viscous"],
+        "optionsBank": ["smaller", "viscous", "larger", "elastic", "isokinetic", "horizontal"],
+        "hint": "Consider cylinder opening size and fluid thickness."
+      },
+      {
+        "id": 3,
+        "statement": "Because elastic resistance follows $F = k \\cdot x$, load starts low and peaks at the end of the range of motion, which opposes the **force capability** drop-off of human muscles and increases **landing speed** in band-resisted jumps.",
+        "targets": ["force capability", "landing speed"],
+        "optionsBank": ["force capability", "landing speed", "sliding friction", "surface drag", "moment arm", "angular velocity"],
+        "hint": "Consider human muscle strength at end-ROM and what happens when airborne bands pull a jumper down."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A strength coach is evaluating hydraulic exercise machines versus free weights for a collegiate basketball team. Compare the muscle action patterns and sport specificity of both modalities, noting what happens if a hydraulic machine lacks an internal pump.",
+        "model": "With free weights, a muscle group performs a concentric action to raise the load and an immediate eccentric action to lower it with little or no rest, matching the eccentric-concentric demands of running, jumping, and throwing. In contrast, a fluid-resisted machine without an internal pump lacks an eccentric phase: the agonist acts concentrically during the primary movement, and the antagonist acts concentrically during the return, allowing each muscle group to rest while its antagonist works. Because basketball relies heavily on eccentric braking and jumping, standard fluid machines provide suboptimal sport specificity compared to free weights.",
+        "criteria": [
+          "Contrasts free weight concentric-eccentric coupling with hydraulic alternate concentric agonist/antagonist actions.",
+          "Notes that fluid machines lack an eccentric phase unless equipped with an internal pump.",
+          "Evaluates sport specificity for basketball movements (running, jumping, throwing)."
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "An athlete proposes wearing elastic bands anchored to the floor while performing maximal vertical jumps to build takeoff power. Critique this setup using the elastic resistance equation (F = k * x) and human muscle force patterns.",
+        "model": "Elastic resistance is proportional to stretch distance beyond resting length (F = k * x), so resistance starts lowest at the beginning of the movement and peaks at maximum stretch. During a vertical jump, the bands provide minimal resistance early in takeoff when the large gluteus and quadriceps muscles are capable of exerting their greatest force. Instead, the bands reach peak tension while the athlete is airborne, pulling the jumper back toward the floor and increasing downward landing velocity, which may elevate landing injury risk rather than effectively overloading takeoff power.",
+        "criteria": [
+          "Cites F = k * x to show resistance is lowest at takeoff and highest at full stretch.",
+          "Notes the mismatch with gluteus and quadriceps force production during early takeoff.",
+          "Identifies midair peak tension and faster downward landing speed as a potential injury risk."
+        ]
+      }
+    ]
+  }
+}

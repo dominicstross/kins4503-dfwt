@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "course": "DFWT - KINS 4503 Design of Fitness & WT",
+    "chapter": "16",
+    "section": "16.1",
+    "ch": "16",
+    "mod": "16.1",
+    "moduleTitle": "16.1 General Guidelines"
+  },
+  "pages": [
+    {
+      "id": "p1",
+      "title": "Part 1: Body Alignment, Stance, and Grip Demands",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Body Positioning, Stability, and Alignment</h2><p>When programming <strong>alternative modes</strong> and <strong>nontraditional implement exercises</strong>, the foundational principles of execution remain closely aligned with those of traditional resistance training methods. Establishing a <strong>stable body position</strong> is essential so the athlete can achieve and maintain safe, proper body alignment throughout the movement, ensuring that mechanical stress is directed appropriately to the skeletal muscle system.</p><p>For <strong>freestanding ground-based exercises</strong>, athletes typically adopt a stance in which the feet are placed slightly wider than shoulder-width. However, when training incorporates <strong>instability devices</strong>, the athlete's body position may need to be modified to ensure that stability is achieved and maintained under altered surface conditions.</p><h2>Grip Selection and Limiting Factors</h2><p>The <strong>grip</strong> utilized with alternative modes and nontraditional implement exercises is generally one of the traditional grips detailed in Chapter 15, with the specific choice dictated by the mechanical demands of the exercise. Importantly, because of the irregular dimensions or handling characteristics of many nontraditional implements, the <strong>grip</strong> itself frequently acts as a <strong>limiting factor</strong> in exercise performance.</p><table class=\"data-table\"><thead><tr><th>Technique Variable</th><th>Traditional Baseline</th><th>Alternative / Nontraditional Adaptation</th></tr></thead><tbody><tr><td>Body Alignment</td><td>Stable position to safely stress the skeletal muscle system</td><td>Same alignment requirement; body position modified when using instability devices</td></tr><tr><td>Foot Stance</td><td>Freestanding ground-based stance slightly wider than shoulder-width</td><td>Slightly wider than shoulder-width on solid ground; adjusted as needed for instability</td></tr><tr><td>Grip</td><td>Traditional grips selected by exercise demands (Chapter 15)</td><td>Traditional grips applied, though grip often becomes a performance-limiting factor</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Before progressing load or complexity on a nontraditional implement or instability device, verify that the athlete can maintain a stable, aligned posture and secure grip; if grip fatigue compromises alignment, modify the set duration or implement choice rather than sacrificing technique.</p></div>"
+    },
+    {
+      "id": "p2",
+      "title": "Part 2: Breathing Mechanics and the Valsalva Maneuver",
+      "sampleCounts": {
+        "mcq": 2,
+        "ms": 2,
+        "tf": 2,
+        "cloze": 2,
+        "sa": 1
+      },
+      "readingHtml": "<h2>Concentric and Eccentric Breathing Pattern</h2><p>Consistent with traditional resistance training, the standard breathing strategy for alternative modes and nontraditional implement exercises is to <strong>exhale through the sticking point</strong> (the <strong>concentric portion</strong>) and <strong>inhale during the less stressful portion</strong> (the <strong>eccentric portion</strong>) of the movement. For example, during a <strong>dumbbell chest press on a stability ball</strong>, the athlete inhales while lowering the dumbbells toward the chest and exhales while pushing them away from the chest.</p><h2>Structural Exercises and the Valsalva Maneuver</h2><p>When performing <strong>structural exercises</strong>—movements that load the axial skeleton—temporary breath holding may be warranted to protect spinal mechanics. Specifically, when lifting loads greater than $80\\%$ of <strong>maximal voluntary contraction</strong> ($\\text{MVC}$) or when lifting lighter loads to muscular failure, the <strong>Valsalva maneuver</strong> (forced expiration against a closed glottis) may become unavoidable.</p><p>Physiologically, the <strong>Valsalva maneuver</strong> elevates <strong>intra-abdominal pressure</strong>, which augments the stability of the spine and supports safe execution during demanding nontraditional lifts. For instance, during a <strong>log clean</strong>, the athlete may employ the Valsalva maneuver throughout the pull and catch phases to stabilize the spine, and then exhale once an erect standing position has been assumed.</p><table class=\"data-table\"><thead><tr><th>Breathing Strategy</th><th>Condition / Loading Context</th><th>Applied Exercise Example</th></tr></thead><tbody><tr><td>Exhale on concentric sticking point; inhale on eccentric</td><td>Standard alternative-mode &amp; non-structural lifts</td><td>Dumbbell chest press on a stability ball (inhale lowering, exhale pressing)</td></tr><tr><td>Valsalva maneuver (forced expiration against closed glottis)</td><td>Structural axial-loading lifts, loads $&gt; 80\\%$ $\\text{MVC}$, or lighter loads to failure</td><td>Log clean (hold during pull and catch; exhale after assuming erect posture)</td></tr></tbody></table><div class=\"callout-box\"><div class=\"callout-title\">Coaching /Sport Application</div><p>Coach athletes to match breathing cues to the mechanical demands of the lift: use rhythmic eccentric inhalation and concentric exhalation on stability-ball presses, and reserve brief Valsalva bracing for the high-demand pull and catch phases of heavy structural implements like the log clean.</p></div>"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Alternative modes and nontraditional implement exercises",
+      "def": "Resistance training methods outside traditional free weights and machines that still follow similar general technique guidelines for alignment, grip, and breathing."
+    },
+    {
+      "term": "Stable body position",
+      "def": "A posture that allows the athlete to achieve and maintain safe and proper body alignment during exercise performance to appropriately stress the skeletal muscle system."
+    },
+    {
+      "term": "Freestanding ground-based exercises",
+      "def": "Exercises performed standing on the ground, typically using a foot position slightly wider than shoulder-width."
+    },
+    {
+      "term": "Instability devices",
+      "def": "Training surfaces or equipment (such as a stability ball) that may require modifying body position to ensure stability is achieved."
+    },
+    {
+      "term": "Grip",
+      "def": "Hand placement on an implement—typically one of the traditional grips from Chapter 15 chosen based on exercise demands—which can be a limiting factor with many nontraditional implements."
+    },
+    {
+      "term": "Sticking point",
+      "def": "The most strenuous portion of a movement (concentric portion) through which athletes are typically recommended to exhale."
+    },
+    {
+      "term": "Eccentric portion",
+      "def": "The less stressful lowering portion of a movement during which athletes are typically recommended to inhale."
+    },
+    {
+      "term": "Structural exercises",
+      "def": "Exercises that load the axial skeleton and may warrant breath holding to support spinal stability."
+    },
+    {
+      "term": "Valsalva maneuver",
+      "def": "Forced expiration against a closed glottis that increases intra-abdominal pressure to augment spinal stability; may be unavoidable when lifting loads >80% of maximal voluntary contraction or lifting lighter loads to failure."
+    },
+    {
+      "term": "Intra-abdominal pressure",
+      "def": "Internal pressure within the abdominal cavity increased by the Valsalva maneuver to augment stability of the spine during demanding or nontraditional exercises."
+    }
+  ]
+}

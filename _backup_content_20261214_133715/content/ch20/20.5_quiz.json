@@ -1,0 +1,1321 @@
+{
+  "p1": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary purpose of cross-training for a single-event aerobic endurance athlete recovering from an overuse injury?",
+        "opts": [
+          "To increase maximal strength beyond mode-specific levels",
+          "To maintain general conditioning while distributing physical stress to different muscle groups",
+          "To permanently replace mode-specific training in the in-season",
+          "To eliminate the need for post-exercise carbohydrate replenishment"
+        ],
+        "correct": 1,
+        "rationale": "Cross-training maintains general conditioning during periods of reduced training due to injury or recovery and reduces overuse injury likelihood by distributing physical stress to different muscle groups."
+      },
+      {
+        "id": 2,
+        "q": "Which condition must be met for cross-training to effectively maintain $\\dot{V}\\text{O}_2\\text{max}$ in a single-event athlete?",
+        "opts": [
+          "Intensity must be lower than the primary mode while duration is doubled",
+          "Cross-training must be performed only during the postseason",
+          "Intensity and duration must be equal to the athlete's primary mode of exercise",
+          "Cross-training must incorporate heavy barbell resistance exercises"
+        ],
+        "correct": 2,
+        "rationale": "To maintain $\\dot{V}\\text{O}_2\\text{max}$, cross-training must equal the intensity and duration of the athlete's primary exercise mode."
+      },
+      {
+        "id": 3,
+        "q": "How does cross-training compare to mode-specific training for improving single-event aerobic endurance performance?",
+        "opts": [
+          "Cross-training produces superior gains in single-event performance",
+          "Cross-training produces identical gains to mode-specific training",
+          "Cross-training will not improve single-event performance to the same magnitude as mode-specific training",
+          "Cross-training improves single-event performance only in swimmers"
+        ],
+        "correct": 2,
+        "rationale": "Due to training specificity, cross-training will not improve single-event performance to the same magnitude as mode-specific training alone."
+      },
+      {
+        "id": 4,
+        "q": "Which physiological systems experience adaptations as a result of cross-training?",
+        "opts": [
+          "Respiratory, cardiovascular, and musculoskeletal systems",
+          "Integumentary and lymphatic systems exclusively",
+          "Endocrine and digestive systems exclusively",
+          "Only the musculoskeletal system"
+        ],
+        "correct": 0,
+        "rationale": "The textbook states that benefits derived from cross-training include adaptations of the respiratory, cardiovascular, and musculoskeletal systems."
+      },
+      {
+        "id": 5,
+        "q": "What happens to most physiological adaptations attained through aerobic endurance training when the training stimulus is completely removed?",
+        "opts": [
+          "They remain permanently elevated for at least six months",
+          "They regress rapidly toward pretraining levels",
+          "They convert into anaerobic power adaptations",
+          "They continue to improve through supercompensation"
+        ],
+        "correct": 1,
+        "rationale": "In the absence of an appropriate training stimulus (detraining), most physiological adaptations attained with training regress rapidly toward pretraining levels."
+      },
+      {
+        "id": 6,
+        "q": "Which of the following is the MOST effective strategy for an aerobic endurance athlete to minimize the effects of detraining when full training is not possible?",
+        "opts": [
+          "Complete cessation of all physical activity for 28 days",
+          "Switching exclusively to high-load isometric contractions",
+          "Continuing to use the primary mode of exercise at reduced frequency and intensity",
+          "Performing only upper-body stretching routines"
+        ],
+        "correct": 2,
+        "rationale": "Aerobic endurance athletes can best minimize detraining effects by continuing to use their primary mode of exercise at reduced frequency and intensity, if possible."
+      },
+      {
+        "id": 7,
+        "q": "How effective is cross-training at preventing detraining when an athlete ceases their primary exercise mode?",
+        "opts": [
+          "It completely prevents any loss of mode-specific adaptations",
+          "It accelerates the loss of cardiovascular fitness",
+          "It may only attenuate some of the loss of physiological adaptation seen during complete cessation",
+          "It has no effect on respiratory or cardiovascular conditioning"
+        ],
+        "correct": 2,
+        "rationale": "Cross-training may only attenuate some of the loss of physiological adaptation normally seen during complete cessation of training."
+      },
+      {
+        "id": 8,
+        "q": "Which of the following athletes routinely use cross-training to maximize competitive performance across multiple disciplines?",
+        "opts": [
+          "100 m sprinters",
+          "Multiple-event athletes across swimming, cycling, and running",
+          "Olympic weightlifters",
+          "Single-event shot putters"
+        ],
+        "correct": 1,
+        "rationale": "Multiple-event athletes (such as triathletes) use cross-training to maximize performance in swimming, cycling, and running."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are valid causes of detraining in aerobic endurance athletes? (Select all that apply)",
+        "opts": [
+          "A scheduled break in the training program",
+          "Injury",
+          "Illness",
+          "Increasing weekly training volume by 5%"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Detraining occurs when an athlete reduces training duration or intensity or stops training altogether due to a break in the training program, injury, or illness."
+      },
+      {
+        "id": 2,
+        "q": "Which statements accurately describe the physiological effects of cross-training? (Select all that apply)",
+        "opts": [
+          "It distributes physical stress to different muscle groups, reducing overuse injury likelihood",
+          "It stimulates adaptations in the respiratory, cardiovascular, and musculoskeletal systems",
+          "It improves single-event performance more than mode-specific training",
+          "It can maintain general conditioning during recovery from a training cycle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          3
+        ],
+        "rationale": "Cross-training distributes stress to different muscle groups, adapts respiratory/cardiovascular/musculoskeletal systems, and maintains general conditioning, though it is inferior to mode-specific training for single-event performance."
+      },
+      {
+        "id": 3,
+        "q": "Which factors determine whether cross-training maintains $\\dot{V}\\text{O}_2\\text{max}$ in a single-event athlete? (Select all that apply)",
+        "opts": [
+          "Equal exercise intensity compared to the primary mode",
+          "Equal exercise duration compared to the primary mode",
+          "Eliminating all carbohydrate intake",
+          "Performing exclusively low-intensity walking regardless of primary sport"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "To maintain $\\dot{V}\\text{O}_2\\text{max}$, cross-training must be equal in both intensity and duration to the athlete's primary mode of exercise."
+      },
+      {
+        "id": 4,
+        "q": "Which strategies help attenuate or minimize detraining losses? (Select all that apply)",
+        "opts": [
+          "Continuing the primary mode of exercise at reduced frequency and intensity",
+          "Using cross-training when the primary mode cannot be performed",
+          "Complete bed rest for 4 weeks",
+          "Removing all aerobic stimuli immediately"
+        ],
+        "correctArray": [
+          0,
+          1
+        ],
+        "rationale": "Primary mode exercise at reduced frequency/intensity best minimizes detraining, while cross-training can partially attenuate losses compared to complete cessation."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Cross-training improves single-event performance to the exact same magnitude as mode-specific training when intensity and duration are matched.",
+        "ans": false,
+        "feedback": "False. Even when intensity and duration are matched to maintain $\\dot{V}\\text{O}_2\\text{max}$, cross-training will not improve single-event performance to the same magnitude as mode-specific training alone."
+      },
+      {
+        "id": 2,
+        "q": "Cross-training may reduce the likelihood of overuse injuries by distributing physical stress to different muscle groups.",
+        "ans": true,
+        "feedback": "True. Distributing training stress to muscle groups different from those used in the primary mode helps reduce overuse injury risk."
+      },
+      {
+        "id": 3,
+        "q": "Most physiological adaptations gained from aerobic endurance training regress rapidly toward pretraining levels once the training stimulus is removed.",
+        "ans": true,
+        "feedback": "True. Detraining leads to rapid regression of physiological adaptations toward pretraining baselines."
+      },
+      {
+        "id": 4,
+        "q": "Continuing the primary mode of exercise at a reduced frequency and intensity is less effective at minimizing detraining than stopping training completely.",
+        "ans": false,
+        "feedback": "False. Continuing the primary mode at reduced frequency and intensity is the best way to minimize detraining effects."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "Cross-training may reduce the likelihood of **overuse injuries** because it distributes physical stress to **different muscle groups**.",
+        "targets": [
+          "overuse injuries",
+          "different muscle groups"
+        ],
+        "optionsBank": [
+          "overuse injuries",
+          "different muscle groups",
+          "acute fractures",
+          "identical sarcomeres",
+          "maximal hypertrophy"
+        ],
+        "hint": "Think about how alternating exercise modes shifts mechanical load."
+      },
+      {
+        "id": 2,
+        "statement": "To maintain **VO2max**, cross-training must be equal in **intensity** and duration to the athlete's primary mode of exercise.",
+        "targets": [
+          "VO2max",
+          "intensity"
+        ],
+        "optionsBank": [
+          "VO2max",
+          "intensity",
+          "lactate threshold",
+          "flexibility",
+          "body mass"
+        ],
+        "hint": "Both cardiovascular workload parameters must match the primary sport."
+      },
+      {
+        "id": 3,
+        "statement": "During **detraining**, most physiological adaptations **regress rapidly** toward pretraining levels when the training stimulus is removed.",
+        "targets": [
+          "detraining",
+          "regress rapidly"
+        ],
+        "optionsBank": [
+          "detraining",
+          "regress rapidly",
+          "tapering",
+          "supercompensate",
+          "remain static"
+        ],
+        "hint": "Refers to the loss of adaptations upon reduction or cessation of training."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "A collegiate distance runner develops mild tibial stress symptoms and is advised to avoid impact running for 3 weeks. Using Section 20.5 principles, explain how cross-training should be programmed to preserve aerobic fitness and note its limitation.",
+        "model": "The runner should perform non-impact cross-training modes such as cycling or swimming to maintain general conditioning and reduce overuse stress on the tibia by loading different muscle groups. To maintain $\\dot{V}\\text{O}_2\\text{max}$, the cross-training sessions must match the intensity and duration of the athlete's primary running workouts. However, cross-training will only attenuate detraining and will not improve running-specific performance to the same magnitude as running itself.",
+        "criteria": [
+          "Identifies non-impact cross-training to distribute stress away from injured tissues",
+          "States that intensity and duration must equal the primary mode to maintain VO2max",
+          "Notes that cross-training is inferior to mode-specific training for single-event performance gains"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain why continuing a primary exercise mode at reduced frequency and intensity is preferable to complete cessation during an off-season break or minor illness.",
+        "model": "When training is stopped altogether, detraining causes most aerobic physiological adaptations to regress rapidly toward pretraining levels. Continuing the primary mode of exercise—even at reduced frequency and intensity—provides a sufficient mode-specific stimulus to minimize these losses far better than complete cessation or relying solely on alternative cross-training modes.",
+        "criteria": [
+          "Defines detraining as rapid regression of adaptations upon stimulus removal",
+          "Explains that reduced primary-mode training preserves mode-specific adaptations",
+          "Contrasts primary-mode maintenance with complete cessation and partial attenuation via cross-training"
+        ]
+      }
+    ]
+  },
+  "p2": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What is the primary objective of tapering an aerobic endurance athlete's training program prior to major competition?",
+        "opts": [
+          "To maximize $\\dot{V}\\text{O}_2\\text{max}$ through unprecedented volume overload",
+          "To attain peak performance at the time of competition",
+          "To induce controlled detraining of Type I muscle fibers",
+          "To replace all carbohydrate intake with dietary fat"
+        ],
+        "correct": 1,
+        "rationale": "The objective of tapering is to systematically reduce training duration and intensity while emphasizing technique and nutrition to attain peak performance at competition."
+      },
+      {
+        "id": 2,
+        "q": "What is the typical duration of a pre-competition tapering period?",
+        "opts": [
+          "1 to 3 days",
+          "7 to 28 days",
+          "6 to 8 weeks",
+          "12 to 16 weeks"
+        ],
+        "correct": 1,
+        "rationale": "Depending on numerous factors, a typical tapering period lasts between 7 and 28 days."
+      },
+      {
+        "id": 3,
+        "q": "Which physiological benefits are promoted by tapering before competition?",
+        "opts": [
+          "Recovery, rehydration, and increases in muscle and liver glycogen stores",
+          "Rapid muscle atrophy and glycogen depletion",
+          "Decreased hemoglobin concentration and dehydration",
+          "Elevated resting cortisol and delayed recovery"
+        ],
+        "correct": 0,
+        "rationale": "Tapering before competition facilitates recovery and rehydration and promotes increases in muscle and liver glycogen stores."
+      },
+      {
+        "id": 4,
+        "q": "Which tapering model is characterized by an abrupt and considerable reduction (normally $\\ge 50\\%$) in training volume maintained without fluctuation?",
+        "opts": [
+          "Linear taper",
+          "Step taper",
+          "Progressive taper",
+          "Exponential overload taper"
+        ],
+        "correct": 1,
+        "rationale": "A step taper is typified by an abrupt and considerable reduction (normally $\\ge 50\\%$) in training volume maintained throughout the taper without fluctuation."
+      },
+      {
+        "id": 5,
+        "q": "How is a progressive taper structured?",
+        "opts": [
+          "A gradual, continuous daily volume decrease with no initial drop",
+          "An abrupt 50% volume drop held constant",
+          "A rapid 10% to 15% immediate volume reduction followed by smaller, gradual tiered reductions",
+          "An immediate 10% to 15% increase in weekly volume"
+        ],
+        "correct": 2,
+        "rationale": "The progressive taper combines linear and step models, featuring a rapid 10% to 15% immediate reduction in volume followed by smaller, gradual reductions at each tier."
+      },
+      {
+        "id": 6,
+        "q": "During a taper, which training variables are typically maintained while training volume is systematically reduced?",
+        "opts": [
+          "Duration and rest",
+          "Intensity and frequency",
+          "Volume and overuse stress",
+          "Body mass and altitude"
+        ],
+        "correct": 1,
+        "rationale": "Across tapering models, training volume is systematically reduced while intensity and frequency are maintained."
+      },
+      {
+        "id": 7,
+        "q": "In the classic study by Hickson and colleagues on highly trained aerobic athletes performing resistance training, what was the key finding?",
+        "opts": [
+          "$\\dot{V}\\text{O}_2\\text{max}$ increased by 25% while running performance declined",
+          "Although $\\dot{V}\\text{O}_2\\text{max}$ did not improve, short-term exercise performance improved during both cycling and running",
+          "Resistance training caused severe detraining in all endurance runners",
+          "Only swimmers benefited from resistance training"
+        ],
+        "correct": 1,
+        "rationale": "Hickson and colleagues demonstrated that although $\\dot{V}\\text{O}_2\\text{max}$ did not improve in highly trained aerobic athletes, short-term exercise performance improved during both cycling and running."
+      },
+      {
+        "id": 8,
+        "q": "Which competitive endurance scenarios directly benefit from increased muscular strength gained through supplemental resistance training?",
+        "opts": [
+          "Hill climbing, bridging gaps during breakaways, and the final sprint",
+          "Resting heart rate measurement and sleep duration",
+          "Passive stretching during the postseason",
+          "Reducing liver glycogen storage capacity"
+        ],
+        "correct": 0,
+        "rationale": "Increased strength supports hill climbing, bridging gaps between competitors during breakaways, and executing the final sprint."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which of the following are recognized tapering models used by aerobic endurance athletes? (Select all that apply)",
+        "opts": [
+          "Linear taper",
+          "Step taper",
+          "Progressive taper",
+          "Static overload taper"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The three most common tapering models described in the textbook are linear, step, and progressive tapers."
+      },
+      {
+        "id": 2,
+        "q": "Which benefits can aerobic endurance athletes gain from supplemental resistance training? (Select all that apply)",
+        "opts": [
+          "Faster recovery from injuries",
+          "Prevention of overuse injuries",
+          "Reduction of muscle imbalances",
+          "Guaranteed 30% increase in maximal aerobic capacity in elite athletes"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Resistance training promotes faster injury recovery, overuse injury prevention, and reduction of muscle imbalances, though it does not necessarily increase $\\dot{V}\\text{O}_2\\text{max}$ in already highly trained endurance athletes."
+      },
+      {
+        "id": 3,
+        "q": "In Mikkola and colleagues' study of recreational runners, which resistance training programs improved treadmill running performance? (Select all that apply)",
+        "opts": [
+          "Muscle endurance training",
+          "Explosive resistance training",
+          "Heavy resistance training",
+          "Complete immobilization"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Mikkola and colleagues found that muscle endurance training, explosive resistance training, and heavy resistance training programs all improved treadmill running performance."
+      },
+      {
+        "id": 4,
+        "q": "Which elements are emphasized alongside reduced training duration and intensity during a taper? (Select all that apply)",
+        "opts": [
+          "Technique work",
+          "Nutritional intervention",
+          "Rehydration and glycogen restoration",
+          "Unprecedented volume increases"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Tapering combines systematic workload reduction with increased emphasis on technique work and nutritional intervention to support recovery, rehydration, and glycogen storage."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "Although much of the tapering research was conducted on swimmers, runners and cyclists also benefit from a well-planned tapering regimen.",
+        "ans": true,
+        "feedback": "True. Research confirms that runners and cyclists also achieve significant performance benefits from tapering."
+      },
+      {
+        "id": 2,
+        "q": "A linear taper involves an abrupt $\\ge 50\\%$ reduction in training volume on day one that stays flat throughout the taper.",
+        "ans": false,
+        "feedback": "False. That describes a step taper; a linear taper is characterized by a gradual decrease in overall daily training volume."
+      },
+      {
+        "id": 3,
+        "q": "Supplemental resistance training improves $\\dot{V}\\text{O}_2\\text{max}$ in all highly trained aerobic endurance athletes.",
+        "ans": false,
+        "feedback": "False. Hickson et al. showed that $\\dot{V}\\text{O}_2\\text{max}$ did not improve in highly trained aerobic athletes, even though short-term cycling and running performance improved."
+      },
+      {
+        "id": 4,
+        "q": "Tapering promotes increases in both muscle and liver glycogen stores prior to competition.",
+        "ans": true,
+        "feedback": "True. Reduced training volume combined with nutritional intervention promotes recovery, rehydration, and increased muscle and liver glycogen."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "A typical tapering period lasts between **7 and 28 days** and aims to attain **peak performance** at the time of competition.",
+        "targets": [
+          "7 and 28 days",
+          "peak performance"
+        ],
+        "optionsBank": [
+          "7 and 28 days",
+          "peak performance",
+          "2 to 4 hours",
+          "6 to 12 months",
+          "overtraining"
+        ],
+        "hint": "Standard taper duration range and competitive goal."
+      },
+      {
+        "id": 2,
+        "statement": "A **step taper** involves an abrupt reduction of **greater than or equal to 50%** in training volume maintained without fluctuation.",
+        "targets": [
+          "step taper",
+          "greater than or equal to 50%"
+        ],
+        "optionsBank": [
+          "step taper",
+          "greater than or equal to 50%",
+          "linear taper",
+          "10% to 15%",
+          "5%"
+        ],
+        "hint": "Contrast this abrupt model with linear and progressive models."
+      },
+      {
+        "id": 3,
+        "statement": "The **progressive taper** begins with a rapid **10% to 15%** immediate reduction in training volume followed by smaller gradual reductions at each tier.",
+        "targets": [
+          "progressive taper",
+          "10% to 15%"
+        ],
+        "optionsBank": [
+          "progressive taper",
+          "10% to 15%",
+          "step taper",
+          "50%",
+          "2%"
+        ],
+        "hint": "Combines elements of both step and linear tapering."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Compare the linear, step, and progressive tapering models, and explain what happens to training volume, intensity, and frequency during a taper.",
+        "model": "A linear taper features a gradual, continuous decrease in daily training volume across the 7–28 day taper. A step taper uses an abrupt, substantial reduction (normally $\\ge 50\\%$) in volume held constant without fluctuation. A progressive taper combines both by applying a rapid 10% to 15% immediate volume drop followed by smaller, gradual tiered reductions. Across these models, training volume is systematically reduced while intensity and frequency are maintained to preserve fitness and facilitate recovery, rehydration, and glycogen restoration.",
+        "criteria": [
+          "Accurately defines linear, step (>=50%), and progressive (10-15% + gradual) tapers",
+          "States that volume decreases while intensity and frequency are maintained",
+          "Identifies physiological goals: recovery, rehydration, and muscle/liver glycogen increases"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Why should a strength and conditioning professional include supplemental resistance training for a competitive cyclist or distance runner, even if it does not raise $\\dot{V}\\text{O}_2\\text{max}$?",
+        "model": "Hickson and colleagues showed that even without increasing $\\dot{V}\\text{O}_2\\text{max}$ in highly trained endurance athletes, resistance training improves short-term cycling and running performance. Mikkola and colleagues similarly found that muscle endurance, explosive, and heavy resistance training improved treadmill running performance. Practically, resistance training speeds injury recovery, prevents overuse injuries, reduces muscle imbalances, and builds strength needed for hill climbing, bridging breakaway gaps, and executing a final sprint.",
+        "criteria": [
+          "Cites improved short-term cycling/running performance despite unchanged VO2max",
+          "Mentions injury prevention, faster recovery, and reduced muscle imbalances",
+          "Identifies race-specific applications: hill climbing, breakaways, and final sprint"
+        ]
+      }
+    ]
+  },
+  "p3": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "What happens to the percentage of oxygen in inspired air as an athlete ascends to higher altitudes?",
+        "opts": [
+          "It decreases proportionally from 21% to 10%",
+          "It increases at moderate altitudes",
+          "It remains the same across different altitudes",
+          "It drops to zero above 3,000 m"
+        ],
+        "correct": 2,
+        "rationale": "Contrary to popular belief, the percentage of oxygen is the same at different altitudes; what decreases is atmospheric pressure and thus the partial pressure of oxygen ($P\\text{O}_2$)."
+      },
+      {
+        "id": 2,
+        "q": "Why does acute altitude exposure impair aerobic endurance performance?",
+        "opts": [
+          "A drop in atmospheric pressure reduces the partial pressure of oxygen ($P\\text{O}_2$), which drives gas exchange in the lungs",
+          "Air temperature increases too rapidly",
+          "Carbon dioxide percentage rises to 50%",
+          "Muscle glycogen immediately disappears upon ascent"
+        ],
+        "correct": 0,
+        "rationale": "As altitude increases, atmospheric pressure drops, reducing $P\\text{O}_2$—the driving force for gas exchange in the lungs—and triggering compensatory physiological responses."
+      },
+      {
+        "id": 3,
+        "q": "At approximately what minimum elevation can acute aerobic endurance performance decrements begin to occur?",
+        "opts": [
+          "100 m",
+          "700 m",
+          "3,500 m",
+          "5,500 m"
+        ],
+        "correct": 1,
+        "rationale": "Aerobic endurance performance decrements upon acute altitude exposure may begin to occur at altitudes as low as 700 m."
+      },
+      {
+        "id": 4,
+        "q": "Which elevation range corresponds to 'moderate altitude' according to the textbook classification?",
+        "opts": [
+          ">500–2,000 m",
+          ">2,000–3,000 m",
+          ">3,000–5,500 m",
+          ">5,500 m"
+        ],
+        "correct": 1,
+        "rationale": "Altitude categories are low (>500–2,000 m), moderate (>2,000–3,000 m), high (>3,000–5,500 m), and extreme (>5,500 m)."
+      },
+      {
+        "id": 5,
+        "q": "How many days does initial acclimatization to moderate altitudes up to 2,300 m typically take?",
+        "opts": [
+          "1 to 2 days",
+          "12 to 14 days",
+          "60 to 90 days",
+          "180 days"
+        ],
+        "correct": 1,
+        "rationale": "Acclimatization to altitude may occur between 12 and 14 days at moderate altitudes up to 2,300 m, though full acclimatization can take up to several months."
+      },
+      {
+        "id": 6,
+        "q": "What hypoxic dose is reported as necessary to experience an ergogenic benefit from altitude training?",
+        "opts": [
+          "1 hour/day for 5 days at 500 m",
+          "$\\ge 12\\text{ hours/day}$ for a minimum of 3 weeks at moderate altitude (~2,100–2,500 m)",
+          "4 hours/day for 1 week at 5,500 m",
+          "24 hours total over 1 weekend at 1,000 m"
+        ],
+        "correct": 1,
+        "rationale": "To experience an ergogenic benefit, an athlete must receive a hypoxic dose of $\\ge 12\\text{ hours/day}$ for a minimum of 3 weeks at moderate altitude (approximately 2,100–2,500 m)."
+      },
+      {
+        "id": 7,
+        "q": "How is the 'Live high, train low' (LHTL) altitude training method structured?",
+        "opts": [
+          "Live at sea level and train at >5,500 m",
+          "Live at moderate altitude (2,000–3,000 m) and train at near sea level",
+          "Live and train exclusively at >3,000 m",
+          "Live underwater and train at 2,000 m"
+        ],
+        "correct": 1,
+        "rationale": "LHTL requires individuals to live at moderate altitudes (2,000–3,000 m) and train at near sea level."
+      },
+      {
+        "id": 8,
+        "q": "What is the primary ergogenic advantage of the LHTL method over living and training continuously at altitude?",
+        "opts": [
+          "It eliminates the need for aerobic conditioning",
+          "It combines metabolic and hematological adaptations from living at altitude with neuromuscular development from training at lower altitudes",
+          "It increases atmospheric pressure at 3,000 m",
+          "It shortens tapering to 24 hours"
+        ],
+        "correct": 1,
+        "rationale": "LHTL allows athletes to gain metabolic and hematological adaptations from living at altitude while training at lower altitudes to augment neuromuscular development."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which altitude classifications and elevation ranges are accurately paired? (Select all that apply)",
+        "opts": [
+          "Low: >500–2,000 m",
+          "Moderate: >2,000–3,000 m",
+          "High: >3,000–5,500 m",
+          "Extreme: >5,500 m"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "rationale": "All four elevated categories—low (>500–2,000 m), moderate (>2,000–3,000 m), high (>3,000–5,500 m), and extreme (>5,500 m)—are accurately paired."
+      },
+      {
+        "id": 2,
+        "q": "Which physiological variables change or remain constant upon ascent to altitude? (Select all that apply)",
+        "opts": [
+          "The percentage of oxygen remains constant",
+          "Atmospheric pressure drops",
+          "Partial pressure of oxygen ($P\\text{O}_2$) decreases",
+          "The percentage of oxygen drops to 5% at 2,000 m"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "The oxygen percentage remains the same, while atmospheric pressure and $P\\text{O}_2$ decrease with increasing altitude."
+      },
+      {
+        "id": 3,
+        "q": "Which parameters characterize an effective hypoxic dose for altitude training? (Select all that apply)",
+        "opts": [
+          "$\\ge 12\\text{ hours/day}$ of exposure",
+          "Minimum duration of 3 weeks",
+          "Moderate altitude of approximately 2,100–2,500 m",
+          "Exposure limited to 30 minutes per week"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "An ergogenic altitude training stimulus requires $\\ge 12\\text{ hours/day}$ for at least 3 weeks at ~2,100–2,500 m."
+      },
+      {
+        "id": 4,
+        "q": "Which physiological adaptations are targeted by the Live High, Train Low (LHTL) model? (Select all that apply)",
+        "opts": [
+          "Metabolic adaptations from altitude residence",
+          "Hematological adaptations from altitude residence",
+          "Neuromuscular development from near sea-level training",
+          "Complete cessation of cardiovascular stress"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "LHTL leverages metabolic and hematological adaptations from living at moderate altitude alongside neuromuscular development from high-quality training near sea level."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "The percentage of oxygen in the air decreases dramatically as altitude increases above 2,000 m.",
+        "ans": false,
+        "feedback": "False. The percentage of oxygen stays the same at different altitudes; atmospheric pressure and $P\\text{O}_2$ decrease."
+      },
+      {
+        "id": 2,
+        "q": "Acute aerobic endurance performance decrements can begin to appear at altitudes as low as 700 m.",
+        "ans": true,
+        "feedback": "True. Performance decrements upon acute altitude exposure may begin as low as 700 m."
+      },
+      {
+        "id": 3,
+        "q": "Acclimatization to moderate altitudes up to 2,300 m typically occurs within 12 to 14 days, though full adaptation may take up to several months.",
+        "ans": true,
+        "feedback": "True. Initial acclimatization takes 12–14 days up to 2,300 m, with longer exposure needed for complete adaptation."
+      },
+      {
+        "id": 4,
+        "q": "Recommendations for optimizing performance at altitude are uniform across all researchers, always requiring exactly 4 weeks of arrival time.",
+        "ans": false,
+        "feedback": "False. According to Wyatt, recommendations vary dramatically, from arriving immediately before competition (24–48 hours) to 12 weeks of exposure."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "As altitude increases, **atmospheric pressure** drops, causing a reduction in **partial pressure (PO2)** that drives gas exchange in the lungs.",
+        "targets": [
+          "atmospheric pressure",
+          "partial pressure (PO2)"
+        ],
+        "optionsBank": [
+          "atmospheric pressure",
+          "partial pressure (PO2)",
+          "oxygen percentage",
+          "blood lactate",
+          "tidal volume"
+        ],
+        "hint": "Physical gas law variables governing pulmonary oxygen diffusion."
+      },
+      {
+        "id": 2,
+        "statement": "To achieve an ergogenic effect, athletes must receive a hypoxic dose of **>=12 hours/day** for at least **three weeks** at moderate altitude (2,100–2,500 m).",
+        "targets": [
+          ">=12 hours/day",
+          "three weeks"
+        ],
+        "optionsBank": [
+          ">=12 hours/day",
+          "three weeks",
+          "2 hours/day",
+          "48 hours",
+          "6 months"
+        ],
+        "hint": "Minimum daily exposure and total duration for altitude training benefits."
+      },
+      {
+        "id": 3,
+        "statement": "In the **Live high, train low** model, athletes reside at **2,000 to 3,000 m** and train near sea level to combine hematological and neuromuscular adaptations.",
+        "targets": [
+          "Live high, train low",
+          "2,000 to 3,000 m"
+        ],
+        "optionsBank": [
+          "Live high, train low",
+          "2,000 to 3,000 m",
+          "Step taper",
+          "5,500 m",
+          "500 m"
+        ],
+        "hint": "Popular altitude training strategy and its moderate living elevation."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Explain the physical mechanism by which increasing altitude impairs aerobic endurance performance, addressing the common misconception about oxygen percentage.",
+        "model": "A common misconception is that the percentage of oxygen in the air decreases at altitude; in reality, the percentage of oxygen remains constant. Instead, as altitude rises, barometric atmospheric pressure drops, reducing the partial pressure of oxygen ($P\\text{O}_2$). Because $P\\text{O}_2$ is the driving force for gas exchange in the lungs, this reduction triggers compensatory physiological responses and can cause aerobic performance decrements beginning as low as 700 m.",
+        "criteria": [
+          "Clarifies that oxygen percentage remains constant across altitudes",
+          "Explains that atmospheric pressure drops, lowering partial pressure of oxygen (PO2)",
+          "Notes PO2 drives pulmonary gas exchange and decrements can start at 700 m"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Describe the 'Live high, train low' (LHTL) protocol, including target elevations, hypoxic dose requirements, and physiological rationale.",
+        "model": "LHTL requires athletes to live at moderate altitudes (2,000 to 3,000 m) while descending near sea level to train. To gain an ergogenic benefit, athletes need a hypoxic dose of at least 12 hours/day for a minimum of 3 weeks at moderate altitude (~2,100–2,500 m). This approach allows athletes to acquire metabolic and hematological adaptations from altitude exposure while preserving high-intensity neuromuscular development during sea-level workouts.",
+        "criteria": [
+          "Specifies living at 2,000–3,000 m and training near sea level",
+          "States hypoxic dose of >=12 hours/day for >=3 weeks at 2,100–2,500 m",
+          "Explains combination of hematological/metabolic adaptations with neuromuscular training"
+        ]
+      }
+    ]
+  },
+  "p4": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "When ending a treadmill workout, why should an athlete perform a 3- to 5-minute cool-down at reduced speed?",
+        "opts": [
+          "To maximize blood lactate accumulation",
+          "To prevent blood pooling and improve venous return",
+          "To stretch the treadmill belt",
+          "To induce a step taper effect"
+        ],
+        "correct": 1,
+        "rationale": "Reducing treadmill speed for a 3- to 5-minute cool-down prevents blood pooling and improves venous return."
+      },
+      {
+        "id": 2,
+        "q": "During treadmill walking or running, which posture or hand placement error should be avoided?",
+        "opts": [
+          "Using a pawing action to strike midfoot",
+          "Remaining toward the front-center of the treadmill deck",
+          "Holding on to the console or front handrails or leaning backward",
+          "Attaching the security clip to clothing"
+        ],
+        "correct": 2,
+        "rationale": "Athletes should release the handrails and avoid holding on to the console or front handrails or leaning backward while walking or running."
+      },
+      {
+        "id": 3,
+        "q": "On a stationary bike, what should the knee angle of the extended leg be at the bottom of the pedal stroke?",
+        "opts": [
+          "$0^\\circ$ (completely locked)",
+          "$25^\\circ$ to $30^\\circ$ slight bend",
+          "$60^\\circ$ to $75^\\circ$ bend",
+          "$90^\\circ$ bend"
+        ],
+        "correct": 1,
+        "rationale": "Seat height should be adjusted so the knee of the extended leg is slightly bent ($25^\\circ$–$30^\\circ$) at the bottom of the pedal stroke."
+      },
+      {
+        "id": 4,
+        "q": "When adjusting stationary bike handlebars, what approximate angle should the upper arm and torso form when the arms are extended downward?",
+        "opts": [
+          "$30^\\circ$",
+          "$45^\\circ$",
+          "$90^\\circ$",
+          "$180^\\circ$"
+        ],
+        "correct": 2,
+        "rationale": "Ideally, the upper arm and torso will form an angle of approximately $90^\\circ$, with a slight bend in the elbows."
+      },
+      {
+        "id": 5,
+        "q": "On a rowing machine, what is the correct body position at the Starting Position (Start)?",
+        "opts": [
+          "Back rounded, leaning far backward with legs locked",
+          "Back upright (not rounded) with slight forward hip lean, arms extended, hips and knees flexed until shins are approximately vertical",
+          "Standing upright on the footplates",
+          "Elbows fully bent with handle pulled to the chin"
+        ],
+        "correct": 1,
+        "rationale": "At the Start, keep the back upright with a slight forward hip lean, head upright, arms extended forward, and hips/knees flexed until shins are approximately vertical."
+      },
+      {
+        "id": 6,
+        "q": "During the rowing machine Movement Phase (Drive), where should the handle be pulled?",
+        "opts": [
+          "Above the head",
+          "Toward the abdomen just below the rib cage",
+          "To the knees",
+          "Toward the chin with flared elbows"
+        ],
+        "correct": 1,
+        "rationale": "During the Drive, extend the hips and knees while pulling the handle toward the abdomen just below the rib cage."
+      },
+      {
+        "id": 7,
+        "q": "What is the recommended step depth during the movement phase on a stair stepper?",
+        "opts": [
+          "1 to 2 inches (2.5 to 5 cm)",
+          "4 to 8 inches (10 to 20 cm)",
+          "12 to 16 inches (30 to 40 cm)",
+          "Full contact with the floor on every step"
+        ],
+        "correct": 1,
+        "rationale": "Athletes should take deep 4- to 8-inch (10 to 20 cm) steps without allowing the pedals to contact the floor or upper-limit stop."
+      },
+      {
+        "id": 8,
+        "q": "On an elliptical trainer, how does reversing the pedaling direction (backward motion vs. forward motion) alter muscle emphasis?",
+        "opts": [
+          "Forward motion emphasizes hamstrings; backward motion emphasizes calves",
+          "Forward motion emphasizes quadriceps; backward motion increases stress on hamstrings and gluteals",
+          "Both directions stress only the upper body",
+          "Backward motion eliminates all lower-body muscle activation"
+        ],
+        "correct": 1,
+        "rationale": "Performing elliptical exercise with a forward motion places greater emphasis on the quadriceps, whereas a backward motion increases stress on the hamstrings and gluteals."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which three hand positions can be used on stationary bike 'bullhorn' handlebars? (Select all that apply)",
+        "opts": [
+          "Pronated, palms-facing downward grip (more upright posture)",
+          "Neutral, palms-facing grip on the sides (greater forward lean)",
+          "Racing position with forearms resting on handlebars (maximum forward lean)",
+          "Supinated grip behind the saddle"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Bullhorn handlebars allow pronated (upright), neutral (moderate forward lean), and racing (forearms on bars, max lean) hand positions."
+      },
+      {
+        "id": 2,
+        "q": "Which technique guidelines apply to proper treadmill operation? (Select all that apply)",
+        "opts": [
+          "Attach the security clip to clothing where it will not interfere with limb action",
+          "Strike the treadmill with the midfoot using a pawing action",
+          "Remain toward the front-center of the treadmill deck",
+          "Hold onto the front handrails continuously during high-speed running"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Proper treadmill technique requires attaching the security clip, striking midfoot with a pawing action, staying front-center, and releasing the handrails."
+      },
+      {
+        "id": 3,
+        "q": "Which posture and alignment cues are correct for using a stair stepper? (Select all that apply)",
+        "opts": [
+          "Place the whole foot in contact with each pedal",
+          "Hold handrails lightly with shoulders squared and relaxed",
+          "Keep torso over hips, knees aligned with feet, and toes pointed forward",
+          "Allow steps to hit the floor stop on every repetition"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Stair stepper users should place the whole foot on the pedal, hold handrails lightly with upright posture and aligned knees/toes, and avoid hitting the floor or upper stop."
+      },
+      {
+        "id": 4,
+        "q": "Which technique rules apply to the elliptical trainer? (Select all that apply)",
+        "opts": [
+          "Move arms and legs in a reciprocating fashion",
+          "Do not allow knees to come forward past the toes when flexed",
+          "Release handrails and pump arms like walking/running if balance permits",
+          "Jump off the pedals while the machine is still moving rapidly"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Elliptical technique uses reciprocating arm-leg motion, keeps knees behind toes, encourages pumping arms if balanced, and requires waiting until the machine stops before stepping off."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "On a stationary bike, the seat should be adjusted so the hips rock side to side during each pedal stroke.",
+        "ans": false,
+        "feedback": "False. The seat should be adjusted so the knee is over the center of the pedal and the hips do NOT rock back and forth during pedaling."
+      },
+      {
+        "id": 2,
+        "q": "On a rowing machine, adjusting the air vent to admit more air increases resistance, while admitting less air decreases resistance.",
+        "ans": true,
+        "feedback": "True. More air admitted increases resistance, and less air admitted decreases resistance."
+      },
+      {
+        "id": 3,
+        "q": "When using a stair stepper, athletes should step forward off the pedals when ending the exercise.",
+        "ans": false,
+        "feedback": "False. Athletes should hold the handrails while stepping backward off the pedals at the end of the session."
+      },
+      {
+        "id": 4,
+        "q": "On an elliptical trainer, increasing the incline more closely simulates a running motion, while reducing it replicates a walking motion.",
+        "ans": true,
+        "feedback": "True. Higher incline simulates running and lower incline replicates walking."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "On a stationary bike, seat height should allow a **25° to 30°** knee bend at the bottom of the pedal stroke, with the **balls of the feet** in contact with the pedals.",
+        "targets": [
+          "25° to 30°",
+          "balls of the feet"
+        ],
+        "optionsBank": [
+          "25° to 30°",
+          "balls of the feet",
+          "90°",
+          "heels only",
+          "0°"
+        ],
+        "hint": "Standard bike fit geometry for lower-extremity alignment."
+      },
+      {
+        "id": 2,
+        "statement": "During the rowing machine drive phase, extend the hips and knees while pulling the handle to the **abdomen** just below the **rib cage**.",
+        "targets": [
+          "abdomen",
+          "rib cage"
+        ],
+        "optionsBank": [
+          "abdomen",
+          "rib cage",
+          "clavicle",
+          "patella",
+          "forehead"
+        ],
+        "hint": "Anatomical target for the rower handle finish."
+      },
+      {
+        "id": 3,
+        "statement": "On a stair stepper, take deep **4- to 8-inch** steps without allowing the pedals to contact the **floor** or upper-limit stop.",
+        "targets": [
+          "4- to 8-inch",
+          "floor"
+        ],
+        "optionsBank": [
+          "4- to 8-inch",
+          "floor",
+          "12- to 18-inch",
+          "knee",
+          "console"
+        ],
+        "hint": "Recommended vertical step range and mechanical limits."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Describe the proper setup and three bullhorn handlebar grip positions for a stationary bike.",
+        "model": "Set seat height so the extended leg's knee has a 25°–30° bend at the bottom of the stroke, with the balls of the feet on the pedals, knee over pedal center, and no hip rocking. Keep a neutral spine with a slight forward hip lean and adjust handlebars so upper arm and torso form ~90° with slightly bent elbows. Bullhorn grips include: (1) pronated palms-down grip for upright posture, (2) neutral palms-facing grip on the sides for greater forward lean, and (3) racing position with forearms on the bars for maximum forward lean.",
+        "criteria": [
+          "States 25-30 deg knee bend, balls of feet on pedals, and no hip rocking",
+          "Notes neutral spine and ~90 deg upper-arm-to-torso angle",
+          "Correctly describes pronated, neutral, and racing bullhorn hand positions"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Outline the Start, Drive, and Finish/Recovery phases of proper rowing machine technique.",
+        "model": "In the Start position, maintain an upright back with a slight forward hip lean, head upright, arms extended forward, and hips/knees flexed until shins are vertical. In the Drive phase, extend the hips and knees while pulling the handle to the abdomen just below the rib cage (with resistance adjusted via the air vent). At the Finish, legs are fully extended, torso leans slightly back, and elbows are bent with the handle below the rib cage; Recovery is the controlled return from finish back to start.",
+        "criteria": [
+          "Describes Start posture (upright back, extended arms, vertical shins)",
+          "Describes Drive mechanics (hip/knee extension + pull to abdomen below rib cage)",
+          "Describes Finish and defines Recovery as returning from finish to start"
+        ]
+      }
+    ]
+  },
+  "p5": {
+    "mcq": [
+      {
+        "id": 1,
+        "q": "In both walking and running gait, which anatomical landmarks should remain aligned to establish proper upper-body position?",
+        "opts": [
+          "Nose, sternum, and patella",
+          "Ear, shoulder, and hip",
+          "Wrist, elbow, and ankle",
+          "Scapula, rib cage, and heel"
+        ],
+        "correct": 1,
+        "rationale": "Proper body position requires positioning the upper body directly over the hips while keeping the ear, shoulder, and hip aligned."
+      },
+      {
+        "id": 2,
+        "q": "During a normal walking foot strike, how should body weight transfer across the foot?",
+        "opts": [
+          "From the toes backward to the heel",
+          "From the outer side of the heel forward and slightly inward toward the middle of the ball of the foot at push-off",
+          "Directly onto the medial arch without heel contact",
+          "Strictly on the lateral fifth metatarsal throughout stance"
+        ],
+        "correct": 1,
+        "rationale": "The heel strikes first, followed by a gentle rolling heel-to-ball action transferring weight from the outer side of the heel forward and slightly inward toward the middle of the ball of the foot."
+      },
+      {
+        "id": 3,
+        "q": "When is rolling the pelvis appropriate during walking gait?",
+        "opts": [
+          "During all recreational slow walking",
+          "Only during racewalking, to increase stride length while keeping one foot in contact with the ground at all times",
+          "During treadmill walking at 2 mph",
+          "Never under any athletic circumstance"
+        ],
+        "correct": 1,
+        "rationale": "Walkers should not roll the pelvis unless racewalking, where increased hip rotation creates a pelvic roll to lengthen stride while keeping one foot grounded."
+      },
+      {
+        "id": 4,
+        "q": "At faster walking speeds, where should arm movement originate and what elbow angle should be maintained?",
+        "opts": [
+          "Originate at the wrist with 180° elbow extension",
+          "Originate at the shoulders with the elbows bent at $90^\\circ$",
+          "Originate at the lower arm with 45° elbow bend",
+          "Originate at the thoracic spine with arms crossed over the midline"
+        ],
+        "correct": 1,
+        "rationale": "At faster walking speeds, the arms should be bent at the elbows $90^\\circ$ with arm movement originating at the shoulders."
+      },
+      {
+        "id": 5,
+        "q": "During fast walking, what are the anatomical landmarks for the forward and backward limits of hand swing?",
+        "opts": [
+          "Top of the head on forward swing; behind the gluteals on backward swing",
+          "Chest at the nipple line on forward swing; hip bone at the side of the body on backward swing",
+          "Chin on forward swing; mid-thigh on backward swing",
+          "Navel on forward swing; lumbar spine on backward swing"
+        ],
+        "correct": 1,
+        "rationale": "Hands should stay relaxed, swinging up to the chest at the nipple line on the forward swing and to the hip bone at the side of the body on the backward swing."
+      },
+      {
+        "id": 6,
+        "q": "During running gait, where should the foot land with each step and why?",
+        "opts": [
+          "Far ahead of the hips to maximize stride length",
+          "Approximately under the hips to avoid 'braking' and spending too much time in the air",
+          "Directly behind the trailing knee",
+          "Across the body's midline"
+        ],
+        "correct": 1,
+        "rationale": "With each running step, the foot should land approximately under the hips to avoid 'braking' and spending too much time in the air."
+      },
+      {
+        "id": 7,
+        "q": "How does arm action during running differ from arm action during walking?",
+        "opts": [
+          "In running, the majority of arm movement comes from the lower arm, as too much shoulder movement wastes energy",
+          "In running, the elbows are locked completely straight",
+          "In running, the arms must cross the midline of the body on every stride",
+          "In running, the forearms are carried overhead"
+        ],
+        "correct": 0,
+        "rationale": "In contrast to walking, the majority of arm movement in running comes from the lower arm, because too much shoulder movement wastes energy."
+      },
+      {
+        "id": 8,
+        "q": "Where should the forearms be carried during running gait?",
+        "opts": [
+          "Between the waist and the chest",
+          "Below the hips",
+          "Above the shoulders",
+          "Resting against the rib cage without swinging"
+        ],
+        "correct": 0,
+        "rationale": "During running, the forearms should be carried between the waist and the chest, swinging backward and forward without crossing the midline."
+      }
+    ],
+    "ms": [
+      {
+        "id": 1,
+        "q": "Which body position cues apply to BOTH walking and running gait? (Select all that apply)",
+        "opts": [
+          "Hold the head upright with eyes looking straight ahead",
+          "Relax the shoulders and do not allow them to round",
+          "Keep the ear, shoulder, and hip aligned",
+          "Lean far backward behind the hips"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Both walking and running require an upright head, eyes ahead, relaxed non-rounded shoulders, and ear-shoulder-hip alignment over the hips."
+      },
+      {
+        "id": 2,
+        "q": "Which rules govern proper arm action in fast walking? (Select all that apply)",
+        "opts": [
+          "Elbows bent at $90^\\circ$ with movement originating at the shoulders",
+          "Arms swing backward and forward without crossing the body's midline",
+          "Hands swing up to the nipple line in front and hip bone at the side in back",
+          "Shoulders hunched tightly toward the ears"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Fast walking uses $90^\\circ$ elbow flexion originating at the shoulders, no midline crossover, and hand swing between the nipple line and hip bone."
+      },
+      {
+        "id": 3,
+        "q": "Which biomechanical cues optimize running gait efficiency? (Select all that apply)",
+        "opts": [
+          "Land the foot approximately under the hips to avoid braking",
+          "Minimize excessive time spent in the air",
+          "Generate arm movement primarily from the lower arm rather than excessive shoulder motion",
+          "Cross the hands across the body's midline to increase torque"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Landing under the hips avoids braking and excess air time, and lower-arm swing between waist and chest (without midline crossover) avoids wasting energy."
+      },
+      {
+        "id": 4,
+        "q": "Which characteristics describe racewalking stride mechanics? (Select all that apply)",
+        "opts": [
+          "Increased hip rotation with each stride creates a pelvic roll",
+          "Increases stride length",
+          "Keeps one foot in contact with the ground at all times",
+          "Requires both feet to be airborne simultaneously"
+        ],
+        "correctArray": [
+          0,
+          1,
+          2
+        ],
+        "rationale": "Racewalkers increase hip rotation to create a pelvic roll, lengthening stride while maintaining continuous single-foot ground contact."
+      }
+    ],
+    "tf": [
+      {
+        "id": 1,
+        "q": "In both walking and running, the arms and hands should swing backward and forward without crossing the midline of the body.",
+        "ans": true,
+        "feedback": "True. Avoiding midline crossover helps create efficient forward propulsion."
+      },
+      {
+        "id": 2,
+        "q": "During running, excessive shoulder movement is encouraged because it maximizes upper-body energy expenditure.",
+        "ans": false,
+        "feedback": "False. In running, the majority of arm movement comes from the lower arm because too much shoulder movement wastes energy."
+      },
+      {
+        "id": 3,
+        "q": "During walking, weight should transfer from the outer side of the heel forward and slightly inward toward the middle of the ball of the foot at push-off.",
+        "ans": true,
+        "feedback": "True. This gentle rolling heel-to-ball action spreads weight smoothly over the foot."
+      },
+      {
+        "id": 4,
+        "q": "In running, landing with the foot far ahead of the hips prevents braking forces.",
+        "ans": false,
+        "feedback": "False. Landing ahead of the hips causes braking; the foot should land approximately under the hips to avoid braking and excessive air time."
+      }
+    ],
+    "cloze": [
+      {
+        "id": 1,
+        "statement": "In walking and running, the upper body should be positioned over the hips with the **ear**, **shoulder**, and hip aligned.",
+        "targets": [
+          "ear",
+          "shoulder"
+        ],
+        "optionsBank": [
+          "ear",
+          "shoulder",
+          "elbow",
+          "knee",
+          "clavicle"
+        ],
+        "hint": "Vertical postural alignment landmarks."
+      },
+      {
+        "id": 2,
+        "statement": "During running, the foot should land approximately **under the hips** to avoid **braking** and spending too much time in the air.",
+        "targets": [
+          "under the hips",
+          "braking"
+        ],
+        "optionsBank": [
+          "under the hips",
+          "braking",
+          "ahead of the center of mass",
+          "acceleration",
+          "pelvic roll"
+        ],
+        "hint": "Optimal foot-strike placement relative to the pelvis."
+      },
+      {
+        "id": 3,
+        "statement": "Unlike walking, running arm movement comes primarily from the **lower arm** carried between the **waist and the chest**.",
+        "targets": [
+          "lower arm",
+          "waist and the chest"
+        ],
+        "optionsBank": [
+          "lower arm",
+          "waist and the chest",
+          "shoulder joint",
+          "head and neck",
+          "midline"
+        ],
+        "hint": "Prevents wasted upper-body energy during running."
+      }
+    ],
+    "sa": [
+      {
+        "id": 1,
+        "prompt": "Contrast the arm action mechanics of fast walking versus running, explaining the biomechanical rationale for the difference.",
+        "model": "At faster walking speeds, the elbows are bent at 90° and arm swing originates at the shoulders, with relaxed hands swinging from the chest (nipple line) to the hip bone without crossing the midline. In contrast, during running, the majority of arm movement comes from the lower arm with forearms carried between the waist and chest (also without crossing the midline), because excessive shoulder movement during running wastes energy.",
+        "criteria": [
+          "States fast walking uses 90 deg elbow bend originating at the shoulders (nipple line to hip bone)",
+          "States running uses primarily lower-arm movement between waist and chest",
+          "Explains that excessive shoulder movement wastes energy in running and neither should cross midline"
+        ]
+      },
+      {
+        "id": 2,
+        "prompt": "Explain proper foot-strike weight transfer in walking and contrast stride/foot-placement mechanics between racewalking and running.",
+        "model": "In walking, the heel strikes first, followed by a rolling heel-to-ball action that transfers weight from the outer side of the heel forward and slightly inward toward the middle of the ball of the foot at push-off. Normal walking avoids pelvic roll, whereas racewalking uses increased hip rotation to create a pelvic roll that lengthens stride while keeping one foot on the ground at all times. In running, the foot should land approximately under the hips on each step to avoid braking and excessive air time.",
+        "criteria": [
+          "Describes outer-heel to middle-ball rolling weight transfer in walking",
+          "Explains racewalking pelvic roll to lengthen stride while keeping one foot grounded",
+          "States running foot placement under the hips to avoid braking and excessive air time"
+        ]
+      }
+    ]
+  }
+}
