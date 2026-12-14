@@ -2,95 +2,137 @@
   "title": "5.7: 5.7 Overtraining",
   "slides": [
     {
-      "image": "content/ch05/images/5.7/slide_01.png",
+      "heading": "Training Overload, Recovery, and Overtraining",
+      "description": "",
+      "bullets": [
+        "Incremental overload drives physiological adaptations and improved athletic performance",
+        "Excessive frequency, volume, or intensity without adequate rest and nutrition causes extreme fatigue, illness, or injury",
+        "Overtraining is the accumulation of training stress producing long-term performance decrements",
+        "Performance decrements may occur with or without physiological and psychological maladaptation symptoms",
+        "Full performance restoration can require several weeks or months depending on severity"
+      ],
+      "image": "content/ch05/images/5.7/slide_01.webp",
       "alt": "Slide 1",
-      "heading": "Slide 1",
-      "description": "",
-      "bullets": []
+      "transcript": "Welcome to Section 5.7 on Overtraining. Every effective strength and conditioning program relies on incremental overload to stimulate physiological adaptations and improve performance. However, successful training is not just about applying stress—it requires avoiding the combination of excessive overload and inadequate recovery. When training frequency, volume, intensity, or a combination of these variables becomes excessive without sufficient rest, recovery, and nutrient intake, an athlete can experience extreme fatigue, illness, injury, or all three. This accumulation of training stress leads to overtraining, defined by long-term decrements in performance that may appear with or without overt physiological and psychological signs and symptoms of maladaptation. Depending on how deeply an athlete is overtrained, restoring normal performance can take several weeks or even months. Next, let's examine how this stress progresses along the overtraining continuum."
     },
     {
-      "image": "content/ch05/images/5.7/slide_02.png",
+      "heading": "The Overtraining Continuum: FOR to OTS",
+      "description": "",
+      "bullets": [
+        "Functional overreaching (FOR) causes short-term performance decrements with recovery in days or weeks",
+        "Planned short-term overreaching followed by tapering can produce supercompensation in strength and power",
+        "Nonfunctional overreaching (NFOR) causes weeks or months of stagnation, fatigue, decreased vigor, and hormonal disturbance",
+        "Overtraining syndrome (OTS) involves prolonged maladaptation of biological, neurochemical, and hormonal regulation",
+        "OTS (also termed burnout or staleness) can last six months or longer and jeopardize an athletic career (Figure 5.6)"
+      ],
+      "image": "content/ch05/images/5.7/slide_02.webp",
       "alt": "Slide 2",
-      "heading": "Slide 2",
-      "description": "",
-      "bullets": []
+      "transcript": "Training stress unfolds along a continuum, illustrated in Figure 5.6. At the mildest end, excessive training that produces only short-term decrements in performance is termed overreaching, or functional overreaching (FOR). Because recovery from FOR normally takes just a few days or weeks of rest, coaches sometimes prescribe it intentionally—overworking the athlete to build tolerance, then tapering to elicit a supercompensation in strength and power. However, if intensification continues without adequate recovery and regeneration, the athlete progresses into nonfunctional overreaching (NFOR), marked by stagnation and performance declines lasting several weeks or months alongside increased fatigue, decreased vigor, and hormonal disturbances. At that point, NFOR becomes difficult to distinguish from overtraining syndrome (OTS)—also called burnout, chronic overwork, staleness, unexplained underperformance syndrome, or overfatigue. Central to OTS is prolonged maladaptation of biological, neurochemical, and hormonal regulation mechanisms that can persist for six months or more and even ruin an athletic career. Next, let's distinguish the two clinical forms of overtraining syndrome."
     },
     {
-      "image": "content/ch05/images/5.7/slide_03.png",
+      "heading": "Sympathetic vs. Parasympathetic Overtraining Syndromes",
+      "description": "",
+      "bullets": [
+        "Sympathetic OTS features elevated resting sympathetic activity and develops first in younger speed/power athletes",
+        "Parasympathetic OTS features increased parasympathetic activity at rest and exercise with chronic systemic suppression",
+        "All overtraining states eventually culminate in the parasympathetic syndrome",
+        "A predominant OTS feature is inability to sustain high-intensity exercise when training load is maintained or increased",
+        "A survey of overtrained athletes found 77% competed in strength, speed, or coordination sports"
+      ],
+      "image": "content/ch05/images/5.7/slide_03.webp",
       "alt": "Slide 3",
-      "heading": "Slide 3",
-      "description": "",
-      "bullets": []
+      "transcript": "Two distinct forms of overtraining syndrome have been proposed: sympathetic and parasympathetic. Sympathetic overtraining syndrome involves increased sympathetic activity at rest, is thought to develop first, and predominates in younger athletes who train for speed or power. Parasympathetic overtraining syndrome involves increased parasympathetic activity both at rest and during exercise. Over time, all states of overtraining eventually culminate in the parasympathetic syndrome and chronic suppression of most physiological systems throughout the body. A hallmark feature of OTS is the inability to sustain high-intensity exercise when training load is maintained or increased. Because deliberately inducing OTS in a laboratory is difficult and no scientific evidence definitively separates OTS symptom severity from NFOR, longitudinal athlete monitoring is our most practical tool. While most research has focused on endurance sports, a survey of overtrained athletes showed that 77% were involved in sports requiring high levels of strength, speed, or coordination—where sympathetic symptoms predominate. Next, let's look at how specific anaerobic programming mistakes trigger these responses."
     },
     {
-      "image": "content/ch05/images/5.7/slide_04.png",
+      "heading": "Anaerobic Overtraining Models and Program Mistakes",
+      "description": "",
+      "bullets": [
+        "Overly rapid progressive overload of volume or intensity causes cumulative structural damage (Table 5.3)",
+        "Fry et al. 6-day 95% 1RM squat NFOR reduced isokinetic torque, sprint, and agility while preserving 1RM",
+        "Fry et al. 7-day 10x1RM protocol dropped 1RM >9.9 lb (4.5 kg) in 73% of subjects, while some progressed",
+        "Individual responses, training status, and genetic endowment govern NFOR and OTS onset timelines",
+        "High volume, heavy loads, high frequency, and limited rest require careful periodization to prevent neuromuscular damage"
+      ],
+      "image": "content/ch05/images/5.7/slide_04.webp",
       "alt": "Slide 4",
-      "heading": "Slide 4",
-      "description": "",
-      "bullets": []
+      "transcript": "In anaerobic athletes, overtraining is associated with neuromuscular damage or negative physiological alterations, most often triggered by a rate of progressive overload that is too high. As summarized in Table 5.3, repeatedly mismanaging acute program variables—combining high volume, heavy loads, high frequency, and limited rest between workouts—exceeds recovery capacity and causes excessive soreness and residual fatigue. Research by Fry and colleagues illustrates how intensity-specific NFOR manifests. In a six-day model using eight sets of machine squats at 95% 1RM, athletes showed nonspecific declines in isokinetic torque, sprint speed, and agility, yet 1RM strength was preserved. In a subsequent seven-day study using 10 sets of 1RM with one day of rest, 73% of subjects experienced a significant 1RM drop exceeding 9.9 pounds, or 4.5 kilograms—while a few actually made progress. This underscores that individual responses, training status, and genetic endowment heavily influence how quickly an athlete enters NFOR or OTS, making careful periodization essential. Next, let's examine the hormonal markers used to track anaerobic overtraining."
     },
     {
-      "image": "content/ch05/images/5.7/slide_05.png",
+      "heading": "Hormonal Markers and Pituitary Reactivity",
+      "description": "",
+      "bullets": [
+        "Resting testosterone/cortisol ratio reflects training strain across intensity and duration, not an OTS diagnosis",
+        "Blunted pituitary hormone rises (ACTH, growth hormone, LH, FSH) occur in response to stressful stimuli",
+        "Volume-related overtraining elevates cortisol and lowers resting LH and total/free testosterone",
+        "Intensity-related overtraining (10x1RM squats/day for 2 weeks) does not alter resting hormone concentrations",
+        "Meeusen et al. describe an initial hypersensitive sympathetic phase followed by pituitary downregulation and exhaustion"
+      ],
+      "image": "content/ch05/images/5.7/slide_05.webp",
       "alt": "Slide 5",
-      "heading": "Slide 5",
-      "description": "",
-      "bullets": []
+      "transcript": "Researchers have also investigated endocrine markers to characterize anaerobic overtraining, since hormonal factors are hypothesized to mediate central dysfunction in OTS. Although the resting plasma testosterone/cortisol ratio decreases with training intensity and duration, it reflects physiological training strain rather than providing a standalone diagnosis of OTS. Stressful stimuli can also produce blunted pituitary rises in ACTH, growth hormone, luteinizing hormone, and follicle-stimulating hormone. Importantly, volume-related and intensity-related overtraining differ hormonally: volume-related overtraining increases cortisol, lowers resting LH and total and free testosterone, and can blunt exercise-induced testosterone elevations, whereas intensity-related overtraining—such as Fry and colleagues' two-week 10-by-1RM daily squat protocol—does not alter resting hormone concentrations. Meeusen and colleagues further demonstrated that training status shapes hypothalamic–pituitary reactivity: highly trained athletes initially show a large, hypersensitive sympathetic hormone response to NFOR, followed by suppressed circulating hormones reflecting pituitary downregulation and long-term exhaustion. Because endocrine markers require more than one week of monitoring, their greatest value lies in early NFOR detection. Finally, let's examine the psychological markers that often appear first."
     },
     {
-      "image": "content/ch05/images/5.7/slide_06.png",
+      "heading": "Psychological Factors and Longitudinal Monitoring",
+      "description": "",
+      "bullets": [
+        "Profile of Mood States (POMS) consistently detects mood disturbances in athletes experiencing OTS",
+        "Heavy resistance overtraining lowers vigor, motivation, and confidence while impairing concentration",
+        "Athletes exhibit elevated tension, depression, anger, fatigue, confusion, anxiety, and irritability",
+        "Psychological alterations correlate with changing endocrine profiles and often precede performance drops",
+        "Consistent longitudinal monitoring of mood, mental state, and performance is essential for early prevention"
+      ],
+      "image": "content/ch05/images/5.7/slide_06.webp",
       "alt": "Slide 6",
-      "heading": "Slide 6",
-      "description": "",
-      "bullets": []
+      "transcript": "Beyond physical performance and endocrine shifts, psychological symptoms are among the earliest and most reliable warning signs of overtraining. Using the Profile of Mood States, or POMS, researchers have documented consistent mood disturbances in overtrained athletes for decades. During heavy resistance overtraining, athletes report decreased vigor, motivation, and confidence alongside impaired concentration, as well as elevated tension, depression, anger, fatigue, confusion, anxiety, and irritability. Crucially, these altered psychological characteristics correlate with changing endocrine profiles and are frequently sensed by athletes before any measurable decrement in strength, power, or sport performance occurs. That is why strength and conditioning professionals must combine longitudinal performance tracking with regular monitoring of each athlete's mood and mental state to catch nonfunctional overreaching early and prevent full overtraining syndrome."
     },
     {
-      "image": "content/ch05/images/5.7/slide_07.png",
-      "alt": "Slide 7",
       "heading": "Slide 7",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.7/slide_07.webp",
+      "alt": "Slide 7"
     },
     {
-      "image": "content/ch05/images/5.7/slide_08.png",
-      "alt": "Slide 8",
       "heading": "Slide 8",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.7/slide_08.webp",
+      "alt": "Slide 8"
     },
     {
-      "image": "content/ch05/images/5.7/slide_09.png",
-      "alt": "Slide 9",
       "heading": "Slide 9",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.7/slide_09.webp",
+      "alt": "Slide 9"
     },
     {
-      "image": "content/ch05/images/5.7/slide_10.png",
-      "alt": "Slide 10",
       "heading": "Slide 10",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.7/slide_10.webp",
+      "alt": "Slide 10"
     },
     {
-      "image": "content/ch05/images/5.7/slide_11.png",
-      "alt": "Slide 11",
       "heading": "Slide 11",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.7/slide_11.webp",
+      "alt": "Slide 11"
     },
     {
-      "image": "content/ch05/images/5.7/slide_12.png",
-      "alt": "Slide 12",
       "heading": "Slide 12",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.7/slide_12.webp",
+      "alt": "Slide 12"
     },
     {
-      "image": "content/ch05/images/5.7/slide_13.png",
-      "alt": "Slide 13",
       "heading": "Slide 13",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.7/slide_13.webp",
+      "alt": "Slide 13"
     }
   ]
 }

@@ -1,0 +1,109 @@
+{
+  "title": "6.1: 6.1 Acute Responses to Aerobic Exercise",
+  "slides": [
+    {
+      "heading": "Acute Aerobic Demand and Cardiac Output",
+      "description": "",
+      "bullets": [
+        "A single bout of aerobic exercise places acute metabolic demand on the cardiovascular, respiratory, and muscular systems",
+        "Cardiovascular system delivers oxygen and nutrients to working muscles while removing metabolites and waste products",
+        "Cardiac output (Q = Stroke volume x Heart rate) rises from ~5 L/min at rest to 20-22 L/min (4x resting) at maximal exercise",
+        "Stroke volume plateaus around 40%-50% of maximal oxygen uptake; trained maximal values reach 150-160 ml/beat in men and 100-110 ml/beat in women"
+      ],
+      "image": "content/ch06/images/6.1/slide_01.webp",
+      "alt": "Acute Aerobic Demand and Cardiac Output",
+      "transcript": "Welcome to Section 6.1 on Acute Responses to Aerobic Exercise. Before we can understand how the body adapts to months of endurance training, we need to examine what happens during a single bout of aerobic work. One exercise session places an immediate metabolic demand on the cardiovascular, respiratory, and muscular systems. During this acute stress, the cardiovascular system has two primary jobs: deliver oxygen and nutrients to the working muscles, and remove metabolites and waste products. We measure the heart's total pumping volume using cardiac output, denoted as Q, which equals stroke volume multiplied by heart rate. Moving from rest to steady-state aerobic exercise, cardiac output climbs rapidly at first, then more gradually until it plateaus. At maximal exercise, cardiac output can increase roughly fourfold from about 5 liters per minute at rest to 20 to 22 liters per minute. Interestingly, stroke volume rises at exercise onset and plateaus much earlier—around 40 to 50 percent of maximal oxygen uptake. Notice also the sex and training differences: sedentary college-aged men average 100 to 120 milliliters per beat, with sedentary women roughly 25 percent lower due to smaller body and heart muscle size, whereas endurance training elevates maximal stroke volume to 150 to 160 milliliters per beat in men and 100 to 110 in women. Next, let's look at the mechanisms that drive stroke volume and heart rate."
+    },
+    {
+      "heading": "Stroke Volume Regulation and Heart Rate",
+      "description": "",
+      "bullets": [
+        "Stroke volume is regulated by end-diastolic volume (Frank-Starling mechanism) and catecholamines (epinephrine and norepinephrine)",
+        "Venous return rises via sympathetic venoconstriction, the skeletal muscle pump, and the respiratory pump, increasing ejection fraction",
+        "Anticipatory sympathetic stimulation raises heart rate before exercise, and heart rate increases linearly with aerobic workload",
+        "Maximal heart rate can be estimated as 220 - age (+/-10-12 beats/min) or more accurately as 208 - 0.7 x age"
+      ],
+      "image": "content/ch06/images/6.1/slide_02.webp",
+      "alt": "Stroke Volume Regulation and Heart Rate",
+      "transcript": "How does the heart increase stroke volume during exercise? Two physiological mechanisms work together. First is end-diastolic volume—the blood filling the left ventricle at the end of diastole. During aerobic exercise, venous return increases through three drivers: sympathetic venoconstriction, the skeletal muscle pump compressing veins with one-way valves, and the respiratory pump from deeper, faster breathing. That extra blood stretches the myocardial fibers like a rubber band, producing a more forceful systolic contraction and greater cardiac emptying—known as the Frank-Starling mechanism—which raises the ejection fraction. Second, sympathetic catecholamines—epinephrine and norepinephrine—increase myocardial contractility even at or before exercise onset. Heart rate also rises before you even take a stride through anticipatory sympathetic stimulation, and then increases linearly with exercise intensity. Because maximal heart rate depends on age and individual traits, we often estimate it as 220 minus age, which carries a standard deviation of plus or minus 10 to 12 beats per minute, or use the more accurate equation 208 minus 0.7 times age. Now let's connect cardiac output to whole-body oxygen consumption."
+    },
+    {
+      "heading": "Oxygen Uptake and the Fick Equation",
+      "description": "",
+      "bullets": [
+        "Oxygen uptake (VO2) rises directly with exercising muscle mass, metabolic efficiency, and exercise intensity",
+        "Maximal oxygen uptake (VO2max) is the gold-standard measure of cardiorespiratory fitness (25-80 ml/kg/min, or 7.1-22.9 METs)",
+        "One metabolic equivalent (1 MET) equals resting oxygen uptake of 3.5 ml/kg/min",
+        "Fick equation: VO2 = Q x a-vO2 difference (e.g., 72 beats/min x 65 ml/beat x 6 ml O2/100 ml = 281 ml O2/min, or 3.5 ml/kg/min at 80 kg)"
+      ],
+      "image": "content/ch06/images/6.1/slide_03.webp",
+      "alt": "Oxygen Uptake and the Fick Equation",
+      "transcript": "Once blood is pumped out of the heart, how much oxygen do the tissues actually use? Oxygen uptake is the amount of oxygen consumed by the body's tissues, and it increases directly with active muscle mass, metabolic efficiency, and exercise intensity. Maximal oxygen uptake—the greatest amount of oxygen that can be used at the cellular level for the entire body—is our most widely accepted measure of cardiorespiratory fitness. Resting oxygen uptake is estimated at 3.5 milliliters per kilogram per minute, which defines 1 metabolic equivalent, or 1 MET. Across healthy individuals, maximal oxygen uptake typically spans 25 to 80 milliliters per kilogram per minute, or 7.1 to 22.9 METs. We calculate oxygen uptake using the Fick equation: VO2 equals cardiac output multiplied by the arteriovenous oxygen difference, or a-vO2 difference, which measures how much oxygen tissues extract from every 100 milliliters of blood. For an 80-kilogram athlete at rest—with a heart rate of 72 beats per minute, stroke volume of 65 milliliters per beat, and an a-vO2 difference of 6 milliliters per 100 milliliters—multiplying those values gives 281 milliliters of oxygen per minute, or 3.5 milliliters per kilogram per minute. Next, let's examine how arterial blood pressure responds to this surge in flow."
+    },
+    {
+      "heading": "Blood Pressure and Mean Arterial Pressure",
+      "description": "",
+      "bullets": [
+        "Systolic blood pressure (SBP) reflects arterial pressure during systole and pairs with heart rate in the rate-pressure product (HR x SBP)",
+        "Diastolic blood pressure (DBP) reflects peripheral resistance during diastole and stays near rest or decreases slightly during aerobic exercise",
+        "Resting pressure averages ~120/80 mmHg (normal 110-139 / 60-89 mmHg); maximal aerobic SBP can reach 220-260 mmHg",
+        "Mean arterial pressure = [(SBP - DBP) / 3] + DBP, remaining closer to DBP because diastole occupies more of the cardiac cycle"
+      ],
+      "image": "content/ch06/images/6.1/slide_04.webp",
+      "alt": "Blood Pressure and Mean Arterial Pressure",
+      "transcript": "As cardiac output surges during aerobic exercise, arterial blood pressure responds in distinct systolic and diastolic patterns. Systolic blood pressure estimates the pressure exerted against arterial walls as blood is forcefully ejected during ventricular contraction, or systole. When multiplied by heart rate, it forms the rate-pressure product—or double product—which estimates myocardial oxygen consumption and the work of the heart. Diastolic blood pressure estimates arterial wall pressure during ventricular relaxation, or diastole, and serves as an indicator of peripheral resistance. Because active muscles vasodilate during aerobic exercise, diastolic pressure remains near resting levels or drops slightly, while systolic pressure climbs from a normal resting range of 110 to 139 mmHg up to 220 to 260 mmHg at maximal exercise. Across the systemic circuit, pressure falls from roughly 120 over 80 mmHg in the aorta to nearly 0 mmHg at the vena cava in the right atrium. Finally, mean arterial pressure is calculated as one-third of the pulse pressure plus diastolic pressure—never a simple average—because the heart spends a greater portion of the cardiac cycle nearer the diastolic level. Let's see how the vasculature redirects that pressure and flow to working muscles."
+    },
+    {
+      "heading": "Local Circulation and Blood Flow Redistribution",
+      "description": "",
+      "bullets": [
+        "Because blood viscosity and vessel length remain relatively constant, vasoconstriction and vasodilation primarily regulate regional flow",
+        "During aerobic exercise, local arterioles dilate in active skeletal muscles while arterioles constrict in other organ systems",
+        "Skeletal muscle blood flow rises from 15%-20% of cardiac output at rest to up to 90% during vigorous aerobic exercise",
+        "Acute aerobic summary: Q, SV, HR, VO2, SBP, and active-muscle flow increase while DBP remains stable or decreases"
+      ],
+      "image": "content/ch06/images/6.1/slide_05.webp",
+      "alt": "Local Circulation and Blood Flow Redistribution",
+      "transcript": "Even with a fourfold increase in cardiac output, the body cannot perfuse every organ maximally at the same time. Although blood viscosity and vessel length influence resistance, they remain relatively constant during a workout, so vasoconstriction and vasodilation of blood vessels are the primary mechanisms controlling regional blood flow. During aerobic exercise, local arterioles serving active skeletal muscles dilate widely, while arterioles supplying non-working organ systems constrict. The redistribution is dramatic: at rest, only 15 to 20 percent of cardiac output goes to skeletal muscle, but during vigorous aerobic exercise, up to 90 percent of cardiac output is directed to working muscles. Putting all of our cardiovascular responses together, acute aerobic exercise produces clear increases in cardiac output, stroke volume, heart rate, oxygen uptake, systolic blood pressure, and blood flow to active muscles, paired with a stable or slightly decreased diastolic blood pressure. Now let's shift to the respiratory system and see how breathing keeps pace with this metabolic demand."
+    },
+    {
+      "heading": "Minute Ventilation, Dead Space, and Thresholds",
+      "description": "",
+      "bullets": [
+        "Minute ventilation rises 15-25x resting values (90-150 L/min) via breathing frequency (35-45/min) and tidal volume (>=3 L)",
+        "Low-to-moderate exercise increases ventilation mainly via tidal volume, maintaining a ventilatory equivalent of 20-25 L air/L O2",
+        "Above 45%-65% VO2max (untrained) or 70%-90% (trained), frequency dominates and ventilatory equivalent rises to 35-40 L/L alongside blood lactate",
+        "Deeper breathing is more efficient than faster breathing because tidal volume grows proportionately more than anatomical dead space (~150 ml)"
+      ],
+      "image": "content/ch06/images/6.1/slide_06.webp",
+      "alt": "Minute Ventilation, Dead Space, and Thresholds",
+      "transcript": "Compared to resistance training, aerobic exercise places the greatest demand on both oxygen uptake and carbon dioxide removal, driving major increases in minute ventilation—the total volume of air breathed per minute. In healthy young adults, breathing frequency climbs from 12 to 15 breaths per minute at rest to 35 to 45 during strenuous exercise, while tidal volume expands from 0.4 to 1 liter up to 3 liters or more. Together, those shifts elevate minute ventilation 15 to 25 times above rest, reaching 90 to 150 liters per minute. During low-to-moderate exercise, tidal volume drives the rise, keeping the ventilatory equivalent—the ratio of minute ventilation to oxygen uptake—around 20 to 25 liters of air per liter of oxygen. Once intensity crosses 45 to 65 percent of VO2max in untrained individuals, or 70 to 90 percent in trained athletes, breathing frequency takes on a larger role, and ventilation rises disproportionately to match the abrupt rise in blood lactate, pushing the ventilatory equivalent to 35 or 40. Deep breathing is also more efficient than rapid shallow breathing: although anatomical dead space—roughly 150 milliliters in non-gas-exchanging airways—stretches slightly with deep breaths, tidal volume increases proportionately much more. By contrast, lung diseases like COPD or pneumonia can increase physiological dead space up to ten times anatomical dead space. Next, let's examine gas diffusion at the tissue level."
+    },
+    {
+      "heading": "Alveolar-Tissue Gas Diffusion Gradients",
+      "description": "",
+      "bullets": [
+        "Diffusion moves oxygen and carbon dioxide across cell membranes down concentration and partial pressure gradients",
+        "At rest, interstitial fluid PO2 drops from 100 mmHg in arterial blood to 40 mmHg, while PCO2 rises to ~46 mmHg",
+        "During high-intensity aerobic exercise, interstitial PO2 falls to ~3 mmHg and PCO2 climbs to ~90 mmHg (Figure 6.2)",
+        "Diffusing capacities for oxygen and especially carbon dioxide increase dramatically during exercise to accelerate gas exchange"
+      ],
+      "image": "content/ch06/images/6.1/slide_07.webp",
+      "alt": "Alveolar-Tissue Gas Diffusion Gradients",
+      "transcript": "Once ventilation brings fresh air to the alveoli and blood carries oxygen to the working muscle, gas exchange relies on diffusion—the passive movement of oxygen and carbon dioxide across cell membranes driven by the kinetic motion of molecules from regions of high concentration to low concentration. Those concentration differences create partial pressure gradients. Look at the numbers in Figure 6.2. At rest, arterial blood arrives with an oxygen partial pressure of 100 mmHg, which drops to as low as 40 mmHg in the interstitial fluid immediately outside the muscle cell, while carbon dioxide pressure is elevated to about 46 mmHg. During high-intensity aerobic exercise, working muscle fibers consume oxygen rapidly and produce massive amounts of carbon dioxide, driving interstitial PO2 down to roughly 3 mmHg and PCO2 up to about 90 mmHg. Those steep gradients accelerate gas movement across cell membranes, and the diffusing capacities of oxygen—and especially carbon dioxide—increase dramatically during exercise. Let's finish by tracking how blood transports those gases and lactate."
+    },
+    {
+      "heading": "Blood Gas Transport, Buffering, and Lactate",
+      "description": "",
+      "bullets": [
+        "Plasma carries only ~3 ml O2/L (setting blood PO2), while hemoglobin carries ~20 ml O2/100 ml blood in men (15-16 g Hb) and slightly less in women (14 g Hb)",
+        "About 70% of CO2 is transported as bicarbonate (HCO3-) via red blood cell carbonic anhydrase, with ~5% dissolved in plasma and a small share on Hb",
+        "Hemoglobin buffers H+ from carbonic acid to defend blood pH while HCO3- exits to plasma in exchange for chloride ions",
+        "Low-to-moderate exercise clears lactate via the liver Cori cycle; when production exceeds removal at higher intensities, blood lactate rises at OBLA"
+      ],
+      "image": "content/ch06/images/6.1/slide_08.webp",
+      "alt": "Blood Gas Transport, Buffering, and Lactate",
+      "transcript": "Finally, how does blood carry oxygen, carbon dioxide, and metabolic by-products? Because oxygen is poorly soluble in fluid, plasma carries only about 3 milliliters of oxygen per liter—yet that small dissolved fraction establishes blood PO2, regulating breathing and diffusion. The vast majority of oxygen binds to hemoglobin: at 1.34 milliliters of oxygen per gram of hemoglobin, men with 15 to 16 grams per 100 milliliters of blood carry roughly 20 milliliters of oxygen per 100 milliliters, and women with about 14 grams carry slightly less. Carbon dioxide transport is even more specialized. Only about 5 percent travels dissolved in plasma and a limited amount binds to hemoglobin, while roughly 70 percent is converted to bicarbonate. Inside red blood cells, the enzyme carbonic anhydrase rapidly combines carbon dioxide and water into carbonic acid, which dissociates into hydrogen ions and bicarbonate. Hemoglobin buffers the hydrogen ions to protect blood pH, while bicarbonate diffuses into plasma in exchange for chloride ions. Meanwhile, during low-to-moderate exercise, lactate is cleared at least as fast as it is produced—including via the Cori cycle for liver gluconeogenesis—until higher intensities outpace aerobic metabolism and blood lactate begins to climb at the onset of blood lactate accumulation, or OBLA."
+    }
+  ]
+}

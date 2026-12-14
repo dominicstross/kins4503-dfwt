@@ -2,95 +2,131 @@
   "title": "5.4: 5.4 Endocrine Responses and Adaptations to Anaerobic Training",
   "slides": [
     {
-      "image": "content/ch05/images/5.4/slide_01.png",
+      "heading": "Endocrine Regulation and Four Adaptation Modes",
+      "description": "",
+      "bullets": [
+        "Hormones regulate homeostatic mechanisms during rest and anaerobic exercise",
+        "Anabolic and catabolic processes drive muscle, bone, and connective tissue development",
+        "Four endocrine categories: acute changes, chronic acute-response shifts, resting levels, and receptor content",
+        "Acute anabolic responses and receptor upregulation mediate subsequent training adaptations"
+      ],
+      "image": "content/ch05/images/5.4/slide_01.webp",
       "alt": "Slide 1",
-      "heading": "Slide 1",
-      "description": "",
-      "bullets": []
+      "transcript": "Welcome to Section 5.4 on Endocrine Responses and Adaptations to Anaerobic Training. During anaerobic training, hormones perform diverse regulatory roles that support homeostatic mechanisms, keeping the body's functions within normal range both at rest and during exercise. These hormonal signals govern the development of skeletal muscle, bone, and connective tissue through coordinated anabolic and catabolic processes. As introduced in Chapter 4, endocrine responses to anaerobic training fall into four distinct categories: acute changes during and after exercise, chronic changes in the acute response to a workout, chronic changes in resting concentrations, and changes in hormone receptor content. Together, the acute anabolic hormone response and the upregulation of anabolic hormone receptors are critical for both immediate exercise performance and long-term training adaptations. Next, let's examine the acute hormonal surges triggered by heavy resistance exercise."
     },
     {
-      "image": "content/ch05/images/5.4/slide_02.png",
+      "heading": "Acute Testosterone, Growth Hormone, and Cortisol",
+      "description": "",
+      "bullets": [
+        "Testosterone, growth hormone variants, and cortisol elevate up to 30 minutes post-exercise in men",
+        "Greatest magnitude occurs with large muscle mass exercises, moderate-to-high intensity/volume, and short rest",
+        "Blood lactate correlates strongly with growth hormone and cortisol via hydrogen ion accumulation",
+        "Free testosterone rises more in resistance-trained men; women show slight post-exercise elevations"
+      ],
+      "image": "content/ch05/images/5.4/slide_02.webp",
       "alt": "Slide 2",
-      "heading": "Slide 2",
-      "description": "",
-      "bullets": []
+      "transcript": "Following anaerobic exercise—especially resistance training—circulating concentrations of testosterone, molecular variants of growth hormone, and cortisol can remain elevated for up to 30 minutes in men. These concentrations fluctuate quickly and then rapidly stabilize as the body manages the homeostatic challenges of acute exercise and longer-term training. Notice how program design drives this response: the magnitude of hormonal elevation is greatest when athletes perform large muscle mass exercises, or during workouts using moderate-to-high intensity and volume paired with shorter rest intervals. High correlations exist between blood lactate, growth hormone, and cortisol, suggesting that hydrogen ion accumulation from high-intensity anaerobic work is a primary factor influencing growth hormone and cortisol release. Furthermore, free testosterone elevations are greater in resistance-trained men than in aerobic-trained men, while some studies also report slight testosterone elevations in women after anaerobic exercise. Now let's look at the other key acute messengers: IGF-I, insulin, and catecholamines."
     },
     {
-      "image": "content/ch05/images/5.4/slide_03.png",
+      "heading": "IGF-I, Mechano Growth Factors, Insulin, and Catecholamines",
+      "description": "",
+      "bullets": [
+        "IGF-I mediates growth hormone with a delayed response stimulating muscle, cartilage, and bone",
+        "Alternative mechano growth factors upregulate in muscle via mechanical loading independently of GH",
+        "Insulin parallels blood glucose and amino acids, driven primarily by supplementation rather than exercise",
+        "Catecholamines regulate force production, contraction rate, energy availability, and hormone augmentation"
+      ],
+      "image": "content/ch05/images/5.4/slide_03.webp",
       "alt": "Slide 3",
-      "heading": "Slide 3",
-      "description": "",
-      "bullets": []
+      "transcript": "Beyond testosterone, growth hormone, and cortisol, several other hormones play vital roles in the acute anaerobic response. Insulin-like growth factor I, or IGF-I, acts as a primary mediator of growth hormone, delivering growth-promoting signals to almost every cell in the body—especially skeletal muscle, cartilage, and bone. Because IGF-I depends on the acute growth hormone response, its elevation is delayed after exercise. However, alternative mechano growth factors are upregulated directly in skeletal muscle in response to mechanical loading, acting independently of growth hormone. In contrast, insulin secretion parallels changes in blood glucose and amino acids; it is affected mostly by supplementation before, during, or after exercise rather than by the anaerobic exercise stimulus itself. Finally, catecholamines—epinephrine, norepinephrine, and dopamine—reflect the acute demands of anaerobic work, rising to regulate force production, muscle contraction rate, energy availability, and the augmentation of other hormones such as testosterone. Next, let's see how these acute responses evolve over months of training."
     },
     {
-      "image": "content/ch05/images/5.4/slide_04.png",
+      "heading": "Chronic Changes in Acute Hormonal Responses",
+      "description": "",
+      "bullets": [
+        "Long-term resistance training increases muscular force output and relative training intensities",
+        "Acute endocrine responses mirror these improvements, predominantly shown with growth hormone",
+        "Longitudinal endocrine shifts reflect greater exercise stress tolerated under incremental loading",
+        "Adapted acute response patterns may enhance tolerance for prolonged higher exercise intensities"
+      ],
+      "image": "content/ch05/images/5.4/slide_04.webp",
       "alt": "Slide 4",
-      "heading": "Slide 4",
-      "description": "",
-      "bullets": []
+      "transcript": "When an athlete adheres to a long-term resistance training program, they develop an increased ability to exert muscular force, and their relative training intensities climb over time as the body adapts to progressively heavier loads. Consequently, acute endocrine responses to anaerobic training tend to mirror these performance improvements—a pattern that has been predominantly demonstrated with growth hormone. These longitudinal changes in endocrine function reflect the greater exercise stress the body can tolerate in response to incremental external loading. Exercise physiologists hypothesize that chronic adaptations in acute hormonal response patterns potentially augment an athlete's ability to better tolerate and sustain prolonged higher exercise intensities. Now let's contrast these acute-response shifts with what happens to resting hormone levels."
     },
     {
-      "image": "content/ch05/images/5.4/slide_05.png",
+      "heading": "Resting Hormone Concentrations and Receptor Downregulation",
+      "description": "",
+      "bullets": [
+        "Chronic changes in resting testosterone, GH, IGF-I, and cortisol are unlikely and inconclusive",
+        "Resting levels reflect current muscle state relative to training volume/intensity and nutrition",
+        "Acute post-workout elevations stimulate tissue remodeling without chronic basal elevations",
+        "Chronic hormone elevation causes receptor downregulation, as seen in type 2 diabetes and steroid cycling"
+      ],
+      "image": "content/ch05/images/5.4/slide_05.webp",
       "alt": "Slide 5",
-      "heading": "Slide 5",
-      "description": "",
-      "bullets": []
+      "transcript": "A common misconception is that heavy resistance training permanently raises resting hormone levels. In reality, chronic changes in resting hormone concentrations following anaerobic exercise are unlikely, with research showing inconclusive changes in testosterone, growth hormone, IGF-I, and cortisol over time. Instead, resting levels likely reflect the current state of muscle tissue in response to substantial shifts in training volume, intensity, and nutritional factors. Crucially, acute elevations during and immediately after a workout appear to give receptors enough of a stimulus to drive tissue remodeling without needing chronically elevated basal concentrations. In fact, chronic elevations in an anabolic hormone can be counterproductive over the long term because receptors downregulate when exposed consistently to high hormone levels. For example, skeletal muscle insulin sensitivity drops in type 2 diabetes mellitus due to chronically elevated blood insulin—and this same downregulation mechanism explains why anabolic steroid users repeatedly cycle drug use rather than maintaining consistently high doses. Let's finish by examining how hormone receptors adapt directly to resistance training."
     },
     {
-      "image": "content/ch05/images/5.4/slide_06.png",
+      "heading": "Androgen Receptor Plasticity and Peri-Workout Nutrition",
+      "description": "",
+      "bullets": [
+        "Receptor content (receptors per target-tissue area) mediates hormonal adaptations",
+        "Resistance training upregulates androgen receptor (AR) content within 48 to 72 hours post-workout",
+        "High-volume squats (6 sets of 10) acutely downregulate AR at 1 hour before later upregulation",
+        "Pre- and post-workout protein-carbohydrate supplementation attenuates acute AR downregulation"
+      ],
+      "image": "content/ch05/images/5.4/slide_06.webp",
       "alt": "Slide 6",
-      "heading": "Slide 6",
-      "description": "",
-      "bullets": []
+      "transcript": "Hormone receptor content—the number of receptors per unit area on the target tissue—is essential for mediating the adaptations elicited by any hormonal response. Androgen receptors, or AR, have been studied extensively, and their content depends on muscle fiber type, contractile activity, and testosterone concentrations. Research shows that resistance training upregulates AR content within 48 to 72 hours after a workout. However, the volume of the resistance exercise stimulus determines the immediate response. In a study by Ratamess and colleagues comparing one set versus six sets of 10 squat repetitions, the single-set protocol produced no change in AR content, whereas the higher-volume six-set protocol caused a significant downregulation of AR content 1 hour after the workout—demonstrating that sufficient training volume can trigger an initial downregulation before the delayed 48-to-72-hour upregulation occurs. Importantly, Kraemer and colleagues showed that consuming a protein-carbohydrate supplement before and after the workout attenuates this acute AR downregulation, underscoring the synergy between training volume and peri-workout nutrition."
     },
     {
-      "image": "content/ch05/images/5.4/slide_07.png",
-      "alt": "Slide 7",
       "heading": "Slide 7",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.4/slide_07.webp",
+      "alt": "Slide 7"
     },
     {
-      "image": "content/ch05/images/5.4/slide_08.png",
-      "alt": "Slide 8",
       "heading": "Slide 8",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.4/slide_08.webp",
+      "alt": "Slide 8"
     },
     {
-      "image": "content/ch05/images/5.4/slide_09.png",
-      "alt": "Slide 9",
       "heading": "Slide 9",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.4/slide_09.webp",
+      "alt": "Slide 9"
     },
     {
-      "image": "content/ch05/images/5.4/slide_10.png",
-      "alt": "Slide 10",
       "heading": "Slide 10",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.4/slide_10.webp",
+      "alt": "Slide 10"
     },
     {
-      "image": "content/ch05/images/5.4/slide_11.png",
-      "alt": "Slide 11",
       "heading": "Slide 11",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.4/slide_11.webp",
+      "alt": "Slide 11"
     },
     {
-      "image": "content/ch05/images/5.4/slide_12.png",
-      "alt": "Slide 12",
       "heading": "Slide 12",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.4/slide_12.webp",
+      "alt": "Slide 12"
     },
     {
-      "image": "content/ch05/images/5.4/slide_13.png",
-      "alt": "Slide 13",
       "heading": "Slide 13",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.4/slide_13.webp",
+      "alt": "Slide 13"
     }
   ]
 }

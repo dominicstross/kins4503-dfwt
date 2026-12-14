@@ -2,88 +2,130 @@
   "title": "5.5: 5.5 Cardiovascular and Respiratory Responses to Anaerobic Exercise",
   "slides": [
     {
-      "image": "content/ch05/images/5.5/slide_01.png",
+      "heading": "Acute Cardiovascular Responses to Resistance Exercise",
+      "description": "",
+      "bullets": [
+        "Heart rate, stroke volume, cardiac output, oxygen uptake, and blood pressure rise sharply",
+        "Peak blood pressure reaches 320/250 mmHg and 170 beats/min during 95% 1RM leg press",
+        "Blood pressure rises nonlinearly with active muscle mass and peaks at the concentric sticking point",
+        "Intrathoracic pressure increases and plasma volume can drop by up to 22% during lifting",
+        "Acute pressure spikes do not negatively affect resting blood pressure"
+      ],
+      "image": "content/ch05/images/5.5/slide_01.webp",
       "alt": "Slide 1",
-      "heading": "Slide 1",
-      "description": "",
-      "bullets": []
+      "transcript": "Welcome to Section 5.5 on Cardiovascular and Respiratory Responses to Anaerobic Exercise. Both single bouts of anaerobic work and long-term anaerobic training reshape how the heart, lungs, and blood vessels handle high pressure and force production. When an athlete begins an acute bout of resistance exercise, heart rate, stroke volume, cardiac output, oxygen uptake, and systolic blood pressure all increase significantly. In fact, during a high-intensity leg press at 95% of one-repetition maximum, peak blood pressures of 320 over 250 millimeters of mercury and heart rates of 170 beats per minute have been recorded. Notice that this blood pressure response increases nonlinearly with the amount of active muscle mass, and it is higher during the concentric phase of each repetition than during the eccentric phase—especially right at the sticking point. At the same time, intrathoracic pressure climbs, and plasma volume can drop by as much as 22%. Importantly, despite these dramatic acute spikes, there is limited evidence that resistance training harms resting blood pressure. Next, let's examine how intrathoracic pressure and muscle contraction alter blood flow and stroke volume during a set."
     },
     {
-      "image": "content/ch05/images/5.5/slide_02.png",
+      "heading": "Valsalva Kinetics, Occlusion, and Reactive Hyperemia",
+      "description": "",
+      "bullets": [
+        "Concentric Valsalva elevates intrathoracic and intra-abdominal pressure, limiting venous return",
+        "Stroke volume and cardiac output increase mostly during the eccentric phase and rest periods",
+        "Heart rate peaks higher during the first 5 seconds post-set than during the set itself",
+        "Contractions above 20% MVC clamp capillaries, causing localized occlusion and H+ accumulation",
+        "Rest periods trigger reactive hyperemia; response magnitude depends on intensity, volume, rest, and velocity"
+      ],
+      "image": "content/ch05/images/5.5/slide_02.webp",
       "alt": "Slide 2",
-      "heading": "Slide 2",
-      "description": "",
-      "bullets": []
+      "transcript": "When an athlete performs a heavy repetition, especially while using the Valsalva technique, the concentric phase creates marked elevations in intrathoracic and intra-abdominal pressure. Those high pressures compress the thoracic veins, limiting venous return to the heart and reducing end-diastolic volume. Because of that mechanical restriction, the hemodynamic response is actually delayed: stroke volume and cardiac output increase mostly during the eccentric phase of each repetition or during the rest period between sets. Heart rate shows a similar rebound—during the first 5 seconds after completing a set, heart rate is higher than during the set itself. Meanwhile, inside the working muscle, contractions exceeding 20% of maximal voluntary contraction clamp down on local capillaries and create localized occlusion. When the set ends, blood flow surges back in a phenomenon called reactive hyperemia. Interestingly, that temporary lack of blood flow—along with the buildup of hydrogen ions and the drop in pH during heavy loading—acts as a potent stimulus for muscle growth. Overall, the size of these acute cardiovascular responses depends on exercise intensity, volume, active muscle mass, rest period length, and contraction velocity. Now let's turn to how chronic anaerobic training reshapes resting cardiovascular function."
     },
     {
-      "image": "content/ch05/images/5.5/slide_03.png",
+      "heading": "Chronic Resting Cardiovascular and Lipid Adaptations",
+      "description": "",
+      "bullets": [
+        "Short-term training lowers resting heart rate 5% to 12%; longitudinal studies show 0% to 13% reductions",
+        "Meta-analysis shows resting systolic and diastolic blood pressure decrease by 2% to 4%",
+        "Rate-pressure product (heart rate x systolic blood pressure) remains constant or decreases",
+        "Absolute stroke volume rises with lean tissue mass, not relative to body surface area or LBM",
+        "High-volume, short-rest programs yield greater resting cardiac and lipid improvements than heavy lifting"
+      ],
+      "image": "content/ch05/images/5.5/slide_03.webp",
       "alt": "Slide 3",
-      "heading": "Slide 3",
-      "description": "",
-      "bullets": []
+      "transcript": "What happens to the cardiovascular system at rest after months or years of anaerobic training? Starting with resting heart rate, short-term resistance training has been shown to lower it by 5% to 12%, while long-term studies report mixed results ranging from no change to reductions of 4% to 13%. Chronically trained bodybuilders, powerlifters, and weightlifters typically display average to lower-than-average resting heart rates between 60 and 78 beats per minute. For resting blood pressure, meta-analytic data show that both systolic and diastolic pressures drop by 2% to 4%, with the largest improvements occurring in individuals who start slightly elevated. Similarly, the rate-pressure product—calculated as heart rate times systolic blood pressure to estimate myocardial work—either stays constant or decreases. Stroke volume increases in absolute terms as lean tissue mass grows, though it does not increase relative to body surface area or lean body mass. Resistance training may also leave blood lipids unchanged or slightly lower total cholesterol and low-density lipoproteins while raising high-density lipoproteins. Overall, heavy, low-volume lifting does relatively little for resting cardiac function; greater resting improvements come from high-volume, short-rest programs like bodybuilding or circuit training where exercise stress is more continuous. Next, let's look at how these chronic pressures remodel the heart's physical structure."
     },
     {
-      "image": "content/ch05/images/5.5/slide_04.png",
+      "heading": "Chronic Remodeling of Cardiac Dimensions",
+      "description": "",
+      "bullets": [
+        "Absolute left ventricular wall thickness and mass increase, disappearing when scaled to BSA or LBM",
+        "Posterior left ventricular wall and intraventricular septum thicken from intermittent pressure loads",
+        "Resistance training causes little or no change in left ventricular chamber size or volume",
+        "Bodybuilders show larger absolute ventricular volumes than weightlifters, likely aided by aerobic work",
+        "Both weightlifters and bodybuilders exhibit larger absolute and relative left atrial dimensions"
+      ],
+      "image": "content/ch05/images/5.5/slide_04.webp",
       "alt": "Slide 4",
-      "heading": "Slide 4",
-      "description": "",
-      "bullets": []
+      "transcript": "Chronic resistance training also alters the physical dimensions of the heart. Athletes who train anaerobically develop greater absolute left ventricular wall thickness and myocardial mass—specifically in the posterior left ventricular wall and the intraventricular septum. This thickening is thought to be an adaptation to repeated, intermittent spikes in blood pressure and intrathoracic pressure, alongside increases in lean body mass and overall body size. However, when you express that wall thickness and mass relative to body surface area or lean body mass, the difference disappears. Equally important is what does not change: unlike aerobic endurance training, resistance training produces little or no enlargement of left ventricular chamber size or volume. One nuance in the research is that bodybuilders—unlike weightlifters—do show greater-than-normal absolute left and right ventricular end-diastolic and end-systolic volumes, suggesting high-volume training may support chamber volume, though bodybuilders also frequently perform aerobic exercise to reduce body fat. Finally, both bodybuilders and weightlifters exhibit larger-than-normal absolute and relative left atrial internal dimensions, with bodybuilders showing significantly greater enlargement. Next, let's see how these structural and vascular adaptations change the body's response during an actual workout."
     },
     {
-      "image": "content/ch05/images/5.5/slide_05.png",
+      "heading": "Blunted Acute Responses and Afterload Reduction",
+      "description": "",
+      "bullets": [
+        "Chronic training blunts heart rate, blood pressure, and double product at a given absolute workload",
+        "Male bodybuilders show lower BP and HR during 50% to 100% 1RM sets to failure",
+        "Bodybuilders achieve greater peak cardiac output and stroke volume than powerlifters",
+        "Decreased left ventricular afterload increases cardiac output and lowers myocardial oxygen consumption",
+        "Muscle oxygen extraction is unimproved by heavy lifting; slightly enhanced by high-volume short-rest work"
+      ],
+      "image": "content/ch05/images/5.5/slide_05.webp",
       "alt": "Slide 5",
-      "heading": "Slide 5",
-      "description": "",
-      "bullets": []
+      "transcript": "Even though heavy resistance training produces modest changes at rest, it substantially lowers the cardiovascular strain of performing a given absolute workload. Short-term training studies show that chronic resistance training blunts the acute spikes in heart rate, blood pressure, and double product during a workout. For example, male bodybuilders exhibit lower systolic and diastolic blood pressure and lower heart rates during sets at 50% to 100% of 1RM performed to momentary muscular failure compared with sedentary and lesser-trained men. Furthermore, bodybuilders reach significantly greater peak cardiac output and stroke volume than powerlifters, showing that stroke volume and cardiac output per absolute workload can improve with training. Mechanistically, these gains stem from a decreased afterload on the left ventricle, which allows greater cardiac output while reducing myocardial oxygen consumption. One area that does not adapt with heavy, low-volume lifting is peripheral oxygen extraction—that quality is enhanced primarily by continuous aerobic exercise, or perhaps slightly by high-volume, short-rest resistance programs. In our final slide, let's examine how the respiratory system responds and adapts to anaerobic exercise."
     },
     {
-      "image": "content/ch05/images/5.5/slide_06.png",
+      "heading": "Ventilatory Responses and Efficiency in Anaerobic Training",
+      "description": "",
+      "bullets": [
+        "Ventilation generally does not limit resistance exercise and improves only moderately with training",
+        "Minute ventilation exceeds 60 L/min and peaks in the first minute of post-set recovery",
+        "Short rest intervals of 30 seconds to 1 minute produce the largest ventilatory elevations",
+        "Maximal exercise increases tidal volume and breathing frequency; submaximal exercise lowers frequency",
+        "Trained individuals show improved efficiency via a lower ventilatory equivalent for oxygen (VE/VO2)"
+      ],
+      "image": "content/ch05/images/5.5/slide_06.webp",
       "alt": "Slide 6",
-      "heading": "Slide 6",
-      "description": "",
-      "bullets": []
+      "transcript": "To wrap up Section 5.5, let's look at the respiratory system. Unlike prolonged endurance events, ventilation rate generally does not limit resistance exercise, and anaerobic training leaves ventilation either unaffected or only moderately improved. During resistance training, ventilation rises significantly throughout each set, but it climbs even higher during the first minute of recovery—often exceeding 60 liters per minute. Rest interval length plays a major role here, with short rest periods of 30 seconds to 1 minute producing the most substantial ventilatory elevations. Over time, training increases both tidal volume and breathing frequency during maximal exercise, whereas during submaximal activity, breathing frequency is often reduced while tidal volume increases. These shifts appear to be driven by local, neural, and chemical adaptations specifically within the trained muscles. Finally, trained individuals demonstrate better breathing efficiency, reflected by a reduced ventilatory equivalent for oxygen—the ratio of air ventilated to oxygen used by the tissues. That completes our look at cardiovascular and respiratory responses to anaerobic exercise."
     },
     {
-      "image": "content/ch05/images/5.5/slide_07.png",
-      "alt": "Slide 7",
       "heading": "Slide 7",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.5/slide_07.webp",
+      "alt": "Slide 7"
     },
     {
-      "image": "content/ch05/images/5.5/slide_08.png",
-      "alt": "Slide 8",
       "heading": "Slide 8",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.5/slide_08.webp",
+      "alt": "Slide 8"
     },
     {
-      "image": "content/ch05/images/5.5/slide_09.png",
-      "alt": "Slide 9",
       "heading": "Slide 9",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.5/slide_09.webp",
+      "alt": "Slide 9"
     },
     {
-      "image": "content/ch05/images/5.5/slide_10.png",
-      "alt": "Slide 10",
       "heading": "Slide 10",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.5/slide_10.webp",
+      "alt": "Slide 10"
     },
     {
-      "image": "content/ch05/images/5.5/slide_11.png",
-      "alt": "Slide 11",
       "heading": "Slide 11",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.5/slide_11.webp",
+      "alt": "Slide 11"
     },
     {
-      "image": "content/ch05/images/5.5/slide_12.png",
-      "alt": "Slide 12",
       "heading": "Slide 12",
       "description": "",
-      "bullets": []
+      "bullets": [],
+      "image": "content/ch05/images/5.5/slide_12.webp",
+      "alt": "Slide 12"
     }
   ]
 }
