@@ -1334,11 +1334,16 @@
   <div class="container">
     <div class="view-tabs">
       <button class="tab-btn active" data-tab="lesson" onclick="switchView('lesson')">Interactive Lesson</button>
-      <button class="tab-btn" data-tab="activities" onclick="switchView('activities')">Applied Labs (<span id="actCount">0</span>)</button>
-      <button class="tab-btn" data-tab="glossary" onclick="switchView('glossary')">Glossary (<span id="glossCount">0</span>)</button>
-      <button class="tab-btn" data-tab="downloads" onclick="switchView('downloads')">Links &amp; Downloads (<span id="dlCount">0</span>)</button>
-      <button class="tab-btn" data-tab="scenarios" onclick="switchView('scenarios')">Scenarios &amp; Case Studies (<span id="scenCount">0</span>)</button>
-      <button class="tab-btn" data-tab="flashcards" onclick="switchView('flashcards')">Flashcards (<span id="fcCount">0</span>)</button>
+      <button class="tab-btn" data-tab="activities" onclick="switchView('activities')">Applied Labs (<span
+          id="actCount">0</span>)</button>
+      <button class="tab-btn" data-tab="glossary" onclick="switchView('glossary')">Glossary (<span
+          id="glossCount">0</span>)</button>
+      <button class="tab-btn" data-tab="downloads" onclick="switchView('downloads')">Links &amp; Downloads (<span
+          id="dlCount">0</span>)</button>
+      <button class="tab-btn" data-tab="scenarios" onclick="switchView('scenarios')">Scenarios &amp; Case Studies (<span
+          id="scenCount">0</span>)</button>
+      <button class="tab-btn" data-tab="flashcards" onclick="switchView('flashcards')">Flashcards (<span
+          id="fcCount">0</span>)</button>
     </div>
 
     <!-- TAB 1: INTERACTIVE LESSON (READING FIRST, SLIDES SECOND) -->
@@ -1443,7 +1448,8 @@
     <!-- TAB 2: APPLIED LABS -->
     <section id="pane-activities" class="panel">
       <h3 style="color: var(--primary); margin-bottom: 8px;">Applied Labs</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 12px;">Interactive lab tools, calculators, and biomechanics simulations for this section.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 12px;">Interactive lab tools, calculators,
+        and biomechanics simulations for this section.</p>
       <div id="activitiesGrid"
         style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top:16px;">
       </div>
@@ -1451,11 +1457,14 @@
 
     <!-- TAB 3: GLOSSARY & HYBRID MATCHING -->
     <section id="pane-glossary" class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
         <h3 style="color: var(--primary); margin:0;">Terminology Reference &amp; Matching Practice</h3>
         <div style="display:flex; gap:8px;">
-          <button class="action-btn" id="btnGlossModeRef" onclick="setGlossaryMode('reference')">📖 Reference Table</button>
-          <button class="action-btn secondary" id="btnGlossModeMatch" onclick="setGlossaryMode('matching')">🧩 Term Matching Activity</button>
+          <button class="action-btn" id="btnGlossModeRef" onclick="setGlossaryMode('reference')">📖 Reference
+            Table</button>
+          <button class="action-btn secondary" id="btnGlossModeMatch" onclick="setGlossaryMode('matching')">🧩 Term
+            Matching Activity</button>
         </div>
       </div>
 
@@ -1497,7 +1506,8 @@
         </div>
 
         <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">
-          <strong>Tip:</strong> Match each term using <em>either</em> its dropdown menu <em>or</em> by dragging/clicking a definition card on the right onto a term on the left.
+          <strong>Tip:</strong> Match each term using <em>either</em> its dropdown menu <em>or</em> by dragging/clicking
+          a definition card on the right onto a term on the left.
         </p>
 
         <div id="matchFeedbackBanner" class="feedback-box info" style="margin-bottom:14px;"></div>
@@ -1505,7 +1515,8 @@
         <div class="match-board">
           <div id="matchTermsColumn"></div>
           <div class="match-def-bank">
-            <div style="font-weight:700; font-size:0.88rem; color:var(--primary); margin-bottom:10px;">Definition Bank (Click or Drag)</div>
+            <div style="font-weight:700; font-size:0.88rem; color:var(--primary); margin-bottom:10px;">Definition Bank
+              (Click or Drag)</div>
             <div id="matchDefsColumn"></div>
           </div>
         </div>
@@ -1515,22 +1526,27 @@
     <!-- TAB 4: LINKS & DOWNLOADS -->
     <section id="pane-downloads" class="panel">
       <h3 style="color: var(--primary); margin-bottom: 8px;">Course &amp; Module Downloads</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Downloadable worksheets, templates, and readings for this module and course.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Downloadable worksheets, templates,
+        and readings for this module and course.</p>
       <div id="downloadsFilesList"></div>
 
       <h3 style="color: var(--primary); margin: 28px 0 8px;">External Reference Links</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Curated external websites, tools, and supplemental resources.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Curated external websites, tools, and
+        supplemental resources.</p>
       <div id="downloadsLinksList"></div>
     </section>
 
     <!-- TAB 5: SCENARIOS & CASE STUDIES -->
     <section id="pane-scenarios" class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
         <div>
           <h3 style="color: var(--primary); margin:0;">Scenarios &amp; Case Studies</h3>
-          <p style="color: var(--slate-600); font-size: 0.9rem; margin-top:2px;">Multi-page applied case studies and branched clinical/coaching decision scenarios.</p>
+          <p style="color: var(--slate-600); font-size: 0.9rem; margin-top:2px;">Multi-page applied case studies and
+            branched clinical/coaching decision scenarios.</p>
         </div>
-        <button class="action-btn secondary" id="btnBackToScenarioList" style="display:none;" onclick="closeScenarioPlayer()">&larr; All Scenarios</button>
+        <button class="action-btn secondary" id="btnBackToScenarioList" style="display:none;"
+          onclick="closeScenarioPlayer()">&larr; All Scenarios</button>
       </div>
 
       <div id="scenarioListView" class="scenario-list-grid"></div>
@@ -1542,12 +1558,17 @@
       <div class="toolbar-card">
         <div class="toolbar-group">
           <span class="section-badge" id="fcDeckBadge">Section Deck</span>
-          <span style="font-weight:700; font-size:0.9rem; color:var(--primary);" id="fcCompletedStat">Completed: 0 / 0 cards</span>
+          <span style="font-weight:700; font-size:0.9rem; color:var(--primary);" id="fcCompletedStat">Completed: 0 / 0
+            cards</span>
         </div>
         <div class="toolbar-group">
-          <button class="action-btn secondary" id="btnFcShuffle" onclick="toggleFlashcardShuffle()">Shuffle: Off</button>
+          <button class="action-btn secondary" id="btnFcReviewFilter" onclick="toggleNeedsReviewFilter()">Needs Review
+            Only (0)</button>
+          <button class="action-btn secondary" id="btnFcShuffle" onclick="toggleFlashcardShuffle()">Shuffle:
+            Off</button>
           <button class="action-btn secondary" onclick="resetFlashcardProgress()">↺ Reset Progress</button>
-          <button class="action-btn" style="background:var(--primary);" onclick="openTestReviewModal()">🔒 Test Review</button>
+          <button class="action-btn" style="background:var(--primary);" onclick="openTestReviewModal()">🔒 Test
+            Review</button>
         </div>
       </div>
 
@@ -1558,7 +1579,8 @@
         </summary>
         <div style="margin-top:12px; display:grid; grid-template-columns: 1fr 1fr; gap:14px;">
           <div>
-            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Chapter(s) (Ctrl/Cmd+Click for multiple):</label>
+            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Chapter(s) (Ctrl/Cmd+Click for
+              multiple):</label>
             <select id="fcChapterMulti" class="fc-multi-select" multiple></select>
           </div>
           <div>
@@ -1573,8 +1595,9 @@
       </details>
 
       <!-- Flashcard Display Stage -->
-      <div id="fcEmptyState" style="display:none; background:#fff; border:1px solid var(--slate-200); border-radius:8px; padding:24px; text-align:center; color:var(--slate-600);">
-        No flashcards available for the selected scope.
+      <div id="fcEmptyState"
+        style="display:none; background:#fff; border:1px solid var(--slate-200); border-radius:8px; padding:24px; text-align:center; color:var(--slate-600);">
+        No flashcards available for the selected filter.
       </div>
 
       <div id="fcActiveStage">
@@ -1585,18 +1608,18 @@
               <span id="fcCardCounter">Card 1 of 1</span>
               <span class="fc-status-pill unseen" id="fcCardStatus">Unseen</span>
             </div>
-            <div class="fc-card-body" id="fcCardText">Loading flashcards...</div>
+            <div class="fc-card-body" id="fcCardText" style="margin: auto 0;">Loading flashcards...</div>
             <div style="font-size:0.78rem; color:var(--slate-600); text-align:right; margin-top:14px;" id="fcFlipHint">
-              Click card or press Space to flip &bull; <span id="fcCardRef"></span>
+              Click card or press Space to flip
             </div>
           </div>
         </div>
 
         <div class="fc-controls-row">
-          <button class="action-btn secondary" onclick="prevFlashcard()">&larr; Prev</button>
-          <button class="action-btn success-btn" onclick="markFlashcard('mastered')">✓ Mastered</button>
-          <button class="action-btn warn-btn" onclick="markFlashcard('review')">↻ Needs Review</button>
-          <button class="action-btn secondary" onclick="nextFlashcard()">Next &rarr;</button>
+          <button type="button" class="action-btn secondary" onclick="prevFlashcard()">&larr; Prev</button>
+          <button type="button" class="action-btn success-btn" onclick="markFlashcard('mastered')">✓ Mastered</button>
+          <button type="button" class="action-btn warn-btn" onclick="markFlashcard('review')">↻ Needs Review</button>
+          <button type="button" class="action-btn secondary" onclick="nextFlashcard()">Next &rarr;</button>
         </div>
       </div>
     </section>
@@ -1606,16 +1629,20 @@
   <div class="modal-backdrop" id="testReviewModal">
     <div class="modal-box">
       <h3 style="color:var(--primary); margin-bottom:6px;">🔒 Unlock Test Review Deck</h3>
-      <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">Select an exam review deck and enter the instructor password.</p>
+      <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">Select an exam review deck and enter the
+        instructor password.</p>
       <div style="margin-bottom:10px;">
         <label class="toolbar-label" style="display:block; margin-bottom:4px;">Exam Deck:</label>
         <select id="trDeckSelect" class="styled-select" style="width:100%; max-width:none;"></select>
       </div>
       <div style="margin-bottom:12px;">
         <label class="toolbar-label" style="display:block; margin-bottom:4px;">Password:</label>
-        <input type="password" id="trPasswordInput" style="width:100%; padding:8px 10px; border:1px solid var(--slate-300); border-radius:6px;" placeholder="Enter exam review password" onkeydown="if(event.key==='Enter') submitTestReviewUnlock()">
+        <input type="password" id="trPasswordInput"
+          style="width:100%; padding:8px 10px; border:1px solid var(--slate-300); border-radius:6px;"
+          placeholder="Enter exam review password" onkeydown="if(event.key==='Enter') submitTestReviewUnlock()">
       </div>
-      <div id="trErrorMsg" style="display:none; color:var(--danger); font-size:0.84rem; font-weight:600; margin-bottom:10px;"></div>
+      <div id="trErrorMsg"
+        style="display:none; color:var(--danger); font-size:0.84rem; font-weight:600; margin-bottom:10px;"></div>
       <div style="display:flex; justify-content:flex-end; gap:8px;">
         <button class="action-btn secondary" onclick="closeTestReviewModal()">Cancel</button>
         <button class="action-btn" onclick="submitTestReviewUnlock()">Unlock Deck</button>
@@ -2804,6 +2831,7 @@
     let fcIndex = 0;
     let fcFlipped = false;
     let fcShuffleOn = false;
+    let fcNeedsReviewOnly = false;
     let fcProgressMap = {}; // cardId -> 'mastered' | 'review'
     let fcScopeKey = '';
 
@@ -2828,12 +2856,32 @@
       } catch (e) { }
     }
 
+    function normalizeFlashcardList(rawCards, scopePrefix) {
+      if (!Array.isArray(rawCards)) return [];
+      const seenIds = new Set();
+      return rawCards.map((c, idx) => {
+        let baseId = String(c.id || c.cardId || `${scopePrefix}_card_${idx}`).trim();
+        if (seenIds.has(baseId)) {
+          baseId = `${baseId}_${idx}`;
+        }
+        seenIds.add(baseId);
+        return {
+          id: baseId,
+          tag: c.tag || c.category || c.topic || 'Concept',
+          reference: c.reference || c.ref || '',
+          front: c.front || c.question || c.term || '',
+          back: c.back || c.answer || c.definition || c.def || ''
+        };
+      }).filter(c => c.front || c.back);
+    }
+
     function initFlashcards() {
       setFlashcardDeck(sectionFlashcardsData, `mod_${currentMod}`, `Section ${currentMod}`, 'Section Deck');
     }
 
     function setFlashcardDeck(cards, scopeId, scopeLabel, badgeText) {
-      fcBaseDeck = Array.isArray(cards) ? [...cards] : [];
+      fcBaseDeck = normalizeFlashcardList(cards, scopeId);
+      fcNeedsReviewOnly = false;
       document.getElementById('fcCount').textContent = fcBaseDeck.length;
       document.getElementById('fcActiveScopeLabel').textContent = scopeLabel;
       document.getElementById('fcDeckBadge').textContent = badgeText;
@@ -2843,30 +2891,52 @@
     }
 
     function rebuildWorkingFlashcardDeck() {
-      fcWorkingDeck = [...fcBaseDeck];
-      if (fcShuffleOn && fcWorkingDeck.length > 1) {
-        for (let i = fcWorkingDeck.length - 1; i > 0; i--) {
+      let pool = [...fcBaseDeck];
+      if (fcNeedsReviewOnly) {
+        pool = pool.filter(c => fcProgressMap[c.id] === 'review');
+      }
+
+      if (fcShuffleOn && pool.length > 1) {
+        for (let i = pool.length - 1; i > 0; i--) {
           const j = Math.floor(Math.random() * (i + 1));
-          [fcWorkingDeck[i], fcWorkingDeck[j]] = [fcWorkingDeck[j], fcWorkingDeck[i]];
+          [pool[i], pool[j]] = [pool[j], pool[i]];
         }
       }
-      fcIndex = 0;
+
+      fcWorkingDeck = pool;
+      if (fcIndex >= fcWorkingDeck.length) {
+        fcIndex = Math.max(0, fcWorkingDeck.length - 1);
+      }
       fcFlipped = false;
       renderFlashcard();
     }
 
-    function updateFlashcardCompletedStat() {
+    function updateFlashcardToolbarStats() {
       const total = fcBaseDeck.length;
       const completed = fcBaseDeck.filter(c => fcProgressMap[c.id] === 'mastered').length;
+      const reviewCount = fcBaseDeck.filter(c => fcProgressMap[c.id] === 'review').length;
+
       document.getElementById('fcCompletedStat').textContent = `Completed: ${completed} / ${total} cards`;
+
+      const revBtn = document.getElementById('btnFcReviewFilter');
+      if (revBtn) {
+        revBtn.textContent = fcNeedsReviewOnly
+          ? `Showing Needs Review (${reviewCount}) — Show All`
+          : `Needs Review Only (${reviewCount})`;
+        revBtn.classList.toggle('warn-btn', fcNeedsReviewOnly);
+        revBtn.classList.toggle('secondary', !fcNeedsReviewOnly);
+      }
     }
 
     function renderFlashcard() {
-      updateFlashcardCompletedStat();
+      updateFlashcardToolbarStats();
       const emptyEl = document.getElementById('fcEmptyState');
       const stageEl = document.getElementById('fcActiveStage');
 
       if (!fcWorkingDeck.length) {
+        emptyEl.textContent = fcNeedsReviewOnly
+          ? 'No cards currently marked as "Needs Review" in this deck!'
+          : 'No flashcards available for the selected scope.';
         emptyEl.style.display = 'block';
         stageEl.style.display = 'none';
         return;
@@ -2880,15 +2950,14 @@
       const statusEl = document.getElementById('fcCardStatus');
 
       cardEl.classList.toggle('is-back', fcFlipped);
-      document.getElementById('fcCardTag').textContent = card.tag || 'Concept';
+      document.getElementById('fcCardTag').textContent = card.tag;
       document.getElementById('fcCardCounter').textContent = `Card ${fcIndex + 1} of ${fcWorkingDeck.length}`;
-      document.getElementById('fcCardRef').textContent = card.reference || '';
 
       statusEl.className = `fc-status-pill ${status}`;
       statusEl.textContent = status === 'mastered' ? '✓ Mastered' : (status === 'review' ? '↻ Needs Review' : 'Unseen');
 
-      document.getElementById('fcCardText').textContent = fcFlipped ? (card.back || '') : (card.front || '');
-      document.getElementById('fcFlipHint').innerHTML = `${fcFlipped ? 'Showing Answer (Click to see Question)' : 'Showing Question (Click to see Answer)'} &bull; ${card.reference || ''}`;
+      document.getElementById('fcCardText').innerHTML = fcFlipped ? card.back : card.front;
+      document.getElementById('fcFlipHint').innerHTML = `${fcFlipped ? 'Showing Answer (Click or Space to see Question)' : 'Showing Question (Click or Space to see Answer)'}${card.reference ? ` &bull; ${card.reference}` : ''}`;
 
       if (window.renderMath) window.renderMath();
     }
@@ -2920,11 +2989,23 @@
         fcProgressMap[card.id] = status;
         saveFlashcardProgress();
       }
-      if (fcIndex < fcWorkingDeck.length - 1) {
-        fcIndex++;
-        fcFlipped = false;
+
+      if (fcNeedsReviewOnly && status === 'mastered') {
+        rebuildWorkingFlashcardDeck();
+        return;
       }
+
+      if (fcWorkingDeck.length > 1) {
+        fcIndex = (fcIndex + 1) % fcWorkingDeck.length;
+      }
+      fcFlipped = false;
       renderFlashcard();
+    };
+
+    window.toggleNeedsReviewFilter = () => {
+      fcNeedsReviewOnly = !fcNeedsReviewOnly;
+      fcIndex = 0;
+      rebuildWorkingFlashcardDeck();
     };
 
     window.toggleFlashcardShuffle = () => {
@@ -2932,15 +3013,17 @@
       const btn = document.getElementById('btnFcShuffle');
       btn.textContent = `Shuffle: ${fcShuffleOn ? 'On' : 'Off'}`;
       btn.classList.toggle('secondary', !fcShuffleOn);
+      fcIndex = 0;
       rebuildWorkingFlashcardDeck();
     };
 
     window.resetFlashcardProgress = () => {
       fcProgressMap = {};
       saveFlashcardProgress();
+      fcNeedsReviewOnly = false;
       fcIndex = 0;
       fcFlipped = false;
-      renderFlashcard();
+      rebuildWorkingFlashcardDeck();
     };
 
     window.resetFlashcardToCurrentSection = () => {
@@ -2975,9 +3058,14 @@
 
       const results = await Promise.all(targets.map(t => fetchModuleAsset(t.ch, t.mod, 'flashcards')));
       const combined = [];
-      results.forEach(res => {
-        const cards = Array.isArray(res.data) ? res.data : (res.data && Array.isArray(res.data.cards) ? res.data.cards : []);
-        combined.push(...cards);
+      results.forEach((res, idx) => {
+        const rawCards = Array.isArray(res.data) ? res.data : (res.data && Array.isArray(res.data.cards) ? res.data.cards : []);
+        rawCards.forEach((c, cIdx) => {
+          combined.push({
+            ...c,
+            id: c.id ? `${targets[idx].mod}_${c.id}` : `${targets[idx].mod}_${cIdx}`
+          });
+        });
       });
 
       const scopeId = `custom_${targets.map(t => t.mod).join('_')}`;
@@ -2985,6 +3073,25 @@
       document.getElementById('fcScopeDetails').open = false;
       setFlashcardDeck(combined, scopeId, label, 'Custom Study Deck');
     };
+
+    // Keyboard shortcuts when Flashcards tab is active
+    document.addEventListener('keydown', (e) => {
+      const fcPane = document.getElementById('pane-flashcards');
+      const modalOpen = document.getElementById('testReviewModal').classList.contains('open');
+      if (!fcPane || !fcPane.classList.contains('active') || modalOpen) return;
+      if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        flipFlashcard();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        nextFlashcard();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        prevFlashcard();
+      }
+    });
 
     /* PASSWORD-PROTECTED TEST REVIEW MODAL */
     window.openTestReviewModal = () => {
@@ -3109,7 +3216,7 @@
           const isNativeFs = (document.fullscreenElement === wrapEl);
           const isPseudoFs = wrapEl.classList.contains('olm-pseudo-fs');
           if (isNativeFs) {
-            await document.exitFullscreen().catch(() => {});
+            await document.exitFullscreen().catch(() => { });
           } else if (isPseudoFs) {
             wrapEl.classList.remove('olm-pseudo-fs');
             syncLabel();
@@ -3262,7 +3369,7 @@
 
         this.els.playBtn.addEventListener('click', () => {
           if (this.audio.paused) {
-            this.audio.play().catch(() => {});
+            this.audio.play().catch(() => { });
           } else {
             this.audio.pause();
           }
@@ -3406,7 +3513,7 @@
       destroy() {
         if (this.wrap) {
           if (document.fullscreenElement === this.wrap) {
-            document.exitFullscreen().catch(() => {});
+            document.exitFullscreen().catch(() => { });
           }
           this.wrap.classList.remove('olm-pseudo-fs');
         }
