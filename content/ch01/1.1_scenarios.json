@@ -1,0 +1,99 @@
+[
+  {
+    "id": "scen-1.1-case1",
+    "title": "Axial Loading, Force Transmission, and Sarcomere Alignment in a Collegiate Gymnast",
+    "type": "case_study",
+    "summary": "Analyze how high-impact gymnastics landings, connective tissue force transmission, and sarcomere length-tension mechanics govern bone adaptation and muscular force production.",
+    "startPage": "p1",
+    "pages": {
+      "p1": {
+        "heading": "Stage 1: Skeletal Loading and Joint Mechanics",
+        "body": "<p>A 19-year-old collegiate gymnast presents for an off-season musculoskeletal evaluation. Her sport involves explosive movements with hard landings, which places high-strength and high-power demands on her <strong>axial skeleton</strong> (cranium, vertebral column of 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, and 3 to 5 coccygeal vertebrae, ribs, and sternum) and <strong>appendicular skeleton</strong> (pectoral and pelvic girdles and limb bones).</p><ul><li><strong>Joint Classification:</strong> Her sport movements occur primarily at low-friction <strong>synovial joints</strong> lined with smooth hyaline cartilage and synovial fluid, including multiaxial ball-and-socket joints (shoulder and hip), biaxial joints (wrist and ankle), and the knee hinge joint whose axis of rotation shifts throughout its range of motion.</li><li><strong>Adult Bone Adaptation:</strong> Heavy loads and explosive impact movements stimulate increases in bone density and bone mineral content, especially when the axial skeleton is loaded.</li><li><strong>Adaptation Timeline:</strong> Because the adaptation period of bone is longer than that of skeletal muscle, her training stimulus must be varied in frequency, intensity, and type.</li></ul>",
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Stage 2: Force Transmission Through Connective Tissue",
+        "body": "<p>During vaulting and tumbling, her skeletal muscles can only pull—never push—against bones that rotate about joints and act as levers to exert pushing or pulling forces against the floor and apparatus. Generating force without injury depends on intact connective tissue continuity across all of the body's more than 430 skeletal muscles.</p><ul><li><strong>Muscle Fiber &amp; Endomysium:</strong> Individual cylindrical muscle fibers (50 to 100 &micro;m in diameter, multinucleated on the periphery) are surrounded by <strong>endomysium</strong>, which is encircled by and contiguous with the fiber membrane, the <strong>sarcolemma</strong>.</li><li><strong>Fasciculi &amp; Perimysium:</strong> Up to 150 muscle fibers are grouped into bundles called fasciculi, each wrapped in <strong>perimysium</strong>.</li><li><strong>Epimysium to Periosteum:</strong> The outer fibrous <strong>epimysium</strong> covers the entire muscle and is contiguous with all internal connective tissues and the <strong>tendon</strong>, which attaches to bone <strong>periosteum</strong> so cellular tension is transmitted directly to the skeleton.</li></ul>",
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Stage 3: Excitation–Contraction Coupling and Sarcomere Alignment",
+        "body": "<p>To stick a landing, the gymnast's cerebral cortex activates motor neurons in the peripheral nervous system. Each muscle fiber has a single <strong>neuromuscular junction</strong> (motor end plate), while one motor neuron innervates hundreds or thousands of fibers to form a <strong>motor unit</strong> that contracts together.</p><ul><li><strong>Calcium Release:</strong> An electrical action potential travels across the sarcolemma and down perpendicular <strong>T-tubules</strong> (transverse tubules), triggering vesicles of the <strong>sarcoplasmic reticulum</strong> near the Z-lines to release calcium ions nearly simultaneously throughout all myofibrils.</li><li><strong>Crossbridge Formation:</strong> Calcium binds to <strong>troponin</strong> along the thin actin filament (6 nm diameter), shifting <strong>tropomyosin</strong> out of the double-helix groove so thick myosin globular heads (16 nm diameter) can bind actin.</li><li><strong>Length–Tension Alignment:</strong> Force at any instant depends on the number of crossbridges bound cross-sectionally. In a stretched muscle (elongated I-bands and H-zone) or an overly contracted muscle (excessive actin overlap), force potential is low; optimal partial contraction aligns actin and myosin for high force potential.</li></ul>",
+        "next": "p4"
+      },
+      "p4": {
+        "heading": "Stage 4: Applied Programming and Recovery Takeaway",
+        "body": "<p>During each power stroke, the enzyme <strong>myosin adenosine triphosphatase (ATPase)</strong> hydrolyzes <strong>adenosine triphosphate (ATP)</strong> to adenosine diphosphate (ADP) and phosphate to pull actin inward, shortening the H-zone and I-band as Z-lines move toward the center of the ~2.5 mm <strong>sarcomere</strong>. Another ATP molecule must replace ADP on the myosin head for detachment and resetting, and relaxation occurs when motor nerve stimulation stops and calcium is pumped back into the sarcoplasmic reticulum.</p><ul><li><strong>Programming Prescription:</strong> Pair heavy axial resistance training with controlled impact progressions, varying frequency, intensity, and exercise type so skeletal remodeling keeps pace with faster muscular adaptations.</li><li><strong>Biomechanical Cueing:</strong> Train strength across intermediate joint ranges where crossbridge–actin alignment is maximized before progressing to extreme stretched or shortened positions.</li></ul>"
+      }
+    }
+  },
+  {
+    "id": "scen-1.1-branch1",
+    "title": "Troubleshooting Force Production and Skeletal Adaptation in a Resistance Program",
+    "type": "branched",
+    "summary": "Make evidence-based coaching and biomechanical decisions regarding axial bone loading, sarcomere length-tension positioning, and muscle contraction mechanics.",
+    "startPage": "p1",
+    "pages": {
+      "p1": {
+        "heading": "Stage 1: Designing the Bone-Mineral Density Stimulus",
+        "body": "<p>You are coaching an adult recreational athlete whose primary goals are to increase bone mineral content and improve lower-body force production. You must choose the foundational structure of the 12-week resistance training plan.</p>",
+        "choices": [
+          {
+            "label": "Prescribe heavy, axially loaded resistance exercises and vary frequency, intensity, and type over time",
+            "next": "p2a",
+            "feedback": "Heavy loads and axial skeleton loading increase bone density and bone mineral content, and varying the stimulus accounts for bone's longer adaptation period compared to skeletal muscle."
+          },
+          {
+            "label": "Use only light, single-joint isolation exercises with an unchanging weekly routine",
+            "next": "p2b",
+            "feedback": "Adult bone adaptations depend on heavy loads or explosive impact movements, axial skeleton loading, and varied frequency, intensity, and type."
+          }
+        ]
+      },
+      "p2a": {
+        "heading": "Stage 2: Optimizing Sarcomere Force Potential",
+        "body": "<p>The athlete's skeletal loading plan is well structured, but during heavy squats and presses, the athlete notices that force output feels weakest at the very bottom (fully stretched) and very top (fully contracted) positions. How do you explain this mechanism?</p>",
+        "choices": [
+          {
+            "label": "Explain that force potential peaks at intermediate sarcomere lengths where crossbridge–actin alignment is optimal",
+            "next": "p3a",
+            "feedback": "Force at any instant is dictated by the number of crossbridges bound between actin and myosin; both excessive stretch and excessive actin overlap reduce crossbridge–actin alignment."
+          },
+          {
+            "label": "Advise the athlete that muscles produce maximal force when the sarcomere is maximally shortened",
+            "next": "p3b",
+            "feedback": "In a fully contracted muscle, overlapping actin filaments reduce the potential for crossbridge–actin alignment, lowering force potential."
+          }
+        ]
+      },
+      "p2b": {
+        "heading": "Stage 2: Addressing Stagnant Skeletal Adaptation",
+        "body": "<p>After 8 weeks on the light, unchanging isolation routine, the athlete has seen minor muscular improvements, but bone mineral content has not changed. How should you modify the program?</p>",
+        "choices": [
+          {
+            "label": "Introduce progressive axial loading and varied heavy/impact stimuli across synovial joints",
+            "next": "p3a",
+            "feedback": "Loading the axial skeleton with heavy resistance and varying frequency, intensity, and type provides the mechanical stimulus required for adult bone remodeling."
+          },
+          {
+            "label": "Keep the same light isolation exercises and simply move the weights faster",
+            "next": "p3c",
+            "feedback": "Without heavy loads, explosive impact, or axial skeleton loading, the skeletal stimulus remains insufficient to increase bone density."
+          }
+        ]
+      },
+      "p3a": {
+        "heading": "Stage 3: Optimal Resolution — Coordinated Neuromuscular and Skeletal Adaptation",
+        "body": "<p>By combining heavy, varied axial loading with intermediate-range force development, the athlete maximizes both skeletal and neuromuscular adaptations.</p><ul><li><strong>Neuromuscular Activation:</strong> Action potentials from the cerebral cortex travel down motor neurons to neuromuscular junctions, triggering T-tubule and sarcoplasmic reticulum calcium release, troponin–tropomyosin shifting, and ATP-fueled crossbridge cycling.</li><li><strong>Force &amp; Bone Remodeling:</strong> Tension transmitted through the endomysium, perimysium, epimysium, tendon, and periosteum pulls on bony levers while stimulating long-term increases in bone density and bone mineral content.</li></ul>"
+      },
+      "p3b": {
+        "heading": "Stage 3: Course Correction — Length–Tension and Crossbridge Cycling",
+        "body": "<p>Clarifying the sliding-filament theory corrects the athlete's misconception about peak force positioning.</p><ul><li><strong>Sarcomere Alignment:</strong> During contraction, actin slides over myosin, shortening the H-zone and I-band as Z-lines move inward. Force is highest during partial contraction where crossbridge–actin alignment is optimal, not when actin overlap crowds the center.</li><li><strong>ATP &amp; Relaxation:</strong> Myosin ATPase breaks down ATP for the power stroke, and a second ATP molecule is required to detach the myosin head so cycling—or relaxation via calcium reuptake into the sarcoplasmic reticulum—can occur.</li></ul>"
+      },
+      "p3c": {
+        "heading": "Stage 3: Remediation — Rebuilding the Osteogenic Stimulus",
+        "body": "<p>Light, non-axial exercises fail to challenge the adult skeleton enough to trigger bone remodeling.</p><ul><li><strong>Core Principle:</strong> Adult bone density and bone mineral content respond to heavy resistance loads or explosive impact movements, particularly when the axial skeleton is loaded.</li><li><strong>Variation Rule:</strong> Because bone adapts more slowly than skeletal muscle, coaches must systematically vary training frequency, intensity, and exercise type.</li></ul>"
+      }
+    }
+  }
+]
