@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-2.5-bottleneck-01",
+    "title": "Spinal Bracing, Joint Protection, and Gear Management in a Collegiate Football Lineman",
+    "type": "branched",
+    "summary": "Navigate lumbar disk leverage, intra-abdominal pressure, weightlifting belt progression, and shoulder/knee loading across a 4-phase strength mesocycle.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate American football offensive lineman is entering an 8-week strength block focused on back squats, deadlifts, bench presses, and overhead shoulder presses. During baseline screening, he reports intermittent lower-back tightness (L4–L5 / L5–S1 region) when his trunk inclines forward, lightheadedness during heavy squats while holding his breath with a closed glottis and wearing a belt on every set, anterior shoulder pinching on heavy presses, and early patellar tendon tenderness after rapidly increasing squat volume with tight heavy knee wraps.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Lumbar Lifting Posture</td><td>Mild lumbar rounding under forward trunk lean</td><td>Neutral, moderately arched (lordotic) S-shape</td></tr><tr><td>Bracing &amp; Belt Habit</td><td>Closed-glottis Valsalva &amp; belt on 100% of sets</td><td>Open-airway fluid ball; belt on near-max sets only</td></tr><tr><td>Shoulder Press &amp; Bench Warm-Up</td><td>Skips light warm-ups; no posterior/rotator cuff work</td><td>Light warm-ups &amp; balanced shoulder movements</td></tr><tr><td>Patellar Tendon &amp; Knee Wraps</td><td>Tenderness/swelling; heavy wraps on all sets</td><td>Gradual progression; wraps only on heaviest sets</td></tr><tr><td>Resistance Injury Benchmark</td><td>Early overuse signs</td><td>~4/1,000 hrs; 0.35/100 football players/season</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate American football offensive lineman is entering an 8-week strength block focused on back squats, deadlifts, bench presses, and overhead shoulder presses. During baseline screening, he reports intermittent lower-back tightness (L4–L5 / L5–S1 region) when his trunk inclines forward, lightheadedness during heavy squats while holding his breath with a closed glottis and wearing a belt on every set, anterior shoulder pinching on heavy presses, and early patellar tendon tenderness after rapidly increasing squat volume with tight heavy knee wraps.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Lumbar Lifting Posture</td><td>Mild lumbar rounding under forward trunk lean</td><td>Neutral, moderately arched (lordotic) S-shape</td></tr><tr><td>Bracing &amp; Belt Habit</td><td>Closed-glottis Valsalva &amp; belt on 100% of sets</td><td>Open-airway fluid ball; belt on near-max sets only</td></tr><tr><td>Shoulder Press &amp; Bench Warm-Up</td><td>Skips light warm-ups; no posterior/rotator cuff work</td><td>Light warm-ups &amp; balanced shoulder movements</td></tr><tr><td>Patellar Tendon &amp; Knee Wraps</td><td>Tenderness/swelling; heavy wraps on all sets</td><td>Gradual progression; wraps only on heaviest sets</td></tr><tr><td>Resistance Injury Benchmark</td><td>Early overuse signs</td><td>~4/1,000 hrs; 0.35/100 football players/season</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Spinal Posture, Intra-Abdominal Pressure, and Belt Protocol",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must establish his foundational lower-back and trunk-bracing protocol for the first 4 weeks. Recall that 85% to 90% of intervertebral disk herniations occur at L4–L5 or L5–S1 because the erector spinae have only a ~2-inch (5 cm) moment arm, requiring forces exceeding 10 times the lifted weight. Select your Phase 1 protocol:</p>",
+        "choices": [
+          {
+            "label": "Option A: Eliminate all squats and deadlifts entirely and keep him in a belt for all upper-body machine exercises so his spine experiences zero compressive load.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Coach a neutral, moderately arched (lordotic) lumbar spine, open-airway diaphragm and deep abdominal bracing ('fluid ball'), and beltless lighter sets—reserving the belt only for near-maximal and maximal back-stressing sets.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Instruct him to use an extreme lumbar arch, keep the glottis tightly closed (Valsalva maneuver) on every rep, and wear a tight belt on all warm-up and working sets for maximum torso rigidity.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Neutral lordotic alignment kept intervertebral disks flat; lightheadedness resolved with open-airway fluid-ball bracing while deep abdominal strength improved on beltless sets.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My lower back feels much more stable without pinching, and I don't feel dizzy coming out of the bottom of my squat anymore.\" Keeping the spine in its natural S-shape minimized L5/S1 compression and ligament strain, while open-airway bracing created the protective fluid ball without compressing the heart or impairing venous return.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Lumbar tightness subsided, but deep abdominal bracing capacity stagnated and lower-body squat strength regressed.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My back doesn't ache, but I feel weak when I try to brace without the belt.\" Deep squatting with load is not inherently associated with back injury when posture is neutral; avoiding all back-stressing lifts and keeping a belt on non-back exercises deprived the deep abdominals of their adaptive stimulus.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Posterior lumbar discomfort increased from dorsal disk-edge squeezing, transient blood pressure spikes persisted, and beltless abdominal bracing remained weak.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My lower back feels pinched on the back side, and my vision still blurs on heavy triples.\" Extreme arching squeezed the dorsal edges of the intervertebral disks, continuous Valsalva pressurized the chest and compressed the heart, and wearing a belt on every set prevented deep abdominal adaptation.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Point Complication — Shoulder Impingement & Patellar Tendon Flare",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, pressing and squatting intensity increases ahead of team testing. The lineman reports anterior shoulder pinching during heavy bench and shoulder presses (where the shallow glenoid cavity relies on the glenoid labrum, capsules, ligaments, pectorals, and rotator cuff) alongside worsening patellar tendon tenderness and posterior knee skin irritation from heavy knee wraps. How do you adjust his upper- and lower-body programming?</p>",
+        "choices": [
+          {
+            "label": "Option A: Skip light warm-ups to save energy, push through shoulder pinching on heavy bench/shoulder presses, and keep heavy knee wraps on every squat set for their ~25 lb (110 N) spring assistance.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Mandate light-weight shoulder warm-ups and balanced multi-movement shoulder training (including rotator cuff support), while moderating squat/knee-extension volume progression and limiting knee wraps to only the heaviest sets.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Discontinue all upper-body pressing and all lower-body knee flexion exercises for 4 weeks, relying solely on passive rest.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Shoulder impingement symptoms resolved with balanced rotator cuff and pectoral stabilization; patellar tendon tenderness subsided as volume progression stabilized without wrap-induced irritation.",
+        "body": "<p>Warming up with light weights and training all major shoulder movements protected the shallow glenoid cavity's closely packed tendons and bursae. Meanwhile, moderating volume and intensity progression allowed the patellar tendon to recover—confirming that tendinitis was a progression error rather than an inherent risk of squatting—while minimizing knee wrap use reduced chondromalacia patellae and skin damage risk.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Acute joint irritation calmed, but upper-body pressing strength and quadriceps force output declined prior to testing.",
+        "body": "<p>Total cessation of pressing and squatting eliminated immediate tissue stress, yet missed the opportunity to restore balanced shoulder movement and progressive patellar tendon loading using the patella's natural moment-arm advantage.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Shoulder tendinitis worsened across the supraspinatus and adjacent structures; patellar tendon swelling increased alongside posterior patellar roughening symptoms.",
+        "body": "<p>Omitting light warm-ups and balanced shoulder work allowed structures around the shallow glenoid cavity to impinge under heavy bench and shoulder press loads. Meanwhile, relying on heavy knee wraps—which add ~25 pounds (110 N) via a spring effect without preventing injury—masked poor progression and increased skin damage and chondromalacia patellae risk.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At pre-season clearance evaluation, you review his spinal bracing mechanics, shoulder mobility/stability across pressing and pulling, patellar tendon tolerance, and overhead elbow/wrist readiness (noting that overhead lifting carries far less elbow/wrist risk than throwing, tennis serves, or gymnastics). Make your final clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Grant modified clearance restricting him to light machine exercises only, keeping him out of barbell squats and overhead presses despite resolved symptoms.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for maximal competition testing with mandatory closed-glottis Valsalva, belts on all exercises, and heavy knee wraps on every warm-up and work set.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full training and competition clearance with neutral lordotic posture, open-airway fluid-ball bracing (belt on near-max back sets only), balanced shoulder warm-ups, and gradual squat progression.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Strength &amp; Football Participation",
+        "body": "<p>The lineman demonstrates pain-free lumbar alignment, effective open-airway intra-abdominal bracing, balanced shoulder stability, and resilient patellar tendon mechanics.</p><table class=\"data-table\"><thead><tr><th>Anatomical Region</th><th>Final Outcome</th><th>Biomechanical Mechanism</th></tr></thead><tbody><tr><td>Lumbar Spine (L4–L5 / L5–S1)</td><td>Pain-free heavy squatting &amp; pulling</td><td>Neutral lordotic S-shape + open-airway fluid ball + conservative belt use</td></tr><tr><td>Shoulder (Glenoid Cavity)</td><td>Full pain-free pressing ROM</td><td>Light warm-ups &amp; balanced rotator cuff/multi-movement programming</td></tr><tr><td>Knee &amp; Patellar Tendon</td><td>Resolved tenderness &amp; crisp extension</td><td>Gradual volume/intensity progression; wraps minimized to heaviest sets</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Barbell Restrictions",
+        "body": "<p>The athlete is pain-free in low-load tasks, but conservative restrictions delayed his return to full-load barbell squats and presses ahead of the football season.</p><table class=\"data-table\"><thead><tr><th>Anatomical Region</th><th>Final Outcome</th><th>Biomechanical Mechanism</th></tr></thead><tbody><tr><td>Lumbar Spine (L4–L5 / L5–S1)</td><td>Low pain, sub-optimal bracing</td><td>Under-stimulated deep abdominal fluid ball</td></tr><tr><td>Shoulder (Glenoid Cavity)</td><td>Pain-free at light loads</td><td>Limited heavy pressing readiness</td></tr><tr><td>Knee &amp; Patellar Tendon</td><td>Calm but deconditioned</td><td>Delayed progressive tendon loading</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Maximal Testing",
+        "body": "<p>Persistent uneven disk squeezing, Valsalva hemodynamic strain, shoulder impingement, and knee wrap-related patellar irritation require a medical hold and rehabilitation reset.</p><table class=\"data-table\"><thead><tr><th>Anatomical Region</th><th>Final Outcome</th><th>Biomechanical Mechanism</th></tr></thead><tbody><tr><td>Lumbar Spine (L4–L5 / L5–S1)</td><td>Disk &amp; hemodynamic strain</td><td>Dorsal/ventral squeezing + closed-glottis heart compression</td></tr><tr><td>Shoulder (Glenoid Cavity)</td><td>Impingement &amp; tendinitis</td><td>Skipped warm-ups &amp; unbalanced pressing</td></tr><tr><td>Knee &amp; Patellar Tendon</td><td>Tendinitis &amp; patellar irritation</td><td>Excessive volume + heavy wraps (~25 lb spring) risking chondromalacia</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the joint biomechanics and risk-management principles behind your decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how the erector spinae's ~2-inch (5 cm) moment arm, the abdominal 'fluid ball' (with open-airway breathing vs. Valsalva), and the shallow glenoid cavity's rotator cuff stabilization governed your Phase 1 and Phase 2 selections."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the lineman's readiness either stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (lumbar posture, belt/Valsalva habits, shoulder warm-ups, and patellar tendon/knee wrap use)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this mesocycle under an acute 2-week schedule compression before team testing, how would you manage beltless vs. belted sets, shoulder warm-up balance, and knee wrap limits without triggering overuse injury?"
+          }
+        ]
+      }
+    }
+  }
+]

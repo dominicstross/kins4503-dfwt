@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-2.2-01",
+    "title": "Case Study 1: Standard Anatomical Position and Cardinal Planes in Exercise Classification",
+    "type": "case_study",
+    "summary": "Classify resistance exercises into sagittal, frontal, and transverse planes relative to the standard anatomical position.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 19-year-old undergraduate kinesiology student and recreational lifter is reviewing a 3-exercise upper-body workout: standing barbell curl, standing lateral dumbbell raise, and dumbbell fly. Before classifying each exercise, the coach establishes the baseline reference posture shown in Figure 2.9.</p><ul><li><strong>Reference Posture:</strong> Standard anatomical position (body erect, arms down at the sides, palms facing forward).</li><li><strong>Exercises Tested:</strong> Standing barbell curl, standing lateral dumbbell raise, and dumbbell fly.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.2-01-p1-q1",
+            "q": "Which posture defines the standard anatomical position used as the baseline reference in Figure 2.9?",
+            "opts": [
+              "Body erect, arms down at the sides, and palms facing forward",
+              "Body erect, arms overhead, and palms facing backward",
+              "Body seated, elbows flexed to 90 degrees, and palms facing inward",
+              "Body prone, arms abducted, and palms facing downward"
+            ],
+            "correct": 0,
+            "rationale": "In the standard anatomical position, the body stands erect, the arms are down at the sides, and the palms face forward."
+          },
+          {
+            "id": "cs-2.2-01-p1-q2",
+            "q": "Which medical imaging modality commonly displays anatomical views in the sagittal, frontal, and transverse planes?",
+            "opts": [
+              "Magnetic resonance imaging (MRI)",
+              "Electrocardiography (ECG)",
+              "Spirometry",
+              "Surface electromyography (EMG)"
+            ],
+            "correct": 0,
+            "rationale": "Anatomical views of the body, as in magnetic resonance imaging (MRI), are generally shown in the sagittal, frontal, and transverse planes."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Starting from the standard anatomical position, the three cardinal planes slice the body into distinct sections: the sagittal plane divides the body into left–right sections, the frontal plane divides it into front–back sections, and the transverse plane divides it into upper–lower sections. Importantly, these planes do not have to pass through the exact midpoint of the body—any parallel slice defines the plane.</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-01-p2-q1",
+            "q": "How do the three cardinal anatomical planes slice the human body?",
+            "opts": [
+              "Sagittal: left–right; Frontal: front–back; Transverse: upper–lower",
+              "Sagittal: front–back; Frontal: upper–lower; Transverse: left–right",
+              "Sagittal: upper–lower; Frontal: left–right; Transverse: front–back",
+              "Sagittal: diagonal; Frontal: rotational; Transverse: vertical"
+            ],
+            "correct": 0,
+            "rationale": "The sagittal, frontal, and transverse planes slice the body into left–right, front–back, and upper–lower sections, respectively."
+          },
+          {
+            "id": "cs-2.2-01-p2-q2",
+            "q": "Must an anatomical plane pass directly through the exact midpoint of the body to be valid?",
+            "opts": [
+              "No; planes slice the body into sections, not necessarily at the midpoint",
+              "Yes; only planes passing through the umbilicus are considered cardinal planes",
+              "Yes; otherwise the movement is classified as a diagonal plane",
+              "Only the transverse plane can be offset from the midpoint"
+            ],
+            "correct": 0,
+            "rationale": "The sagittal, frontal, and transverse planes slice the body into left–right, front–back, and upper–lower sections, not necessarily at the midpoint."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Classify and organize the lifter's upper-body exercises by their primary plane of motion: standing barbell curl in the sagittal plane, standing lateral dumbbell raise in the frontal plane, and dumbbell fly in the transverse plane. Using the standard anatomical position as a consistent reference ensures accurate communication and balanced planar coverage.</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-01-p3-q1",
+            "q": "Which exercise-to-plane pairing is correct according to Section 2.2?",
+            "opts": [
+              "Standing barbell curl (sagittal), standing lateral dumbbell raise (frontal), dumbbell fly (transverse)",
+              "Standing barbell curl (frontal), standing lateral dumbbell raise (transverse), dumbbell fly (sagittal)",
+              "Standing barbell curl (transverse), standing lateral dumbbell raise (sagittal), dumbbell fly (frontal)",
+              "All three exercises occur exclusively in the sagittal plane"
+            ],
+            "correct": 0,
+            "rationale": "Section 2.2 identifies the standing barbell curl as sagittal plane, standing lateral dumbbell raise as frontal plane, and dumbbell fly as transverse plane."
+          },
+          {
+            "id": "cs-2.2-01-p3-q2",
+            "q": "Why does every anatomical and exercise movement description reference the standard anatomical position?",
+            "opts": [
+              "It provides a consistent starting point for describing anatomical views and joint movements",
+              "It restricts all weight room exercises to single-joint isolation lifts",
+              "It eliminates the need for visual observation or video analysis",
+              "It ensures all muscles act only in the transverse plane"
+            ],
+            "correct": 0,
+            "rationale": "The standard anatomical position provides a consistent starting point for describing anatomical views and joint movements."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.2-02",
+    "title": "Case Study 2: Movement Analysis and Specificity of Training in High School Athletics",
+    "type": "case_study",
+    "summary": "Select practical movement analysis tools and apply specificity of training without high-cost biomechanics lab equipment.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 24-year-old strength and conditioning coach at a small high school is tasked with designing a resistance training program for varsity baseball and track athletes. The facility lacks motion-capture cameras and force plates for quantitative biomechanical analysis, so the coach must rely on accessible observation methods.</p><ul><li><strong>Available Equipment:</strong> Standard video camera with slow-motion playback and commercially available digital video analysis software.</li><li><strong>Goal:</strong> Identify key sport movement features and select matching resistance exercises.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.2-02-p1-q1",
+            "q": "When equipment and expertise for quantitative biomechanical analysis are unavailable, what method is adequate for identifying basic sport movement features?",
+            "opts": [
+              "Simple visual observation",
+              "Resting heart rate monitoring",
+              "Blood lactate sampling",
+              "Body mass index (BMI) screening"
+            ],
+            "correct": 0,
+            "rationale": "In the absence of requisite equipment and expertise for quantitative biomechanical analysis, simple visual observation is adequate for identifying basic features of a sport movement."
+          },
+          {
+            "id": "cs-2.2-02-p1-q2",
+            "q": "Which accessible tools can facilitate and sharpen visual observation of sport movements?",
+            "opts": [
+              "Slow-motion videotape and commercially available digital video analysis software",
+              "Skinfold calipers and stadiometers",
+              "Magnetic resonance imaging (MRI) during live sprinting",
+              "1RM bench press testing alone"
+            ],
+            "correct": 0,
+            "rationale": "Slow-motion videotape can facilitate visual observation, and commercially available software enables more detailed analysis of sport movements captured in digital video."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Once the coach identifies the primary joint actions and planes of motion in sprinting, throwing, and batting via visual observation and digital video software, exercises can be selected that involve similar movement around the same joints. Matching exercise kinematics to sport joint actions directly operationalizes the principle of specificity of training.</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-02-p2-q1",
+            "q": "Selecting resistance exercises that involve similar movement around the same joints as the target sport applies which training principle?",
+            "opts": [
+              "Specificity of training",
+              "All-or-none principle",
+              "General adaptation syndrome",
+              "Reversibility principle"
+            ],
+            "correct": 0,
+            "rationale": "Selecting exercises that involve similar movement around the same joints as the target sport movement incorporates specificity of training."
+          },
+          {
+            "id": "cs-2.2-02-p2-q2",
+            "q": "What is the primary advantage of adding commercially available digital video software to basic visual observation?",
+            "opts": [
+              "It enables more detailed analysis of sport movements captured in digital video",
+              "It automatically calculates muscle fiber Type I to Type IIx ratios",
+              "It eliminates the need to reference the standard anatomical position",
+              "It restricts athletes to sagittal-plane machine exercises"
+            ],
+            "correct": 0,
+            "rationale": "Commercially available software enables more detailed analysis of sport movements captured in digital video when full quantitative biomechanics labs are unavailable."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Record athletes during practice using slow-motion and digital video software, catalog the primary joint movements across the sagittal, frontal, and transverse planes, and prescribe resistance exercises that replicate those joint actions around the same joints. This practical workflow bridges field observation and specific strength transfer.</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-02-p3-q1",
+            "q": "Which sequence accurately represents the coach's evidence-based workflow when quantitative biomechanics equipment is absent?",
+            "opts": [
+              "Visual observation aided by slow-motion/digital video &rarr; identify joint movements &rarr; select exercises with similar movement around the same joints",
+              "Skip observation &rarr; assign random single-joint machines &rarr; test MRI views",
+              "Perform quantitative force-plate testing only &rarr; avoid video playback",
+              "Prescribe only sagittal-plane curls regardless of sport demands"
+            ],
+            "correct": 0,
+            "rationale": "Visual observation (facilitated by slow-motion videotape or digital video software) identifies basic sport movement features so exercises with similar movement around the same joints can be selected for specificity of training."
+          },
+          {
+            "id": "cs-2.2-02-p3-q2",
+            "q": "What is the role of quantitative biomechanical analysis when equipment and expertise ARE available?",
+            "opts": [
+              "To quantitatively analyze the target sport activity",
+              "To replace all resistance training with passive stretching",
+              "To eliminate frontal and transverse plane movements",
+              "To prevent training-effect overlap between planes"
+            ],
+            "correct": 0,
+            "rationale": "Quantitative biomechanical analysis of human movement can be used to quantitatively analyze the target activity when the requisite equipment and expertise are available."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.2-03",
+    "title": "Case Study 3: Planar Overlap and Multi-Planar Program Framework (Figure 2.10)",
+    "type": "case_study",
+    "summary": "Apply Figure 2.10's three-plane movement framework and explain why training-effect overlap supports diagonal sport motions.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old collegiate tennis player is frustrated that her off-season resistance program focuses almost exclusively on sagittal-plane pushing and pulling lifts, even though tennis strokes and court recovery involve multi-planar and diagonal body movements. Her coach introduces Figure 2.10 as a framework for movement-oriented exercise prescription.</p><ul><li><strong>Current Program:</strong> Heavy sagittal-plane emphasis; minimal frontal or transverse plane work.</li><li><strong>Framework Reference:</strong> Figure 2.10 (list of possible body movements in sagittal, frontal, and transverse planes).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.2-03-p1-q1",
+            "q": "Which planes are included in Figure 2.10's framework for movement-oriented exercise prescription?",
+            "opts": [
+              "Frontal, sagittal, and transverse planes",
+              "Sagittal and diagonal planes only",
+              "Transverse and oblique planes only",
+              "Frontal and horizontal planes without sagittal"
+            ],
+            "correct": 0,
+            "rationale": "Figure 2.10 considers only movements in the frontal, sagittal, and transverse planes to provide a manageable framework for movement-oriented exercise prescription."
+          },
+          {
+            "id": "cs-2.2-03-p1-q2",
+            "q": "Do most sport movements occur strictly within a single cardinal anatomical plane?",
+            "opts": [
+              "No; few body movements occur only in these three major planes",
+              "Yes; all sport skills occur purely in the sagittal plane",
+              "Yes; tennis and throwing occur purely in the frontal plane",
+              "Only sprinting occurs outside the cardinal planes"
+            ],
+            "correct": 0,
+            "rationale": "Section 2.2 notes that few body movements occur only in the three major planes, even though Figure 2.10 uses them as a manageable framework."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Even though most athletic skills occur across diagonal or combined trajectories rather than strictly inside a single cardinal plane, Figure 2.10 restricts its list to the sagittal, frontal, and transverse planes. This works because there is enough overlap of training effects that exercising muscles within the three major planes also strengthens them for movements between the planes.</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-03-p2-q1",
+            "q": "Why does Figure 2.10 exclude diagonal planes and focus only on the sagittal, frontal, and transverse planes?",
+            "opts": [
+              "There is enough overlap of training effects that exercising within the three major planes also strengthens muscles for movements between the planes",
+              "Diagonal movements cannot be performed with free weights or cables",
+              "Muscles are anatomically incapable of contracting across diagonal axes",
+              "Training in the sagittal plane alone prevents all frontal-plane weakness"
+            ],
+            "correct": 0,
+            "rationale": "There is enough overlap of training effects that exercising muscles within the frontal, sagittal, and transverse planes also strengthens them for movements between the planes."
+          },
+          {
+            "id": "cs-2.2-03-p2-q2",
+            "q": "What characterizes a resistance program that covers all movements listed in Figure 2.10?",
+            "opts": [
+              "It would be both comprehensive and balanced",
+              "It would isolate only the biceps and quadriceps",
+              "It would eliminate the need for transverse-plane rotation",
+              "It would prevent specificity of training"
+            ],
+            "correct": 0,
+            "rationale": "A program providing resistance exercise for all the movements in Figure 2.10 would be both comprehensive and balanced."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Audit the tennis player's resistance program against Figure 2.10 so she trains systematically across the sagittal, frontal, and transverse planes. By covering all three cardinal planes—rather than overemphasizing sagittal lifts—the overlap of training effects strengthens her musculature for diagonal court strokes and multidirectional play.</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-03-p3-q1",
+            "q": "Which of the following best describes how a strength coach should use Figure 2.10 in program design?",
+            "opts": [
+              "As a manageable framework for movement-oriented exercise prescription across all three major planes",
+              "As a list of movements to avoid during in-season training",
+              "As a replacement for visual observation of the sport",
+              "As a protocol for testing 1RM maximal strength only"
+            ],
+            "correct": 0,
+            "rationale": "Figure 2.10 presents a simple list of possible body movements that provides a manageable framework for movement-oriented exercise prescription."
+          },
+          {
+            "id": "cs-2.2-03-p3-q2",
+            "q": "If the tennis player continues training only in the sagittal plane, what will happen to her preparation for movements between planes?",
+            "opts": [
+              "She will miss the full training-effect overlap provided by exercising across all three major planes",
+              "Her sagittal-plane barbell curls will fully strengthen her transverse-plane torso rotation",
+              "Her frontal-plane lateral stability will automatically peak",
+              "Her diagonal strokes will require no frontal or transverse plane muscle involvement"
+            ],
+            "correct": 0,
+            "rationale": "Balanced strengthening for movements between planes relies on training-effect overlap from exercising muscles across the sagittal, frontal, and transverse planes."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.2-04",
+    "title": "Case Study 4: Addressing Commonly Omitted Sport Movements in Strength Programs",
+    "type": "case_study",
+    "summary": "Identify and integrate the eight sport-specific movements commonly omitted from standard resistance training programs.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old multi-sport collegiate athlete (competing in soccer and intramural boxing) follows a standard resistance routine consisting of bench press, back squat, lat pulldown, and bicep curls. Despite solid general strength, his coach notices gaps in lateral cutting, kicking/sprinting mechanics, and neck stability.</p><ul><li><strong>Current Routine:</strong> Standard upper/lower compound lifts with heavy emphasis on common sagittal pushing/pulling.</li><li><strong>Suspected Gaps:</strong> Commonly omitted sport movements listed in Section 2.2.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.2-04-p1-q1",
+            "q": "Which pair of commonly omitted movements is directly linked to lateral cutting and pivoting in field and court sports?",
+            "opts": [
+              "Hip adduction/abduction (lateral cutting) and hip internal/external rotation (pivoting)",
+              "Elbow flexion and wrist extension",
+              "Shoulder elevation and scapular depression",
+              "Knee extension and plantar flexion"
+            ],
+            "correct": 0,
+            "rationale": "Section 2.2 specifically identifies hip adduction and abduction (lateral cutting) and hip internal and external rotation (pivoting) as commonly omitted sport movements."
+          },
+          {
+            "id": "cs-2.2-04-p1-q2",
+            "q": "Which commonly omitted movement is specifically associated with boxing and wrestling?",
+            "opts": [
+              "Various neck movements",
+              "Ankle dorsiflexion",
+              "Knee flexion",
+              "Dumbbell flys"
+            ],
+            "correct": 0,
+            "rationale": "Various neck movements (boxing, wrestling) are among the important sport movements not usually incorporated into standard resistance training programs."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Standard resistance programs often emphasize a narrow subset of movements while omitting eight critical sport actions: shoulder internal and external rotation (throwing, tennis), knee flexion (sprinting), hip flexion (kicking, sprinting), ankle dorsiflexion (running), hip internal and external rotation (pivoting), hip adduction and abduction (lateral cutting), torso rotation (throwing, batting), and neck movements (boxing, wrestling).</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-04-p2-q1",
+            "q": "Which two commonly omitted movements are both directly paired with sprinting in Section 2.2?",
+            "opts": [
+              "Knee flexion and hip flexion",
+              "Shoulder internal rotation and torso rotation",
+              "Neck flexion and wrist abduction",
+              "Hip adduction and elbow extension"
+            ],
+            "correct": 0,
+            "rationale": "Section 2.2 pairs knee flexion with sprinting and hip flexion with kicking and sprinting (alongside ankle dorsiflexion for running)."
+          },
+          {
+            "id": "cs-2.2-04-p2-q2",
+            "q": "Which two commonly omitted upper-body/trunk movements are directly paired with throwing?",
+            "opts": [
+              "Shoulder internal and external rotation, and torso rotation",
+              "Ankle dorsiflexion and knee flexion",
+              "Hip adduction and hip abduction",
+              "Neck rotation and elbow flexion"
+            ],
+            "correct": 0,
+            "rationale": "Section 2.2 pairs shoulder internal and external rotation with throwing and tennis, and torso rotation with throwing and batting."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Retain core compound lifts while adding targeted resistance exercises for the omitted sport movements: hip flexion and knee flexion for sprinting and kicking, ankle dorsiflexion for running, hip adduction/abduction and hip internal/external rotation for lateral cutting and pivoting, torso rotation for rotational power, shoulder internal/external rotation, and controlled neck movements for boxing. This closes the specificity gap for a balanced program.</p>",
+        "formative": [
+          {
+            "id": "cs-2.2-04-p3-q1",
+            "q": "Which commonly omitted lower-leg movement should be added to support running mechanics?",
+            "opts": [
+              "Ankle dorsiflexion",
+              "Ankle eversion only",
+              "Hip external rotation",
+              "Torso lateral flexion"
+            ],
+            "correct": 0,
+            "rationale": "Ankle dorsiflexion (running) is one of the eight important sport movements commonly omitted from standard resistance training programs."
+          },
+          {
+            "id": "cs-2.2-04-p3-q2",
+            "q": "Adding targeted resistance for these omitted movements alongside standard lifts achieves what program outcome?",
+            "opts": [
+              "A comprehensive, balanced program aligned with sport-specific joint movements",
+              "Exclusive isolation of the sagittal plane",
+              "Elimination of all multi-planar overlap",
+              "Replacement of visual movement analysis"
+            ],
+            "correct": 0,
+            "rationale": "Incorporating the movements from Figure 2.10—including commonly omitted sport actions—creates a comprehensive, balanced, and sport-specific resistance training program."
+          }
+        ]
+      }
+    }
+  }
+]

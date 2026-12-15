@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-1.3-01",
+    "title": "Case Study 1: Dual-Pump Heart Chambers, Valves, and Pressure Gradients in a Collegiate Swimmer",
+    "type": "case_study",
+    "summary": "Apply dual-pump cardiac anatomy and passive AV and semilunar valve pressure-gradient mechanics to evaluate cardiovascular function in a collegiate swimmer.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old female collegiate distance swimmer is undergoing a preseason cardiovascular screening to understand how her heart delivers blood to both the lungs and working peripheral muscles during 1,500 m race efforts.</p><ul><li><strong>Cardiac Pump Circuits:</strong> Right side (right atrium and right ventricle) &rarr; pulmonary circulation; Left side (left atrium and left ventricle) &rarr; peripheral circulation.</li><li><strong>Valvular Structures Assessed:</strong> Atrioventricular (AV) valves (tricuspid and mitral/bicuspid) and semilunar valves (aortic and pulmonary).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.3-01-p1-q1",
+            "q": "Which chambers of the swimmer's heart supply the main pumping force for moving blood through the pulmonary and peripheral circulations, respectively?",
+            "opts": [
+              "Right and left ventricles",
+              "Right and left atria",
+              "Tricuspid and mitral valves",
+              "Aortic and pulmonary arteries"
+            ],
+            "correct": 0,
+            "rationale": "The right and left atria deliver blood into the ventricles, while the right and left ventricles supply the main force for moving blood through the pulmonary and peripheral circulations."
+          },
+          {
+            "id": "cs-1.3-01-p1-q2",
+            "q": "Which pair of heart valves prevents blood from flowing back into the ventricles from the aorta and pulmonary arteries during ventricular relaxation (diastole)?",
+            "opts": [
+              "Aortic and pulmonary semilunar valves",
+              "Tricuspid and mitral atrioventricular valves",
+              "Venous one-way leg valves",
+              "Purkinje and internodal valves"
+            ],
+            "correct": 0,
+            "rationale": "The aortic valve and pulmonary valve (collectively called the semilunar valves) prevent backflow from the aorta and pulmonary arteries into the ventricles during diastole."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>During ventricular contraction (systole), the tricuspid and mitral (bicuspid) AV valves prevent backflow from the ventricles into the atria. During ventricular relaxation (diastole), the aortic and pulmonary semilunar valves prevent backflow from the great arteries into the ventricles. Crucially, each heart valve opens and closes passively in response to pressure gradients rather than active muscular contraction.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-01-p2-q1",
+            "q": "What mechanism causes the swimmer's AV and semilunar valves to open and close throughout each cardiac cycle?",
+            "opts": [
+              "Passive response to forward pressure gradients (opening) and backward pressure gradients (closing)",
+              "Active contraction of smooth muscle rings inside each valve cusp",
+              "Direct parasympathetic stimulation of the tricuspid and aortic valves",
+              "Electrical depolarization spreading directly from the SA node into the valve leaflets"
+            ],
+            "correct": 0,
+            "rationale": "Each heart valve opens and closes passively: it opens when a forward pressure gradient forces blood forward and closes when a backward pressure gradient pushes blood back against it."
+          },
+          {
+            "id": "cs-1.3-01-p2-q2",
+            "q": "Which specific AV valve prevents backflow from the left ventricle into the left atrium during systole?",
+            "opts": [
+              "Mitral (bicuspid) valve",
+              "Tricuspid valve",
+              "Pulmonary valve",
+              "Aortic valve"
+            ],
+            "correct": 0,
+            "rationale": "The tricuspid valve (right side) and mitral or bicuspid valve (left side) are the AV valves that prevent ventricular-to-atrial backflow during systole."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Structure progressive aerobic swim sets that challenge both the right-sided pulmonary pump and left-sided peripheral pump to circulate nutrients, remove metabolic waste, and regulate acid–base balance, fluids, and body temperature. Intact passive valve closure ensures unidirectional blood flow during high-output training.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-01-p3-q1",
+            "q": "Which of the following is a primary systemic role of the cardiovascular system supported by this dual-pump arrangement?",
+            "opts": [
+              "Transporting nutrients, removing waste and by-products, and regulating acid-base balance, fluids, and temperature",
+              "Generating electrical action potentials for skeletal muscle motor units",
+              "Directly secreting digestive enzymes into the interstitial fluid",
+              "Storing calcium ions inside the sarcoplasmic reticulum of skeletal muscle"
+            ],
+            "correct": 0,
+            "rationale": "The cardiovascular system transports nutrients and removes waste and by-products while regulating the body's acid-base system, fluids, and temperature."
+          },
+          {
+            "id": "cs-1.3-01-p3-q2",
+            "q": "If a backward pressure gradient develops across the pulmonary valve during ventricular diastole, what should occur in a healthy heart?",
+            "opts": [
+              "Blood pushes back against the pulmonary valve, closing it passively to prevent backflow into the right ventricle",
+              "The pulmonary valve opens wider to allow blood back into the right atrium",
+              "The right atrium contracts to force the pulmonary valve open",
+              "The mitral valve closes to block blood entering the aorta"
+            ],
+            "correct": 0,
+            "rationale": "Semilunar valves close passively when a backward pressure gradient pushes blood back against them during ventricular diastole."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.3-02",
+    "title": "Case Study 2: Electrical Conduction, Autonomic Heart Rate Control, and ECG Interpretation in an Endurance Runner",
+    "type": "case_study",
+    "summary": "Interpret intrinsic pacemaker discharge rates, medulla autonomic innervation, and normal ECG waveforms in a trained distance runner.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old male collegiate cross-country runner records a resting heart rate of 52 beats/min during a morning physiological evaluation and exhibits a normal resting electrocardiogram (ECG) tracing with distinct P-wave, QRS complex (including S-wave), and T-wave deflections.</p><ul><li><strong>Resting Heart Rate:</strong> 52 beats/min (normal resting range: 60–100 beats/min).</li><li><strong>Intrinsic Conduction Rates:</strong> SA node (60–80 beats/min), AV node (40–60 beats/min), ventricular fibers (15–40 beats/min).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.3-02-p1-q1",
+            "q": "Based on the runner's resting heart rate of 52 beats/min (fewer than 60 beats/min), how is this resting rate classified?",
+            "opts": [
+              "Bradycardia",
+              "Tachycardia",
+              "Normal resting range",
+              "Ventricular self-excitation"
+            ],
+            "correct": 0,
+            "rationale": "A normal resting heart rate ranges from 60 to 100 beats/min; fewer than 60 beats/min is called bradycardia, and more than 100 beats/min is called tachycardia."
+          },
+          {
+            "id": "cs-1.3-02-p1-q2",
+            "q": "Why does the sinoatrial (SA) node normally control heart rhythmicity rather than the AV node or ventricular fibers?",
+            "opts": [
+              "Its intrinsic discharge rate (60–80 times/min) is greater, so it discharges downstream membranes before self-excitation can occur",
+              "It is the only structure in the heart capable of conducting electrical current",
+              "The AV node has a faster discharge rate of 100–120 times/min",
+              "Ventricular fibers lack excitable membranes"
+            ],
+            "correct": 0,
+            "rationale": "The SA node discharges at 60–80 times/min compared with 40–60 for the AV node and 15–40 for ventricular fibers, discharging downstream tissues before self-excitation occurs."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>From the SA node, impulses travel through internodal pathways to the AV node in the posterior septal wall of the right atrium, where the impulse is delayed slightly before entering the AV bundle, left and right bundle branches, and Purkinje fibers. Autonomically, the medulla's cardiovascular center sends both sympathetic and parasympathetic neurons to the atria, but sympathetic fibers almost exclusively to the ventricles. On the ECG, the P-wave represents atrial depolarization, the QRS complex represents ventricular depolarization (masking atrial repolarization), and the T-wave represents ventricular repolarization.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-02-p2-q1",
+            "q": "What is the physiological purpose of the slight electrical delay at the AV node?",
+            "opts": [
+              "To allow time for the atria to contract and empty blood into the ventricles before ventricular contraction begins",
+              "To prevent sympathetic nerves from reaching the ventricles",
+              "To reverse membrane depolarization before the P-wave occurs",
+              "To slow blood flow through the pulmonary capillaries"
+            ],
+            "correct": 0,
+            "rationale": "The AV node and its associated conductive fibers delay the impulse so the atria can contract and empty blood into the ventricles before ventricular contraction begins."
+          },
+          {
+            "id": "cs-1.3-02-p2-q2",
+            "q": "Why is atrial repolarization not seen as a separate wave on this runner's normal ECG?",
+            "opts": [
+              "Atrial repolarization occurs during ventricular depolarization and is masked by the QRS complex",
+              "The atria do not undergo electrical repolarization",
+              "Atrial repolarization occurs after the T-wave",
+              "The SA node blocks atrial recovery potentials"
+            ],
+            "correct": 0,
+            "rationale": "Although atrial repolarization occurs, its wave formation coincides with ventricular depolarization and is masked by the QRS complex."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Monitor resting and exercise heart rate responses across aerobic intervals. At rest, high parasympathetic tone slows SA node discharge below 60 beats/min; during intense running, sympathetic stimulation from the medulla accelerates SA node depolarization (the chronotropic effect) to elevate heart rate above 100 beats/min and support working skeletal muscle.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-02-p3-q1",
+            "q": "Which autonomic mechanism causes the runner's heart rate to rise rapidly at the start of an interval run?",
+            "opts": [
+              "Sympathetic nerve stimulation accelerates depolarization of the SA node (the chronotropic effect)",
+              "Parasympathetic stimulation speeds up Purkinje fiber self-excitation",
+              "Vagal fibers directly innervate the ventricles to increase contractility",
+              "The AV node permanently overrides the SA node"
+            ],
+            "correct": 0,
+            "rationale": "Stimulation of sympathetic nerves from the medulla accelerates depolarization of the SA node (the chronotropic effect), causing the heart to beat faster."
+          },
+          {
+            "id": "cs-1.3-02-p3-q2",
+            "q": "Which ECG waveform corresponds to electrical recovery (repolarization) of the ventricles shortly after depolarization?",
+            "opts": [
+              "T-wave",
+              "P-wave",
+              "QRS complex",
+              "S-wave"
+            ],
+            "correct": 0,
+            "rationale": "The T-wave is caused by the electrical potential generated as the ventricles recover from depolarization (repolarization), whereas the P-wave and QRS complex reflect depolarization."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.3-03",
+    "title": "Case Study 3: Arteriolar Blood Flow Control, Capillary Exchange, and Venous Return in a Court Athlete",
+    "type": "case_study",
+    "summary": "Analyze closed-circuit vascular regulation across arterioles, thin-walled capillaries, and low-pressure muscular veins with one-way valves.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 22-year-old female collegiate basketball guard experiences lower-leg heaviness when standing motionless for long periods after intense practices, whereas active walking relieves the sensation. Vascular education focuses on the closed-circuit arterial system (away from the heart) and venous system (toward the heart).</p><ul><li><strong>Arterial Control Point:</strong> Arterioles regulating blood entry into capillary beds.</li><li><strong>Exchange &amp; Return Vessels:</strong> Thin, permeable capillaries; venules and thin-walled, muscular veins with one-way valves in the legs.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.3-03-p1-q1",
+            "q": "Which blood vessels can constrict completely or dilate many times their size to vastly alter blood flow into capillaries based on tissue demand?",
+            "opts": [
+              "Arterioles",
+              "Venules",
+              "Capillaries",
+              "Aortic semilunar valves"
+            ],
+            "correct": 0,
+            "rationale": "Arterioles can constrict completely or dilate many times their size, vastly altering blood flow to the capillaries in response to tissue needs."
+          },
+          {
+            "id": "cs-1.3-03-p1-q2",
+            "q": "What is the primary physiological function of the capillaries between the arterial and venous systems?",
+            "opts": [
+              "To facilitate exchange of oxygen, fluid, nutrients, electrolytes, hormones, and other substances between blood and interstitial fluid",
+              "To act as a high-pressure blood reservoir for the aorta",
+              "To prevent retrograde flow using thick muscular one-way valves",
+              "To initiate the P-wave depolarization of the atria"
+            ],
+            "correct": 0,
+            "rationale": "Capillaries have very thin, selectively permeable walls that facilitate exchange of oxygen, fluid, nutrients, electrolytes, hormones, and other substances between blood and interstitial fluid."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>After capillary exchange, venules collect blood and converge into progressively larger veins that return blood to the heart. Because pressure in the venous system is very low, venous walls are thin yet muscular, enabling them to constrict or dilate extensively and act as a blood reservoir. Furthermore, veins in the legs contain one-way valves that prevent retrograde blood flow and help maintain venous return.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-03-p2-q1",
+            "q": "Why are veins able to act as a variable reservoir for blood in either small or large amounts?",
+            "opts": [
+              "Venous pressure is very low and venous walls are thin yet muscular, allowing them to constrict or dilate to a great degree",
+              "Venous walls are rigid and thick to withstand high arterial pressure",
+              "Veins contain carbonic anhydrase that expands blood volume",
+              "Capillaries pump blood backward into the arterioles"
+            ],
+            "correct": 0,
+            "rationale": "Because pressure in the venous system is very low, venous walls are thin although muscular, allowing them to constrict or dilate greatly and act as a blood reservoir."
+          },
+          {
+            "id": "cs-1.3-03-p2-q2",
+            "q": "What structural feature inside the athlete's leg veins specifically prevents retrograde (backward) blood flow toward the feet?",
+            "opts": [
+              "One-way venous valves",
+              "Semilunar aortic valves",
+              "Thickened capillary basement membranes",
+              "Purkinje fibers"
+            ],
+            "correct": 0,
+            "rationale": "Some veins, such as those in the legs, contain one-way valves that help maintain venous return by preventing retrograde blood flow."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Incorporate an active low-intensity cool-down (walking or light cycling) immediately after high-intensity court drills instead of abrupt standing rest. Active movement supports venous return through one-way leg vein valves while dilated arterioles gradually normalize capillary perfusion and interstitial exchange.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-03-p3-q1",
+            "q": "In the closed-circuit circulatory system, which sequence correctly traces blood flow from the arterial side back toward the heart?",
+            "opts": [
+              "Arterioles &rarr; Capillaries &rarr; Venules &rarr; Veins",
+              "Capillaries &rarr; Arterioles &rarr; Veins &rarr; Venules",
+              "Venules &rarr; Capillaries &rarr; Arterioles &rarr; Veins",
+              "Veins &rarr; Venules &rarr; Arterioles &rarr; Capillaries"
+            ],
+            "correct": 0,
+            "rationale": "Arterioles regulate flow into capillaries, after which venules collect blood from capillaries and converge into progressively larger veins returning blood to the heart."
+          },
+          {
+            "id": "cs-1.3-03-p3-q2",
+            "q": "Why are capillary walls able to exchange nutrients and oxygen with working basketball muscles?",
+            "opts": [
+              "They are very thin and permeable to oxygen, fluid, nutrients, electrolytes, hormones, and other substances",
+              "They contain one-way valves that force plasma into the muscle cell",
+              "They receive direct sympathetic stimulation to rupture during exercise",
+              "They are thicker than arterial walls to maintain high hydrostatic pressure"
+            ],
+            "correct": 0,
+            "rationale": "Capillary walls are very thin and are permeable to oxygen, fluid, nutrients, electrolytes, hormones, and other substances (though not all substances)."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.3-04",
+    "title": "Case Study 4: Hemoglobin Oxygen Delivery, Acid–Base Buffering, and CO2 Removal in a 400 m Sprinter",
+    "type": "case_study",
+    "summary": "Examine the dual roles of red blood cell hemoglobin and carbonic anhydrase in oxygen transport, hydrogen ion buffering, and carbon dioxide clearance.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old male 400 m track sprinter experiences high metabolic demand and hydrogen ion accumulation during repeated 300 m–400 m speed-endurance intervals. Hematological education focuses on how red blood cells—the major component of blood—sustain cellular metabolism and clear metabolic by-products.</p><ul><li><strong>Primary Blood Gases:</strong> Oxygen (lungs &rarr; tissues) and carbon dioxide (tissues &rarr; lungs).</li><li><strong>Key Red Blood Cell Constituents:</strong> Hemoglobin (iron–protein molecule) and carbonic anhydrase (enzyme).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.3-04-p1-q1",
+            "q": "What are the two paramount gas-transport functions of blood during this sprinter's training?",
+            "opts": [
+              "Transporting oxygen from the lungs to tissues for cellular metabolism and removing carbon dioxide from tissues to the lungs",
+              "Transporting carbon dioxide from the lungs to tissues and storing oxygen in the spleen",
+              "Delivering acetylcholine to the neuromuscular junction and removing calcium from the SR",
+              "Producing red blood cells inside the capillaries and storing them in the aorta"
+            ],
+            "correct": 0,
+            "rationale": "The two paramount functions of blood are transporting oxygen from the lungs to tissues for cellular metabolism and removing carbon dioxide—the most abundant metabolic by-product—from tissues to the lungs."
+          },
+          {
+            "id": "cs-1.3-04-p1-q2",
+            "q": "Which iron–protein molecule carried by red blood cells is responsible for transporting oxygen from the lungs to working tissues?",
+            "opts": [
+              "Hemoglobin",
+              "Carbonic anhydrase",
+              "Myosin ATPase",
+              "Tropomyosin"
+            ],
+            "correct": 0,
+            "rationale": "Oxygen transport from the lungs to tissues is accomplished by hemoglobin, the iron–protein molecule carried by red blood cells."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Beyond oxygen delivery, hemoglobin plays a crucial second role as an acid–base buffer—regulating hydrogen ion concentration, which is essential for maintaining the rates of chemical reactions in cells. In addition, red blood cells contain a large quantity of the enzyme carbonic anhydrase, which catalyzes the reaction between carbon dioxide and water to facilitate carbon dioxide removal from working tissues to the lungs.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-04-p2-q1",
+            "q": "How does hemoglobin help protect cellular chemical reaction rates during intense 400 m intervals?",
+            "opts": [
+              "It acts as an acid–base buffer to regulate hydrogen ion concentration",
+              "It directly hydrolyzes ATP inside the sarcomere",
+              "It stimulates the AV node to delay ventricular systole",
+              "It converts oxygen into carbon dioxide inside arterioles"
+            ],
+            "correct": 0,
+            "rationale": "Hemoglobin serves as an acid–base buffer that regulates hydrogen ion concentration, which is crucial to the rates of chemical reactions in cells."
+          },
+          {
+            "id": "cs-1.3-04-p2-q2",
+            "q": "What is the specific enzymatic function of carbonic anhydrase inside red blood cells?",
+            "opts": [
+              "It catalyzes the reaction between carbon dioxide and water to facilitate carbon dioxide removal",
+              "It binds iron to hemoglobin inside the lungs",
+              "It opens one-way venous valves during exercise",
+              "It triggers acetylcholine release at the SA node"
+            ],
+            "correct": 0,
+            "rationale": "Red blood cells contain a large quantity of carbonic anhydrase, which catalyzes the reaction between carbon dioxide and water to facilitate carbon dioxide removal."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Pair high-intensity 400 m speed-endurance repetitions with structured recovery intervals so the cardiovascular system can maintain oxygen delivery via hemoglobin, buffer accumulating hydrogen ions, and clear carbon dioxide through carbonic anhydrase-catalyzed reactions and pulmonary exhalation.</p>",
+        "formative": [
+          {
+            "id": "cs-1.3-04-p3-q1",
+            "q": "Which metabolic by-product is described as the most abundant by-product of cellular metabolism that blood must transport from tissues to the lungs?",
+            "opts": [
+              "Carbon dioxide",
+              "Oxygen",
+              "Hemoglobin",
+              "Acetylcholine"
+            ],
+            "correct": 0,
+            "rationale": "Carbon dioxide is the most abundant by-product of metabolism and is transported by blood from tissues to the lungs, where it is removed from the body."
+          },
+          {
+            "id": "cs-1.3-04-p3-q2",
+            "q": "Which cellular component makes up the major component of blood responsible for housing both hemoglobin and carbonic anhydrase?",
+            "opts": [
+              "Red blood cells",
+              "Purkinje fibers",
+              "Venous smooth muscle cells",
+              "Hyaline cartilage cells"
+            ],
+            "correct": 0,
+            "rationale": "Red blood cells are the major component of blood and carry both hemoglobin (for oxygen transport and acid-base buffering) and large quantities of carbonic anhydrase (for CO2 removal)."
+          }
+        ]
+      }
+    }
+  }
+]

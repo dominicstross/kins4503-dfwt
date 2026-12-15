@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-1.2-01",
+    "title": "Case Study 1: Motor Unit Size, Precision Control, and All-or-None Contraction",
+    "type": "case_study",
+    "summary": "Analyze motor unit innervation ratios, acetylcholine transmission at the neuromuscular junction, and the five steps of muscle contraction in precision versus locomotor muscles.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 19-year-old collegiate baseball pitcher is studying how his nervous system coordinates both fine visual tracking of the strike zone and powerful lower-body leg drive off the mound. Neuromuscular physiology distinguishes precision muscles—such as eye muscles with as few as <strong>1 muscle fiber per motor neuron</strong>—from large locomotor muscles like the <strong>quadriceps</strong>, where a single motor neuron may innervate <strong>several hundred muscle fibers</strong>.</p><ul><li><strong>Neural Signal:</strong> Electrochemical impulses travel from the spinal cord along motor neurons with numerous terminal axon branches.</li><li><strong>Synaptic Link:</strong> Arrival of an action potential at the nerve terminal triggers release of <strong>acetylcholine</strong> across the neuromuscular junction.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.2-01-p1-q1",
+            "q": "Why can eye muscles produce extremely fine gradations in force compared with the quadriceps muscle group?",
+            "opts": [
+              "Eye muscles may have motor units with as few as one muscle fiber per motor neuron, whereas the quadriceps may have several hundred fibers per motor neuron",
+              "Eye muscles use Type IIx fibers exclusively while the quadriceps contain only Type I fibers",
+              "Eye muscles bypass acetylcholine release and excite the sarcolemma directly with electric current",
+              "Quadriceps motor units can partially contract individual fibers in response to weak action potentials"
+            ],
+            "correct": 0,
+            "rationale": "The extent of muscle control depends on the number of muscle fibers per motor unit; small ratios (as few as one fiber per motor neuron) allow fine force gradations, whereas large ratios (several hundred fibers) move the leg with less precision."
+          },
+          {
+            "id": "cs-1.2-01-p1-q2",
+            "q": "How does an action potential traveling down a motor neuron excite the skeletal muscle fibers it innervates?",
+            "opts": [
+              "By chemical transmission via acetylcholine diffusing across the neuromuscular junction to excite the sarcolemma",
+              "By direct electrical jump from the spinal cord without any neurotransmitter",
+              "By releasing myosin ATPase into the synaptic cleft",
+              "By stretching the Golgi tendon organ to open calcium channels"
+            ],
+            "correct": 0,
+            "rationale": "An electric current along a motor neuron cannot directly excite muscle fibers; instead, it releases acetylcholine across the neuromuscular junction to generate an action potential along the sarcolemma."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Once sufficient acetylcholine excites the sarcolemma, an action potential spreads and all muscle fibers within that motor unit contract and develop force simultaneously—a stronger action potential does not produce a stronger contraction, nor do only some fibers in the unit contract (the <strong>all-or-none principle</strong>). Inside each sarcomere, contraction follows five steps: (1) <strong>myosin ATPase</strong> initiates ATP splitting to place the myosin head in an energized state; (2) phosphate release shifts the myosin head; (3) the <strong>power stroke</strong> pulls actin toward the sarcomere center as ADP is released; (4) a new ATP binds to detach the myosin head; and (5) the cycle repeats as long as ATP, ATPase, and calcium bound to troponin remain available.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-01-p2-q1",
+            "q": "According to the all-or-none principle of muscle, what occurs when a motor neuron reaches threshold and fires an action potential?",
+            "opts": [
+              "All of the muscle fibers in that motor unit contract and develop force at the same time",
+              "Only the muscle fibers closest to the tendon contract while distant fibers remain relaxed",
+              "A stronger action potential produces a proportionately stronger contraction in a single motor unit",
+              "Half of the motor unit contracts first and the remaining half contracts on the next impulse"
+            ],
+            "correct": 0,
+            "rationale": "Under the all-or-none principle, all fibers in a motor unit contract together once stimulated, and a stronger action potential cannot produce a stronger contraction."
+          },
+          {
+            "id": "cs-1.2-01-p2-q2",
+            "q": "In the five steps of muscle contraction, what immediately causes the myosin head to detach from the actin filament after the power stroke?",
+            "opts": [
+              "Binding of another ATP molecule to the myosin head",
+              "Release of acetylcholine from the sarcolemma",
+              "Removal of troponin from the sarcomere",
+              "Phosphate binding to the Z-line"
+            ],
+            "correct": 0,
+            "rationale": "Once the power stroke has occurred and ADP is released, the myosin head detaches from actin only after another ATP binds to the myosin head."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Combine precision throwing-mechanics drills (requiring fine motor unit control) with explosive lower-body multijoint exercises (such as squats and power cleans) that recruit large quadriceps motor units. Ensure adequate recovery and cellular ATP availability so myosin ATPase-driven crossbridge cycling can repeat continuously throughout pitching innings and training sets.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-01-p3-q1",
+            "q": "Which three conditions must remain present for the myosin head to continue repeating the contraction cycle?",
+            "opts": [
+              "ATP, myosin ATPase, and calcium bound to troponin",
+              "Acetylcholine in the sarcomere, myoglobin, and lactic acid",
+              "Only ADP, phosphate, and intrafusal spindle stretch",
+              "Glycogen in the synaptic cleft and inhibitory interneurons"
+            ],
+            "correct": 0,
+            "rationale": "The contraction cycle continues as long as ATP and ATPase are present and calcium is bound to troponin."
+          },
+          {
+            "id": "cs-1.2-01-p3-q2",
+            "q": "What determines the muscle fiber type, characteristics, and exercise involvement of a group of muscle fibers?",
+            "opts": [
+              "The motor neuron and its terminal axon branches that innervate those fibers",
+              "The number of tendons attached to the distal bone",
+              "The thickness of the sarcolemma alone",
+              "The total volume of synovial fluid in the nearest joint"
+            ],
+            "correct": 0,
+            "rationale": "A motor neuron's terminal axon branches innervate multiple fibers, and that whole structure determines the muscle fiber type, characteristics, function, and exercise involvement."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.2-02",
+    "title": "Case Study 2: Twitch Summation, Tetanus, and Force Gradation Mechanisms",
+    "type": "case_study",
+    "summary": "Differentiate single twitches, twitch summation, and fused tetanus, and compare firing-frequency versus motor-unit recruitment strategies in small versus large muscles.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old untrained male recreationally active student is beginning a resistance training program. During baseline testing, he struggles to generate maximal force during a <strong>power clean</strong> and 100 m sprint acceleration, even though he feels he is giving full effort. Meanwhile, his grip-strength tasks using small muscles of the hand feel well controlled at low forces.</p><ul><li><strong>Single Twitch Observation:</strong> One motor neuron action potential produces a brief contraction followed by early relaxation (Figure 1.8a).</li><li><strong>Untrained Limitation:</strong> Untrained individuals generally cannot activate their entire motor neuron pool or fire large fast-twitch units fast enough to reach true maximal force.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.2-02-p1-q1",
+            "q": "Why does a single twitch fail to reach the maximal force capacity of a motor unit even though sufficient calcium is released?",
+            "opts": [
+              "Calcium is removed before force reaches its maximum, and the muscle relaxes",
+              "Acetylcholine is permanently destroyed after one impulse",
+              "Myosin filaments detach from the M-bridge during single twitches",
+              "Type IIx fibers cannot respond to single action potentials"
+            ],
+            "correct": 0,
+            "rationale": "During a single twitch, calcium release is sufficient for optimal actin-myosin activation, but calcium is removed before force reaches its maximum and the muscle relaxes."
+          },
+          {
+            "id": "cs-1.2-02-p1-q2",
+            "q": "Why is this untrained student unable to express true maximal force during a heavy power clean?",
+            "opts": [
+              "Untrained people generally cannot activate their entire motor neuron pool or fire large fast-twitch units at high enough frequency",
+              "Untrained people lack neuromuscular junctions on their Type II fibers",
+              "Untrained muscles cannot experience twitch summation",
+              "Type I fibers block fast-twitch recruitment in all novices"
+            ],
+            "correct": 0,
+            "rationale": "Complete activation of the available motor neuron pool is probably not possible in untrained people, and they generally cannot activate large fast-twitch units at a high enough frequency for maximal force."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Force output is graded in two ways: (1) varying the <strong>frequency of activation</strong> of individual motor units so twitches overlap and summate into <strong>unfused tetanus</strong> and ultimately <strong>fused tetanus</strong> (maximal motor unit force, Figure 1.8c–d), and (2) varying the number of active motor units (<strong>recruitment</strong>). In small hand muscles, most motor units are already active at low forces, so higher force relies heavily on increasing firing frequency. In large thigh muscles, motor units are activated at near-tetanic frequency when called upon, so higher force relies primarily on recruiting additional motor units.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-02-p2-q1",
+            "q": "What occurs when a motor neuron delivers stimuli at such a high frequency that individual twitches completely merge?",
+            "opts": [
+              "Fused tetanus, representing the maximal amount of force the motor unit can develop",
+              "A single twitch with prolonged relaxation",
+              "Complete exhaustion of acetylcholine at the neuromuscular junction",
+              "Inhibition of all fast-twitch motor units"
+            ],
+            "correct": 0,
+            "rationale": "High-frequency stimuli cause twitches to merge into unfused tetanus and eventually completely fuse into fused tetanus, which is the maximal amount of force the motor unit can develop."
+          },
+          {
+            "id": "cs-1.2-02-p2-q2",
+            "q": "How does force gradation in small hand muscles differ from force gradation in large thigh muscles?",
+            "opts": [
+              "Hand muscles activate most motor units at low forces and rely on firing frequency; thigh muscles activate units at near-tetanic frequency and rely on recruitment",
+              "Hand muscles rely solely on recruitment; thigh muscles rely solely on low-frequency single twitches",
+              "Both muscle groups use only Type I fibers for maximal force",
+              "Thigh muscles cannot achieve near-tetanic firing frequencies"
+            ],
+            "correct": 0,
+            "rationale": "In small hand muscles, most units are active at low forces so force rises via firing frequency; in large thigh muscles, units fire at near-tetanic frequency when called on, so force rises by recruiting additional motor units."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Incorporate phases of training using heavier loads to optimize neural recruitment alongside explosive multimuscle, multijoint exercises (such as power cleans) to optimize fast-twitch motor unit recruitment and high-frequency firing. Over training phases, improved recruitment and firing frequency enable higher force gradation across the thigh and hip musculature.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-02-p3-q1",
+            "q": "According to Table 1.2, which muscle fiber involvement profile characterizes Olympic weightlifting and 100 m sprinting?",
+            "opts": [
+              "Low Type I involvement and High Type II involvement",
+              "High Type I involvement and Low Type II involvement",
+              "High Type I involvement and High Type II involvement",
+              "Low Type I involvement and Low Type II involvement"
+            ],
+            "correct": 0,
+            "rationale": "Table 1.2 classifies both 100 m sprint and Olympic weightlifting as having Low Type I and High Type II muscle fiber involvement."
+          },
+          {
+            "id": "cs-1.2-02-p3-q2",
+            "q": "What happens to crossbridge binding and force as the time interval between successive twitches decreases?",
+            "opts": [
+              "Crossbridge binding and force summate to a greater extent",
+              "Crossbridge binding stops until calcium is completely cleared",
+              "Force drops below that of a single twitch",
+              "The motor unit switches from fast-twitch to slow-twitch"
+            ],
+            "correct": 0,
+            "rationale": "Decreasing the time interval between twitches results in greater summation of crossbridge binding and force."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.2-03",
+    "title": "Case Study 3: Muscle Fiber Typology (Type I, IIa, IIx) in Mixed-Demand Athletes",
+    "type": "case_study",
+    "summary": "Compare Type I, Type IIa, and Type IIx structural and metabolic profiles using Table 1.1 and predict fiber recruitment across Table 1.2 sport events.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old collegiate track athlete competes in both the <strong>800 m run</strong> and assists in distance-running conditioning, while a teammate specializes exclusively in the <strong>marathon</strong> and another in the <strong>100 m sprint</strong>. In the laboratory, muscle fibers are classified by twitch time (slow-twitch vs. fast-twitch), histochemical staining for <strong>myosin ATPase</strong>, or quantifying <strong>myosin heavy chain (MHC)</strong> protein into <strong>Type I</strong>, <strong>Type IIa</strong>, and <strong>Type IIx</strong>.</p><ul><li><strong>Postural Example:</strong> The soleus has a high composition of Type I fibers.</li><li><strong>Locomotor Example:</strong> The quadriceps group contains a mixture of Type I and Type II fibers for both jogging and sprinting.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.2-03-p1-q1",
+            "q": "According to Table 1.2, how do the Type I and Type II fiber involvement profiles compare between an 800 m run and a marathon?",
+            "opts": [
+              "An 800 m run has High Type I and High Type II involvement, whereas a marathon has High Type I and Low Type II involvement",
+              "Both events have Low Type I and High Type II involvement",
+              "An 800 m run has Low Type I and Low Type II involvement",
+              "A marathon has Low Type I and High Type II involvement"
+            ],
+            "correct": 0,
+            "rationale": "Table 1.2 lists the 800 m run as High Type I / High Type II, whereas the marathon is listed as High Type I / Low Type II."
+          },
+          {
+            "id": "cs-1.2-03-p1-q2",
+            "q": "Which two laboratory methods are used in the textbook to classify muscle fibers into Type I, Type IIa, and Type IIx?",
+            "opts": [
+              "Histochemical staining for myosin ATPase content and quantifying myosin heavy chain (MHC) protein",
+              "Measuring bone mineral density and synovial fluid viscosity",
+              "Counting peripheral nuclei and measuring tendon length",
+              "Testing acetylcholine concentration in the spinal cord"
+            ],
+            "correct": 0,
+            "rationale": "Histochemical staining for myosin ATPase content and quantifying myosin heavy chain (MHC) protein are the specific classification methods for Type I, Type IIa, and Type IIx fibers."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>As detailed in Table 1.1, <strong>Type I</strong> fibers feature small motor neurons, low recruitment thresholds, slow conduction/contraction/relaxation speeds, low myosin ATPase and anaerobic enzyme content, and high aerobic enzyme content, capillary density, myoglobin, mitochondrial density, fatigue resistance, and red color. <strong>Type IIx</strong> fibers sit at the opposite extreme: large motor neurons, high recruitment thresholds, fast speeds, high sarcoplasmic reticulum complexity, large diameter, white color, high force/power output, and low fatigue resistance. <strong>Type IIa</strong> fibers are white/red, intermediate in diameter, and possess greater aerobic capacity and more capillaries than Type IIx, giving them greater fatigue resistance.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-03-p2-q1",
+            "q": "Which characteristic directly explains why Type IIa fibers show greater fatigue resistance than Type IIx fibers?",
+            "opts": [
+              "Type IIa fibers have greater capacity for aerobic–oxidative metabolism and more surrounding capillaries than Type IIx fibers",
+              "Type IIa fibers have smaller motor neurons than Type I fibers",
+              "Type IIa fibers lack sarcoplasmic reticulum complexity",
+              "Type IIa fibers have zero anaerobic enzyme content"
+            ],
+            "correct": 0,
+            "rationale": "Type IIa and Type IIx fibers differ mainly in aerobic-oxidative capacity; Type IIa fibers have greater aerobic metabolism capacity and more surrounding capillaries, yielding greater fatigue resistance."
+          },
+          {
+            "id": "cs-1.2-03-p2-q2",
+            "q": "Which fiber type is characterized in Table 1.1 by a small motor neuron size, high myoglobin content, high mitochondrial density, and red color?",
+            "opts": [
+              "Type I",
+              "Type IIa",
+              "Type IIx",
+              "All Type II motor units equally"
+            ],
+            "correct": 0,
+            "rationale": "Table 1.1 describes Type I fibers as red with small motor neurons, small fiber diameter, and high myoglobin, capillary density, and mitochondrial size/density."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> For the 800 m runner (High Type I and High Type II involvement), pair aerobic endurance work that challenges oxidative Type I and Type IIa fibers with high-intensity sprint and explosive strength intervals that recruit high-threshold Type IIx motor units. For the marathoner, prioritize prolonged endurance work targeting efficient, fatigue-resistant Type I motor units, reserving fast-twitch recruitment for late-race pace surges.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-03-p3-q1",
+            "q": "Why does a motor unit's fiber type remain uniform across all fibers it innervates?",
+            "opts": [
+              "A motor unit is composed of muscle fibers that are all of the same type",
+              "Each muscle fiber is innervated by both a slow and a fast motor neuron",
+              "Capillary density converts Type IIx fibers into Type I fibers during a single race",
+              "Extrafusal fibers change motor neuron size after every twitch"
+            ],
+            "correct": 0,
+            "rationale": "Because a motor unit is composed of muscle fibers that are all of the same type, the entire motor unit can be designated as slow-twitch or fast-twitch."
+          },
+          {
+            "id": "cs-1.2-03-p3-q2",
+            "q": "What happens when a distance runner relying on slow-twitch motor units must sprint at the end of a race?",
+            "opts": [
+              "Fast-twitch motor units are called into play to increase pace, though that intensity cannot be maintained very long",
+              "Slow-twitch motor units instantly double their myosin ATPase speed",
+              "Type IIx fibers decrease anaerobic enzyme content to spare glycogen",
+              "The soleus replaces the quadriceps as the primary power producer"
+            ],
+            "correct": 0,
+            "rationale": "When additional force is needed at the end of a distance race, fast-twitch motor units are recruited to increase pace, but such intensity cannot be maintained very long."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.2-04",
+    "title": "Case Study 4: Proprioception—Muscle Spindles vs. Golgi Tendon Organs in Heavy Lifting",
+    "type": "case_study",
+    "summary": "Contrast muscle spindle stretch reflexes and Golgi tendon organ inhibitory reflexes and apply neural adaptation strategies to improve maximal force production.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 22-year-old collegiate strength athlete is working to increase maximal squat and clean performance. During near-maximal attempts, he experiences sudden reflexive muscle relaxation under extreme tension—a protective response mediated by proprioceptors. Proprioceptors in joints, muscles, and tendons relay pressure and tension to conscious (kinesthetic sense) and subconscious CNS centers to maintain posture and coordinate movement.</p><ul><li><strong>Muscle Spindles (Figure 1.9):</strong> Modified <strong>intrafusal fibers</strong> in a connective tissue sheath running <strong>parallel</strong> to extrafusal fibers, sensing muscle length and rate of length change.</li><li><strong>Golgi Tendon Organs (Figure 1.10):</strong> Located in tendons near the myotendinous junction <strong>in series</strong> (end to end) with extrafusal fibers, sensing tendon tension.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.2-04-p1-q1",
+            "q": "How are muscle spindles and Golgi tendon organs (GTOs) arranged anatomically relative to extrafusal muscle fibers?",
+            "opts": [
+              "Muscle spindles run parallel to extrafusal fibers; GTOs are arranged in series (end to end) in tendons near the myotendinous junction",
+              "Muscle spindles are in series inside tendons; GTOs run parallel inside the sarcomere",
+              "Both receptors are located exclusively inside synovial joint capsules",
+              "Both receptors are arranged in series along the sarcolemma"
+            ],
+            "correct": 0,
+            "rationale": "Muscle spindles contain intrafusal fibers running parallel to extrafusal fibers, whereas GTOs sit in tendons near the myotendinous junction in series (end to end) with extrafusal fibers."
+          },
+          {
+            "id": "cs-1.2-04-p1-q2",
+            "q": "Where is most proprioceptive information processed by the central nervous system?",
+            "opts": [
+              "At subconscious levels so conscious effort is not required to maintain posture or body-part position",
+              "Exclusively in the conscious cerebral cortex for every postural adjustment",
+              "Inside the sarcoplasmic reticulum of extrafusal fibers",
+              "Directly at the neuromuscular junction without entering the spinal cord"
+            ],
+            "correct": 0,
+            "rationale": "Although proprioceptors contribute to conscious kinesthetic sense, most proprioceptive information is processed at subconscious levels."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Muscle spindles and GTOs exert opposite effects on motor neuron activation. When a muscle lengthens, spindle deformation activates its sensory neuron, which synapses in the spinal cord with motor neurons to contract the <strong>same muscle</strong> (as in the <strong>knee jerk reflex</strong>, where shortening of extrafusal and intrafusal fibers stops spindle discharge). Conversely, when an active muscle pulls on its tendon and tension rises, GTO sensory neurons synapse with an <strong>inhibitory interneuron</strong> in the spinal cord that inhibits the motor neuron serving the same muscle, reducing tension to protect against excessive, potentially damaging loads.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-04-p2-q1",
+            "q": "What spinal cord mechanism causes a Golgi tendon organ to reduce tension in an overloaded muscle?",
+            "opts": [
+              "The GTO sensory neuron synapses with an inhibitory interneuron that inhibits the motor neuron serving the same muscle",
+              "The GTO sensory neuron directly excites extrafusal fibers to shorten faster",
+              "The GTO blocks acetylcholine release from all antagonist muscles",
+              "The GTO stimulates intrafusal fibers to stretch further"
+            ],
+            "correct": 0,
+            "rationale": "The sensory neuron of the GTO synapses with an inhibitory interneuron in the spinal cord, which in turn synapses with and inhibits a motor neuron serving the same muscle."
+          },
+          {
+            "id": "cs-1.2-04-p2-q2",
+            "q": "In the knee jerk reflex, what causes muscle spindle sensory discharge to cease after the knee extensor contracts?",
+            "opts": [
+              "Contraction of extrafusal fibers shortens the muscle and the intrafusal fibers, stopping spindle discharge",
+              "The inhibitory interneuron permanently blocks the patellar tendon",
+              "Calcium is depleted from the spinal cord",
+              "GTOs detach the intrafusal fibers from the connective tissue sheath"
+            ],
+            "correct": 0,
+            "rationale": "Tapping the patellar tendon stretches the spindle, activating extrafusal fibers to shorten; this shortens the intrafusal fibers and causes their discharge to cease."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> To improve maximal force production, incorporate phases of training using <strong>heavier loads</strong> to optimize neural recruitment and train the <strong>motor cortex to override protective GTO inhibition</strong>, increase the <strong>cross-sectional area</strong> of involved muscles, and perform <strong>multimuscle, multijoint exercises</strong> with explosive actions to optimize fast-twitch muscle recruitment.</p>",
+        "formative": [
+          {
+            "id": "cs-1.2-04-p3-q1",
+            "q": "What is described in the textbook as a fundamental neural adaptation to heavy resistance training regarding GTOs?",
+            "opts": [
+              "The ability of the motor cortex to override protective GTO-mediated reflexive inhibition",
+              "Complete elimination of muscle spindles from the quadriceps",
+              "Increasing GTO inhibitory interneuron firing during light warm-up sets",
+              "Converting GTOs into intrafusal muscle fibers"
+            ],
+            "correct": 0,
+            "rationale": "While GTOs protect against excessive tension at extreme loads, the ability of the motor cortex to override this reflexive inhibition may be a fundamental adaptation to heavy resistance training."
+          },
+          {
+            "id": "cs-1.2-04-p3-q2",
+            "q": "Which three strategies are recommended in Section 1.2 for athletes to improve force production?",
+            "opts": [
+              "Heavy-load phases for neural recruitment, increasing muscle cross-sectional area, and explosive multimuscle, multijoint exercises for fast-twitch recruitment",
+              "Avoiding heavy loads, reducing muscle cross-sectional area, and isolating single-joint slow movements",
+              "Training only Type I postural muscles with low-frequency twitches",
+              "Suppressing acetylcholine release at the neuromuscular junction"
+            ],
+            "correct": 0,
+            "rationale": "Section 1.2 specifies using heavier loads to optimize neural recruitment, increasing muscle cross-sectional area, and performing explosive multimuscle, multijoint exercises to optimize fast-twitch recruitment."
+          }
+        ]
+      }
+    }
+  }
+]

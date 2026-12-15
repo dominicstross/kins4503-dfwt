@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-2.1-01",
+    "title": "Case Study 1: Origins, Insertions, Attachments, and Muscle Roles in Throwing and Squatting",
+    "type": "case_study",
+    "summary": "Analyze traditional origin/insertion terminology, fleshy vs. fibrous attachments, and agonist, antagonist, and synergist coordination.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 19-year-old collegiate baseball pitcher is undergoing a biomechanical movement screen covering overhead throwing, straight-leg sit-ups, leg raises, and rising from a low squat. He asks why his textbook defines muscle origins as proximal rather than stationary, and why his hip extensors and scapular muscles fatigue during arm and knee exercises.</p><ul><li><strong>Primary Movements:</strong> Throwing (elbow extension), straight-leg sit-up vs. leg raise (iliacus), and rising from a low squat (rectus femoris + gluteus maximus).</li><li><strong>Training Goal:</strong> Understand anatomical attachment terminology and coordinated muscle roles to design safer upper- and lower-body strength work.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.1-01-p1-q1",
+            "q": "Why do anatomists traditionally define a muscle's origin as its proximal attachment rather than the more stationary structure?",
+            "opts": [
+              "Defining origin as stationary causes confusing reversals, such as the iliacus reversing origin and insertion between straight-leg sit-ups and leg raises",
+              "Proximal attachments are always fibrous tendons whereas distal attachments are always fleshy",
+              "Stationary attachments never experience tension during muscle contraction",
+              "Distal attachments are always closer to the center of the body than proximal attachments"
+            ],
+            "correct": 0,
+            "rationale": "During a straight-leg sit-up the femur is more stationary than the pelvis, whereas during a leg raise the pelvis is more stationary than the femur; defining origin as proximal and insertion as distal keeps terminology consistent."
+          },
+          {
+            "id": "cs-2.1-01-p1-q2",
+            "q": "How do fleshy attachments differ from fibrous attachments (such as tendons) where muscles affix to bone?",
+            "opts": [
+              "Fleshy attachments affix muscle fibers directly to bone over a wide area to distribute force, whereas fibrous attachments blend into muscle sheaths and bone connective tissue with fibers extending into bone",
+              "Fleshy attachments occur only at the distal end, whereas fibrous attachments occur only at the proximal end",
+              "Fleshy attachments are found only in the heart and arteries, whereas fibrous attachments occur in skeletal muscle",
+              "Fleshy attachments cannot transmit tension to bone during resistance exercise"
+            ],
+            "correct": 0,
+            "rationale": "Fleshy attachments (most often proximal) spread muscle fibers directly over a wide bony area to distribute force, while fibrous attachments blend into muscle sheaths and periosteal connective tissue with fibers extending into bone for a strong union."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>During throwing, the triceps acts as the prime mover (agonist) to extend the elbow and accelerate the ball, while the biceps acts as the antagonist near full extension to brake the limb and protect elbow ligaments and cartilage from destructive internal impact. Meanwhile, synergists assist indirectly: scapular stabilizers anchor the scapula for upper-arm movers, and when rising from a low squat, the gluteus maximus acts synergistically to counteract the hip flexion created by the two-joint rectus femoris.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-01-p2-q1",
+            "q": "What protective biomechanical role does the biceps serve as an antagonist near the end of a fast throwing motion?",
+            "opts": [
+              "It slows down and stops elbow extension, protecting ligamentous and cartilaginous joint structures from destructive internal impact",
+              "It acts as the prime mover to accelerate the ball during elbow extension",
+              "It anchors the femur so the iliacus can flex the trunk",
+              "It converts a third-class lever into a second-class lever"
+            ],
+            "correct": 0,
+            "rationale": "An antagonist slows down or stops a movement, assisting in joint stabilization and braking the limb toward the end of a fast action to protect ligaments and cartilage."
+          },
+          {
+            "id": "cs-2.1-01-p2-q2",
+            "q": "Why must hip extensors such as the gluteus maximus act synergistically when rising from a low squat?",
+            "opts": [
+              "To counteract the hip flexion caused by the two-joint rectus femoris so the trunk does not incline forward while the knee extends",
+              "To prevent the rectus femoris from extending the knee joint",
+              "To replace the patella as the fulcrum of the knee",
+              "To stabilize the scapula during lower-body squats"
+            ],
+            "correct": 0,
+            "rationale": "Because the rectus femoris crosses both the hip and knee (flexing the hip and extending the knee), hip extensors like the gluteus maximus must act synergistically to neutralize unwanted hip flexion."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Program balanced upper- and lower-body strength exercises that train both prime movers and antagonists (triceps and biceps) alongside scapular stabilizers and hip extensors. Emphasize controlled deceleration in throwing drills and upright trunk mechanics in squats so synergists effectively neutralize unwanted two-joint actions.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-01-p3-q1",
+            "q": "Which muscles act as synergists during upper-arm movements by anchoring the bone from which many upper-arm muscles originate?",
+            "opts": [
+              "Muscles that stabilize the scapula",
+              "The biceps brachii at full elbow flexion",
+              "The rectus femoris and iliacus",
+              "Smooth muscles of the arteries and sphincters"
+            ],
+            "correct": 0,
+            "rationale": "Muscles that stabilize the scapula act as synergists during upper-arm movement because muscles originating on the scapula cannot pull effectively unless the scapula is anchored."
+          },
+          {
+            "id": "cs-2.1-01-p3-q2",
+            "q": "During a straight-leg sit-up, which structure is more mobile when the iliacus contracts?",
+            "opts": [
+              "The pelvis",
+              "The femur",
+              "The scapula",
+              "The patella"
+            ],
+            "correct": 0,
+            "rationale": "During a straight-leg sit-up, the femur is relatively immobile while the pelvis is more mobile, whereas during a leg raise the pelvis is immobile and the femur moves."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.1-02",
+    "title": "Case Study 2: Lever Classes, Torque Equilibrium, and Mechanical Disadvantage",
+    "type": "case_study",
+    "summary": "Calculate mechanical advantage across first-, second-, and third-class levers and explain why internal muscle forces exceed external loads.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old collegiate volleyball player is reviewing the mechanics of three resistance exercises: standing triceps extension, standing heel raise, and standing biceps curl. During the triceps extension, the muscle moment arm (M<sub>m</sub>) is 5 cm and the resistive moment arm (M<sub>r</sub>) is 40 cm against a resistive force (F<sub>r</sub>) of 100 N.</p><ul><li><strong>Triceps Extension:</strong> Muscle force and resistive force act on opposite sides of the elbow fulcrum (O).</li><li><strong>Standing Heel Raise vs. Biceps Curl:</strong> Muscle and resistive forces act on the same side of the fulcrum (ball of foot vs. elbow).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.1-02-p1-q1",
+            "q": "Using the triceps extension measurements (M<sub>m</sub> = 5 cm, M<sub>r</sub> = 40 cm), what is the mechanical advantage of this first-class lever?",
+            "opts": [
+              "0.125",
+              "8.0",
+              "0.25",
+              "4.0"
+            ],
+            "correct": 0,
+            "rationale": "Mechanical advantage equals the muscle moment arm divided by the resistive moment arm: 5 cm / 40 cm = 0.125."
+          },
+          {
+            "id": "cs-2.1-02-p1-q2",
+            "q": "In rotational equilibrium (F<sub>m</sub> &times; M<sub>m</sub> = F<sub>r</sub> &times; M<sub>r</sub>), how much triceps muscle force (F<sub>m</sub>) is required to match a 100 N resistive force?",
+            "opts": [
+              "800 N (8 times the resistive force)",
+              "12.5 N",
+              "100 N",
+              "400 N"
+            ],
+            "correct": 0,
+            "rationale": "Because the resistive moment arm (40 cm) is 8 times longer than the muscle moment arm (5 cm), F<sub>m</sub> must equal 8 &times; 100 N = 800 N."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Most human muscles rotating limbs about joints operate at a mechanical advantage below 1.0 (a mechanical disadvantage), as seen in both first-class elbow extension and third-class biceps curls. Only second-class levers—such as the foot during a standing heel raise, where the calf muscle acts through a longer moment arm than body weight—have a mechanical advantage greater than 1.0 so F<sub>m</sub> &lt; F<sub>r</sub>. Because M<sub>r</sub> is typically much longer than M<sub>m</sub>, internal muscle and tendon forces are far larger than external forces, explaining much of the injury risk in these tissues.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-02-p2-q1",
+            "q": "Which exercise operates as a second-class lever where required muscle force is smaller than the resistive force?",
+            "opts": [
+              "Standing heel raise (plantar flexion about the ball of the foot)",
+              "Biceps curl (elbow flexion)",
+              "Triceps extension (elbow extension)",
+              "Overhead press with a barbell"
+            ],
+            "correct": 0,
+            "rationale": "During a standing heel raise, muscle force and resistive force act on the same side of the ball-of-the-foot fulcrum, with the calf muscle's moment arm longer than the resistive moment arm."
+          },
+          {
+            "id": "cs-2.1-02-p2-q2",
+            "q": "Why are muscles and tendons particularly vulnerable to strain and rupture during sport and resistance training?",
+            "opts": [
+              "Most skeletal muscles operate at a mechanical disadvantage (MA &lt; 1.0), forcing internal muscle and tendon forces to be much greater than external forces",
+              "External forces exerted by the hands and feet are always greater than internal muscle forces",
+              "Second-class levers make up the vast majority of limb joints in the human body",
+              "Tendons lack fibers extending into bone connective tissue"
+            ],
+            "correct": 0,
+            "rationale": "Because most human muscles operate at a mechanical advantage below 1.0, internal forces experienced by muscles and tendons are dramatically higher than external forces, accounting in large part for tissue injury."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Progress external resistance gradually while recognizing that even moderate barbell or dumbbell loads generate multi-fold higher internal tendon tension. Focus coaching analysis on mechanical advantage (M<sub>m</sub> / M<sub>r</sub>) across the movement rather than memorizing static lever classes, since fulcrum assignment can vary during dynamic motion.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-02-p3-q1",
+            "q": "How is a moment arm (force arm, lever arm, or torque arm) defined geometrically?",
+            "opts": [
+              "The perpendicular distance from the line of action of the force to the fulcrum",
+              "The total length of the bone from proximal origin to distal insertion",
+              "The horizontal distance between two adjacent joints",
+              "The angle of muscle pennation relative to the tendon"
+            ],
+            "correct": 0,
+            "rationale": "A moment arm is the perpendicular distance from the line of action of a force to the fulcrum (pivot point)."
+          },
+          {
+            "id": "cs-2.1-02-p3-q2",
+            "q": "Why is understanding mechanical advantage more important than classifying a lever as first, second, or third class during actual movement?",
+            "opts": [
+              "Lever categorization during dynamic movement often depends on the somewhat arbitrary decision of where the fulcrum lies",
+              "First-, second-, and third-class levers all produce identical mechanical advantages",
+              "Muscles of the face, tongue, and heart are the only muscles that use bony levers",
+              "Torque does not depend on moment arm length during constant-speed rotation"
+            ],
+            "correct": 0,
+            "rationale": "During actual movement, classifying a lever as first, second, or third class often depends on the arbitrary choice of fulcrum, making the principle of mechanical advantage far more important."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.1-03",
+    "title": "Case Study 3: Dynamic Moment Arms, Patellar Function, and Free-Weight Torque",
+    "type": "case_study",
+    "summary": "Examine how shifting joint axes, the patella, and horizontal free-weight distances alter mechanical advantage across a range of motion.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old collegiate basketball guard is performing seated knee extensions and standing dumbbell biceps curls during a biomechanical lab. Video analysis tracks the instantaneous axis of rotation at the knee and the horizontal distance from the dumbbell's center of mass to the elbow joint throughout each repetition.</p><ul><li><strong>Knee Joint:</strong> Axis of rotation shifts continuously across flexion and extension; patella sits anterior to the joint center.</li><li><strong>Elbow Joint:</strong> Lacks a patella-like sesamoid bone; dumbbell resistive torque varies markedly from bottom to 90&deg; to top.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.1-03-p1-q1",
+            "q": "How does the knee's axis of rotation behave during knee flexion and extension?",
+            "opts": [
+              "The knee is not a true hinge, so the location of its axis of rotation changes continuously throughout the range of motion",
+              "The knee rotates about a fixed, unmoving pin axis identical to a door hinge",
+              "The knee rotates only when the patella is removed",
+              "The knee's axis of rotation shifts only during first-class lever exercises"
+            ],
+            "correct": 0,
+            "rationale": "The knee is not a true hinge joint; its axis of rotation changes continuously throughout the range of motion, affecting the moment arm lengths of the quadriceps and hamstrings."
+          },
+          {
+            "id": "cs-2.1-03-p1-q2",
+            "q": "During free-weight training with a dumbbell or barbell, what determines the resistive moment arm?",
+            "opts": [
+              "The horizontal distance from a vertical line through the weight's center of mass to the body joint about which rotation occurs",
+              "The total vertical height the weight is lifted above the floor",
+              "The length of the athlete's forearm regardless of joint angle",
+              "The constant tension of the biceps tendon"
+            ],
+            "correct": 0,
+            "rationale": "Because gravity acts vertically downward, the free-weight resistive moment arm equals the horizontal distance from the weight's center of mass to the rotating joint."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>At the knee, the patella holds the quadriceps tendon away from the axis of rotation, preventing large drops in mechanical advantage across the range of motion. Without the patella, the quadriceps tendon would fall closer to the knee's center of rotation, shortening the muscle's moment arm and reducing mechanical advantage. At the elbow, no patella-like bone exists, so the perpendicular distance from the joint axis to the biceps tendon's line of action varies markedly across elbow flexion while the dumbbell's horizontal resistive moment arm simultaneously rises and falls.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-03-p2-q1",
+            "q": "What mechanical function does the patella perform for the quadriceps muscle group?",
+            "opts": [
+              "It maintains the quadriceps tendon's distance from the knee's axis of rotation, preserving moment arm length and mechanical advantage",
+              "It acts as the antagonist that brakes knee extension",
+              "It shortens the quadriceps moment arm to increase movement speed",
+              "It eliminates the need for tendons to attach to bone"
+            ],
+            "correct": 0,
+            "rationale": "The patella prevents large drops in quadriceps mechanical advantage by keeping the quadriceps tendon from falling in close to the knee's axis of rotation."
+          },
+          {
+            "id": "cs-2.1-03-p2-q2",
+            "q": "Why does biceps mechanical advantage vary more across elbow flexion than quadriceps mechanical advantage does at the knee?",
+            "opts": [
+              "The elbow lacks a patella-like bone to keep the perpendicular distance from the joint axis to the tendon's line of action relatively constant",
+              "The biceps is a second-class lever whereas the quadriceps is a third-class lever",
+              "The elbow has a shifting axis of rotation while the knee is a true hinge",
+              "Free weights have a constant resistive moment arm at the elbow"
+            ],
+            "correct": 0,
+            "rationale": "For elbow flexion and extension, there is no structure such as the patella to keep the perpendicular distance from the joint axis of rotation to the tendon's line of action relatively constant."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Account for varying resistive torque across the range of motion when programming free-weight curls and squats, recognizing that horizontal distance to the joint axis peaks when the lever is horizontal and diminishes near full extension or full flexion. Maintain healthy patellar tracking to preserve quadriceps mechanical advantage during loaded knee extension.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-03-p3-q1",
+            "q": "What would happen to quadriceps force requirements for a given knee-extension torque if the patella were absent?",
+            "opts": [
+              "The quadriceps tendon would fall closer to the knee's center of rotation, shortening the moment arm and reducing mechanical advantage",
+              "The quadriceps moment arm would lengthen, reducing required muscle force",
+              "Mechanical advantage would exceed 1.0 throughout the entire range of motion",
+              "Resistive torque from gravity would drop to zero"
+            ],
+            "correct": 0,
+            "rationale": "Absence of the patella allows the quadriceps tendon to fall closer to the knee's center of rotation, shortening its moment arm and reducing mechanical advantage."
+          },
+          {
+            "id": "cs-2.1-03-p3-q2",
+            "q": "When does the resistive torque of a dumbbell held in the hand vary during a standing biceps curl?",
+            "opts": [
+              "Continuously throughout the movement as the horizontal distance from the dumbbell's center of mass to the elbow changes",
+              "Only when the athlete changes the mass of the dumbbell mid-set",
+              "It remains constant from 0&deg; to 135&deg; of elbow flexion",
+              "Only when the biceps tendon inserts farther from the wrist"
+            ],
+            "correct": 0,
+            "rationale": "With free weights, the resistive moment arm equals the horizontal distance from the weight's center of mass to the joint, so resistive torque varies continuously across the range of motion."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.1-04",
+    "title": "Case Study 4: Tendon Insertion Variations and the Strength–Speed Trade-Off",
+    "type": "case_study",
+    "summary": "Compare how anatomical differences in tendon insertion distance create a trade-off between maximal torque and joint rotational speed.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>Two 20-year-old male athletes of identical height and limb length are evaluated in a biomechanics lab: Athlete A is a competitive powerlifter, and Athlete B is a collegiate tennis player. Anatomical modeling shows Athlete A's tendon inserts farther from the joint center, whereas Athlete B's tendon inserts closer to the joint center.</p><ul><li><strong>Equal Muscle Shortening Test:</strong> Closer insertion rotates the joint 37&deg;; farther insertion rotates the joint 34&deg;.</li><li><strong>Performance Question:</strong> Why does Athlete A excel at slow maximal lifts while Athlete B excels at high-speed racket swings?</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.1-04-p1-q1",
+            "q": "Why can Athlete A, whose tendon inserts farther from the joint center, lift heavier weights for a given muscle force?",
+            "opts": [
+              "Muscle force acts through a longer moment arm, producing greater torque around the joint",
+              "The tendon is shorter and rotates the joint through more degrees per unit of muscle shortening",
+              "The muscle operates in a second-class lever with a patella at every joint",
+              "A farther insertion eliminates the inverse force–velocity relationship"
+            ],
+            "correct": 0,
+            "rationale": "Inserting farther from the joint center lengthens the muscle's moment arm, allowing a given muscle force to produce greater joint torque."
+          },
+          {
+            "id": "cs-2.1-04-p1-q2",
+            "q": "For an identical increment of muscle shortening, how much joint rotation occurs in the closer vs. farther tendon insertion model?",
+            "opts": [
+              "37&deg; for the closer insertion vs. 34&deg; for the farther insertion",
+              "34&deg; for the closer insertion vs. 37&deg; for the farther insertion",
+              "40&deg; for both insertions",
+              "5&deg; for the closer insertion vs. 40&deg; for the farther insertion"
+            ],
+            "correct": 0,
+            "rationale": "Due to the geometry of the dynamic triangle formed by origin, insertion, and joint center, equal muscle shortening rotates the joint 37&deg; when inserted closer vs. 34&deg; when inserted farther."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Having a tendon insert farther from the joint center creates a mechanical trade-off: the longer moment arm increases torque for heavy lifting, but reduces joint rotation per unit of muscle shortening (34&deg; vs. 37&deg;). Consequently, to achieve the same joint rotational velocity, the farther-inserted muscle must contract at a higher speed—which lowers its force capability due to the inverse force–velocity relationship of muscle.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-04-p2-q1",
+            "q": "Why does a tendon insertion farther from the joint center reduce a muscle's force capability during high-speed movements?",
+            "opts": [
+              "To produce a given joint rotational velocity, the muscle must contract faster, which lowers force output via the inverse force–velocity relationship",
+              "The longer moment arm prevents calcium from binding to troponin",
+              "The tendon detaches from the periosteum at high rotational speeds",
+              "Joint torque decreases when the moment arm increases"
+            ],
+            "correct": 0,
+            "rationale": "Because a farther insertion yields less joint rotation per unit of muscle shortening, the muscle must shorten faster to match joint velocity, reducing force output per the inverse force–velocity relationship."
+          },
+          {
+            "id": "cs-2.1-04-p2-q2",
+            "q": "Which geometric structure explains why equal muscle shortening produces 34&deg; rather than 37&deg; of joint rotation when the tendon inserts farther from the joint?",
+            "opts": [
+              "The dynamic triangle whose vertices are the muscle origin, muscle insertion, and joint center of rotation",
+              "The hexagonal lattice of six actin filaments surrounding each myosin filament",
+              "The series arrangement of Golgi tendon organs at the myotendinous junction",
+              "The horizontal distance from a barbell's center of mass to the ankle"
+            ],
+            "correct": 0,
+            "rationale": "The difference in angular rotation (34&deg; vs. 37&deg;) arises from the geometry of the dynamic triangle formed by the muscle insertion, muscle origin, and joint center of rotation."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Recognize that skeletal tendon insertion points are nonmodifiable anatomical traits. Tailor training expectations and sport-specific conditioning accordingly: leverage farther insertions for slower maximal-force sports like powerlifting, and leverage closer insertions for high-velocity athletic skills like hitting a tennis ball.</p>",
+        "formative": [
+          {
+            "id": "cs-2.1-04-p3-q1",
+            "q": "Can resistance training or stretching permanently move an athlete's tendon insertion point farther from or closer to the joint center?",
+            "opts": [
+              "No; these skeletal tendon insertion arrangements are nonmodifiable",
+              "Yes; heavy eccentric training shifts the insertion distally by 5 cm",
+              "Yes; high-velocity tennis swings migrate the insertion closer to the joint",
+              "Only in second-class levers of the foot"
+            ],
+            "correct": 0,
+            "rationale": "Individual anatomical variations in skeletal tendon insertion points are nonmodifiable."
+          },
+          {
+            "id": "cs-2.1-04-p3-q2",
+            "q": "Which sport activity is favored by a tendon insertion closer to the joint center?",
+            "opts": [
+              "High-speed athletic actions such as hitting a tennis ball",
+              "Slow maximal-strength lifts such as powerlifting",
+              "Isometric holds at a mechanical advantage greater than 1.0",
+              "Static postural stabilization of the scapula"
+            ],
+            "correct": 0,
+            "rationale": "A closer insertion produces greater joint rotation per unit of muscle shortening, favoring high-speed movements such as hitting a tennis ball, whereas a farther insertion favors slower maximal-strength lifts like powerlifting."
+          }
+        ]
+      }
+    }
+  }
+]

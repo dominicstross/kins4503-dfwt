@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-1.2-bottleneck-01",
+    "title": "Neuromuscular Recruitment, Fiber Typology, and GTO Inhibition in an Untrained Sprinter–Lifter",
+    "type": "branched",
+    "summary": "Manage motor unit recruitment, firing frequency, and proprioceptive reflexes across a 4-phase neuromuscular strength and power progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 19-year-old previously untrained male collegiate track walk-on (100 m sprint and field-event candidate) is entering his first structured strength and power mesocycle. He reports strong fine-motor hand grip control but complains that his thighs feel sluggish during sprint starts and that his quadriceps \"shut down\" or relax suddenly at the bottom of heavy squats and power clean pulls. Baseline neuromuscular screening evaluates his motor unit recruitment, firing frequency, fiber-type demands, and proprioceptive responses.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>100 m Sprint &amp; Power Clean Demand</td><td>Low Type I / High Type II profile</td><td>Full high-threshold Type II recruitment</td></tr><tr><td>Thigh Motor Unit Activation</td><td>Incomplete motor neuron pool activation</td><td>Near-tetanic firing + full recruitment</td></tr><tr><td>Small Hand Muscle Force Control</td><td>Smooth gradation at low forces</td><td>Firing frequency modulation (rate coding)</td></tr><tr><td>Heavy-Load Squat Reflex Response</td><td>Sudden relaxation under near-max tension</td><td>Motor cortex override of GTO inhibition</td></tr><tr><td>Explosive Multijoint Technique</td><td>Slow power clean bar speed</td><td>Rapid Type IIa / Type IIx crossbridge cycling</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 19-year-old previously untrained male collegiate track walk-on (100 m sprint and field-event candidate) is entering his first structured strength and power mesocycle. He reports strong fine-motor hand grip control but complains that his thighs feel sluggish during sprint starts and that his quadriceps \"shut down\" or relax suddenly at the bottom of heavy squats and power clean pulls. Baseline neuromuscular screening evaluates his motor unit recruitment, firing frequency, fiber-type demands, and proprioceptive responses.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>100 m Sprint &amp; Power Clean Demand</td><td>Low Type I / High Type II profile</td><td>Full high-threshold Type II recruitment</td></tr><tr><td>Thigh Motor Unit Activation</td><td>Incomplete motor neuron pool activation</td><td>Near-tetanic firing + full recruitment</td></tr><tr><td>Small Hand Muscle Force Control</td><td>Smooth gradation at low forces</td><td>Firing frequency modulation (rate coding)</td></tr><tr><td>Heavy-Load Squat Reflex Response</td><td>Sudden relaxation under near-max tension</td><td>Motor cortex override of GTO inhibition</td></tr><tr><td>Explosive Multijoint Technique</td><td>Slow power clean bar speed</td><td>Rapid Type IIa / Type IIx crossbridge cycling</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Intervention & Neuromuscular Protocol Selection",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must design the first 4 weeks of his neuromuscular training block. Remember that untrained individuals generally cannot activate their entire motor neuron pool or fire large fast-twitch units fast enough for maximal force, and that improving force production requires heavier loads for neural recruitment, greater muscle cross-sectional area, and explosive multimuscle, multijoint exercises. Select your Phase 1 protocol:</p>",
+        "choices": [
+          {
+            "label": "Option A: Assign high-repetition slow endurance jogging and light single-joint hand-grip work to build Type I fatigue resistance before ever touching multijoint lifts.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Implement progressive heavy-load phases alongside explosive multimuscle, multijoint exercises (squats and power cleans) with full recovery between efforts to train Type II recruitment and firing frequency.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Immediately load maximal 1RM squats to failure on every set while bouncing rapidly out of the bottom to force instant GTO override in week 1.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Power clean velocity and squat stability improved; the athlete recruited additional thigh motor units at higher firing frequencies without sudden mid-lift relaxation.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My legs fire much faster out of the blocks, and I don't feel my quads suddenly giving out under the bar.\" Progressive heavy-load phases and explosive multimuscle, multijoint exercises targeted high-threshold Type II motor units while gradually conditioning the motor cortex to modulate protective Golgi tendon organ inhibition.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Endurance tolerance rose, but 100 m sprint acceleration and power clean force output remained flat.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"I can jog forever now, but I still can't explode off the line or move heavy weights fast.\" Slow endurance work preferentially engaged low-threshold Type I motor units (low myosin ATPase activity and low anaerobic power) rather than recruiting the high-threshold Type II motor units required for 100 m sprinting and Olympic weightlifting.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Repeated sudden quadriceps relaxation persisted under maximal loads, accompanied by severe tendon soreness near the myotendinous junction.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Every time I bounce at the bottom with max weight, my legs feel like they shut off and my patellar tendons ache.\" Extreme tension triggered protective Golgi tendon organ discharge through spinal inhibitory interneurons, while aggressive bouncing overstretched muscle spindles without allowing gradual motor cortex adaptation.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Point Complication & High-Density Sprint-Lifting Fatigue",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, meet qualifiers approach and training density increases. During back-to-back explosive sprint starts and heavy power clean sets with minimal rest, the athlete reports that his fast-twitch drive drops sharply after the first two efforts—his contractions feel like weak, brief twitches rather than sustained, powerful pulls. How do you adjust his Phase 2 programming?</p>",
+        "choices": [
+          {
+            "label": "Option A: Eliminate all rest between sets and force continuous high-rep sprints to train Type IIx fibers to act like marathon Type I fibers.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Preserve high-intensity multijoint and sprint efforts with extended rest intervals to restore ATP and support high-frequency firing toward fused tetanus, while building muscle cross-sectional area.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Drop all heavy loads and explosive exercises for 3 weeks, replacing them with light static holds at 20% effort.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> High-threshold Type IIa and Type IIx motor units maintained high-frequency firing and crossbridge cycling across all working sets.",
+        "body": "<p>Adequate recovery preserved ATP availability so myosin ATPase could energize myosin heads and new ATP molecules could detach myosin from actin for repeated cycling. High-frequency stimulation sustained twitch summation into fused tetanus, maximizing motor unit force while building muscle cross-sectional area.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Acute fatigue cleared, but high-threshold Type II recruitment and rate-coding readiness declined noticeably.",
+        "body": "<p>Dropping heavy loads and explosive multijoint actions removed the stimulus needed to recruit large fast-twitch motor units and sustain motor cortex override of GTO inhibition, leaving the athlete underprepared for high-power competition.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Severe fast-twitch fatigability and declining peak force output; Type IIx fibers fatigued rapidly under continuous low-rest demands.",
+        "body": "<p>Because Type IIx motor units are inefficient and fatigable with low aerobic enzyme content, capillary density, and myoglobin, continuous high-density work without adequate recovery prevented sustained high-frequency firing and depleted the ATP needed for rapid crossbridge detachment and recycling.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-meet evaluation, you review the athlete's 100 m sprint acceleration, power clean force output, and heavy-squat proprioceptive stability (assessing both muscle spindle stretch-reflex control and GTO-mediated inhibition). Make your final clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Issue modified clearance restricting the athlete to slow aerobic conditioning only, holding him out of the 100 m sprint and field events.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for full competition while scheduling maximal-load squat testing to failure and high-volume sprints the day before the meet.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full competition clearance for the 100 m sprint and explosive events, maintaining targeted heavy-load and explosive multijoint priming with full recovery.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Competition",
+        "body": "<p>The athlete demonstrates coordinated Type II motor unit recruitment, near-tetanic firing frequency in the quadriceps, controlled muscle spindle activation, and motor cortex override of protective GTO inhibition under heavy loads.</p><table class=\"data-table\"><thead><tr><th>Neuromuscular Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Motor Unit Recruitment</td><td>Full Type II activation in sprint &amp; clean</td><td>Heavier loads + explosive multimuscle, multijoint lifts</td></tr><tr><td>Force Gradation &amp; Tetanus</td><td>Maximal thigh force &amp; crisp hand control</td><td>Recruitment in large muscles; firing frequency in small muscles</td></tr><tr><td>Proprioceptive Control</td><td>Stable heavy squats without shutdown</td><td>Motor cortex override of GTO inhibitory interneuron reflex</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Event Restrictions",
+        "body": "<p>The athlete is restricted from maximal-effort sprinting and explosive field events because high-threshold Type II recruitment and firing frequency were insufficiently developed or maintained.</p><table class=\"data-table\"><thead><tr><th>Neuromuscular Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Motor Unit Recruitment</td><td>Type I dominant; limited Type II drive</td><td>Low-load or de-loaded training bias</td></tr><tr><td>Force Gradation &amp; Tetanus</td><td>Submaximal thigh force output</td><td>Incomplete motor neuron pool activation</td></tr><tr><td>Proprioceptive Control</td><td>Protected but untested at max load</td><td>Minimal heavy-load GTO adaptation</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Excessive pre-meet maximal loading and inadequate recovery triggered persistent Type IIx fatigue, impaired crossbridge cycling, and protective GTO-mediated muscle relaxation, resulting in a competitive hold.</p><table class=\"data-table\"><thead><tr><th>Neuromuscular Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Motor Unit Recruitment</td><td>Fatigued fast-twitch motor units</td><td>Insufficient recovery for Type IIx metabolic profile</td></tr><tr><td>Force Gradation &amp; Tetanus</td><td>Reduced peak force &amp; sluggish starts</td><td>Incomplete summation &amp; ATP-limited crossbridge cycling</td></tr><tr><td>Proprioceptive Control</td><td>Recurring reflexive inhibition</td><td>Uncontrolled tendon tension triggering GTO interneuron</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the neuromuscular mechanisms behind your clinical and programming decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how motor unit recruitment in large thigh muscles, firing frequency toward fused tetanus, Type I/IIa/IIx characteristics, and motor cortex override of Golgi tendon organ inhibition drove your Phase 1 and Phase 2 outcomes."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the athlete's neuromuscular readiness either stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (incomplete motor neuron pool activation, Type II event demands, and heavy-load squat reflex shutdown)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this mesocycle under an acute 2-week schedule compression, how would you balance heavy-load phases, explosive multimuscle/multijoint exercises, and recovery intervals to maximize Type II recruitment without triggering GTO shutdown?"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-1.4-01",
+    "title": "Case Study 1: Nasal Conditioning and the 23-Generation Airway Tree in Cold-Weather Running",
+    "type": "case_study",
+    "summary": "Apply upper-airway conditioning and tracheobronchial branching anatomy to a cross-country runner experiencing dry, irritated airways.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 19-year-old collegiate cross-country runner reports throat dryness and airway irritation during early-morning winter tempo runs. Observation reveals she breathes almost exclusively through her mouth from the start of warm-up, bypassing the nasal cavities before air enters the trachea and main bronchi.</p><ul><li><strong>Primary Respiratory Goal:</strong> Optimize gas exchange of oxygen and carbon dioxide while protecting lower airway surfaces during cold, dry training.</li><li><strong>Anatomical Pathway (Figure 1.15):</strong> Nose/nasal cavities &rarr; trachea &rarr; right and left main bronchi &rarr; bronchioles &rarr; alveoli.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.4-01-p1-q1",
+            "q": "What is the primary function of the human respiratory system?",
+            "opts": [
+              "Basic exchange of oxygen and carbon dioxide",
+              "Direct synthesis of hemoglobin inside the trachea",
+              "Active muscular pumping of blood into the aorta",
+              "Storage of glycogen within the alveoli"
+            ],
+            "correct": 0,
+            "rationale": "The primary function of the respiratory system is the basic exchange of oxygen and carbon dioxide."
+          },
+          {
+            "id": "cs-1.4-01-p1-q2",
+            "q": "Which three functions do the nasal cavities perform on incoming air before it travels deeper into the respiratory passages?",
+            "opts": [
+              "Warming, humidifying, and purifying the air",
+              "Pressurizing, oxygenating, and pumping the air",
+              "Compressing, cooling, and drying the air",
+              "Filtering carbon dioxide and secreting pleural fluid"
+            ],
+            "correct": 0,
+            "rationale": "As air passes through the nose, the nasal cavities perform three distinct functions: warming, humidifying, and purifying the air."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Air is distributed to the lungs through a branching hierarchy of passages. The trachea serves as the first-generation respiratory passage, and the right and left main bronchi serve as the second-generation passages. Each subsequent division into bronchioles adds another generation—totaling approximately 23 generations before air reaches the alveoli where gases are exchanged in respiration.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-01-p2-q1",
+            "q": "In the branching respiratory tree, which structures constitute the first- and second-generation respiratory passages?",
+            "opts": [
+              "Trachea (first generation) and right and left main bronchi (second generation)",
+              "Nasal cavities (first generation) and trachea (second generation)",
+              "Main bronchi (first generation) and bronchioles (second generation)",
+              "Bronchioles (first generation) and alveoli (second generation)"
+            ],
+            "correct": 0,
+            "rationale": "The trachea is the first-generation respiratory passage, and the right and left main bronchi are the second-generation passages."
+          },
+          {
+            "id": "cs-1.4-01-p2-q2",
+            "q": "Approximately how many airway generations precede the alveoli where gases are exchanged?",
+            "opts": [
+              "Approximately 23 generations",
+              "Approximately 5 generations",
+              "Approximately 12 generations",
+              "Approximately 60 generations"
+            ],
+            "correct": 0,
+            "rationale": "Each division after the main bronchi is an additional generation (bronchioles), totaling approximately 23 generations before air reaches the alveoli."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Coach the athlete to use nasal breathing during low-to-moderate warm-ups and easy aerobic miles so the nasal cavities warm, humidify, and purify incoming cold air before it traverses the 23 generations of bronchi and bronchioles to the alveoli. Within 2 weeks, airway irritation subsides while alveolar gas exchange remains supported.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-01-p3-q1",
+            "q": "At which terminal structure of the respiratory tree does actual gas exchange in respiration take place?",
+            "opts": [
+              "Alveoli",
+              "Trachea",
+              "Main bronchi",
+              "Nasal cavities"
+            ],
+            "correct": 0,
+            "rationale": "After passing through approximately 23 airway generations, air reaches the alveoli, where gases are exchanged in respiration."
+          },
+          {
+            "id": "cs-1.4-01-p3-q2",
+            "q": "Why does encouraging nasal breathing during easy cold-weather runs reduce airway irritation?",
+            "opts": [
+              "The nasal cavities warm, humidify, and purify incoming air before it reaches the lower passages",
+              "Nasal breathing eliminates the trachea and reduces airway generations from 23 to 2",
+              "The nose actively pumps blood through the pulmonary capillaries",
+              "Nasal cavities stop oxygen diffusion until air reaches the bronchioles"
+            ],
+            "correct": 0,
+            "rationale": "Passing air through the nose allows the nasal cavities to warm, humidify, and purify the air before it is distributed through the trachea, bronchi, and bronchioles."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.4-02",
+    "title": "Case Study 2: Skeletal Muscle Pump and Venous Return in Post-Interval Recovery and Travel",
+    "type": "case_study",
+    "summary": "Use the skeletal muscle pump and venous one-way valve mechanism to resolve post-sprint blood pooling and travel stiffness.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old collegiate 400 m track athlete feels lightheaded immediately after finishing maximal track repeats when he stops dead at the finish line and stands still. He also experiences heavy lower legs after 5-hour bus trips to away meets.</p><ul><li><strong>Post-Sprint Habit:</strong> Abrupt cessation of movement with zero active cool-down walking.</li><li><strong>Travel Habit:</strong> Remaining completely motionless in a seated position for hours at a time.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.4-02-p1-q1",
+            "q": "What is the primary physiological problem occurring in the athlete's lower extremities when he stops moving abruptly after intense track repeats?",
+            "opts": [
+              "Blood pooling in the lower extremities",
+              "Excessive alveolar oxygen partial pressure",
+              "Collapse of the tracheal cartilages",
+              "Overactivation of the external intercostals"
+            ],
+            "correct": 0,
+            "rationale": "Stopping abruptly after exercise removes the skeletal muscle pump's assistance to venous return, leading to blood pooling in the lower extremities."
+          },
+          {
+            "id": "cs-1.4-02-p1-q2",
+            "q": "Which circulatory structures work directly with contracting skeletal muscles to return blood to the heart?",
+            "opts": [
+              "Venous one-way valves",
+              "Bronchioles and alveoli",
+              "Lung pleura and chest wall pleura",
+              "Alveolar capillary membranes"
+            ],
+            "correct": 0,
+            "rationale": "The skeletal muscle pump works with the venous system, which contains one-way valves for blood return to the heart."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>The skeletal muscle pump describes the assistance that contracting muscles provide to the circulatory system. When skeletal muscles contract, they compress surrounding veins. Because the venous system contains one-way valves, blood compressed by the muscles can flow only in the direction permitted by the valves—back toward the heart.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-02-p2-q1",
+            "q": "Why does venous compression by contracting skeletal muscles move blood toward the heart rather than pushing it backward toward the feet?",
+            "opts": [
+              "One-way valves in the venous system allow blood to flow only in the direction of the heart",
+              "Skeletal muscles pull directly on the right atrium to create a vacuum",
+              "Arterial pressure drops below zero during muscle contraction",
+              "Diaphragmatic relaxation reverses venous flow downward"
+            ],
+            "correct": 0,
+            "rationale": "Contracting muscles compress the veins, and because the venous system contains one-way valves, blood can flow only in the direction of the valves back to the heart."
+          },
+          {
+            "id": "cs-1.4-02-p2-q2",
+            "q": "What simple action facilitates blood return to the heart during prolonged sitting on team bus trips?",
+            "opts": [
+              "Periodically squeezing the muscles",
+              "Holding the breath with a closed glottis",
+              "Standing completely motionless without contracting leg muscles",
+              "Eliminating all lower-body movement for the entire trip"
+            ],
+            "correct": 0,
+            "rationale": "During prolonged sitting, it is important to periodically squeeze muscles to activate the skeletal muscle pump and facilitate blood return to the heart."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Implement a mandatory 5-to-10-minute active walking cool-down immediately after all track intervals so continued skeletal muscle contractions keep compressing leg veins and returning blood past one-way valves to the heart. On travel days, instruct the athlete to periodically squeeze his calf and thigh muscles every 20–30 minutes while seated.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-02-p3-q1",
+            "q": "Why are athletes instructed to keep moving around after exercise rather than stopping abruptly?",
+            "opts": [
+              "To maintain skeletal muscle pump venous return and avoid blood pooling in the lower extremities",
+              "To increase pleural pressure above atmospheric pressure",
+              "To prevent the diaphragm from relaxing during expiration",
+              "To reduce the number of airway generations in the lungs"
+            ],
+            "correct": 0,
+            "rationale": "Keeping moving after exercise maintains the skeletal muscle pump's compression of veins, avoiding blood pooling in the lower extremities."
+          },
+          {
+            "id": "cs-1.4-02-p3-q2",
+            "q": "How does periodic muscle squeezing during prolonged sitting benefit the circulatory system?",
+            "opts": [
+              "It compresses veins so one-way valves direct blood back toward the heart",
+              "It increases alveolar oxygen partial pressure to 120 mmHg",
+              "It permanently dilates the internal intercostals",
+              "It stops carbon dioxide from entering the alveoli"
+            ],
+            "correct": 0,
+            "rationale": "Squeezing muscles compresses surrounding veins and works with one-way venous valves to facilitate blood return to the heart."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.4-03",
+    "title": "Case Study 3: Diaphragm and Rib Cage Mechanics, Breathing Muscles, and Respiratory Training",
+    "type": "case_study",
+    "summary": "Differentiate quiet vs. heavy breathing mechanics, inspiratory and expiratory musculature, and when specific respiratory muscle training is warranted.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>Two clients present to a sports performance and rehabilitation clinic: Client A is a healthy 21-year-old collegiate swimmer performing regular endurance pool sessions and resistance training (including trunk stabilization and the Valsalva maneuver); Client B is a 58-year-old recreational lifter recovering from abdominal surgery and 3 weeks of prolonged bed rest with compromised breathing patterns.</p><ul><li><strong>Shared Mechanism:</strong> Lungs do not actively expand or recoil themselves; they are acted upon by the diaphragm and rib cage.</li><li><strong>Clinical Question:</strong> Which client requires specific respiratory muscle training?</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.4-03-p1-q1",
+            "q": "Which statement accurately describes how the lungs expand and recoil during breathing?",
+            "opts": [
+              "The lungs do not actively expand or recoil themselves; they are acted upon by the diaphragm and rib cage",
+              "Smooth muscle inside the alveoli actively contracts to pull air inward",
+              "The trachea pumps air downward through peristalsis",
+              "The lungs actively push the sternum forward without muscular help"
+            ],
+            "correct": 0,
+            "rationale": "The lungs do not actively expand and recoil themselves; instead, they are acted upon by movement of the diaphragm and elevation/depression of the ribs."
+          },
+          {
+            "id": "cs-1.4-03-p1-q2",
+            "q": "Which muscle accomplishes almost all normal, quiet breathing by creating a negative-pressure vacuum during inspiration and relaxing for elastic recoil during expiration?",
+            "opts": [
+              "Diaphragm",
+              "Rectus abdominis",
+              "Internal intercostals",
+              "Sternocleidomastoid"
+            ],
+            "correct": 0,
+            "rationale": "Normal, quiet breathing is accomplished almost entirely by movement of the diaphragm, which contracts to create a negative pressure (vacuum) and relaxes for passive elastic recoil."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>During heavy breathing, passive elastic recoil of the lungs, chest wall, and abdominal structures is not powerful enough, so the abdominal muscles (rectus abdominis, external and internal obliques, transversus abdominis) and internal intercostals contract to depress the chest and push the abdomen upward against the diaphragm. Meanwhile, elevating the downward-slanted ribs projects them forward and moves the sternum away from the spine via the muscles of inspiration: external intercostals, sternocleidomastoids, anterior serrati, and scaleni.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-03-p2-q1",
+            "q": "Which group consists entirely of muscles of inspiration that elevate the rib cage?",
+            "opts": [
+              "External intercostals, sternocleidomastoids, anterior serrati, and scaleni",
+              "Internal intercostals, rectus abdominis, external obliques, and transversus abdominis",
+              "Diaphragm, internal obliques, rectus abdominis, and scaleni",
+              "Anterior serrati, internal intercostals, and transversus abdominis"
+            ],
+            "correct": 0,
+            "rationale": "The muscles of inspiration that elevate the rib cage are the external intercostals, sternocleidomastoids, anterior serrati, and scaleni."
+          },
+          {
+            "id": "cs-1.4-03-p2-q2",
+            "q": "How does elevating the rib cage increase chest cavity volume during inspiration?",
+            "opts": [
+              "Because resting ribs slant downward, elevating them projects them forward and moves the sternum away from the spine",
+              "Elevating the ribs pulls the sternum backward toward the spine",
+              "Elevating the ribs flattens the chest cavity from front to back",
+              "Elevating the ribs pushes the abdomen upward against the diaphragm"
+            ],
+            "correct": 0,
+            "rationale": "Because the ribs slant downward at rest, elevating the rib cage projects the ribs nearly directly forward so the sternum moves forward away from the spine, increasing back-to-front diameter."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> For Client A (healthy swimmer), continue regular endurance and resistance exercise—no specific respiratory muscle training is needed, because repetitive breathing contractions plus diaphragm/abdominal stabilization and the Valsalva maneuver maintain respiratory muscle function and help preserve pulmonary function with aging. For Client B (post-surgery and prolonged bed rest with compromised breathing patterns), prescribe targeted respiratory muscle training until normal breathing mechanics are restored.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-03-p3-q1",
+            "q": "Under which specific circumstances is it generally necessary to specifically train the muscles of respiration?",
+            "opts": [
+              "Following surgery or during prolonged bed rest when normal breathing patterns are compromised",
+              "For all healthy collegiate endurance and resistance athletes",
+              "Only when resting ventilation uses 3% to 5% of total energy expenditure",
+              "Whenever quiet breathing relies on the diaphragm"
+            ],
+            "correct": 0,
+            "rationale": "Regular exercise maintains respiratory muscle function, so specific respiratory muscle training is generally unnecessary except following surgery or during prolonged bed rest when normal breathing patterns are compromised."
+          },
+          {
+            "id": "cs-1.4-03-p3-q2",
+            "q": "How does resistance exercise contribute to respiratory muscle training adaptations?",
+            "opts": [
+              "It taxes the diaphragm and abdominal muscles for trunk stabilization and increasing intra-abdominal pressure (Valsalva maneuver)",
+              "It eliminates the need for external intercostals during inspiration",
+              "It replaces alveolar gas diffusion with anaerobic glycolysis",
+              "It prevents elastic recoil of the lungs during expiration"
+            ],
+            "correct": 0,
+            "rationale": "Resistance exercise taxes the diaphragm and abdominal muscles due to their use for stabilization and increasing intra-abdominal pressure (Valsalva maneuver) during exertion."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.4-04",
+    "title": "Case Study 4: Pleural & Alveolar Pressures, Ventilatory Cost, and Alveolar Diffusion in Heavy Exercise",
+    "type": "case_study",
+    "summary": "Analyze pleural and alveolar pressure gradients, elevated ventilatory energy cost with airway resistance, and partial-pressure gas diffusion in a soccer midfielder.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old collegiate soccer midfielder experiences wheezing and disproportionate breathing fatigue late in high-intensity matches. Normally, pulmonary ventilation requires only 3% to 5% of total body energy expenditure at rest, rising to as much as 8% to 15% during very heavy exercise—especially when airway resistance is elevated, as in exercise-induced asthma.</p><ul><li><strong>Resting Ventilatory Energy Cost:</strong> 3%–5% of total body energy expenditure.</li><li><strong>Heavy Exercise / Increased Airway Resistance Cost:</strong> Up to 8%–15% of total body energy expenditure.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.4-04-p1-q1",
+            "q": "What percentage of total body energy expenditure is required for normal pulmonary ventilation at rest versus during very heavy exercise?",
+            "opts": [
+              "3% to 5% at rest; up to 8% to 15% during very heavy exercise",
+              "8% to 15% at rest; up to 30% to 40% during very heavy exercise",
+              "1% to 2% at rest; up to 3% to 5% during very heavy exercise",
+              "20% to 25% at rest; up to 50% during very heavy exercise"
+            ],
+            "correct": 0,
+            "rationale": "During normal respiration at rest, 3% to 5% of total energy expended is required for pulmonary ventilation, increasing to as much as 8% to 15% during very heavy exercise, especially with increased airway resistance."
+          },
+          {
+            "id": "cs-1.4-04-p1-q2",
+            "q": "What precaution is often recommended when an athlete shows signs of increased airway resistance such as exercise-induced asthma?",
+            "opts": [
+              "Physician evaluation of the athlete, depending on the potential level of impairment",
+              "Immediate cessation of all physical activity permanently",
+              "Breath-holding sprints to force alveolar pressure below zero",
+              "Eliminating warm-up so ventilation remains at resting levels"
+            ],
+            "correct": 0,
+            "rationale": "Precautions, including physician evaluation of the athlete, are often recommended for conditions like exercise-induced asthma depending on the potential level of impairment."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Airflow depends on pressure gradients. Pleural pressure—in the narrow space between the lung pleura and chest wall pleura—is normally slightly negative and becomes more negative as chest expansion pulls on the elastic lung during inspiration. Alveolar pressure equals atmospheric pressure throughout the respiratory tree when the glottis is open with no airflow; it must fall slightly below atmospheric pressure for inspiration and rise above atmospheric pressure for expiration. Once air reaches the alveoli, resting alveolar oxygen partial pressure is ~60 mmHg greater than in pulmonary capillary blood, driving instantaneous diffusion from high to low concentration.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-04-p2-q1",
+            "q": "How must alveolar pressure change relative to atmospheric pressure to cause inward airflow during inspiration?",
+            "opts": [
+              "Alveolar pressure must fall slightly below atmospheric pressure",
+              "Alveolar pressure must rise above atmospheric pressure",
+              "Alveolar pressure must remain exactly equal to atmospheric pressure with the glottis closed",
+              "Pleural pressure must become strongly positive"
+            ],
+            "correct": 0,
+            "rationale": "To cause inward flow of air during inspiration, alveolar pressure must fall to a value slightly below atmospheric pressure; during expiration, it rises above atmospheric pressure."
+          },
+          {
+            "id": "cs-1.4-04-p2-q2",
+            "q": "At rest, approximately how much greater is the partial pressure of oxygen in the alveoli than in the pulmonary capillaries?",
+            "opts": [
+              "About 60 mmHg greater",
+              "About 5 mmHg greater",
+              "About 15 mmHg greater",
+              "About 150 mmHg greater"
+            ],
+            "correct": 0,
+            "rationale": "At rest, the partial pressure of oxygen in the alveoli is about 60 mmHg greater than in the pulmonary capillaries, driving rapid oxygen diffusion into the blood."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Refer the midfielder for physician evaluation for suspected exercise-induced asthma to manage airway resistance and prevent ventilatory energy cost from spiking excessively within the 8%–15% heavy-exercise range. Once medically managed, combine structured aerobic conditioning with integrated musculoskeletal, neuromuscular, cardiovascular, and respiratory monitoring to support rapid alveolar gas diffusion and match endurance.</p>",
+        "formative": [
+          {
+            "id": "cs-1.4-04-p3-q1",
+            "q": "What provides the energy for oxygen and carbon dioxide diffusion across the alveolar capillary membrane?",
+            "opts": [
+              "The kinetic motion of the gas molecules themselves",
+              "Active ATP hydrolysis by myosin ATPase inside the alveoli",
+              "Contraction of the internal intercostals",
+              "One-way valves inside the pulmonary capillaries"
+            ],
+            "correct": 0,
+            "rationale": "Diffusion is the random motion of molecules moving in opposite directions across the alveolar capillary membrane, with energy provided by the kinetic motion of the molecules themselves."
+          },
+          {
+            "id": "cs-1.4-04-p3-q2",
+            "q": "Which two factors determine the rates of net diffusion of oxygen and carbon dioxide across the alveolar capillary membrane?",
+            "opts": [
+              "Gas concentrations in the capillaries and alveoli and the partial pressure of each gas",
+              "The number of nuclei in skeletal muscle fibers and tendon stiffness",
+              "The thickness of the nasal septum and the length of the sternum",
+              "Only the frequency of abdominal muscle contraction"
+            ],
+            "correct": 0,
+            "rationale": "Net diffusion moves from high to low concentration at rates governed by the gas concentrations in the capillaries and alveoli and the partial pressure of each gas."
+          }
+        ]
+      }
+    }
+  }
+]

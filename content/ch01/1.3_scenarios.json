@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-1.3-bottleneck-01",
+    "title": "Autonomic Heart Rate Control, Vascular Return, and Blood Gas Transport in a Collegiate Midfielder",
+    "type": "branched",
+    "summary": "Manage cardiac conduction pacing, arteriolar–capillary–venous dynamics, and hemoglobin acid–base buffering across a 4-phase conditioning progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old female collegiate soccer midfielder presents for preseason cardiovascular conditioning evaluation. She reports lower-leg heaviness and mild lightheadedness when forced to stand motionless immediately after repeated high-intensity sprints, alongside heavy breathing late in matches. Baseline testing assesses resting heart rate, ECG conduction intervals, vascular return symptoms, and repeated-sprint recovery.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Resting Heart Rate</td><td>58 beats/min (mild bradycardia)</td><td>Normal range: 60–100 beats/min</td></tr><tr><td>Resting ECG Tracing</td><td>Normal P-wave, QRS complex, T-wave</td><td>Intact SA node &rarr; AV node &rarr; Purkinje sequence</td></tr><tr><td>Post-Sprint Standing Recovery</td><td>Leg heaviness when standing motionless</td><td>Active venous return via one-way leg valves</td></tr><tr><td>Repeated High-Intensity Tolerance</td><td>Early fatigue during consecutive bouts</td><td>Balanced O<sub>2</sub> delivery &amp; H<sup>+</sup>/CO<sub>2</sub> clearance</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old female collegiate soccer midfielder presents for preseason cardiovascular conditioning evaluation. She reports lower-leg heaviness and mild lightheadedness when forced to stand motionless immediately after repeated high-intensity sprints, alongside heavy breathing late in matches. Baseline testing assesses resting heart rate, ECG conduction intervals, vascular return symptoms, and repeated-sprint recovery.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Resting Heart Rate</td><td>58 beats/min (mild bradycardia)</td><td>Normal range: 60–100 beats/min</td></tr><tr><td>Resting ECG Tracing</td><td>Normal P-wave, QRS complex, T-wave</td><td>Intact SA node &rarr; AV node &rarr; Purkinje sequence</td></tr><tr><td>Post-Sprint Standing Recovery</td><td>Leg heaviness when standing motionless</td><td>Active venous return via one-way leg valves</td></tr><tr><td>Repeated High-Intensity Tolerance</td><td>Early fatigue during consecutive bouts</td><td>Balanced O<sub>2</sub> delivery &amp; H<sup>+</sup>/CO<sub>2</sub> clearance</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Cardiovascular & Vascular Conditioning Design",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must structure the opening 4-week conditioning block. Remember that arterioles constrict or dilate to regulate capillary exchange, thin-walled muscular veins act as a low-pressure blood reservoir aided by one-way leg valves, and the medulla modulates SA node depolarization via sympathetic and parasympathetic nerves. Select your Phase 1 protocol:</p>",
+        "choices": [
+          {
+            "label": "Option A: Restrict training to low-intensity supine stretching and stationary upper-body drills, avoiding all running intervals for 4 weeks.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Prescribe progressive aerobic and interval running with mandatory active walking cool-downs between high-output bouts.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Assign maximal all-out sprints followed immediately by motionless standing rest periods to test autonomic heart rate recovery.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Post-sprint lower-leg heaviness resolved; heart rate transitions between sympathetic acceleration and parasympathetic recovery stabilized cleanly.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Walking between and after hard runs keeps my legs feeling light, and I recover my breath much faster.\" Active cool-downs supported venous return through the one-way valves in her leg veins while dilated arterioles maintained capillary exchange of oxygen, nutrients, and metabolic by-products.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Resting bradycardia remained 58 beats/min, but match-pace arteriolar dilation and repeated-bout tolerance failed to progress.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"I feel fine during light drills, but as soon as I sprint in scrimmage my legs feel heavy again.\" Avoiding running intervals under-challenged her peripheral circulation, arteriolar flow regulation, and high-output left ventricular pumping demand.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Severe lower-leg venous pooling and post-sprint lightheadedness persisted alongside erratic tachycardia (>100 beats/min) during standing rest.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Standing still right after a sprint makes my legs throb and my head spin.\" Because venous pressure is very low and veins have thin, muscular walls that act as a blood reservoir, abrupt motionless standing allowed blood to pool in the lower extremities rather than returning efficiently to the right atrium.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Complication & Metabolic Acid–Base Stress",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, tournament play intensifies with two matches per week. During late-match repeated sprints, the midfielder struggles with heavy fatigue as metabolic carbon dioxide and hydrogen ion production surge. How do you adjust her conditioning and recovery intervals?</p>",
+        "choices": [
+          {
+            "label": "Option A: Eliminate recovery intervals between sprints and require motionless standing on the sideline to force adaptation.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Use structured work-to-rest intervals with active low-intensity movement to support hemoglobin O2 delivery, H+ buffering, and carbonic anhydrase CO2 removal.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Remove her from all conditioning and match minutes for 3 weeks to eliminate all metabolic stress.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Late-bout fatigue dropped markedly; oxygen transport, hydrogen ion buffering, and carbon dioxide clearance remained balanced.",
+        "body": "<p>Structured active recovery intervals allowed red blood cell hemoglobin to sustain oxygen delivery and act as an acid–base buffer for hydrogen ions, while abundant red blood cell carbonic anhydrase catalyzed the reaction between carbon dioxide and water to clear CO<sub>2</sub> via the lungs.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Acute fatigue disappeared, but match-specific cardiovascular readiness and pulmonary/peripheral pump tolerance declined.",
+        "body": "<p>Complete removal from conditioning prevented acute acid–base stress, yet left her unprepared for the sustained sympathetic chronotropic drive and high capillary exchange rates demanded in tournament play.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Marked exhaustion, sustained tachycardia, and renewed venous pooling impaired cellular metabolism and match performance.",
+        "body": "<p>Without adequate active recovery, carbon dioxide and hydrogen ion accumulation overwhelmed cellular reaction rates while abrupt standing prevented smooth venous return through her leg vein valves.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-tournament screening, her resting ECG shows normal P-wave, QRS complex, and T-wave morphology, resting heart rate is 56–60 beats/min, passive AV (tricuspid and mitral) and semilunar (aortic and pulmonary) valve function is normal, and post-sprint venous return is symptom-free during active recovery. Select your clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Issue modified clearance limiting her to 20 minutes per match despite normal ECG conduction and resolved venous symptoms.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear her for unlimited high-intensity sprints with mandatory motionless standing recovery after every drill.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full match clearance with continued active cool-downs and structured interval pacing to support cardiovascular transport and buffering.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Tournament Competition",
+        "body": "<p>The midfielder demonstrates coordinated SA-to-Purkinje electrical conduction, responsive autonomic heart rate regulation, efficient arteriolar–capillary–venous circulation, and robust red blood cell gas transport and buffering.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Cardiac Conduction &amp; Valves</td><td>Normal ECG &amp; unidirectional flow</td><td>SA node pacing (60–80/min), AV delay, &amp; passive pressure-gradient valves</td></tr><tr><td>Vascular Regulation</td><td>Symptom-free venous return</td><td>Arteriolar dilation/constriction &amp; one-way leg vein valves</td></tr><tr><td>Blood Gas &amp; Buffering</td><td>Sustained late-match output</td><td>Hemoglobin O<sub>2</sub>/H<sup>+</sup> buffering &amp; carbonic anhydrase CO<sub>2</sub> removal</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Minute Restrictions",
+        "body": "<p>The athlete is restricted to partial match minutes, limiting competitive readiness due to earlier under-loading or overly conservative clearance despite intact cardiac conduction.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Cardiac Conduction &amp; Valves</td><td>Normal resting ECG</td><td>Intact SA/AV node &amp; passive valve mechanics</td></tr><tr><td>Vascular Regulation</td><td>Adequate at low volume</td><td>Protected by reduced match minutes</td></tr><tr><td>Blood Gas &amp; Buffering</td><td>Limited high-output capacity</td><td>Reduced exposure to sustained metabolic demand</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Full Competition",
+        "body": "<p>Repeated motionless standing after maximal sprints and unbuffered metabolic stress caused recurrent venous pooling and excessive cardiovascular strain, requiring a competitive hold.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Cardiac Conduction &amp; Valves</td><td>Sustained post-drill tachycardia</td><td>Prolonged sympathetic chronotropic drive</td></tr><tr><td>Vascular Regulation</td><td>Recurrent lower-leg pooling</td><td>Low venous pressure &amp; reservoir dilation during motionless rest</td></tr><tr><td>Blood Gas &amp; Buffering</td><td>Early acid–base fatigue</td><td>Overwhelmed hemoglobin H<sup>+</sup> buffering &amp; CO<sub>2</sub> clearance</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the cardiovascular, vascular, and hematological mechanisms behind your decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how arteriolar regulation, low-pressure muscular veins with one-way leg valves, and red blood cell hemoglobin and carbonic anhydrase drove the outcomes of your Phase 1 and Phase 2 choices."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the athlete's readiness either stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (resting heart rate, ECG waveforms, post-sprint standing recovery, and repeated-bout tolerance)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this mesocycle during a congested 2-week tournament schedule, how would you structure active recovery intervals and intensity to protect venous return, autonomic balance, and CO2 removal?"
+          }
+        ]
+      }
+    }
+  }
+]

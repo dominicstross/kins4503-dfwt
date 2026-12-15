@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-1.4-bottleneck-01",
+    "title": "Ventilatory Mechanics, Airway Resistance, and the Skeletal Muscle Pump in a Collegiate Soccer Midfielder",
+    "type": "branched",
+    "summary": "Navigate nasal airway conditioning, diaphragm and rib cage mechanics, ventilatory energy cost with suspected exercise-induced asthma, and skeletal muscle pump venous return across a 4-phase progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate soccer midfielder is returning to full preseason conditioning after 2 weeks of reduced activity following a minor illness and ankle rest. During early-morning outdoor sessions, she reports throat dryness from continuous mouth breathing, heavy breathing fatigue during repeated high-intensity runs, and lightheadedness whenever she stops abruptly at the endline after maximal sprints. Baseline screening evaluates her airway conditioning, ventilatory mechanics, and post-sprint circulatory recovery.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Resting Ventilatory Energy Cost</td><td>4% of total body energy expenditure</td><td>3%–5% at rest</td></tr><tr><td>Heavy-Exercise Breathing Effort</td><td>Labored wheezing &amp; elevated effort</td><td>8%–15% max; evaluate airway resistance</td></tr><tr><td>Warm-Up Breathing Pattern</td><td>100% mouth breathing in cold air</td><td>Nasal warming, humidifying, &amp; purifying</td></tr><tr><td>Post-Sprint Cool-Down</td><td>Abrupt stop; lower-leg heaviness</td><td>Active movement for skeletal muscle pump</td></tr><tr><td>Alveolar O<sub>2</sub> Partial Pressure Gradient (Rest)</td><td>~60 mmHg greater than pulmonary capillaries</td><td>Instantaneous alveolar-capillary diffusion</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate soccer midfielder is returning to full preseason conditioning after 2 weeks of reduced activity following a minor illness and ankle rest. During early-morning outdoor sessions, she reports throat dryness from continuous mouth breathing, heavy breathing fatigue during repeated high-intensity runs, and lightheadedness whenever she stops abruptly at the endline after maximal sprints. Baseline screening evaluates her airway conditioning, ventilatory mechanics, and post-sprint circulatory recovery.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Resting Ventilatory Energy Cost</td><td>4% of total body energy expenditure</td><td>3%–5% at rest</td></tr><tr><td>Heavy-Exercise Breathing Effort</td><td>Labored wheezing &amp; elevated effort</td><td>8%–15% max; evaluate airway resistance</td></tr><tr><td>Warm-Up Breathing Pattern</td><td>100% mouth breathing in cold air</td><td>Nasal warming, humidifying, &amp; purifying</td></tr><tr><td>Post-Sprint Cool-Down</td><td>Abrupt stop; lower-leg heaviness</td><td>Active movement for skeletal muscle pump</td></tr><tr><td>Alveolar O<sub>2</sub> Partial Pressure Gradient (Rest)</td><td>~60 mmHg greater than pulmonary capillaries</td><td>Instantaneous alveolar-capillary diffusion</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Respiratory & Circulatory Conditioning Protocol",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You are designing the first 4 weeks of her return-to-conditioning block. Remember that the nasal cavities warm, humidify, and purify air before it travels through approximately 23 airway generations to the alveoli, regular endurance and resistance exercise maintains respiratory muscle function without specialized breathing-only devices, and contracting skeletal muscles compress veins with one-way valves to return blood to the heart. Select your Phase 1 protocol:</p>",
+        "choices": [
+          {
+            "label": "Option A: Replace all field conditioning and resistance work with isolated respiratory muscle training devices while keeping abrupt endline stops after short drills.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Coach nasal breathing during easy warm-ups, use progressive endurance and resistance exercise (trunk stabilization) to maintain inspiratory/expiratory muscles, and mandate active walking cool-downs.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Prescribe immediate maximal cold-air sprint intervals with forced mouth breathing and motionless standing rest between every repetition.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Cold-air throat irritation resolved via nasal conditioning; post-sprint lightheadedness disappeared with active walking cool-downs.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My lungs don't burn during warm-ups anymore, and walking between sprints keeps my legs from feeling heavy.\" Regular endurance and resistance training taxed her diaphragm, abdominal muscles, and rib-cage muscles naturally while the skeletal muscle pump compressed leg veins to return blood past one-way valves to the heart.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Field aerobic fitness lagged; lower-extremity blood pooling persisted after abrupt drill stops.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"I spent weeks on breathing gadgets, but my legs still feel heavy when we stop after sprints.\" Because she was not recovering from surgery or prolonged bed rest with compromised breathing patterns, specific respiratory muscle training was unnecessary, and halting movement abruptly deprived her venous system of the skeletal muscle pump.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Severe lower-airway irritation and marked post-sprint dizziness from lower-extremity blood pooling.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My throat is raw from the cold air and I nearly blacked out standing still after the last sprint.\" Bypassing the nasal cavities delivered unconditioned air across the trachea, bronchi, and bronchioles, while standing motionless halted skeletal muscle pump venous return.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Complication & Airway Resistance",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, match-intensity scrimmages begin. During very heavy exercise bouts, the midfielder exhibits audible wheezing and disproportionate breathing fatigue—consistent with increased airway resistance such as exercise-induced asthma, which can push pulmonary ventilation energy cost up to 8%–15% of total body energy expenditure (versus 3%–5% at rest). She also faces a 6-hour team bus trip to an away tournament. How do you intervene?</p>",
+        "choices": [
+          {
+            "label": "Option A: Ignore the wheezing, double high-intensity sprint volume to 'toughen' her airways, and instruct her to sit completely still on the 6-hour bus ride to save energy.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Refer her for physician evaluation regarding suspected exercise-induced asthma, adjust conditioning intensity pending medical guidance, and instruct her to periodically squeeze leg muscles during the bus trip.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Pull her from all team conditioning indefinitely without seeking physician evaluation, and tell her to avoid any muscle contractions while seated.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Physician evaluation addressed airway resistance safely, stabilizing heavy-exercise ventilatory cost; periodic seated muscle squeezing prevented travel leg pooling.",
+        "body": "<p>Obtaining physician evaluation for suspected exercise-induced asthma followed textbook precautions based on potential impairment, protecting alveolar pressure gradient mechanics and keeping ventilatory energy expenditure controlled. Periodic muscle squeezing during prolonged sitting activated the skeletal muscle pump to facilitate venous return.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Airway symptoms remained unassessed medically while conditioning fitness and seated venous return declined.",
+        "body": "<p>Without physician evaluation, the underlying airway resistance remained unmanaged, and avoiding all conditioning and seated muscle contractions reduced both respiratory muscle conditioning and skeletal muscle pump activity during travel.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Severe dyspnea and ventilatory fatigue at 8%–15% energy cost; marked lower-leg pooling after the 6-hour bus ride.",
+        "body": "<p>Pushing through unaddressed airway resistance forced her inspiratory muscles (external intercostals, sternocleidomastoids, anterior serrati, scaleni) and expiratory muscles (rectus abdominis, external/internal obliques, transversus abdominis, internal intercostals) into excessive work, while prolonged motionless sitting impaired venous return.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-conference clearance, the athlete's physician has cleared her medically managed airway plan. Her resting alveolar O<sub>2</sub> partial pressure gradient (~60 mmHg) supports instantaneous diffusion, pleural and alveolar pressure swings drive smooth inspiration and expiration, and she demonstrates consistent active cool-downs. Select your final clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Restrict her to light non-running drills only for the rest of the season despite medical clearance and restored ventilatory tolerance.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear her for full 90-minute match play while discontinuing her physician-prescribed airway precautions and banning active cool-downs.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full match clearance integrating nasal warm-up breathing, physician-guided airway management, regular endurance/resistance training, and active cool-downs.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Match Competition",
+        "body": "<p>The midfielder demonstrates controlled ventilatory energy cost, efficient diaphragm and rib-cage mechanics, rapid alveolar gas exchange, and reliable skeletal muscle pump recovery.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Upper-Airway Conditioning</td><td>No cold-air irritation</td><td>Nasal cavities warm, humidify, &amp; purify air across 23 generations</td></tr><tr><td>Ventilatory Mechanics &amp; Cost</td><td>Controlled heavy-exercise breathing</td><td>Physician-managed airway resistance; intact pleural/alveolar pressure gradients</td></tr><tr><td>Venous Return &amp; Recovery</td><td>Zero post-sprint pooling</td><td>Skeletal muscle pump + one-way venous valves via active cool-down</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Match Minutes Restriction",
+        "body": "<p>The athlete is limited to brief substitute appearances due to earlier conservative training reductions or delayed medical evaluation, costing valuable preseason match fitness.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Upper-Airway Conditioning</td><td>Adequate at low intensity</td><td>Limited exposure to high-ventilation match demands</td></tr><tr><td>Ventilatory Mechanics &amp; Cost</td><td>Sub-optimal match endurance</td><td>Reduced repetitive endurance/resistance respiratory muscle stimulus</td></tr><tr><td>Venous Return &amp; Recovery</td><td>Stable in light drills</td><td>Protected by low sprint volume</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Disregarding airway resistance precautions and active cool-down recovery triggered recurrent bronchospasm, excessive ventilatory energy cost, and post-sprint dizziness, requiring a medical hold.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Upper-Airway Conditioning</td><td>Persistent airway irritation</td><td>Unconditioned mouth breathing in cold air</td></tr><tr><td>Ventilatory Mechanics &amp; Cost</td><td>Spiked work of breathing (8%–15%+)</td><td>Unmanaged airway resistance without physician precautions</td></tr><tr><td>Venous Return &amp; Recovery</td><td>Recurrent lower-limb blood pooling</td><td>Abrupt stops &amp; motionless sitting bypassing skeletal muscle pump</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the respiratory and circulatory mechanisms behind your clinical and programming decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how pleural and alveolar pressure gradients, the 3%–5% vs. 8%–15% ventilatory energy cost shift with airway resistance, and the skeletal muscle pump's interaction with one-way venous valves drove your Phase 1 and Phase 2 outcomes."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the midfielder's readiness either stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (warm-up breathing pattern, heavy-exercise breathing effort, and post-sprint cool-down)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to manage this athlete during a compressed 2-week tournament schedule with multiple long bus trips, what exact warm-up breathing, physician-coordinated airway precaution, and seated skeletal muscle pump strategies would you prescribe?"
+          }
+        ]
+      }
+    }
+  }
+]

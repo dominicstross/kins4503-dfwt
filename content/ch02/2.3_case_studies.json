@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-2.3-01",
+    "title": "Case Study 1: Positive Work, Negative Work, Power, and Rotational Torque in Barbell Training",
+    "type": "case_study",
+    "summary": "Calculate linear positive and negative mechanical work and power for a 100 kg barbell set and distinguish rotational torque from work.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old collegiate volleyball player is performing a 10-repetition set with a 100 kg barbell, lifting the bar vertically 2 m per repetition in a total set time of 40 s. Her coach wants to quantify both the upward lifting phase and the controlled downward lowering phase in SI units.</p><ul><li><strong>Barbell Mass &amp; Displacement:</strong> 100 kg lifted 2 m upward (cos 0&deg; = 1) at an upward acceleration of 2 m/s<sup>2</sup>; local gravity approximated at 9.8 m/s<sup>2</sup>.</li><li><strong>Controlled Descent:</strong> Lowered 2 m downward over 10 repetitions in 40 s at a controlled downward acceleration of 2 m/s<sup>2</sup>.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.3-01-p1-q1",
+            "q": "Which SI units are required to express force, work, and power in these biomechanical calculations?",
+            "opts": [
+              "Newtons (N) for force, joules (J) for work, and watts (W) for power",
+              "Pounds (lb) for force, calories (cal) for work, and radians (rad) for power",
+              "Kilograms (kg) for force, meters (m) for work, and newtons (N) for power",
+              "Degrees (&deg;) for force, watts (W) for work, and joules (J) for power"
+            ],
+            "correct": 0,
+            "rationale": "In the International System of Units (SI), force is measured in newtons (N), distance in meters (m), work in joules (J or N&middot;m), time in seconds (s), and power in watts (W or J/s)."
+          },
+          {
+            "id": "cs-2.3-01-p1-q2",
+            "q": "What force is required simply to counter the gravitational weight of the 100 kg barbell (using g = 9.8 m/s^2)?",
+            "opts": [
+              "980 N",
+              "200 N",
+              "1,180 N",
+              "100 N"
+            ],
+            "correct": 0,
+            "rationale": "Multiplying the 100 kg bar mass by 9.8 m/s^2 (with cos 0&deg; = 1) gives a gravitational weight of 980 N."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>To accelerate the 100 kg bar upward at 2 m/s<sup>2</sup>, an additional 200 N is needed above the 980 N weight, totaling 1,180 N. Across 10 reps of 2 m, positive work is 23,600 J and positive average power over 40 s is 590 W. During the controlled descent, removing 200 N (exerting 780 N upward) yields a downward acceleration of 2 m/s<sup>2</sup>, producing &minus;15,600 J of negative work and &minus;390 W of negative power—meaning gravity uses the bar's potential energy to perform work on the athlete's eccentric muscles.</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-01-p2-q1",
+            "q": "What are the calculated positive work and average positive power for lifting the 100 kg barbell 2 m for 10 repetitions in 40 s?",
+            "opts": [
+              "23,600 J of work and 590 W of power",
+              "15,600 J of work and 390 W of power",
+              "1,180 J of work and 29.5 W of power",
+              "19,600 J of work and 490 W of power"
+            ],
+            "correct": 0,
+            "rationale": "Total upward force (980 N + 200 N = 1,180 N) multiplied by 2 m and 10 reps equals 23,600 J; dividing 23,600 J by 40 s equals 590 W."
+          },
+          {
+            "id": "cs-2.3-01-p2-q2",
+            "q": "What does 'negative work' (&minus;15,600 J) mean physically during the controlled lowering of the barbell?",
+            "opts": [
+              "Work is performed on the muscle by the descending load's potential energy during eccentric action",
+              "The athlete creates literal negative energy that destroys muscle glycogen",
+              "The barbell accelerates downward at 9.8 m/s^2 in free fall",
+              "No muscular force is exerted during the lowering phase"
+            ],
+            "correct": 0,
+            "rationale": "Negative work occurs when upward muscle force opposes downward displacement; physically, the load's gravitational potential energy performs work on the athlete's eccentrically acting muscles."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Integrate velocity-specific force profiling rather than relying solely on slow 1RM lifts, and track rotational joint work using <strong>Work = Torque &times; Angular Displacement</strong> (in radians, where 1 rad &approx; 57.3&deg;). Distinguish torque (N&middot;m, perpendicular moment arm reflecting rotational tendency) from work (J or N&middot;m, displacement along the force's line of action reflecting energy expended).</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-01-p3-q1",
+            "q": "Why must torque and work not be confused even though both can be expressed in newton-meters (N&middot;m)?",
+            "opts": [
+              "Torque uses the perpendicular moment arm to measure rotational tendency, whereas work uses displacement along the force's line of action to measure energy expended",
+              "Torque is measured in radians per second, whereas work is measured in kilograms",
+              "Torque applies only to linear barbell lifts, whereas work applies only to isometric holds",
+              "Work is a vector quantity, whereas torque is a scalar quantity"
+            ],
+            "correct": 0,
+            "rationale": "In torque, distance is the perpendicular moment arm from the joint axis to the line of action; in work, distance is the displacement along the line of action of the force."
+          },
+          {
+            "id": "cs-2.3-01-p3-q2",
+            "q": "Why does velocity-specific force profiling provide better insight into volleyball performance than a slow 1RM lift alone?",
+            "opts": [
+              "Because an athlete who generates high force at near-zero velocity may struggle to exert force at high sport-specific movement velocities",
+              "Because 1RM tests cannot measure force in newtons",
+              "Because isometric tests always predict maximal power output",
+              "Because Newton's second law applies only to slow movements"
+            ],
+            "correct": 0,
+            "rationale": "Individual differences exist in the ability to exert force at different velocities, so static or low-speed 1RM tests may poorly predict high-velocity athletic performance."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.3-02",
+    "title": "Case Study 2: Strength vs. Power, Neural Adaptations, and Pennation Architecture",
+    "type": "case_study",
+    "summary": "Differentiate scientific strength from power, explain early neural training gains, and evaluate cross-sectional area and pennation angle.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>Two untrained 19-year-old male athletes—an American football offensive lineman and a competitive badminton player—begin a resistance training program. After 3 weeks, both show sharp strength gains despite no measurable increase in muscle cross-sectional area (CSA). Meanwhile, two teammates of equal biceps circumference (same CSA) differ in height and total muscle volume.</p><ul><li><strong>Football Lineman Demand:</strong> Pushing against a heavy opponent with high body inertia, slowing contraction speed.</li><li><strong>Badminton Player Demand:</strong> Swinging a lightweight racket with minimal inertial resistance at very high velocity.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.3-02-p1-q1",
+            "q": "What explains the sharp strength improvements in both athletes during the first 3 weeks of training without visible muscle growth?",
+            "opts": [
+              "Neural adaptations (recruitment and rate coding) as the brain learns to generate more force from existing contractile tissue",
+              "Immediate doubling of physiological cross-sectional area",
+              "Rapid conversion of muscle volume into bone mass",
+              "Decreased angle of pennation to 0&deg; in all muscles"
+            ],
+            "correct": 0,
+            "rationale": "Much of the strength improvement in the first few weeks of resistance training comes from neural adaptations (motor unit recruitment and rate coding) before slower muscle hypertrophy occurs."
+          },
+          {
+            "id": "cs-2.3-02-p1-q2",
+            "q": "If the taller and shorter teammates have the same biceps cross-sectional area and similar body fat percentage, how do their absolute biceps strengths compare?",
+            "opts": [
+              "Their absolute biceps strengths are about the same because force capability is proportional to cross-sectional area rather than muscle volume",
+              "The taller athlete is much stronger because longer muscles have greater total volume",
+              "The shorter athlete has double the absolute force per cm^2",
+              "Muscle force is unrelated to cross-sectional area"
+            ],
+            "correct": 0,
+            "rationale": "All else being equal, the force a muscle can exert is related to its cross-sectional area (16–100 N/cm^2) rather than its total volume."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Scientifically, strength is the capacity to exert force at any given velocity, and power is the mathematical product of force and velocity (Power = Force &times; Velocity). Thus, Olympic weightlifters produce far more mechanical power than powerlifters because they move heavy loads at much higher velocities. Internally, muscles with greater angles of pennation (up to ~15&deg; in most human muscles) pack more sarcomeres in parallel for high force, whereas lesser pennation aligns more sarcomeres in series for higher shortening velocity.</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-02-p2-q1",
+            "q": "Why do Olympic weightlifters produce substantially more mechanical power than powerlifters?",
+            "opts": [
+              "Olympic lifts accelerate heavy weights at much higher movement velocities, and power equals force multiplied by velocity",
+              "Powerlifters never exert high forces during the squat, bench press, or deadlift",
+              "Power is defined scientifically as maximal force at zero velocity",
+              "Olympic lifters have zero angle of pennation in all muscles"
+            ],
+            "correct": 0,
+            "rationale": "Power is the mathematical product of force and velocity; powerlifting involves high forces at low velocities, whereas Olympic weightlifting combines heavy loads with high movement velocities."
+          },
+          {
+            "id": "cs-2.3-02-p2-q2",
+            "q": "How does a greater angle of pennation affect muscle force and maximal shortening velocity for a given cross-sectional area?",
+            "opts": [
+              "It packs more sarcomeres in parallel to generate greater force, at the expense of a lower maximal shortening velocity",
+              "It aligns more sarcomeres in series to maximize shortening velocity while reducing force",
+              "It prevents sarcomeres from forming crossbridges during concentric actions",
+              "It is strictly fixed at birth and cannot be modified by training"
+            ],
+            "correct": 0,
+            "rationale": "Greater pennation packs more sarcomeres in parallel and fewer in series, increasing force capability while lowering maximal shortening velocity; angle of pennation is also modifiable through training."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Educate both athletes that early neural gains will transition to slower structural hypertrophy with adherence. Program low-velocity high-force resistance work for the lineman pushing against high inertia, and high-velocity force/power training for the badminton player accelerating a lightweight racket against minimal inertia.</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-02-p3-q1",
+            "q": "Why is high-velocity strength and power training prioritized for the badminton player compared with the football lineman?",
+            "opts": [
+              "Minimal inertial resistance of the racket and arm allows muscles to reach high velocity rapidly, making high-velocity force decisive",
+              "Badminton players do not use motor unit recruitment or rate coding",
+              "The lineman's muscles contract faster against a 300-lb opponent than a badminton swing",
+              "Low-velocity strength is impossible to train in the weight room"
+            ],
+            "correct": 0,
+            "rationale": "When inertial resistance is minimal (badminton racket), muscles rapidly reach high velocity, so exerting force and power at high velocity is critical; against high inertia (lineman), low-velocity strength is paramount."
+          },
+          {
+            "id": "cs-2.3-02-p3-q2",
+            "q": "By what three neural mechanisms does the central nervous system increase muscular force output?",
+            "opts": [
+              "Recruiting more motor units, recruiting larger motor units, and increasing motor unit firing rate (rate coding)",
+              "Decreasing motor unit recruitment, lowering firing rate, and lengthening sarcomeres",
+              "Eliminating fast-twitch units and increasing resting muscle volume",
+              "Converting concentric actions into passive elastic recoil"
+            ],
+            "correct": 0,
+            "rationale": "Muscle force is greater when more motor units are involved, larger motor units are recruited, or firing rate (rate coding) is faster."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.3-03",
+    "title": "Case Study 3: Force–Length, Joint Torque, Force–Velocity, and Muscle Actions in Jumping",
+    "type": "case_study",
+    "summary": "Apply sarcomere resting-length overlap, A.V. Hill's force-velocity curve, and eccentric torque mechanics to jumping and resistance lifts.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old collegiate basketball forward is undergoing biomechanical testing of her vertical jump and upper-body strength. Testing includes isokinetic concentric and eccentric knee/elbow torque across angular velocities up to 120&deg;/s, plus countermovement vertical jump trials with and without an upward arm swing.</p><ul><li><strong>Jump Observation:</strong> Adding a vigorous upward arm swing measurably increases jump height compared with hands-on-hips trials.</li><li><strong>Biceps Curl Observation:</strong> Near her 1RM sticking point, she leans her torso backward to keep the bar moving.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.3-03-p1-q1",
+            "q": "At which muscle length can skeletal muscle generate its greatest active contractile force?",
+            "opts": [
+              "At its normal resting length, where actin and myosin filaments achieve optimal overlap for maximal crossbridge sites",
+              "When maximally stretched far beyond resting length",
+              "When maximally shortened well below resting length",
+              "Only when the joint is locked in full extension"
+            ],
+            "correct": 0,
+            "rationale": "At resting length, actin and myosin filaments lie in optimal juxtaposition so the maximum number of potential crossbridge sites are available."
+          },
+          {
+            "id": "cs-2.3-03-p1-q2",
+            "q": "What happens to crossbridge sites when a muscle contracts too far below its resting length?",
+            "opts": [
+              "Actin filaments overlap centrally, reducing available crossbridge sites and decreasing force capability",
+              "Myosin heads detach permanently from their fibrous tails",
+              "Crossbridge sites double in number, maximizing force output",
+              "Sarcomeres lengthen to restore resting tension"
+            ],
+            "correct": 0,
+            "rationale": "When a muscle contracts too much below resting length, actin filaments overlap and reduce the number of crossbridge sites, lowering force generation capability."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>According to A.V. Hill's force–velocity relationship, concentric muscle force declines nonlinearly as shortening velocity rises, with the steepest drop over lower movement speeds. During a vertical jump, an upward arm swing exerts a downward inertial force at the shoulders, slowing upward body acceleration so the hip and knee extensors contract more slowly and generate higher forces for longer. Conversely, during isokinetic eccentric actions, maximal torque increases with angular velocity up to ~90&deg;/s (1.57 rad/s) before declining gradually—explaining why eccentric muscle actions produce the greatest force.</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-03-p2-q1",
+            "q": "How does a vigorous upward arm swing enhance force production by the hip and knee extensors during a vertical jump?",
+            "opts": [
+              "It exerts a downward force at the shoulders that slows body elevation, allowing hip and knee extensors to contract more slowly at a higher-force region of the force–velocity curve",
+              "It eliminates gravity acting on the torso during takeoff",
+              "It forces the hip extensors to contract faster, which increases concentric force",
+              "It shifts the knee joint into an isometric hold throughout takeoff"
+            ],
+            "correct": 0,
+            "rationale": "By exerting a downward force at the shoulders, the arm swing slows hip and knee extensor shortening velocity, enabling higher force generation for longer per A.V. Hill's force–velocity curve."
+          },
+          {
+            "id": "cs-2.3-03-p2-q2",
+            "q": "How does maximal torque change with joint angular velocity during eccentric muscle actions compared with concentric actions?",
+            "opts": [
+              "Eccentric torque increases as angular velocity rises up to ~90&deg;/s (1.57 rad/s) before declining gradually, whereas concentric torque declines as angular velocity rises",
+              "Both concentric and eccentric torque increase linearly forever with angular velocity",
+              "Concentric torque peaks at 90&deg;/s while eccentric torque drops to zero",
+              "Eccentric actions produce less force than concentric actions at all speeds"
+            ],
+            "correct": 0,
+            "rationale": "During isokinetic concentric exercise, torque declines as angular velocity increases; during eccentric exercise, maximal torque increases until about 90&deg;/s (1.57 rad/s) and then declines gradually."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Train across controlled eccentric lowering phases (where external resistance exceeds contractile force, keeping the weight from accelerating downward at 9.8 m/s<sup>2</sup>), concentric acceleration phases, and isometric trunk stabilization. Coach strict biceps curl form to isolate concentric elbow flexors rather than leaning back at the sticking point to recruit isometric/eccentric leverage.</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-03-p3-q1",
+            "q": "Why does leaning the torso back at a biceps curl 'sticking point' allow the lifter to keep moving the bar?",
+            "opts": [
+              "It allows the elbow flexors to exert greater force by operating isometrically or eccentrically while torso momentum assists the lift",
+              "It increases concentric shortening velocity, which raises concentric force",
+              "It eliminates the perpendicular moment arm of the barbell",
+              "It converts the biceps into a second-class lever"
+            ],
+            "correct": 0,
+            "rationale": "Because greatest muscle force is obtained during eccentric (and isometric vs. concentric) actions, leaning back lets the elbow flexors operate isometrically or eccentrically past the concentric sticking point."
+          },
+          {
+            "id": "cs-2.3-03-p3-q2",
+            "q": "During a straight-trunk sit-up, which type of muscle action do the abdominal muscles perform to maintain trunk rigidity while the hip flexors move the body?",
+            "opts": [
+              "Isometric muscle action",
+              "Concentric muscle action",
+              "Eccentric muscle action",
+              "Isokinetic muscle action"
+            ],
+            "correct": 0,
+            "rationale": "When the trunk is held straight during a sit-up, the abdominal muscles act isometrically (contractile force equals resistive force, constant length) to maintain trunk rigidity."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.3-04",
+    "title": "Case Study 4: Strength-to-Mass Ratio and Allometric Body Scaling in Weight-Class & Jumping Athletes",
+    "type": "case_study",
+    "summary": "Evaluate how body mass vs. force gains alter acceleration and apply allometric scaling (BW^2/3) to compare athletes across body sizes.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old collegiate sprinter/jumper completes an off-season hypertrophy block in which his body mass increases by 15% while his maximal force capability increases by 10%. Separately, two weight-class lifters—a 60 kg lifter and a 105 kg lifter—want an equitable way to compare their maximal barbell lifts.</p><ul><li><strong>Sprinter/Jumper Change:</strong> +15% body mass, +10% force capability.</li><li><strong>Weight-Class Comparison:</strong> Coaches note that the smaller 60 kg athlete lifts more per kilogram of body weight than the 105 kg athlete.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.3-04-p1-q1",
+            "q": "How did the sprinter/jumper's +15% body mass gain and +10% force gain affect his strength-to-mass ratio and ability to accelerate?",
+            "opts": [
+              "His strength-to-mass ratio decreased, reducing his ability to accelerate his body",
+              "His strength-to-mass ratio increased because any weight gain improves sprint speed",
+              "His acceleration remained unchanged because force and mass both increased",
+              "His cross-sectional area grew faster than his body volume"
+            ],
+            "correct": 0,
+            "rationale": "Because body mass increased by 15% while force capability increased by only 10%, the strength-to-mass ratio—and therefore the athlete's ability to accelerate his body—was reduced."
+          },
+          {
+            "id": "cs-2.3-04-p1-q2",
+            "q": "Why are smaller athletes normally stronger pound-for-pound than larger athletes of constant body proportions?",
+            "opts": [
+              "Muscle force scales with cross-sectional area (L^2), whereas body mass scales with volume (L^3)",
+              "Smaller athletes have larger pennation angles in every muscle",
+              "Larger athletes have lower myosin ATPase activity in Type I fibers",
+              "Body mass scales with L^2 while muscle force scales with L^3"
+            ],
+            "correct": 0,
+            "rationale": "Maximal contractile force is proportional to cross-sectional area (square of linear dimensions, L^2), whereas muscle and body mass scale with volume (cube of linear dimensions, L^3)."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>As linear body dimensions increase, body volume and mass (L<sup>3</sup>) increase more rapidly than muscle cross-sectional area and contractile strength (L<sup>2</sup>). Consequently, simply dividing load lifted by raw body weight is biased against larger athletes. To compare performances more equitably across weight classes, the classic allometric formula divides the load lifted by body weight raised to the two-thirds power (BW<sup>2/3</sup>), normalizing cross-sectional area against volume.</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-04-p2-q1",
+            "q": "Why is dividing the load lifted directly by raw body weight biased against larger athletes?",
+            "opts": [
+              "It ignores the expected geometric drop in strength-to-mass ratio as body size (volume, L^3) increases faster than cross-sectional area (L^2)",
+              "Larger athletes always lift less absolute weight than smaller athletes",
+              "Raw body weight only measures fat mass and excludes muscle",
+              "It favors heavyweight lifters over lightweight lifters"
+            ],
+            "correct": 0,
+            "rationale": "Dividing load by raw body weight is biased against larger athletes because it fails to account for the expected drop in strength-to-mass ratio as volume (L^3) outpaces cross-sectional area (L^2)."
+          },
+          {
+            "id": "cs-2.3-04-p2-q2",
+            "q": "In the classic allometric scaling formula, what denominator is used to compare loads lifted across weight classes?",
+            "opts": [
+              "Body weight raised to the two-thirds power (BW^(2/3))",
+              "Body weight squared (BW^2)",
+              "Body weight cubed (BW^3)",
+              "Height multiplied by body weight"
+            ],
+            "correct": 0,
+            "rationale": "The classic formula divides the load lifted by body weight to the two-thirds power (BW^(2/3)) to account for the relationship between cross-sectional area and volume."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> For the sprinter/jumper, shift programming from general mass gain toward maximizing neural drive and muscle force without unnecessary body mass increases, testing performance to identify the optimal strength-to-mass ratio. For the weight-class lifters, identify each athlete's most competitive weight class and maximize strength without exceeding the class weight limit, using BW<sup>2/3</sup> scaling for cross-class comparisons.</p>",
+        "formative": [
+          {
+            "id": "cs-2.3-04-p3-q1",
+            "q": "Once a weight-class athlete identifies his or her most competitive weight category, what is the primary training objective?",
+            "opts": [
+              "Become as strong as possible without exceeding the weight class limit",
+              "Increase body mass by 15% regardless of weight class limits",
+              "Reduce cross-sectional area to lower absolute force",
+              "Avoid all resistance training to preserve a low body mass"
+            ],
+            "correct": 0,
+            "rationale": "Once an athlete finds their most competitive weight class, the objective is to become as strong as possible without exceeding the class weight limit."
+          },
+          {
+            "id": "cs-2.3-04-p3-q2",
+            "q": "Why does the text note that elite gymnasts are typically not very tall?",
+            "opts": [
+              "A taller athlete with the same muscle CSA has similar absolute strength but greater body weight, reducing the ability to lift and accelerate their own body",
+              "Taller athletes cannot perform isometric muscle actions",
+              "Shorter athletes have higher gravitational acceleration (g > 9.8 m/s^2)",
+              "Gymnastics requires low-velocity strength against external barbells only"
+            ],
+            "correct": 0,
+            "rationale": "With the same cross-sectional area (and similar absolute strength) but greater body weight from longer muscles and larger body size, a taller athlete has less ability to lift and accelerate his or her own body."
+          }
+        ]
+      }
+    }
+  }
+]

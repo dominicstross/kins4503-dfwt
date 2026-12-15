@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-2.4-bottleneck-01",
+    "title": "Sources of Resistance, Squat Torque Distribution, and Inertial/Elastic Loading in a Collegiate Basketball Forward",
+    "type": "branched",
+    "summary": "Manage gravitational moment arms, free-weight vs. machine mechanics, sled friction, and elastic band landing risks across a 4-phase pre-season progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old male collegiate basketball forward reports anterior knee soreness during barbell squatting and harsh landing impact during jump conditioning. Over the past 6 weeks, his program relied on high bar squats (bar positioned high near the neck), variable-radius cam weight-stack machines, and elastic band-resisted vertical jumps. Baseline biomechanical screening evaluates his squat torque distribution, equipment loading profile, and jump-landing mechanics.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Barbell Squat Technique</td><td>High bar (upright trunk; high knee torque)</td><td>Balanced knee &amp; hip extensor torque</td></tr><tr><td>Primary Resistance Mode</td><td>Variable-radius cam machines &amp; bands</td><td>Whole-body free-weight stabilization</td></tr><tr><td>Jump Conditioning</td><td>Elastic band-resisted vertical jumps</td><td>Safe takeoff loading &amp; controlled landing</td></tr><tr><td>Anterior Knee Soreness (0–10)</td><td>6 / 10 during high bar squats</td><td>&le; 2 / 10 across full squat ROM</td></tr><tr><td>Horizontal Conditioning</td><td>None (vertical gravity loading only)</td><td>Standardized horizontal sled mechanics</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old male collegiate basketball forward reports anterior knee soreness during barbell squatting and harsh landing impact during jump conditioning. Over the past 6 weeks, his program relied on high bar squats (bar positioned high near the neck), variable-radius cam weight-stack machines, and elastic band-resisted vertical jumps. Baseline biomechanical screening evaluates his squat torque distribution, equipment loading profile, and jump-landing mechanics.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Barbell Squat Technique</td><td>High bar (upright trunk; high knee torque)</td><td>Balanced knee &amp; hip extensor torque</td></tr><tr><td>Primary Resistance Mode</td><td>Variable-radius cam machines &amp; bands</td><td>Whole-body free-weight stabilization</td></tr><tr><td>Jump Conditioning</td><td>Elastic band-resisted vertical jumps</td><td>Safe takeoff loading &amp; controlled landing</td></tr><tr><td>Anterior Knee Soreness (0–10)</td><td>6 / 10 during high bar squats</td><td>&le; 2 / 10 across full squat ROM</td></tr><tr><td>Horizontal Conditioning</td><td>None (vertical gravity loading only)</td><td>Standardized horizontal sled mechanics</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Program Design & Resistance Selection",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must design the first 4 weeks of his pre-season strength and power block. Remember that gravity acts vertically downward (so a weight's moment arm is always horizontal), variable-radius cam machines require a hard-to-maintain slow constant angular velocity, and elastic bands peak in midair during vertical jumps. Select your Phase 1 protocol:</p>",
+        "choices": [
+          {
+            "label": "Option A: Remove free-weight squats and assign exclusively variable-radius cam weight-stack machines at slow constant speed for 4 weeks.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Transition to low bar squats (forward trunk inclination shifting torque toward gluteus/hamstrings), remove band-resisted jumps, and introduce standing power cleans.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Increase elastic band tension on vertical jumps to overload takeoff and keep heavy high bar squats to build knee tolerance.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Anterior knee soreness dropped from 6/10 to 1/10; low bar squat shifted horizontal moment arm stress to the hip extensors while standing power cleans improved whole-body stabilization.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Placing the bar lower with a forward lean took the pressure off my knees, and power cleans feel much more like explosive court takeoff.\" Removing elastic jump bands eliminated the midair downward pull, while standing free weights taxed whole-body musculature and bone mineralization.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Knee soreness eased to 3/10 due to lower load, but whole-body stabilization and explosive court acceleration stagnated on cam machines.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"The machines are easy to pin-select, but trying to keep a slow, constant speed feels unnatural and doesn't carry over to jumping.\" Variable-radius cams frequently fail to match normal human joint torque curves and isolate muscles rather than training multijoint acceleration.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Anterior knee soreness worsened to 8/10; heavier elastic bands snapped the athlete downward faster in midair, spiking landing impact.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"The bands barely resist me when I push off the floor, then yank me straight down before I land.\" Because elastic resistance follows F = k &times; x, bands offer minimal load at takeoff—when the gluteus and quadriceps exert peak force—and peak in midair, increasing downward landing speed and injury risk.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Complication & Conditioning Integration",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, team conditioning adds weighted sled pushes and circuit machines. The athlete reports that outdoor sled pushes feel wildly inconsistent between wet grass, dry grass, and bare soil, and that the gym's hydraulic cylinder machines (without internal pumps) leave his muscles feeling unchallenged during the return phase. How do you adjust his conditioning block?</p>",
+        "choices": [
+          {
+            "label": "Option A: Rotate sled pushes randomly across wet grass and sand while pushing upward on the handles, and replace all free-weight lifts with hydraulic cylinder machines.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Standardize sled pushes on a single consistent surface with horizontal drive (minimizing upward push), and retain free weights for concentric/eccentric sport specificity.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Drop all horizontal sled work and explosive lifts, substituting only belt-friction cycle ergometers at a fixed slow cadence.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Consistent sled friction (F<sub>r</sub> = k &times; F<sub>n</sub>) and horizontal inertia produced repeatable sprint-drive power, while free weights preserved eccentric deceleration control.",
+        "body": "<p>Standardizing the surface stabilized the friction coefficient k, and driving horizontally avoided reducing the normal force F<sub>n</sub>. Retaining free weights ensured the same muscle groups performed both concentric raising and eccentric lowering—crucial specificity for running and jumping.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Fatigue stayed low, but horizontal acceleration capacity and inertial power output declined without sled or Olympic-style loading.",
+        "body": "<p>Belt-friction ergometers provided constant sliding friction once moving, but eliminated the horizontal sled inertia and multijoint accelerative training needed for basketball court bursts.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Unpredictable sled resistance across wet/dry surfaces disrupted sprint pacing, and hydraulic machines eliminated eccentric training specificity.",
+        "body": "<p>Changing outdoor surfaces altered k unpredictably while upward pushing reduced normal force. Furthermore, hydraulic machines without an internal pump provide no eccentric phase—each muscle rests while its antagonist works concentrically, reducing specificity for jumping and running.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-season evaluation, the athlete's squat torque tolerance, standing structural lift acceleration, horizontal sled power, and landing mechanics are reviewed. Select your final clearance plan:</p>",
+        "choices": [
+          {
+            "label": "Option A: Issue modified clearance restricting him to weight-stack and hydraulic machines without jumping or free-weight squatting.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for full play with daily heavy elastic-band vertical jumps and maximal high bar squats.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full competition clearance with low bar squat torque management, standing accelerative free weights, and standardized horizontal sled conditioning.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Competition",
+        "body": "<p>The forward demonstrates pain-free squatting, high early-ROM inertial power, repeatable horizontal sled acceleration, and safe jump-landing mechanics.</p><table class=\"data-table\"><thead><tr><th>Mechanical Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Gravitational Torque</td><td>Knee soreness resolved (&le;1/10)</td><td>Low bar squat shifted horizontal moment arm to hip extensors</td></tr><tr><td>Inertial &amp; Free-Weight Load</td><td>Strong takeoff acceleration</td><td>Leg/hip/back drive in power clean; whole-body stabilization</td></tr><tr><td>Friction &amp; Elastic Control</td><td>Consistent horizontal power &amp; safe landings</td><td>Standardized sled surface; band-resisted jumps removed</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Court Minutes Restrictions",
+        "body": "<p>The forward is pain-free on machines, but lacks eccentric landing readiness and horizontal acceleration specificity for full-speed minutes.</p><table class=\"data-table\"><thead><tr><th>Mechanical Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Gravitational Torque</td><td>Protected knees, limited transfer</td><td>Avoided free-weight squat progression</td></tr><tr><td>Inertial &amp; Free-Weight Load</td><td>Sub-optimal explosive power</td><td>Reliance on slow cam or hydraulic cylinders</td></tr><tr><td>Friction &amp; Elastic Control</td><td>Reduced court-sprint readiness</td><td>Omitted standardized horizontal sled conditioning</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Persistent high knee torque from high bar squats combined with elevated downward landing speeds from elastic jump bands aggravated anterior knee pain and impaired court readiness.</p><table class=\"data-table\"><thead><tr><th>Mechanical Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Gravitational Torque</td><td>Persistent knee overload</td><td>High bar placement kept horizontal moment arm long at knee</td></tr><tr><td>Inertial &amp; Free-Weight Load</td><td>Poor eccentric landing control</td><td>Over-reliance on non-eccentric fluid machines or band snap</td></tr><tr><td>Friction &amp; Elastic Control</td><td>High landing impact stress</td><td>Elastic bands peaked in midair (F = k &times; x), increasing landing speed</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the mechanical and physiological principles behind your resistance-source selections.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how horizontal gravitational moment arms (low bar vs. high bar squat), inertial force (m * a), and elastic force (F = k * x) governed the outcomes of your Phase 1 and Phase 2 choices."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the athlete's knee soreness and power readiness either improved or worsened, citing specific baseline metrics from the Athlete Dossier."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this pre-season block with only outdoor turf and free weights available, how would you standardize sled friction (F_r = k * F_n) and pair gravity + inertia for jumping power?"
+          }
+        ]
+      }
+    }
+  }
+]

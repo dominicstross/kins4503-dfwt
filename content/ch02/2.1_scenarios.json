@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-2.1-bottleneck-01",
+    "title": "Mechanical Disadvantage, Synergist Control, and Tendon Loading in a Collegiate Pitcher",
+    "type": "branched",
+    "summary": "Manage internal tendon forces from low mechanical advantage, two-joint synergist coordination, and antagonist braking across a 4-phase return-to-throwing progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate baseball pitcher reports distal triceps tendon soreness during heavy free-weight triceps extensions, forward trunk lean when rising from low squats, and late-phase elbow discomfort when decelerating fastballs. Baseline biomechanical screening evaluates his bony lever mechanical advantage, two-joint synergist coordination, and anatomical tendon insertion profile.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Triceps Extension Lever Geometry</td><td>M<sub>m</sub> = 5 cm, M<sub>r</sub> = 40 cm (MA = 0.125)</td><td>F<sub>m</sub> = 8&times; F<sub>r</sub>; manage internal tendon load</td></tr><tr><td>Low-Squat Trunk Mechanics</td><td>Trunk inclines forward (rectus femoris hip pull)</td><td>Gluteus maximus synergist counteracts hip flexion</td></tr><tr><td>Throwing Antagonist Braking</td><td>Biceps fatigue near full elbow extension</td><td>Protected ligaments &amp; cartilage at end-range</td></tr><tr><td>Knee Joint Moment Arm</td><td>Intact patella preserving quadriceps distance</td><td>Maintained mechanical advantage across ROM</td></tr><tr><td>Distal Tendon Insertion Profile</td><td>Closer to joint center (37&deg; per unit shortening)</td><td>Favors high-speed throwing over slow max torque</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate baseball pitcher reports distal triceps tendon soreness during heavy free-weight triceps extensions, forward trunk lean when rising from low squats, and late-phase elbow discomfort when decelerating fastballs. Baseline biomechanical screening evaluates his bony lever mechanical advantage, two-joint synergist coordination, and anatomical tendon insertion profile.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Triceps Extension Lever Geometry</td><td>M<sub>m</sub> = 5 cm, M<sub>r</sub> = 40 cm (MA = 0.125)</td><td>F<sub>m</sub> = 8&times; F<sub>r</sub>; manage internal tendon load</td></tr><tr><td>Low-Squat Trunk Mechanics</td><td>Trunk inclines forward (rectus femoris hip pull)</td><td>Gluteus maximus synergist counteracts hip flexion</td></tr><tr><td>Throwing Antagonist Braking</td><td>Biceps fatigue near full elbow extension</td><td>Protected ligaments &amp; cartilage at end-range</td></tr><tr><td>Knee Joint Moment Arm</td><td>Intact patella preserving quadriceps distance</td><td>Maintained mechanical advantage across ROM</td></tr><tr><td>Distal Tendon Insertion Profile</td><td>Closer to joint center (37&deg; per unit shortening)</td><td>Favors high-speed throwing over slow max torque</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Program Design & Internal Load Control",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must design the first 4 weeks of his strength and conditioning program. Remember that in his first-class triceps extension (MA = 0.125), internal muscle and tendon forces must be 8 times the external resistive force, and that rising from a low squat requires hip extensors to act synergistically against the two-joint rectus femoris. Select your Phase 1 protocol:</p>",
+        "choices": [
+          {
+            "label": "Option A: Replace all squats with isolated leg extensions and completely avoid triceps and elbow work for 4 weeks.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Reduce free-weight triceps extension external load while accounting for horizontal resistive moment arm peaks, and pair squat progressions with gluteus maximus synergist and scapular stabilizer strengthening.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Increase free-weight triceps extension loads by 25% to force tendon adaptation and cue extra quadriceps drive out of the low squat without hip extensor work.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Distal triceps tendon soreness resolved; low-squat forward trunk lean corrected with gluteus maximus synergist control.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Lowering the dumbbell weight on extensions took the sharp pull off my elbow tendon, and my torso stays upright coming out of the squat.\" Respecting the 8&times; internal force multiplier (MA = 0.125) protected his fibrous tendon attachment, while gluteus maximus synergist work neutralized unwanted rectus femoris hip flexion.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Elbow soreness subsided, but scapular stabilizer and gluteus maximus synergist readiness lagged behind.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My elbow feels rested, but my throwing shoulder feels unstable and my squat pattern still tips forward when I test it.\" Avoiding all upper-arm and squat work missed the chance to strengthen the scapular and hip-extensor synergists needed for coordinated multi-joint movement.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Triceps tendon pain worsened under 8&times; internal torque demand; forward trunk lean in the squat persisted.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Even though the dumbbell isn't that heavy, my triceps tendon feels strained at the bottom and middle of every rep.\" Because the resistive moment arm is 8 times longer than the muscle moment arm—and free-weight resistive torque varies with horizontal distance to the joint—the 25% load jump created excessive internal tendon tension.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Complication & Throwing Deceleration",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, conference bullpen volume increases. During high-velocity throwing, the triceps acts as the agonist to extend the elbow while the biceps acts as the antagonist to brake the limb near full extension and protect joint ligaments and cartilage. The pitcher reports biceps fatigue and mild anterior elbow irritation late in bullpens, and asks whether he should try to shift his tendon insertion farther from the elbow like his powerlifting teammate to throw harder. How do you intervene?</p>",
+        "choices": [
+          {
+            "label": "Option A: Tell him to stop using his biceps to brake throwing extension and push maximum-effort throws without antagonist conditioning.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Train controlled biceps antagonist braking and scapular synergists across the elbow's varying moment arm, and explain that his closer tendon insertion (37&deg; per unit shortening) is nonmodifiable and advantageous for high-speed throwing.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Halt all throwing and upper-body lifting for 3 weeks, substituting only slow calf heel raises to focus on second-class levers.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Antagonist elbow braking stabilized without ligamentous or cartilaginous irritation; throwing velocity remained high.",
+        "body": "<p>Conditioning the biceps antagonist alongside scapular stabilizers protected the elbow from destructive internal impact near full extension. Understanding that a closer tendon insertion produces greater joint rotation per unit of muscle shortening (37&deg; vs. 34&deg;)—and avoids the force-velocity speed penalty of a farther insertion—kept his program aligned with high-speed throwing demands.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Elbow irritation settled, but throwing-arm agonist/antagonist coordination and bullpen readiness declined.",
+        "body": "<p>Withdrawing from all upper-body work removed immediate elbow stress, yet left the triceps agonist, biceps antagonist, and scapular synergists underprepared for upcoming game demands.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Unbraked high-velocity elbow extension aggravated joint structures and worsened biceps/elbow discomfort.",
+        "body": "<p>Because the antagonist is essential for braking the limb toward the end of a fast movement to protect ligamentous and cartilaginous joint structures from destructive internal impact, neglecting antagonist control increased joint stress.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-conference evaluation, you review his elbow third-class/first-class lever tolerance (accounting for the elbow lacking a patella-like bone to stabilize its moment arm), knee patellar mechanics, squat synergist control, and high-velocity throwing braking. Make your final clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Issue modified clearance restricting him to light catch only, despite restored antagonist braking and squat synergist control.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for full pitching plus immediate heavy max-load free-weight triceps extensions with no load or moment-arm monitoring.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full pitching clearance with continued internal-force awareness on low-MA lifts, biceps antagonist braking work, and gluteus maximus/scapular synergist maintenance.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Pitching Competition",
+        "body": "<p>The pitcher demonstrates pain-free elbow deceleration, balanced agonist–antagonist–synergist mechanics, and safe management of high internal tendon forces.</p><table class=\"data-table\"><thead><tr><th>Biomechanical Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Lever &amp; Internal Force</td><td>Pain-free triceps tendon loading</td><td>Managed MA = 0.125 (8&times; F<sub>r</sub>) &amp; horizontal free-weight moment arm</td></tr><tr><td>Muscle Role Coordination</td><td>Upright squat &amp; crisp throwing</td><td>Biceps antagonist braking + gluteus maximus &amp; scapular synergists</td></tr><tr><td>Tendon Insertion Trade-Off</td><td>High throwing velocity preserved</td><td>Nonmodifiable closer insertion (37&deg; rotation) suited to fast actions</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Pitch-Count Restrictions",
+        "body": "<p>The athlete is restricted to light throwing and reduced lower-body volume, losing competitive mound preparation due to earlier conservative detours.</p><table class=\"data-table\"><thead><tr><th>Biomechanical Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Lever &amp; Internal Force</td><td>Pain-free at low loads only</td><td>Under-loaded fibrous tendon conditioning</td></tr><tr><td>Muscle Role Coordination</td><td>Partial synergist readiness</td><td>Limited multi-joint squat &amp; scapular integration</td></tr><tr><td>Tendon Insertion Trade-Off</td><td>Sub-maximal throwing volume</td><td>Conservative restriction delayed mound ramp-up</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Ignoring the 8&times; internal force multiplier of low mechanical advantage and neglecting antagonist elbow braking led to persistent tendon overload and joint irritation.</p><table class=\"data-table\"><thead><tr><th>Biomechanical Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Lever &amp; Internal Force</td><td>Recurrent triceps tendon strain</td><td>Excessive F<sub>m</sub> at MA &lt; 1.0 without moment-arm control</td></tr><tr><td>Muscle Role Coordination</td><td>End-range elbow irritation</td><td>Insufficient biceps antagonist braking &amp; synergist control</td></tr><tr><td>Tendon Insertion Trade-Off</td><td>Lost throwing availability</td><td>High-velocity demands exceeded tissue tolerance</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the biomechanical mechanisms behind your clinical and programming decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how operating at a mechanical disadvantage (MA < 1.0, such as 0.125 in the triceps extension) magnifies internal tendon forces, and how antagonists and two-joint synergists protect joints and control posture."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the pitcher's readiness either stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (Mm vs. Mr, rectus femoris squat lean, biceps braking, and his 37-degree closer tendon insertion)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this mesocycle under an acute 2-week schedule compression, how would you manage free-weight horizontal moment arms, antagonist braking volume, and synergist exercises without overloading his tendons?"
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-2.3-bottleneck-01",
+    "title": "Velocity-Specific Power, Strength-to-Mass Ratio, and Force–Velocity Mechanics in a Collegiate Jumper",
+    "type": "branched",
+    "summary": "Manage strength-to-mass ratio, early neural vs. hypertrophic adaptations, and A.V. Hill's force-velocity mechanics across a 4-phase track and field progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old male collegiate long and high jumper enters his pre-season block after an off-season hypertrophy phase. Although his slow-speed 1RM squat increased, his approach-run acceleration and vertical takeoff feel sluggish, and he reports hamstring soreness during eccentric deceleration. Baseline testing evaluates his strength-to-mass ratio, velocity-specific force output, and countermovement jump mechanics.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Off-Season Body Mass Shift</td><td>+15% body mass</td><td>Maintain optimal strength-to-mass ratio</td></tr><tr><td>Maximal Force Shift</td><td>+10% force capability</td><td>Force gain must outpace mass gain</td></tr><tr><td>Low-Speed 1RM Squat</td><td>High force at low velocity</td><td>Transfer to high-velocity takeoff</td></tr><tr><td>Vertical Jump Arm Swing</td><td>Minimal arm swing (muted shoulder impulse)</td><td>Vigorous upward arm swing</td></tr><tr><td>Eccentric Deceleration Tolerance</td><td>Mild soreness after fast lowering</td><td>Controlled eccentric force absorption</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old male collegiate long and high jumper enters his pre-season block after an off-season hypertrophy phase. Although his slow-speed 1RM squat increased, his approach-run acceleration and vertical takeoff feel sluggish, and he reports hamstring soreness during eccentric deceleration. Baseline testing evaluates his strength-to-mass ratio, velocity-specific force output, and countermovement jump mechanics.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Off-Season Body Mass Shift</td><td>+15% body mass</td><td>Maintain optimal strength-to-mass ratio</td></tr><tr><td>Maximal Force Shift</td><td>+10% force capability</td><td>Force gain must outpace mass gain</td></tr><tr><td>Low-Speed 1RM Squat</td><td>High force at low velocity</td><td>Transfer to high-velocity takeoff</td></tr><tr><td>Vertical Jump Arm Swing</td><td>Minimal arm swing (muted shoulder impulse)</td><td>Vigorous upward arm swing</td></tr><tr><td>Eccentric Deceleration Tolerance</td><td>Mild soreness after fast lowering</td><td>Controlled eccentric force absorption</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Program Design & Velocity-Specific Profiling",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must design the first 4 weeks of his pre-season block. Recall that his body mass rose 15% while force rose only 10%, lowering his strength-to-mass ratio, and that isometric or slow 1RM tests do not automatically predict high-velocity sport performance. Select your Phase 1 intervention:</p>",
+        "choices": [
+          {
+            "label": "Option A: Continue high-volume hypertrophy training to add more body mass, relying solely on slow 1RM squat testing to track progress.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Implement velocity-specific force profiling across loads, prioritize neural recruitment and rate coding without excess mass gain, and coach a vigorous upward arm swing in jumping.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Eliminate all eccentric lowering control and force maximal-speed unloaded jumps daily to rapidly force high-velocity power.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Strength-to-mass ratio improved as neural drive (recruitment and rate coding) raised force without unnecessary mass; vertical jump height increased.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My takeoff feels much snappier, and using a strong upward arm swing lets me really drive through the ground.\" By exerting a downward inertial force at the shoulders, the upward arm swing slowed hip and knee extensor shortening—allowing those muscles to operate higher on A.V. Hill's force–velocity curve for longer.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Slow 1RM squat increased slightly, but body volume (L^3) continued outpacing cross-sectional area (L^2), further depressing strength-to-mass ratio.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"I feel heavier on the runway and still can't accelerate quickly.\" Relying only on low-speed 1RM testing missed his high-velocity force deficit, and adding extra body mass reduced his ability to accelerate his own body.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Marked eccentric soreness worsened; uncontrolled high-velocity landings stressed lengthening muscles where external forces exceed contractile force.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My legs feel beaten up after every landing and my hamstrings feel tight.\" Because eccentric muscle actions generate the highest forces and carry greater soreness and injury risk when external forces stretch the muscle, abandoning controlled eccentric preparation degraded tissue tolerance.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Complication & Sticking-Point Mechanics",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, conference qualifiers are approaching. During heavy strength-speed barbell work (100 kg loads), the athlete struggles to maintain clean form past mid-range sticking points—leaning his torso backward to force the bar through—while his coach questions whether slow heavy lifts or high-velocity Olympic-style lifts better build mechanical power. How do you adjust his training?</p>",
+        "choices": [
+          {
+            "label": "Option A: Encourage torso-leaning 'cheating' on every maximal set and replace all high-velocity lifts with slow powerlifting-style maximal grinds.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Coach strict joint-angle form (operating near optimal resting sarcomere length), pair controlled eccentric lowering with rapid concentric acceleration (Power = Force x Velocity), and incorporate Olympic-style speed-strength lifts.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Drop barbell resistance to very light loads only and stop all eccentric and isometric trunk stabilization work.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Mechanical power (Work / Time) and high-velocity force output improved while maintaining strict joint-angle torque control.",
+        "body": "<p>Keeping prime movers near optimal resting length maximized actin–myosin crossbridge overlap, while accelerating moderately heavy loads (as in Olympic weightlifting) raised movement velocity and mechanical power without sacrificing eccentric deceleration control.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Joint soreness stayed low, but maximal force output and isometric trunk rigidity regressed.",
+        "body": "<p>Removing meaningful external resistance reduced motor unit recruitment and rate coding stimulus, leaving the athlete underprepared to exert high force at sport-specific takeoff velocities.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Mechanical power declined as low-velocity grinding dominated, and repeated eccentric overload at poor leverage angles increased strain risk.",
+        "body": "<p>Leaning back at the sticking point shifted the load onto isometric/eccentric support rather than building concentric force through the weak joint-angle moment arm, while slow-velocity grinding failed to train high-velocity power (Force &times; Velocity).</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-competition evaluation, velocity-specific force profiling, strength-to-mass ratio, and eccentric landing control are reviewed alongside cross-class allometric comparisons (Load / BW<sup>2/3</sup>). Make your final clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Clear only for short-approach drills, holding him out of full-runway jumping despite stabilized strength-to-mass ratio.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for full competition while prescribing an immediate 10% body-mass bulk week before the meet.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full competition clearance with velocity-specific power maintenance, vigorous arm-swing takeoff mechanics, and controlled eccentric recovery.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Competition",
+        "body": "<p>The jumper achieves peak approach acceleration and takeoff power with an optimized strength-to-mass ratio and controlled eccentric force absorption.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Strength-to-Mass Ratio</td><td>Optimal acceleration</td><td>Force gains outpaced mass (L<sup>2</sup> CSA vs. L<sup>3</sup> volume)</td></tr><tr><td>Force–Velocity &amp; Power</td><td>High takeoff power (F &times; v)</td><td>Arm swing slowed extensor shortening per A.V. Hill curve</td></tr><tr><td>Muscle Actions &amp; Length</td><td>Clean form &amp; landing control</td><td>Resting-length crossbridge overlap &amp; controlled eccentric work</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Event Restrictions",
+        "body": "<p>The athlete is restricted to short-approach jumps due to conservative load progression or lingering strength-to-mass ratio drag from earlier hypertrophy focus.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Strength-to-Mass Ratio</td><td>Sub-optimal runway speed</td><td>Excess mass or insufficient force gain</td></tr><tr><td>Force–Velocity &amp; Power</td><td>Moderate power output</td><td>Limited high-velocity load exposure</td></tr><tr><td>Muscle Actions &amp; Length</td><td>Stable but under-stimulated</td><td>Reduced maximal recruitment stimulus</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Uncontrolled eccentric overload and depressed strength-to-mass ratio impaired runway acceleration and elevated soft-tissue strain risk, requiring competition hold.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Strength-to-Mass Ratio</td><td>Impaired acceleration</td><td>Body mass (L<sup>3</sup>) outpaced force (L<sup>2</sup>)</td></tr><tr><td>Force–Velocity &amp; Power</td><td>Low high-velocity power</td><td>Overemphasis on slow-velocity grinding</td></tr><tr><td>Muscle Actions &amp; Length</td><td>Persistent eccentric soreness</td><td>External forces exceeded contractile tolerance</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the biomechanical and physiological mechanisms behind your decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how A.V. Hill's force–velocity relationship (including vertical jump arm-swing mechanics) and the geometric scaling of cross-sectional area (L^2) versus volume (L^3) drove the outcomes of your Phase 1 and Phase 2 choices."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the jumper's readiness either stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (+15% body mass vs. +10% force, slow 1RM squat vs. high-velocity takeoff, and eccentric deceleration tolerance)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this mesocycle under an acute 2-week schedule compression, how would you balance velocity-specific power work (Power = Force x Velocity), eccentric control, and strength-to-mass ratio?"
+          }
+        ]
+      }
+    }
+  }
+]

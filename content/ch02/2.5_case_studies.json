@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-2.5-01",
+    "title": "Case Study 1: Lumbar Leverage, Disk Posture, and Spinal Loading in Barbell Lifting",
+    "type": "case_study",
+    "summary": "Apply upright spinal mechanics, lumbar erector spinae moment arm leverage, and neutral lordotic posture to prevent L4–L5 and L5–S1 disk injury.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old collegiate American football player is learning barbell deadlifts and back squats. During video screening, he rounds his lower back at the start of heavy pulls and expresses concern that deep squatting with load will inevitably injure his spine, despite resistance training showing only 0.35 injuries per 100 players per season and 0.74% in-season time loss in collegiate football.</p><ul><li><strong>Observed Posture:</strong> Forward trunk inclination with lumbar rounding; erector spinae moment arm ~2 inches (5 cm) from the intervertebral disks.</li><li><strong>Training Goal:</strong> Maintain safe spinal alignment while progressing lower-body and posterior-chain strength (~4 injuries per 1,000 hours overall resistance training rate).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.5-01-p1-q1",
+            "q": "Where do 85% to 90% of all intervertebral disk herniations occur in the human spine?",
+            "opts": [
+              "Between L4 and L5 or between L5 and S1",
+              "Between C1 and C2 or between C7 and T1",
+              "At the mid-thoracic kyphotic apex (T6–T7)",
+              "Within the fused sacral and coccygeal vertebrae"
+            ],
+            "correct": 0,
+            "rationale": "Due to high compressive and shear torques during lifting, 85% to 90% of all intervertebral disk herniations occur at the disk between L4 and L5 or between L5 and S1."
+          },
+          {
+            "id": "cs-2.5-01-p1-q2",
+            "q": "How does the textbook characterize the relationship between deep squatting with load and lower back injury?",
+            "opts": [
+              "Deep squatting positions with load are not necessarily associated with back injury",
+              "Deep squatting with load always causes L5–S1 disk rupture regardless of posture",
+              "Only partial quarter-squats place compressive forces on intervertebral disks",
+              "Resistance training has a higher injury rate than team sports and running"
+            ],
+            "correct": 0,
+            "rationale": "Internal spinal loads vary with posture during a lift, and deep squatting positions with load are not necessarily associated with back injury."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Unlike quadrupeds whose spines hang like suspension bridges, humans stand upright with vertebrae stacked over rubbery intervertebral disks under continuous compressive force. When the trunk inclines forward holding a weight, the horizontal distance from the weight to the lower back is large compared with the spinal erector muscles' ~2-inch (5 cm) moment arm—forcing the back muscles to exert forces exceeding 10 times the weight lifted. In the spine's natural S-shape (thoracic kyphosis, lumbar lordosis), disks sit flat; rounding squeezes ventral (anterior) disk edges, whereas extreme arching squeezes dorsal (posterior) disk edges.</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-01-p2-q1",
+            "q": "Why must the spinal erector muscles generate forces that frequently exceed 10 times the weight lifted when the trunk is inclined forward?",
+            "opts": [
+              "Their perpendicular moment arm (~2 inches / 5 cm) to the disks is much shorter than the horizontal distance from the weight to the disks",
+              "Human vertebrae lack intervertebral disks between lumbar segments",
+              "The thoracic spine reverses into a lordotic curve during forward inclination",
+              "Upright posture eliminates all gravitational torque on the barbell"
+            ],
+            "correct": 0,
+            "rationale": "The back muscles operate at an extremely low mechanical advantage because their ~2-inch (5 cm) moment arm is far shorter than the horizontal distance from the load to the lower back."
+          },
+          {
+            "id": "cs-2.5-01-p2-q2",
+            "q": "What happens to the intervertebral disks when a lifter rounds the lower back versus excessively arching it?",
+            "opts": [
+              "Rounding squeezes the ventral (anterior) edges of the disks, whereas extreme arching squeezes the dorsal (posterior) edges",
+              "Rounding keeps the disks completely flat, whereas extreme arching eliminates all compression",
+              "Both rounding and extreme arching reduce L5/S1 ligament strain equally",
+              "Rounding transfers all load to the upper-body pectorals"
+            ],
+            "correct": 0,
+            "rationale": "Uneven squeezing from rounding (ventral edges) or extreme arching (dorsal edges) increases the risk of disk rupture, whereas a neutral S-shape keeps disks flat."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Coach the athlete to maintain a neutral, moderately arched (lordotic) lumbar spine position across all squats and pulls, keeping the barbell close to the body to minimize horizontal torque. This neutral posture minimizes L5/S1 compressive forces and ligament strain while allowing the low back muscles to exert considerably higher force than in a rounded posture.</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-01-p3-q1",
+            "q": "Which lifting posture minimizes L5/S1 compressive forces and ligament strain while maximizing low back muscle force capability?",
+            "opts": [
+              "A neutral, moderately arched (lordotic) lumbar spine position",
+              "A maximally rounded lumbar spine to lengthen the erector spinae",
+              "An extreme hyperextended lumbar arch throughout the lift",
+              "A completely flexed thoracic and lumbar C-curve"
+            ],
+            "correct": 0,
+            "rationale": "A neutral, moderately arched lordotic lumbar spine keeps the intervertebral disks flat, minimizes L5/S1 compression and ligament strain, and enables higher back muscle force."
+          },
+          {
+            "id": "cs-2.5-01-p3-q2",
+            "q": "How does the overall injury rate of resistance training (~4 per 1,000 participation hours) compare with team sports and running?",
+            "opts": [
+              "It is among the lowest—alongside cycling and walking—compared with intermediate running/aerobics and highest-rate team sports",
+              "It is higher than team sports but lower than running",
+              "It is identical to collegiate American football game injury rates",
+              "It is higher than running and aerobics but lower than cycling"
+            ],
+            "correct": 0,
+            "rationale": "Injury rates are highest for team sports, intermediate for running and aerobics, and lowest for cycling, walking, and resistance training (~4 injuries per 1,000 hours)."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.5-02",
+    "title": "Case Study 2: Intra-Abdominal Pressure, the Valsalva Maneuver, and Belt Use",
+    "type": "case_study",
+    "summary": "Balance spinal bracing via the abdominal fluid ball against Valsalva cardiovascular risks and conservative weightlifting belt guidelines.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 22-year-old recreational lifter wears a rigid weightlifting belt for every exercise—including biceps curls, warm-up sets, and light squats—and holds his breath forcefully with a closed glottis on every repetition. After experiencing lightheadedness near the bottom of a heavy back squat, he asks whether the Valsalva maneuver and continuous belt wear are required to protect his spine.</p><ul><li><strong>Current Habit:</strong> 100% belt usage across all exercises; sustained closed-glottis Valsalva on submaximal and maximal sets.</li><li><strong>Training Goal:</strong> Build safe spinal support without transient blood pressure spikes, dizziness, or deep abdominal deconditioning.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.5-02-p1-q1",
+            "q": "Which anatomical structures contract together to form the incompressible 'fluid ball' (Figure 2.15) that supports the vertebral column?",
+            "opts": [
+              "The diaphragm and deep abdominal muscles",
+              "The pectorals and upper trapezius",
+              "The glottis and intercostal cartilage alone",
+              "The erector spinae and patellar tendon"
+            ],
+            "correct": 0,
+            "rationale": "Contraction of the diaphragm and deep abdominal muscles pressurizes the fluid-filled abdominal cavity, creating an incompressible 'fluid ball' that braces the spine."
+          },
+          {
+            "id": "cs-2.5-02-p1-q2",
+            "q": "Is the closed-glottis Valsalva maneuver required to generate protective intra-abdominal pressure during resistance training?",
+            "opts": [
+              "No; the diaphragm and abdominals contract reflexively during strenuous reps even with an open airway",
+              "Yes; intra-abdominal pressure drops to zero unless the glottis is completely sealed",
+              "Yes; only rib cage air trapping creates the abdominal fluid ball",
+              "No; intra-abdominal pressure is generated solely by wearing a weightlifting belt"
+            ],
+            "correct": 0,
+            "rationale": "The Valsalva maneuver is not necessary for generating intra-abdominal pressure; keeping the airway consciously open still allows reflexive diaphragm and abdominal contraction to form the fluid ball."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>The pressurized fluid ball significantly reduces both the force required from the erector spinae and compressive loads on the intervertebral disks. While closing the glottis in the Valsalva maneuver increases whole-torso rigidity during very heavy loads (such as the eccentric-to-concentric transition of a back squat), chest pressure exerts compressive force on the heart, impairs venous blood return, transiently elevates blood pressure, and can cause blackout. Meanwhile, wearing a belt on every set prevents the deep abdominal muscles from receiving an adequate training stimulus, creating injury risk if the athlete ever lifts without a belt.</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-02-p2-q1",
+            "q": "What undesirable cardiovascular side effects can occur when chest pressure rises during the Valsalva maneuver?",
+            "opts": [
+              "Compressive force on the heart, impaired venous return, transient blood pressure elevation, and potential blackout",
+              "Permanent lowering of resting blood pressure and increased venous return",
+              "Complete relaxation of the diaphragm and erector spinae",
+              "Increased oxygen diffusion across the alveolar membrane"
+            ],
+            "correct": 0,
+            "rationale": "Chest pressure during the Valsalva maneuver compresses the heart, makes venous return more difficult, transiently raises blood pressure, and can risk blackout."
+          },
+          {
+            "id": "cs-2.5-02-p2-q2",
+            "q": "Why is it risky for an athlete who wears a weightlifting belt on every exercise to suddenly perform a lift without a belt?",
+            "opts": [
+              "Their deep abdominal muscles may be under-stimulated and unable to generate enough intra-abdominal pressure to offset erector spinae disk compression",
+              "The belt permanently fuses the L4–L5 and L5–S1 vertebrae together",
+              "Removing the belt doubles the erector spinae moment arm to 4 inches",
+              "Without a belt, the glottis cannot close during any movement"
+            ],
+            "correct": 0,
+            "rationale": "Continuous belt use can prevent the deep abdominal muscles from developing optimal intra-abdominal pressure, leaving intervertebral disks exposed to excessive compression if lifted beltless."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Coach open-airway bracing so the diaphragm and deep abdominals form the fluid ball without chest pressure on all standard sets. Apply conservative belt guidelines: omit the belt on non-back exercises and lighter back-stressing sets so deep abdominals adapt, reserving the belt only for near-maximal and maximal sets (or progressing systematically beltless as many world-class Olympic-style weightlifters do).</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-02-p3-q1",
+            "q": "Under conservative weightlifting belt guidelines, when should a belt be worn?",
+            "opts": [
+              "Only during near-maximal and maximal sets of exercises that directly stress the lower back",
+              "During every exercise in the workout, including arm curls and warm-ups",
+              "Exclusively during light warm-up sets to protect the heart",
+              "Never under any circumstances, even for maximal powerlifting attempts"
+            ],
+            "correct": 0,
+            "rationale": "Conservative guidelines recommend omitting belts on non-back exercises and lighter sets—allowing deep abdominals to train—and reserving belts for near-maximal and maximal back-stressing sets."
+          },
+          {
+            "id": "cs-2.5-02-p3-q2",
+            "q": "Which athletic group is cited in the textbook as an example of lifters who often safely choose never to wear a lifting belt?",
+            "opts": [
+              "Many world-class Olympic-style weightlifters who systematically strengthen their back and abdominal muscles",
+              "Novice lifters on their first day of resistance training",
+              "Athletes recovering from acute L5–S1 disk rupture",
+              "Swimmers performing non-weight-bearing pool exercises"
+            ],
+            "correct": 0,
+            "rationale": "Individuals who systematically strengthen their back and intra-abdominal pressure muscles with safe technique—including many world-class Olympic-style weightlifters—may reasonably choose never to wear belts."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.5-03",
+    "title": "Case Study 3: Shoulder Joint Mobility–Stability Trade-Off and Impingement Prevention",
+    "type": "case_study",
+    "summary": "Manage shoulder impingement and tendinitis risk in bench and shoulder pressing by accounting for the shallow glenoid cavity and rotator cuff stabilization.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old male recreational lifter performs heavy barbell bench presses and overhead shoulder presses three times per week with minimal warm-up and no upper-back or external rotation work. He now reports anterior shoulder tenderness and pinching at the bottom of the bench press and overhead lockout.</p><ul><li><strong>Primary Complaint:</strong> Pinching pain and suspected tendinitis during high-stress pressing movements.</li><li><strong>Training Gap:</strong> Skips light warm-up sets and neglects balanced multi-movement shoulder training.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.5-03-p1-q1",
+            "q": "Why is the shoulder joint significantly less stable than the hip joint despite both being able to rotate in any direction?",
+            "opts": [
+              "The shoulder's glenoid cavity is not a true socket like the hip's deep ball-and-socket joint",
+              "The shoulder lacks ligaments, capsules, and bursae",
+              "The hip has a greater range of motion than the shoulder",
+              "The humerus is stabilized solely by the biceps brachii"
+            ],
+            "correct": 0,
+            "rationale": "Unlike the stable ball-and-socket hip joint, the shoulder's glenoid cavity is shallow and not a true socket, giving it the greatest range of motion in the body at the cost of stability."
+          },
+          {
+            "id": "cs-2.5-03-p1-q2",
+            "q": "Which four muscles form the rotator cuff that helps keep the head of the humerus centered in the glenoid cavity?",
+            "opts": [
+              "Supraspinatus, infraspinatus, subscapularis, and teres minor",
+              "Pectoralis major, latissimus dorsi, deltoid, and biceps brachii",
+              "Triceps brachii, coracobrachialis, rhomboid, and levator scapulae",
+              "Serratus anterior, trapezius, sternocleidomastoid, and scaleni"
+            ],
+            "correct": 0,
+            "rationale": "The four rotator cuff muscles—supraspinatus, infraspinatus, subscapularis, and teres minor—along with the pectorals, glenoid labrum, capsules, ligaments, and bursae stabilize the shoulder."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>The shoulder possesses the greatest range of motion of all human joints, and its bones, muscles, tendons, ligaments, and bursae sit in close proximity. Under heavy loads in the bench press and shoulder press—especially without light warm-ups or balanced antagonist/rotator cuff development—adjacent structures can impinge on one another across large ranges of motion, producing tendinitis, tissue inflammation, degeneration, or ligament/muscle/tendon tears.</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-03-p2-q1",
+            "q": "What structural factors make the shoulder especially susceptible to impingement during large-ROM resistance exercises?",
+            "opts": [
+              "Its excessive mobility paired with the close proximity of bones, muscles, tendons, ligaments, and bursae",
+              "Its restriction to strict sagittal-plane hinge motion",
+              "The presence of a sesamoid patella-like bone inside the glenoid labrum",
+              "Complete absence of synovial fluid in the joint capsule"
+            ],
+            "correct": 0,
+            "rationale": "The shoulder's extreme range of motion and the tight proximity of bones, muscles, tendons, ligaments, and bursae allow structures to impinge on one another under load."
+          },
+          {
+            "id": "cs-2.5-03-p2-q2",
+            "q": "Which two resistance exercises are specifically highlighted in Section 2.5 as placing great stress on the shoulder?",
+            "opts": [
+              "Bench press and shoulder press",
+              "Standing heel raise and wrist curl",
+              "Back squat and leg curl",
+              "Sit-up and hip adduction"
+            ],
+            "correct": 0,
+            "rationale": "Athletes must take particular care with the various forms of the bench press and shoulder press because of the great stresses they place on the shoulder."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Mandate progressive warm-up sets using relatively light weights before heavy bench or shoulder pressing, and restructure the program to exercise the shoulder in a balanced manner across all of its major movements—incorporating pulling, external/internal rotation, and scapular/rotator cuff support rather than pressing alone.</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-03-p3-q1",
+            "q": "What two foundational programming safeguards does Section 2.5 recommend for protecting the shoulder during pressing exercises?",
+            "opts": [
+              "Warming up with relatively light weights and training the shoulder in a balanced way across all major movements",
+              "Eliminating all warm-ups and wearing heavy knee wraps on the elbows",
+              "Using maximal 1RM loads on every set to thicken the glenoid labrum",
+              "Performing only bench presses and avoiding all posterior shoulder exercises"
+            ],
+            "correct": 0,
+            "rationale": "For bench and shoulder presses, it is particularly important to warm up with relatively light weights and follow a balanced program using all major shoulder movements."
+          },
+          {
+            "id": "cs-2.5-03-p3-q2",
+            "q": "Besides the rotator cuff and pectorals, which passive structures contribute substantially to shoulder stability?",
+            "opts": [
+              "Glenoid labrum, joint synovium, capsules, ligaments, and bursae",
+              "Intervertebral disks and lumbar fascia",
+              "Menisci and patellar tendon",
+              "Epiphyseal plates and distal radius"
+            ],
+            "correct": 0,
+            "rationale": "Shoulder stability depends largely on the glenoid labrum, joint synovium, capsules, ligaments, muscles, tendons, and bursae."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-2.5-04",
+    "title": "Case Study 4: Knee Mechanics, Patellar Tendinitis, Heavy Knee Wraps, and Elbow/Wrist Risk",
+    "type": "case_study",
+    "summary": "Evaluate patellar moment arm loading, heavy knee wrap mechanics, and overhead elbow/wrist injury evidence in a competitive powerlifter.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 24-year-old competitive powerlifter rapidly doubled his weekly squat and knee extension volume while tightly wrapping his knees with heavy specialized wraps on every working set. He now experiences anterior knee tenderness, patellar tendon swelling, and mild skin abrasion behind the knee, and also asks whether heavy overhead lifts pose high risk to his elbows and wrists.</p><ul><li><strong>Current Gear Habit:</strong> Heavy specialized knee wraps on all squat sets (believing they merely stabilize the knee and prevent injury).</li><li><strong>Training Error:</strong> Rapid spike in volume and intensity without appropriate recovery progression.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-2.5-04-p1-q1",
+            "q": "What is the primary mechanical function of the patella during knee extension?",
+            "opts": [
+              "It holds the quadriceps tendon away from the knee axis of rotation, increasing the quadriceps moment arm and mechanical advantage",
+              "It prevents frontal-plane valgus hits from lateral contact",
+              "It eliminates all sagittal-plane torque at the knee joint",
+              "It acts as a true ball-and-socket joint between the femur and tibia"
+            ],
+            "correct": 0,
+            "rationale": "As shown in Figure 2.5, the patella holds the quadriceps tendon away from the knee axis of rotation, increasing the quadriceps moment arm and mechanical advantage."
+          },
+          {
+            "id": "cs-2.5-04-p1-q2",
+            "q": "According to Section 2.5, what is the true cause of patellar tendinitis in resistance-trained athletes?",
+            "opts": [
+              "Too much volume and intensity without appropriate progression and recovery—not an inherent risk of squats or knee extensions",
+              "An unavoidable inherent defect of performing any squat below parallel",
+              "Training without heavy specialized knee wraps on warm-up sets",
+              "Sagittal-plane flexion and extension at low loads"
+            ],
+            "correct": 0,
+            "rationale": "There is no inherent risk of tendinitis with squats or knee extensions; rather, patellar tendinitis results from excessive volume and intensity without appropriate progression."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Sitting between two long levers (the upper and lower leg), the knee moves almost exclusively in the sagittal plane while ligaments and cartilage resist frontal- and transverse-plane rotation. Although powerlifters often assume knee wraps prevent injury or act merely as kinesthetic cues, research shows little evidence of injury prevention and documents skin damage plus chondromalacia patellae (wearing down and roughening of the posterior patellar surface). Mechanically, heavy knee wraps added an average of 25 pounds (110 N) to squat lifting force through a direct spring effect assisting knee extension. Meanwhile, a study of 245 competitive powerlifters found an extremely low incidence of elbow and wrist injury.</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-04-p2-q1",
+            "q": "How much squat lifting force did heavy knee wraps add on average through a spring effect alone?",
+            "opts": [
+              "An average of 25 pounds (110 N), directly assisting knee extension",
+              "Zero pounds; wraps act solely as a psychological kinesthetic cue",
+              "Approximately 5 pounds (22 N) via friction only",
+              "Over 150 pounds (667 N) by locking the ankle joint"
+            ],
+            "correct": 0,
+            "rationale": "Heavy knee wraps added an average of 25 pounds (110 N) to squat lifting force through a spring effect alone, directly assisting knee extension and disproving cue-only claims."
+          },
+          {
+            "id": "cs-2.5-04-p2-q2",
+            "q": "What patellar tissue condition is a documented detrimental side effect of heavy knee wrap use?",
+            "opts": [
+              "Chondromalacia patellae (wearing down and roughening of the posterior surface of the patella)",
+              "Traction apophysitis of the distal radius",
+              "L4–L5 intervertebral disk herniation",
+              "Glenoid labrum impingement"
+            ],
+            "correct": 0,
+            "rationale": "Detrimental side effects of heavy knee wraps include skin damage and chondromalacia patellae, the wearing down and roughening of the posterior surface of the patella."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Reduce squat and knee extension volume and intensity to allow patellar tendon recovery, then progress load gradually. Minimize knee wrap use—limiting wraps, if used at all, to only the sets with the heaviest loads. Reassure the athlete that overhead lifting carries a small elbow/wrist injury risk compared with throwing, tennis serves, gymnastics, or diving (and that most of 500 surveyed sports medicine experts agree youth resistance training need not be avoided before physeal closure).</p>",
+        "formative": [
+          {
+            "id": "cs-2.5-04-p3-q1",
+            "q": "What is the recommended guideline for using knee wraps in resistance training?",
+            "opts": [
+              "Minimize their use and, if used at all, limit them to only the sets with the heaviest loads",
+              "Wear heavy wraps on every warm-up and working set to prevent patellar tendinitis",
+              "Use wraps exclusively on leg curl and hip adduction machines",
+              "Wrap the elbows and wrists instead of the knees during squats"
+            ],
+            "correct": 0,
+            "rationale": "Because knee wraps lack evidence for injury prevention and carry risks like chondromalacia patellae, athletes should minimize their use and limit them to only the heaviest sets."
+          },
+          {
+            "id": "cs-2.5-04-p3-q2",
+            "q": "What did a survey of 500 sports medicine experts conclude regarding youth resistance training and epiphyseal growth plates?",
+            "opts": [
+              "Most respondents indicated that avoiding resistance training before physeal closure was not necessary",
+              "All resistance training must be banned until age 21",
+              "Powerlifting causes more elbow injuries than baseball throwing and tennis serves",
+              "Distal radial epiphysis fractures occur in over 50% of adolescent lifters"
+            ],
+            "correct": 0,
+            "rationale": "While posterior elbow and distal radius epiphyseal plates require monitoring in youth, most of 500 surveyed sports medicine experts stated avoiding resistance training before physeal closure is unnecessary."
+          }
+        ]
+      }
+    }
+  }
+]

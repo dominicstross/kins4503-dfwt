@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-2.2-bottleneck-01",
+    "title": "Anatomical Planes, Movement Analysis, and Specificity in a Collegiate Tennis & Court Athlete",
+    "type": "branched",
+    "summary": "Navigate movement analysis without lab equipment, Figure 2.10 multi-planar prescription, and omitted sport-specific joint actions across a 4-phase training block.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate tennis player enters an off-season strength and conditioning block after relying solely on standard sagittal-plane gym lifts (standing barbell curls, squats, and straight-ahead presses). She reports feeling stiff during diagonal overhead serves, sluggish on lateral court cuts, and unstable when pivoting on hard courts. The university weight room lacks force plates and motion-capture cameras for quantitative biomechanical analysis, though slow-motion videotape and commercially available digital video software are available.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Reference Posture Check</td><td>Standard anatomical position (erect, arms at sides, palms forward)</td><td>Consistent baseline for joint &amp; plane classification</td></tr><tr><td>Cardinal Plane Coverage</td><td>Sagittal plane dominant; minimal frontal &amp; transverse lifts</td><td>Balanced Figure 2.10 sagittal, frontal, &amp; transverse coverage</td></tr><tr><td>Movement Analysis Method</td><td>Unstructured live glance only</td><td>Visual observation + slow-motion / digital video software</td></tr><tr><td>Omitted Sport Movements</td><td>0/8 targeted (shoulder &amp; torso rotation, hip abd/add, pivoting, dorsiflexion)</td><td>Targeted resistance for sport-specific omitted actions</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old collegiate tennis player enters an off-season strength and conditioning block after relying solely on standard sagittal-plane gym lifts (standing barbell curls, squats, and straight-ahead presses). She reports feeling stiff during diagonal overhead serves, sluggish on lateral court cuts, and unstable when pivoting on hard courts. The university weight room lacks force plates and motion-capture cameras for quantitative biomechanical analysis, though slow-motion videotape and commercially available digital video software are available.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Reference Posture Check</td><td>Standard anatomical position (erect, arms at sides, palms forward)</td><td>Consistent baseline for joint &amp; plane classification</td></tr><tr><td>Cardinal Plane Coverage</td><td>Sagittal plane dominant; minimal frontal &amp; transverse lifts</td><td>Balanced Figure 2.10 sagittal, frontal, &amp; transverse coverage</td></tr><tr><td>Movement Analysis Method</td><td>Unstructured live glance only</td><td>Visual observation + slow-motion / digital video software</td></tr><tr><td>Omitted Sport Movements</td><td>0/8 targeted (shoulder &amp; torso rotation, hip abd/add, pivoting, dorsiflexion)</td><td>Targeted resistance for sport-specific omitted actions</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Movement Analysis & Initial Program Design",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You need to evaluate the athlete's tennis serve, lateral cutting, and pivoting mechanics without a quantitative biomechanics lab, and design her first 4-week resistance block using Figure 2.10. How do you proceed?</p>",
+        "choices": [
+          {
+            "label": "Option A: Skip video review and prescribe only standard sagittal-plane lifts (such as standing barbell curls), assuming sagittal strength will transfer to all court angles.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Use visual observation aided by slow-motion videotape and digital video software to identify key joint actions, then prescribe exercises across the sagittal, frontal, and transverse planes from Figure 2.10.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Halt all resistance training until the athletic department purchases a full quantitative biomechanical lab, keeping the athlete on unstructured court drills only.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Digital video review identified key joint actions; balanced sagittal (barbell curl), frontal (lateral dumbbell raise), and transverse (dumbbell fly) exercises improved multi-planar control.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Seeing my serve and cuts in slow motion made it obvious what joints I wasn't training, and working across all three planes already feels smoother on diagonal strokes.\" By exercising muscles within the three major planes of Figure 2.10, training-effect overlap strengthened her for movements occurring between those planes while applying specificity of training.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Sagittal-plane strength increased, but frontal-plane lateral cutting and transverse-plane rotational control remained flat.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My straight-ahead strength feels fine, but I still feel awkward when I have to rotate my torso or cut laterally.\" Restricting training to the sagittal plane missed the training-effect overlap achieved when all three cardinal planes (sagittal, frontal, and transverse) are trained.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Four weeks of resistance training were lost; diagonal serve control and lateral stability regressed.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Waiting around for lab equipment cost us a whole month of strength work.\" In the absence of quantitative biomechanical equipment and expertise, simple visual observation—facilitated by slow-motion videotape or commercially available digital video software—is fully adequate for identifying basic sport movement features.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Point Complication & Omitted Sport Actions",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, match-play intensity increases. Digital video playback reveals that during hard court rallies, the athlete struggles with shoulder deceleration on serves, slow first-step sprinting recovery, and hip instability during sharp pivots and lateral cuts. Reviewing her program, you notice several commonly omitted sport movements from Section 2.2 are still missing. What is your adjustment?</p>",
+        "choices": [
+          {
+            "label": "Option A: Double the volume of heavy sagittal-plane presses and curls while ignoring rotational, hip, and ankle actions.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Integrate targeted resistance for commonly omitted sport movements—shoulder internal/external rotation, torso rotation, hip adduction/abduction, hip internal/external rotation, hip/knee flexion, and ankle dorsiflexion.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Remove all lower-body and shoulder resistance exercises entirely, restricting her to light passive stretching only.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Joint control improved across throwing/tennis rotation, lateral cutting, pivoting, and running/sprinting mechanics.",
+        "body": "<p>Targeting the commonly omitted movements—shoulder internal and external rotation (throwing, tennis), torso rotation (throwing, batting), hip adduction and abduction (lateral cutting), hip internal and external rotation (pivoting), knee and hip flexion (sprinting, kicking), and ankle dorsiflexion (running)—directly applied specificity of training around the exact joints used on court.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Acute soreness decreased, but multi-planar joint strength and rotational stability declined due to detraining.",
+        "body": "<p>Retreating to passive stretching removed the mechanical stimulus needed to strengthen the omitted sport movements around the shoulder, hip, knee, ankle, and torso.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Overuse strain developed around the anterior shoulder and lateral hip as rotational and frontal-plane deficits persisted.",
+        "body": "<p>Adding more sagittal-plane pressing volume without addressing shoulder internal/external rotation, hip adduction/abduction, or hip internal/external rotation widened the imbalance between standard gym lifts and actual court demands.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final preseason evaluation, you review digital video of her serve, lateral cut, and pivot relative to the standard anatomical position and Figure 2.10's three-plane framework. Make your final clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Issue restricted clearance for baseline hitting only, holding her from competitive match play despite restored multi-planar control.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for full match play while immediately dropping all transverse and frontal plane exercises in favor of sagittal-only lifts.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full competitive clearance with ongoing balanced resistance across all three cardinal planes and the targeted sport-specific omitted movements.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Competitive Match Play",
+        "body": "<p>The athlete demonstrates balanced strength across the sagittal, frontal, and transverse planes, strong training-effect overlap for diagonal court strokes, and full competency in previously omitted sport movements.</p><table class=\"data-table\"><thead><tr><th>Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Movement Analysis</td><td>Consistent joint &amp; plane tracking</td><td>Visual observation + slow-motion / digital video software</td></tr><tr><td>Cardinal Plane Balance</td><td>Comprehensive Figure 2.10 coverage</td><td>Sagittal, frontal, &amp; transverse overlap strengthens diagonal motions</td></tr><tr><td>Sport-Specific Actions</td><td>Crisp serves, cuts, &amp; pivots</td><td>Targeted shoulder/torso rotation, hip abd/add &amp; rotation, dorsiflexion</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Match Restrictions",
+        "body": "<p>The athlete is restricted to controlled drills while rebuilding multi-planar strength that was delayed by conservative programming or missed omitted-movement coverage earlier in the block.</p><table class=\"data-table\"><thead><tr><th>Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Movement Analysis</td><td>Basic visual tracking</td><td>Delayed integration of digital video findings</td></tr><tr><td>Cardinal Plane Balance</td><td>Partial planar coverage</td><td>Under-developed frontal or transverse overlap</td></tr><tr><td>Sport-Specific Actions</td><td>Guarded cutting &amp; serving</td><td>Incomplete coverage of omitted joint movements</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Persistent omission of rotational, frontal-plane, and lower-limb sport movements alongside unbalanced sagittal loading left the athlete unprepared for high-speed court demands.</p><table class=\"data-table\"><thead><tr><th>Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Movement Analysis</td><td>Unaddressed joint deficits</td><td>Failure to apply visual/video analysis to exercise selection</td></tr><tr><td>Cardinal Plane Balance</td><td>Severe sagittal-only bias</td><td>Absent frontal &amp; transverse training-effect overlap</td></tr><tr><td>Sport-Specific Actions</td><td>Shoulder &amp; hip breakdown</td><td>Omitted rotation, hip abd/add, &amp; ankle dorsiflexion</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the anatomical and biomechanical principles behind your decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain why training across the sagittal, frontal, and transverse planes in Figure 2.10 strengthens diagonal sport movements, and how visual observation with slow-motion or digital video software supports specificity of training."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the athlete's court readiness either stabilized or deteriorated, referencing specific baseline metrics from the Athlete Dossier (cardinal plane coverage, analysis method, and omitted sport movements)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this mesocycle for a boxer or wrestler instead of a tennis player, which commonly omitted sport movements from Section 2.2 would you prioritize alongside the three cardinal planes?"
+          }
+        ]
+      }
+    }
+  }
+]

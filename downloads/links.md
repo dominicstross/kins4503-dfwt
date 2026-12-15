@@ -2,7 +2,7 @@
 - [NSCA Certification & Resources](https://www.nsca.com) | National Strength and Conditioning Association standards, journals, and CSCS resources
 - [PubMed Exercise Science Literature](https://pubmed.ncbi.nlm.nih.gov) | Peer-reviewed strength, conditioning, and sports physiology research database
 
-## ch01
+## Ch1 Structure and Function of Body Systems
 - [Muscle Structure and Function](https://www.youtube.com/watch?v=an2QkXlnmtk&list=PLyGCjLw9mQcMnnzsQ1MfGdo2aaCXSRnI9&index=20) | Movement System
 - [Structure & Function of Muscle](https://www.youtube.com/watch?v=xZ3EvSn6ARA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=3) | Dr. Jacob Goodin
 - [Neuromuscular System - Rate Coding, Motor Units, & Fiber Types](https://www.youtube.com/watch?v=KNoc23sgWFA&list=PLYn4-aO5V4WPAmGnbcw-Ym7z4N5SCP5SH&index=4) | Dr. Jacob Goodin
