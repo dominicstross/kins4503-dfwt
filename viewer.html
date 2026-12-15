@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>KINS 4403 Interactive OLM Engine</title>
+  <title>Interactive OLM Engine</title>
 
   <!-- KaTeX for physiological formulas -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
@@ -20,6 +20,7 @@
       --accent-hover: #1d4ed8;
       --success: #15803d;
       --danger: #b91c1c;
+      --warning: #b45309;
       --slate-50: #f8fafc;
       --slate-100: #f1f5f9;
       --slate-200: #e2e8f0;
@@ -177,13 +178,15 @@
 
     .view-tabs {
       display: flex;
-      gap: 12px;
+      gap: 6px;
       border-bottom: 2px solid var(--slate-200);
       margin-bottom: 24px;
+      overflow-x: auto;
+      flex-wrap: nowrap;
     }
 
     .tab-btn {
-      padding: 10px 18px;
+      padding: 10px 14px;
       font-weight: 600;
       cursor: pointer;
       background: none;
@@ -191,7 +194,12 @@
       color: var(--slate-600);
       border-bottom: 3px solid transparent;
       margin-bottom: -2px;
-      font-size: 0.95rem;
+      font-size: 0.9rem;
+      white-space: nowrap;
+    }
+
+    .tab-btn:hover {
+      color: var(--primary);
     }
 
     .tab-btn.active {
@@ -445,6 +453,12 @@
       border: 1px solid #bbf7d0;
     }
 
+    .feedback-box.warn {
+      background: #fef3c7;
+      color: #92400e;
+      border: 1px solid #fde68a;
+    }
+
     .action-btn {
       background: var(--accent);
       color: #fff;
@@ -454,10 +468,37 @@
       font-weight: 600;
       font-size: 0.85rem;
       cursor: pointer;
+      transition: background 0.15s;
     }
 
     .action-btn:hover {
       background: var(--accent-hover);
+    }
+
+    .action-btn.secondary {
+      background: #fff;
+      color: var(--slate-800);
+      border: 1px solid var(--slate-300);
+    }
+
+    .action-btn.secondary:hover {
+      background: var(--slate-100);
+    }
+
+    .action-btn.success-btn {
+      background: var(--success);
+    }
+
+    .action-btn.success-btn:hover {
+      background: #166534;
+    }
+
+    .action-btn.warn-btn {
+      background: var(--warning);
+    }
+
+    .action-btn.warn-btn:hover {
+      background: #92400e;
     }
 
     .rubric-scores {
@@ -556,7 +597,6 @@
       margin: 16px 0;
     }
 
-    /* Individual activity pill button */
     .activity-pill {
       display: inline-flex;
       align-items: center;
@@ -581,11 +621,6 @@
       box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
     }
 
-    .activity-pill:active {
-      transform: translateY(0);
-    }
-
-    /* Lightning bolt icon prefix */
     .activity-pill::before {
       content: "⚡";
       font-size: 0.85rem;
@@ -714,7 +749,8 @@
     .olm-carousel-wrap.olm-pseudo-fs .olm-carousel-media img {
       max-height: calc(100vh - 140px) !important;
     }
-@media (max-width: 820px) {
+
+    @media (max-width: 820px) {
       .olm-carousel-stage {
         grid-template-columns: 1fr;
       }
@@ -917,6 +953,350 @@
       background: var(--primary, #1d4ed8);
       transform: scale(1.25);
     }
+
+    /* === GLOSSARY HYBRID MATCHING ENGINE === */
+    .toolbar-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .toolbar-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .styled-select {
+      padding: 6px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--slate-300);
+      background: #fff;
+      font-size: 0.85rem;
+      color: var(--slate-800);
+      max-width: 280px;
+    }
+
+    .match-board {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .match-board {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .match-term-row {
+      background: #fff;
+      border: 1.5px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 10px;
+      transition: all 0.15s ease;
+    }
+
+    .match-term-row.selected-term {
+      border-color: var(--accent);
+      background: #eff6ff;
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+    }
+
+    .match-term-row.drag-over {
+      border-color: var(--accent);
+      background: #dbeafe;
+    }
+
+    .match-term-row.correct {
+      border-color: var(--success);
+      background: #dcfce7;
+    }
+
+    .match-term-row.incorrect {
+      border-color: var(--danger);
+      background: #fee2e2;
+    }
+
+    .match-term-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+
+    .match-term-title {
+      font-weight: 700;
+      color: var(--primary);
+      font-size: 0.96rem;
+    }
+
+    .match-def-bank {
+      background: var(--slate-100);
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 12px;
+    }
+
+    .match-def-card {
+      background: #fff;
+      border: 1.5px solid var(--slate-300);
+      border-radius: 6px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 0.88rem;
+      cursor: grab;
+      transition: all 0.15s ease;
+      user-select: none;
+    }
+
+    .match-def-card:hover {
+      border-color: var(--accent);
+      background: #f8fafc;
+    }
+
+    .match-def-card.selected-def {
+      border-color: var(--accent);
+      background: #eff6ff;
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+    }
+
+    .match-def-card.used {
+      opacity: 0.45;
+      background: var(--slate-50);
+    }
+
+    .match-assigned-pill {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 6px 10px;
+      background: var(--slate-100);
+      border-radius: 6px;
+      font-size: 0.84rem;
+      color: var(--slate-800);
+    }
+
+    .clear-pair-btn {
+      background: none;
+      border: none;
+      color: var(--danger);
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+
+    /* === SCENARIOS & CASE STUDIES === */
+    .scenario-list-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .scenario-card {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 10px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    }
+
+    .scenario-type-badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #e0f2fe;
+      color: #0369a1;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .scenario-type-badge.branched {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .scenario-stage {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 10px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .scenario-choice-btn {
+      width: 100%;
+      text-align: left;
+      padding: 12px 16px;
+      background: var(--slate-50);
+      border: 1.5px solid var(--slate-300);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--slate-800);
+      cursor: pointer;
+      margin-bottom: 10px;
+      transition: all 0.15s ease;
+    }
+
+    .scenario-choice-btn:hover {
+      background: #eff6ff;
+      border-color: var(--accent);
+      color: var(--primary);
+    }
+
+    /* === FLASHCARDS ENGINE === */
+    .fc-scope-panel {
+      background: #fff;
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .fc-multi-select {
+      width: 100%;
+      min-height: 92px;
+      padding: 6px;
+      border: 1px solid var(--slate-300);
+      border-radius: 6px;
+      font-size: 0.85rem;
+      background: #fff;
+    }
+
+    .fc-card-scene {
+      perspective: 1200px;
+      margin: 18px auto;
+      max-width: 760px;
+    }
+
+    .fc-card {
+      background: #fff;
+      border: 1.5px solid var(--slate-200);
+      border-radius: 14px;
+      min-height: 290px;
+      padding: 28px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .fc-card:hover {
+      border-color: var(--accent);
+    }
+
+    .fc-card.is-back {
+      background: #f8fafc;
+      border-color: var(--primary-light);
+    }
+
+    .fc-card-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--slate-600);
+      margin-bottom: 14px;
+    }
+
+    .fc-card-body {
+      font-size: 1.15rem;
+      line-height: 1.65;
+      color: var(--primary);
+      white-space: pre-line;
+      my: auto;
+    }
+
+    .fc-card.is-back .fc-card-body {
+      font-size: 1.02rem;
+      color: var(--slate-800);
+    }
+
+    .fc-controls-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+
+    .fc-status-pill {
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .fc-status-pill.mastered {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .fc-status-pill.review {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .fc-status-pill.unseen {
+      background: var(--slate-200);
+      color: var(--slate-600);
+    }
+
+    /* PASSWORD MODAL */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      z-index: 100;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #fff;
+      border-radius: 10px;
+      max-width: 440px;
+      width: 100%;
+      padding: 22px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+    }
   </style>
 </head>
 
@@ -926,7 +1306,7 @@
     <div class="header-top">
       <div class="header-titles">
         <h1 id="moduleTitle">Loading Module...</h1>
-        <p id="courseTitle">KINS 4403 Physiology of Exercise</p>
+        <p id="courseTitle">Course Module</p>
       </div>
       <div class="score-badge" id="scoreTracker">Score: 0 / 0 pts (0%)</div>
     </div>
@@ -937,6 +1317,7 @@
     <div class="header-controls">
       <div class="subnav-pills">
         <a class="nav-btn" href="#acc-reading">Reading</a>
+        <a class="nav-btn" id="nav-slides" href="#acc-slides" style="display:none;">Slides</a>
         <a class="nav-btn" href="#acc-mcq">MC</a>
         <a class="nav-btn" href="#acc-ms">MS</a>
         <a class="nav-btn" href="#acc-tf">T/F</a>
@@ -952,16 +1333,29 @@
 
   <div class="container">
     <div class="view-tabs">
-      <button class="tab-btn active" onclick="switchView('lesson')">Interactive Lesson</button>
-      <button class="tab-btn" onclick="switchView('activities')">Applied Labs &amp; Scenarios (<span
-          id="actCount">0</span>)</button>
-      <button class="tab-btn" onclick="switchView('glossary')">Glossary</button>
-      <button class="tab-btn" onclick="switchView('downloads')">Links &amp; Downloads (<span id="dlCount">0</span>)</button>
+      <button class="tab-btn active" data-tab="lesson" onclick="switchView('lesson')">Interactive Lesson</button>
+      <button class="tab-btn" data-tab="activities" onclick="switchView('activities')">Applied Labs (<span id="actCount">0</span>)</button>
+      <button class="tab-btn" data-tab="glossary" onclick="switchView('glossary')">Glossary (<span id="glossCount">0</span>)</button>
+      <button class="tab-btn" data-tab="downloads" onclick="switchView('downloads')">Links &amp; Downloads (<span id="dlCount">0</span>)</button>
+      <button class="tab-btn" data-tab="scenarios" onclick="switchView('scenarios')">Scenarios &amp; Case Studies (<span id="scenCount">0</span>)</button>
+      <button class="tab-btn" data-tab="flashcards" onclick="switchView('flashcards')">Flashcards (<span id="fcCount">0</span>)</button>
     </div>
 
+    <!-- TAB 1: INTERACTIVE LESSON (READING FIRST, SLIDES SECOND) -->
     <main id="pane-lesson" class="panel active">
-      <!-- DEFAULT COLLAPSED: NO "open" CLASS -->
-            <!-- DEDICATED SLIDE PRESENTATION ACCORDION -->
+      <div class="accordion-card" id="acc-reading">
+        <div class="accordion-header" onclick="toggleCard(this)">
+          <div class="accordion-header-left">
+            <span>📖 Instructional Reading Content</span>
+          </div>
+          <div class="accordion-header-right">
+            <span class="chevron">▼</span>
+          </div>
+        </div>
+        <div class="accordion-body reading-content" id="readingContainer"></div>
+      </div>
+
+      <!-- DEDICATED SLIDE PRESENTATION ACCORDION -->
       <div class="accordion-card" id="acc-slides" style="display:none;">
         <div class="accordion-header" onclick="toggleCard(this)">
           <div class="accordion-header-left">
@@ -973,18 +1367,6 @@
           </div>
         </div>
         <div class="accordion-body" id="slidesContainer"></div>
-      </div>
-
-      <div class="accordion-card" id="acc-reading">
-        <div class="accordion-header" onclick="toggleCard(this)">
-          <div class="accordion-header-left">
-            <span>📖 Instructional Reading Content</span>
-          </div>
-          <div class="accordion-header-right">
-            <span class="chevron">▼</span>
-          </div>
-        </div>
-        <div class="accordion-body reading-content" id="readingContainer"></div>
       </div>
 
       <div class="accordion-card" id="acc-mcq">
@@ -1058,26 +1440,79 @@
       </div>
     </main>
 
+    <!-- TAB 2: APPLIED LABS -->
     <section id="pane-activities" class="panel">
-      <h3 style="color: var(--primary); margin-bottom: 8px;">Applied Activities &amp; Interactive Scenarios</h3>
+      <h3 style="color: var(--primary); margin-bottom: 8px;">Applied Labs</h3>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 12px;">Interactive lab tools, calculators, and biomechanics simulations for this section.</p>
       <div id="activitiesGrid"
         style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top:16px;">
       </div>
     </section>
 
+    <!-- TAB 3: GLOSSARY & HYBRID MATCHING -->
     <section id="pane-glossary" class="panel">
-      <h3 style="color: var(--primary); margin-bottom: 16px;">Core Terminology Reference</h3>
-      <table class="data-table">
-        <thead>
-          <tr>
-            <th style="width: 28%;">Term</th>
-            <th>Physiological Definition</th>
-          </tr>
-        </thead>
-        <tbody id="glossaryBody"></tbody>
-      </table>
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+        <h3 style="color: var(--primary); margin:0;">Terminology Reference &amp; Matching Practice</h3>
+        <div style="display:flex; gap:8px;">
+          <button class="action-btn" id="btnGlossModeRef" onclick="setGlossaryMode('reference')">📖 Reference Table</button>
+          <button class="action-btn secondary" id="btnGlossModeMatch" onclick="setGlossaryMode('matching')">🧩 Term Matching Activity</button>
+        </div>
+      </div>
+
+      <!-- Reference Table View -->
+      <div id="glossaryRefView">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th style="width: 28%;">Term</th>
+              <th>Definition</th>
+            </tr>
+          </thead>
+          <tbody id="glossaryBody"></tbody>
+        </table>
+      </div>
+
+      <!-- Hybrid Matching Activity View -->
+      <div id="glossaryMatchView" style="display:none;">
+        <div class="toolbar-card">
+          <div class="toolbar-group">
+            <label class="toolbar-label" for="matchScopeSelect">Scope:</label>
+            <select id="matchScopeSelect" class="styled-select" onchange="onMatchScopeChange()">
+              <option value="current">Current Section Only</option>
+            </select>
+
+            <label class="toolbar-label" for="matchCountSelect">Terms:</label>
+            <select id="matchCountSelect" class="styled-select" onchange="refreshMatchingRound()">
+              <option value="4">4 Terms</option>
+              <option value="6" selected>6 Terms</option>
+              <option value="8">8 Terms</option>
+              <option value="10">10 Terms</option>
+              <option value="all">All Available</option>
+            </select>
+          </div>
+          <div class="toolbar-group">
+            <button class="action-btn secondary" onclick="refreshMatchingRound()">🔄 Refresh Terms</button>
+            <button class="action-btn" onclick="checkMatchingAnswers()">✓ Check Matches</button>
+          </div>
+        </div>
+
+        <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">
+          <strong>Tip:</strong> Match each term using <em>either</em> its dropdown menu <em>or</em> by dragging/clicking a definition card on the right onto a term on the left.
+        </p>
+
+        <div id="matchFeedbackBanner" class="feedback-box info" style="margin-bottom:14px;"></div>
+
+        <div class="match-board">
+          <div id="matchTermsColumn"></div>
+          <div class="match-def-bank">
+            <div style="font-weight:700; font-size:0.88rem; color:var(--primary); margin-bottom:10px;">Definition Bank (Click or Drag)</div>
+            <div id="matchDefsColumn"></div>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- TAB 4: LINKS & DOWNLOADS -->
     <section id="pane-downloads" class="panel">
       <h3 style="color: var(--primary); margin-bottom: 8px;">Course &amp; Module Downloads</h3>
       <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Downloadable worksheets, templates, and readings for this module and course.</p>
@@ -1087,6 +1522,105 @@
       <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Curated external websites, tools, and supplemental resources.</p>
       <div id="downloadsLinksList"></div>
     </section>
+
+    <!-- TAB 5: SCENARIOS & CASE STUDIES -->
+    <section id="pane-scenarios" class="panel">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+        <div>
+          <h3 style="color: var(--primary); margin:0;">Scenarios &amp; Case Studies</h3>
+          <p style="color: var(--slate-600); font-size: 0.9rem; margin-top:2px;">Multi-page applied case studies and branched clinical/coaching decision scenarios.</p>
+        </div>
+        <button class="action-btn secondary" id="btnBackToScenarioList" style="display:none;" onclick="closeScenarioPlayer()">&larr; All Scenarios</button>
+      </div>
+
+      <div id="scenarioListView" class="scenario-list-grid"></div>
+      <div id="scenarioPlayerView" style="display:none;"></div>
+    </section>
+
+    <!-- TAB 6: FLASHCARDS & TEST REVIEW -->
+    <section id="pane-flashcards" class="panel">
+      <div class="toolbar-card">
+        <div class="toolbar-group">
+          <span class="section-badge" id="fcDeckBadge">Section Deck</span>
+          <span style="font-weight:700; font-size:0.9rem; color:var(--primary);" id="fcCompletedStat">Completed: 0 / 0 cards</span>
+        </div>
+        <div class="toolbar-group">
+          <button class="action-btn secondary" id="btnFcShuffle" onclick="toggleFlashcardShuffle()">Shuffle: Off</button>
+          <button class="action-btn secondary" onclick="resetFlashcardProgress()">↺ Reset Progress</button>
+          <button class="action-btn" style="background:var(--primary);" onclick="openTestReviewModal()">🔒 Test Review</button>
+        </div>
+      </div>
+
+      <!-- Chapter / Section Aggregator -->
+      <details class="fc-scope-panel" id="fcScopeDetails">
+        <summary style="cursor:pointer; font-weight:700; color:var(--primary); font-size:0.9rem;">
+          📚 Filter by Chapter(s) or Section(s) (Currently: <span id="fcActiveScopeLabel">Current Section</span>)
+        </summary>
+        <div style="margin-top:12px; display:grid; grid-template-columns: 1fr 1fr; gap:14px;">
+          <div>
+            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Chapter(s) (Ctrl/Cmd+Click for multiple):</label>
+            <select id="fcChapterMulti" class="fc-multi-select" multiple></select>
+          </div>
+          <div>
+            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Specific Section(s):</label>
+            <select id="fcSectionMulti" class="fc-multi-select" multiple></select>
+          </div>
+        </div>
+        <div style="margin-top:10px; display:flex; gap:8px; flex-wrap:wrap;">
+          <button class="action-btn" onclick="applyFlashcardScopeSelection()">Load Selected Deck</button>
+          <button class="action-btn secondary" onclick="resetFlashcardToCurrentSection()">Current Section Only</button>
+        </div>
+      </details>
+
+      <!-- Flashcard Display Stage -->
+      <div id="fcEmptyState" style="display:none; background:#fff; border:1px solid var(--slate-200); border-radius:8px; padding:24px; text-align:center; color:var(--slate-600);">
+        No flashcards available for the selected scope.
+      </div>
+
+      <div id="fcActiveStage">
+        <div class="fc-card-scene">
+          <div class="fc-card" id="fcCardEl" onclick="flipFlashcard()">
+            <div class="fc-card-meta">
+              <span id="fcCardTag">Topic</span>
+              <span id="fcCardCounter">Card 1 of 1</span>
+              <span class="fc-status-pill unseen" id="fcCardStatus">Unseen</span>
+            </div>
+            <div class="fc-card-body" id="fcCardText">Loading flashcards...</div>
+            <div style="font-size:0.78rem; color:var(--slate-600); text-align:right; margin-top:14px;" id="fcFlipHint">
+              Click card or press Space to flip &bull; <span id="fcCardRef"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-controls-row">
+          <button class="action-btn secondary" onclick="prevFlashcard()">&larr; Prev</button>
+          <button class="action-btn success-btn" onclick="markFlashcard('mastered')">✓ Mastered</button>
+          <button class="action-btn warn-btn" onclick="markFlashcard('review')">↻ Needs Review</button>
+          <button class="action-btn secondary" onclick="nextFlashcard()">Next &rarr;</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- PASSWORD MODAL FOR TEST REVIEW DECKS -->
+  <div class="modal-backdrop" id="testReviewModal">
+    <div class="modal-box">
+      <h3 style="color:var(--primary); margin-bottom:6px;">🔒 Unlock Test Review Deck</h3>
+      <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">Select an exam review deck and enter the instructor password.</p>
+      <div style="margin-bottom:10px;">
+        <label class="toolbar-label" style="display:block; margin-bottom:4px;">Exam Deck:</label>
+        <select id="trDeckSelect" class="styled-select" style="width:100%; max-width:none;"></select>
+      </div>
+      <div style="margin-bottom:12px;">
+        <label class="toolbar-label" style="display:block; margin-bottom:4px;">Password:</label>
+        <input type="password" id="trPasswordInput" style="width:100%; padding:8px 10px; border:1px solid var(--slate-300); border-radius:6px;" placeholder="Enter exam review password" onkeydown="if(event.key==='Enter') submitTestReviewUnlock()">
+      </div>
+      <div id="trErrorMsg" style="display:none; color:var(--danger); font-size:0.84rem; font-weight:600; margin-bottom:10px;"></div>
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button class="action-btn secondary" onclick="closeTestReviewModal()">Cancel</button>
+        <button class="action-btn" onclick="submitTestReviewUnlock()">Unlock Deck</button>
+      </div>
+    </div>
   </div>
 
   <!-- INTELLIGENT STEPPING BOTTOM NAVIGATION -->
@@ -1101,6 +1635,7 @@
 
   <script>
     let moduleData = null;
+    let manifestData = null;
     let activeModuleBase = '';
     let companionSlidesData = null;
     let activeCarousels = [];
@@ -1109,208 +1644,141 @@
     let currentPartCounts = {};
     let currentPool = null;
     let gradedMap = {};
-    let currentCh = '11';
-    let currentMod = '11.1';
+    let currentCh = '01';
+    let currentMod = '1.1';
 
-    const courseSequence = [
-      {
-        "ch": "01",
-        "mod": "1.1"
-      },
-      {
-        "ch": "02",
-        "mod": "2.1"
-      },
-      {
-        "ch": "07",
-        "mod": "7.1"
-      },
-      {
-        "ch": "07",
-        "mod": "7.2"
-      },
-      {
-        "ch": "07",
-        "mod": "7.3"
-      },
-      {
-        "ch": "07",
-        "mod": "7.4"
-      },
-      {
-        "ch": "07",
-        "mod": "7.5"
-      },
-      {
-        "ch": "09",
-        "mod": "9.1"
-      },
-      {
-        "ch": "09",
-        "mod": "9.2"
-      },
-      {
-        "ch": "09",
-        "mod": "9.3"
-      },
-      {
-        "ch": "09",
-        "mod": "9.4"
-      },
-      {
-        "ch": "09",
-        "mod": "9.5"
-      },
-      {
-        "ch": "09",
-        "mod": "9.6"
-      },
-      {
-        "ch": "09",
-        "mod": "9.7"
-      },
-      {
-        "ch": "03",
-        "mod": "3.1"
-      },
-      {
-        "ch": "12",
-        "mod": "12.1"
-      },
-      {
-        "ch": "12",
-        "mod": "12.2"
-      },
-      {
-        "ch": "12",
-        "mod": "12.3"
-      },
-      {
-        "ch": "12",
-        "mod": "12.4"
-      },
-      {
-        "ch": "12",
-        "mod": "12.5"
-      },
-      {
-        "ch": "15",
-        "mod": "15.1"
-      },
-      {
-        "ch": "15",
-        "mod": "15.2"
-      },
-      {
-        "ch": "15",
-        "mod": "15.3"
-      },
-      {
-        "ch": "15",
-        "mod": "15.4"
-      },
-      {
-        "ch": "15",
-        "mod": "15.5"
-      },
-      {
-        "ch": "15",
-        "mod": "15.6"
-      },
-      {
-        "ch": "15",
-        "mod": "15.7"
-      },
-      {
-        "ch": "15",
-        "mod": "15.8"
+    // Memory caches for zero-lag cross-section aggregation
+    const jsonCache = {};
+    let sectionTermsData = [];
+    let sectionScenariosData = [];
+    let sectionFlashcardsData = [];
+
+    let courseSequence = [];
+
+    async function fetchJsonCached(url) {
+      if (jsonCache[url]) return jsonCache[url];
+      const res = await fetch(`${url}?t=${Date.now()}`);
+      if (!res.ok) return null;
+      const data = await res.json();
+      jsonCache[url] = data;
+      return data;
+    }
+
+    function buildCandidateBases(chStr, modStr) {
+      const chPadded = chStr.toString().padStart(2, '0');
+      const chUnpadded = chStr.toString().replace(/^0+/, '');
+      const modRaw = modStr.toString();
+      const modUnpadded = modRaw.replace(/^0+/, '');
+      const modPadded = modRaw.includes('.')
+        ? modRaw.split('.')[0].padStart(2, '0') + '.' + modRaw.split('.')[1]
+        : modRaw.padStart(2, '0');
+
+      return [...new Set([
+        `content/ch${chPadded}/${modUnpadded}`,
+        `content/ch${chPadded}/${modPadded}`,
+        `content/ch${chPadded}/${modRaw}`,
+        `content/ch${chUnpadded}/${modUnpadded}`,
+        `content/ch${chUnpadded}/${modPadded}`,
+        `content/ch${chUnpadded}/${modRaw}`
+      ])];
+    }
+
+    async function fetchModuleAsset(chStr, modStr, suffix) {
+      const bases = buildCandidateBases(chStr, modStr);
+      for (const base of bases) {
+        try {
+          const data = await fetchJsonCached(`${base}_${suffix}.json`);
+          if (data) return { data, base };
+        } catch (e) { }
       }
-    ];
+      return { data: null, base: null };
+    }
+
+    function getManifestChapters() {
+      if (!manifestData || !Array.isArray(manifestData.units)) return [];
+      const chapters = [];
+      manifestData.units.forEach(u => {
+        (u.chapters || []).forEach(ch => chapters.push(ch));
+      });
+      return chapters;
+    }
 
     async function init() {
       const params = new URLSearchParams(window.location.search);
-      currentCh = params.get('ch') || '11';
-      currentMod = params.get('mod') || '11.1';
+      currentCh = params.get('ch') || '01';
+      currentMod = params.get('mod') || '1.1';
 
       try {
-        const cacheBust = Date.now();
-        const chPadded = currentCh.toString().padStart(2, '0');
-        const chUnpadded = currentCh.toString().replace(/^0+/, '');
-        const modRaw = currentMod.toString();
-        const modUnpadded = modRaw.replace(/^0+/, '');
-        const modPadded = modRaw.includes('.')
-          ? modRaw.split('.')[0].padStart(2, '0') + '.' + modRaw.split('.')[1]
-          : modRaw.padStart(2, '0');
-
-        // Candidate file paths to check in order:
-        // 1. content/ch07/7.1_content.json
-        // 2. content/ch07/07.1_content.json
-        // 3. content/ch7/7.1_content.json
-        // 4. content/ch7/07.1_content.json
-        const candidatePaths = [
-          `content/ch${chPadded}/${modUnpadded}`,
-          `content/ch${chPadded}/${modPadded}`,
-          `content/ch${chPadded}/${modRaw}`,
-          `content/ch${chUnpadded}/${modUnpadded}`,
-          `content/ch${chUnpadded}/${modPadded}`,
-          `content/ch${chUnpadded}/${modRaw}`
-        ];
-        // Deduplicate candidate base paths
-        const uniqueBases = [...new Set(candidatePaths)];
-
-        let resContent = null;
-        let matchedBase = null;
-        for (const base of uniqueBases) {
-          try {
-            const testRes = await fetch(`${base}_content.json?t=${cacheBust}`);
-            if (testRes.ok) {
-              resContent = testRes;
-              matchedBase = base;
-              break;
-            }
-          } catch (e) { }
-        }
-        if (!resContent) {
-          resContent = { ok: false, status: 404 };
+        // Load manifest.json first for course navigation, cross-section selectors, and Test Review decks
+        manifestData = await fetchJsonCached('content/manifest.json');
+        if (manifestData) {
+          const seq = [];
+          getManifestChapters().forEach(ch => {
+            const chNum = String(ch.number ?? ch.num ?? '').padStart(2, '0');
+            (ch.modules || []).forEach(m => {
+              seq.push({ ch: chNum, mod: String(m.mod ?? m.id) });
+            });
+          });
+          if (seq.length) courseSequence = seq;
         }
 
-        // Quiz is optional - don't let a missing quiz block the lesson content
-        let resQuiz = { ok: false };
-        try {
-          if (matchedBase) {
-            resQuiz = await fetch(`${matchedBase}_quiz.json?t=${cacheBust}`);
-          }
-          if (!resQuiz || !resQuiz.ok) {
-            for (const base of uniqueBases) {
-              const qRes = await fetch(`${base}_quiz.json?t=${cacheBust}`);
-              if (qRes.ok) { resQuiz = qRes; break; }
-            }
-          }
-        } catch (e) {
-          console.warn("No quiz file found for this module.");
+        const contentResult = await fetchModuleAsset(currentCh, currentMod, 'content');
+        if (!contentResult.data) {
+          throw new Error(`Could not fetch content for Ch ${currentCh}, Module ${currentMod}`);
+        }
+        moduleData = contentResult.data;
+        activeModuleBase = contentResult.base || '';
+
+        // Parallel fetch companion JSONs for current section
+        const [quizRes, slidesRes, termsRes, scenariosRes, fcRes] = await Promise.all([
+          fetchModuleAsset(currentCh, currentMod, 'quiz'),
+          fetchModuleAsset(currentCh, currentMod, 'slides'),
+          fetchModuleAsset(currentCh, currentMod, 'terms'),
+          fetchModuleAsset(currentCh, currentMod, 'scenarios'),
+          fetchModuleAsset(currentCh, currentMod, 'flashcards')
+        ]);
+
+        quizData = quizRes.data;
+        companionSlidesData = slidesRes.data;
+
+        // Normalize *_terms.json (supports either [...] or { terms: [...] } or moduleData.glossary fallback)
+        if (Array.isArray(termsRes.data)) {
+          sectionTermsData = termsRes.data;
+        } else if (termsRes.data && Array.isArray(termsRes.data.terms)) {
+          sectionTermsData = termsRes.data.terms;
+        } else {
+          sectionTermsData = Array.isArray(moduleData.glossary) ? moduleData.glossary : [];
         }
 
-        if (!resContent.ok) throw new Error(`Could not fetch content for Ch ${currentCh}, Module ${currentMod} (HTTP ${resContent.status})`);
-        moduleData = await resContent.json();
-        quizData = resQuiz.ok ? await resQuiz.json() : null;
-        activeModuleBase = matchedBase || '';
-        companionSlidesData = null;
-        if (activeModuleBase) {
-          try {
-            const sRes = await fetch(`${activeModuleBase}_slides.json?t=${Date.now()}`);
-            if (sRes.ok) companionSlidesData = await sRes.json();
-          } catch (e) { }
+        // Normalize *_scenarios.json (supports either [...] or { scenarios: [...] })
+        if (Array.isArray(scenariosRes.data)) {
+          sectionScenariosData = scenariosRes.data;
+        } else if (scenariosRes.data && Array.isArray(scenariosRes.data.scenarios)) {
+          sectionScenariosData = scenariosRes.data.scenarios;
+        } else {
+          sectionScenariosData = [];
         }
+
+        // Normalize *_flashcards.json (supports { cards: [...] } or [...])
+        if (Array.isArray(fcRes.data)) {
+          sectionFlashcardsData = fcRes.data;
+        } else if (fcRes.data && Array.isArray(fcRes.data.cards)) {
+          sectionFlashcardsData = fcRes.data.cards;
+        } else {
+          sectionFlashcardsData = [];
+        }
+
         const title = (moduleData.meta && moduleData.meta.moduleTitle) || moduleData.title || `Module ${currentMod}`;
-        const course = (moduleData.meta && moduleData.meta.course) || moduleData.course || moduleData.unit || 'KINS 2203';
-        const titleEl = document.getElementById('moduleTitle');
-        const courseEl = document.getElementById('courseTitle');
-        if (titleEl) titleEl.textContent = title;
-        if (courseEl) courseEl.textContent = course;
+        const course = (moduleData.meta && moduleData.meta.course) || (manifestData && `${manifestData.courseCode} ${manifestData.courseTitle}`) || moduleData.course || 'Course Module';
+        document.getElementById('moduleTitle').textContent = title;
+        document.getElementById('courseTitle').textContent = course;
 
         buildPartPills();
+        populateScopeSelectors();
         buildGlossary();
         buildActivities();
+        buildScenarios();
+        initFlashcards();
         loadConceptPart(0);
       } catch (err) {
         document.querySelector('.container').innerHTML = `
@@ -1318,6 +1786,50 @@
           <h3>Failed to load learning module</h3>
           <p>${err.message}</p>
         </div>`;
+      }
+    }
+
+    function populateScopeSelectors() {
+      const chapters = getManifestChapters();
+      const matchSelect = document.getElementById('matchScopeSelect');
+      const fcChMulti = document.getElementById('fcChapterMulti');
+      const fcSecMulti = document.getElementById('fcSectionMulti');
+
+      if (matchSelect) {
+        matchSelect.innerHTML = `<option value="current">Current Section (${currentMod})</option>`;
+        chapters.forEach(ch => {
+          const chNum = String(ch.number ?? ch.num ?? '').padStart(2, '0');
+          const optCh = document.createElement('option');
+          optCh.value = `ch:${chNum}`;
+          optCh.textContent = `All of ${ch.title}`;
+          matchSelect.appendChild(optCh);
+
+          (ch.modules || []).forEach(m => {
+            const optMod = document.createElement('option');
+            optMod.value = `mod:${chNum}:${m.mod}`;
+            optMod.textContent = `  └ ${m.title}`;
+            matchSelect.appendChild(optMod);
+          });
+        });
+      }
+
+      if (fcChMulti && fcSecMulti) {
+        fcChMulti.innerHTML = '';
+        fcSecMulti.innerHTML = '';
+        chapters.forEach(ch => {
+          const chNum = String(ch.number ?? ch.num ?? '').padStart(2, '0');
+          const optCh = document.createElement('option');
+          optCh.value = chNum;
+          optCh.textContent = ch.title;
+          fcChMulti.appendChild(optCh);
+
+          (ch.modules || []).forEach(m => {
+            const optSec = document.createElement('option');
+            optSec.value = `${chNum}|${m.mod}`;
+            optSec.textContent = m.title;
+            fcSecMulti.appendChild(optSec);
+          });
+        });
       }
     }
 
@@ -1362,24 +1874,18 @@
     function loadConceptPart(idx) {
       currentPartIndex = idx;
 
-      // 1. Force all shell accordions to be collapsed
       document.querySelectorAll('.accordion-card').forEach(c => c.classList.remove('open'));
-
-      // 2. Update pinned header pills
       document.querySelectorAll('.part-pill').forEach((btn, i) => btn.classList.toggle('active', i === idx));
       const page = (moduleData.pages && moduleData.pages[idx]) ? moduleData.pages[idx] : (moduleData.pages ? moduleData.pages[0] : {});
 
-      // 3. Inject reading and strip any legacy open attributes/classes inside reading
       const readingDiv = document.getElementById('readingContainer');
       readingDiv.innerHTML = page.readingHtml || '<p>No reading content available.</p>';
       readingDiv.querySelectorAll('details[open]').forEach(d => d.removeAttribute('open'));
       readingDiv.querySelectorAll('.accordion-card.open').forEach(c => c.classList.remove('open'));
 
-      // Stop any audio from previous part's carousels and mount new carousels
       destroyActiveCarousels();
       initCarouselsForPart(readingDiv, page, idx);
 
-      // 4. Sample and populate quizzes
       currentPartCounts = page.sampleCounts || { mcq: 2, ms: 2, tf: 2, cloze: 2, sa: 1 };
       currentPool = resolvePartPool(page.id, idx);
 
@@ -1389,7 +1895,6 @@
       resampleCategory(null, 'cloze');
       resampleCategory(null, 'sa');
 
-      // 5. Update bottom stepping bar
       updateBottomBarNavigation();
 
       if (window.renderMath) window.renderMath();
@@ -1404,9 +1909,8 @@
 
       const prevBtn = document.getElementById('btnPrev');
       const nextBtn = document.getElementById('btnNext');
-      const curModIdx = courseSequence.findIndex(item => item.ch === currentCh && item.mod === currentMod);
+      const curModIdx = courseSequence.findIndex(item => item.ch.padStart(2, '0') === currentCh.padStart(2, '0') && item.mod === currentMod);
 
-      // PREVIOUS: Internal page first, else previous module
       if (currentPartIndex > 0) {
         prevBtn.innerHTML = `&larr; Part ${currentPartIndex}`;
         prevBtn.classList.remove('disabled');
@@ -1419,11 +1923,10 @@
         prevBtn.classList.add('disabled');
       }
 
-      // NEXT: Internal page first, else next module
       if (currentPartIndex < totalPages - 1) {
         nextBtn.innerHTML = `Part ${currentPartIndex + 2} &rarr;`;
         nextBtn.classList.remove('disabled');
-      } else if (curModIdx < courseSequence.length - 1) {
+      } else if (curModIdx >= 0 && curModIdx < courseSequence.length - 1) {
         const nextMod = courseSequence[curModIdx + 1];
         nextBtn.innerHTML = `Mod ${nextMod.mod} &rarr;`;
         nextBtn.classList.remove('disabled');
@@ -1437,7 +1940,7 @@
       if (currentPartIndex > 0) {
         loadConceptPart(currentPartIndex - 1);
       } else {
-        const curModIdx = courseSequence.findIndex(item => item.ch === currentCh && item.mod === currentMod);
+        const curModIdx = courseSequence.findIndex(item => item.ch.padStart(2, '0') === currentCh.padStart(2, '0') && item.mod === currentMod);
         if (curModIdx > 0) {
           const prev = courseSequence[curModIdx - 1];
           window.location.href = `viewer.html?ch=${prev.ch}&mod=${prev.mod}`;
@@ -1450,8 +1953,8 @@
       if (currentPartIndex < totalPages - 1) {
         loadConceptPart(currentPartIndex + 1);
       } else {
-        const curModIdx = courseSequence.findIndex(item => item.ch === currentCh && item.mod === currentMod);
-        if (curModIdx < courseSequence.length - 1) {
+        const curModIdx = courseSequence.findIndex(item => item.ch.padStart(2, '0') === currentCh.padStart(2, '0') && item.mod === currentMod);
+        if (curModIdx >= 0 && curModIdx < courseSequence.length - 1) {
           const next = courseSequence[curModIdx + 1];
           window.location.href = `viewer.html?ch=${next.ch}&mod=${next.mod}`;
         }
@@ -1512,19 +2015,12 @@
         const qId = `mcq_${currentPartIndex}_${i}_${item.id || i}`;
         const rawOpts = item.opts || item.options || [];
 
-        // 1. Strip hardcoded leading letters (e.g., "A. ", "B) ") and preserve correct flag
         let mappedOpts = rawOpts.map((optText, origIdx) => {
           const cleanText = String(optText).replace(/^[A-Fa-f][\.\)]\s*/, '').trim();
-          return {
-            text: cleanText,
-            isCorrect: (origIdx === item.correct)
-          };
+          return { text: cleanText, isCorrect: (origIdx === item.correct) };
         });
 
-        // 2. Check if question relies on position-dependent choices
         const hasAnchor = mappedOpts.some(o => /all of the above|none of the above|both [a-d] and|neither [a-d]/i.test(o.text));
-
-        // 3. Shuffle options using Fisher-Yates if no position anchors exist
         if (!hasAnchor && mappedOpts.length > 1) {
           for (let j = mappedOpts.length - 1; j > 0; j--) {
             const k = Math.floor(Math.random() * (j + 1));
@@ -1532,9 +2028,7 @@
           }
         }
 
-        // 4. Determine new index of the correct answer
         const newCorrectIdx = mappedOpts.findIndex(o => o.isCorrect);
-
         const div = document.createElement('div');
         div.className = 'q-item';
         div.innerHTML = `
@@ -1556,8 +2050,7 @@
     window.gradeMCQ = (qId, selected, correct) => {
       document.querySelectorAll(`[id^="${qId}_opt_"]`).forEach(l => l.classList.remove('correct', 'incorrect'));
       const chosen = document.getElementById(`${qId}_opt_${selected}`);
-      const isCorrect = (selected === correct);
-      if (isCorrect) {
+      if (selected === correct) {
         chosen.classList.add('correct');
         recordScore(qId, 'mcq', 1, 1);
       } else {
@@ -1577,19 +2070,12 @@
         const rawOpts = item.opts || item.options || [];
         const rawCorrectArr = item.correctArray || item.correct || [];
 
-        // 1. Strip hardcoded leading letters (e.g., "A. ", "B) ") and track correctness
         let mappedOpts = rawOpts.map((optText, origIdx) => {
           const cleanText = String(optText).replace(/^[A-Fa-f][\.\)]\s*/, '').trim();
-          return {
-            text: cleanText,
-            isCorrect: rawCorrectArr.includes(origIdx)
-          };
+          return { text: cleanText, isCorrect: rawCorrectArr.includes(origIdx) };
         });
 
-        // 2. Check if question relies on position-dependent choices
         const hasAnchor = mappedOpts.some(o => /all of the above|none of the above|both [a-d] and|neither [a-d]/i.test(o.text));
-
-        // 3. Shuffle options using Fisher-Yates if no position anchors exist
         if (!hasAnchor && mappedOpts.length > 1) {
           for (let j = mappedOpts.length - 1; j > 0; j--) {
             const k = Math.floor(Math.random() * (j + 1));
@@ -1597,7 +2083,6 @@
           }
         }
 
-        // 4. Calculate new correct index array
         const newCorrectArr = mappedOpts.reduce((acc, optObj, newIdx) => {
           if (optObj.isCorrect) acc.push(newIdx);
           return acc;
@@ -1664,7 +2149,7 @@
           </label>
         </div>
         <div class="feedback-box info" id="${qId}_fb">
-          <strong>Physiological Rationale:</strong> ${fbText}
+          <strong>Rationale:</strong> ${fbText}
         </div>
       `;
         c.appendChild(div);
@@ -1853,10 +2338,8 @@
 
     function recordScore(qId, type, earned, possible) {
       gradedMap[qId] = { earned, possible, type };
-
       const totalSectionPts = (type === 'sa' ? (currentPartCounts.sa || 1) * 5 : (currentPartCounts[type] || 2));
       updateSectionBadge(type, totalSectionPts);
-
       recalcGlobalScore();
     }
 
@@ -1880,38 +2363,27 @@
       document.querySelectorAll('.accordion-card').forEach(c => c.classList.toggle('open', open));
     };
 
-
+    /* === TAB 2: APPLIED LABS === */
     function buildActivities() {
       const actCountEl = document.getElementById("actCount");
       const grid = document.getElementById("activitiesGrid");
-      const emptyState = document.getElementById("activitiesEmpty");
       if (!grid) return;
-
       grid.innerHTML = "";
 
-      let dataObj = typeof moduleData !== 'undefined' ? moduleData : null;
-      if (!dataObj && typeof window !== 'undefined' && window.moduleData) dataObj = window.moduleData;
-
-      const activities = (dataObj && dataObj.activities && Array.isArray(dataObj.activities)) ? dataObj.activities : [];
-
+      const activities = (moduleData && Array.isArray(moduleData.activities)) ? moduleData.activities : [];
       if (actCountEl) actCountEl.textContent = activities.length;
 
       if (!activities.length) {
-        if (emptyState) emptyState.style.display = "block";
+        grid.innerHTML = '<p style="color:var(--slate-600); font-style:italic;">No applied labs posted for this module yet.</p>';
         return;
       }
 
-      if (emptyState) emptyState.style.display = "none";
-
-      // Pill container wrapper
       const pillContainer = document.createElement("div");
       pillContainer.className = "activity-links-container";
 
       activities.forEach(act => {
         const pill = document.createElement("a");
         pill.className = "activity-pill";
-
-        // Support act.file, act.path, act.src, or act.href
         let rawPath = act.file || act.path || act.src || act.href || "";
 
         if (rawPath.indexOf("http") === 0) {
@@ -1919,52 +2391,668 @@
         } else if (rawPath.indexOf("content/") === 0) {
           pill.href = "./" + rawPath;
         } else if (rawPath.indexOf("activities/") === 0) {
-          const urlParams = new URLSearchParams(window.location.search);
-          const ch = urlParams.get("ch") || "05";
-          pill.href = "./content/ch" + ch + "/" + rawPath;
+          pill.href = "./content/ch" + currentCh.padStart(2, '0') + "/" + rawPath;
         } else {
           pill.href = "./" + rawPath;
         }
 
         pill.target = "_blank";
         pill.rel = "noopener noreferrer";
-
-        const titleText = act.title || "Interactive Activity";
-        pill.innerHTML = `<span>${titleText}</span>`;
-
+        pill.innerHTML = `<span>${act.title || "Applied Lab"}</span>`;
         pillContainer.appendChild(pill);
       });
 
       grid.appendChild(pillContainer);
     }
 
-    function buildGlossary() {
+    /* === TAB 3: GLOSSARY & HYBRID MATCHING (DROPDOWN + CLICK/DRAG-AND-DROP) === */
+    let activeTermsPool = [];
+    let currentMatchRound = [];
+    let shuffledMatchDefs = [];
+    let matchAssignments = {}; // termIdx -> defId
+    let selectedTermIdx = null;
+    let selectedDefId = null;
 
+    function normalizeTermItem(item, sourceTag) {
+      return {
+        term: item.term || item.word || '',
+        definition: item.definition || item.def || '',
+        source: sourceTag || currentMod
+      };
+    }
+
+    function buildGlossary() {
+      activeTermsPool = sectionTermsData.map(t => normalizeTermItem(t, currentMod));
+      document.getElementById('glossCount').textContent = activeTermsPool.length;
+      renderGlossaryTable(activeTermsPool);
+      refreshMatchingRound();
+    }
+
+    function renderGlossaryTable(list) {
       const tbody = document.getElementById('glossaryBody');
       tbody.innerHTML = '';
-      (moduleData.glossary || []).forEach(item => {
+      if (!list.length) {
+        tbody.innerHTML = '<tr><td colspan="2" style="color:var(--slate-600); font-style:italic;">No terminology posted for this module yet.</td></tr>';
+        return;
+      }
+      list.forEach(item => {
         const tr = document.createElement('tr');
-        tr.innerHTML = `<td><strong>${item.term}</strong></td><td>${item.def}</td>`;
+        tr.innerHTML = `<td><strong>${item.term}</strong></td><td>${item.definition}</td>`;
         tbody.appendChild(tr);
       });
     }
 
-    window.switchView = (tab) => {
-      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
-      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
-      if (tab === 'lesson') {
-        document.querySelectorAll('.tab-btn')[0].classList.add('active');
-        document.getElementById('pane-lesson').classList.add('active');
-      } else if (tab === 'activities') {
-        document.querySelectorAll('.tab-btn')[1].classList.add('active');
-        document.getElementById('pane-activities').classList.add('active');
-      } else if (tab === 'glossary') {
-        document.querySelectorAll('.tab-btn')[2].classList.add('active');
-        document.getElementById('pane-glossary').classList.add('active');
-      } else if (tab === 'downloads') {
-        document.querySelectorAll('.tab-btn')[3].classList.add('active');
-        document.getElementById('pane-downloads').classList.add('active');
+    window.setGlossaryMode = (mode) => {
+      const refView = document.getElementById('glossaryRefView');
+      const matchView = document.getElementById('glossaryMatchView');
+      const btnRef = document.getElementById('btnGlossModeRef');
+      const btnMatch = document.getElementById('btnGlossModeMatch');
+
+      if (mode === 'matching') {
+        refView.style.display = 'none';
+        matchView.style.display = 'block';
+        btnRef.classList.add('secondary');
+        btnMatch.classList.remove('secondary');
+      } else {
+        refView.style.display = 'block';
+        matchView.style.display = 'none';
+        btnRef.classList.remove('secondary');
+        btnMatch.classList.add('secondary');
       }
+    };
+
+    window.onMatchScopeChange = async () => {
+      const val = document.getElementById('matchScopeSelect').value;
+      if (val === 'current') {
+        activeTermsPool = sectionTermsData.map(t => normalizeTermItem(t, currentMod));
+        refreshMatchingRound();
+        return;
+      }
+
+      const targets = [];
+      if (val.startsWith('ch:')) {
+        const chNum = val.split(':')[1];
+        const chObj = getManifestChapters().find(c => String(c.number ?? c.num ?? '').padStart(2, '0') === chNum);
+        if (chObj) {
+          (chObj.modules || []).forEach(m => targets.push({ ch: chNum, mod: String(m.mod) }));
+        }
+      } else if (val.startsWith('mod:')) {
+        const [, chNum, modStr] = val.split(':');
+        targets.push({ ch: chNum, mod: modStr });
+      }
+
+      const results = await Promise.all(targets.map(t => fetchModuleAsset(t.ch, t.mod, 'terms')));
+      const aggregated = [];
+      results.forEach((res, i) => {
+        const list = Array.isArray(res.data) ? res.data : (res.data && Array.isArray(res.data.terms) ? res.data.terms : []);
+        list.forEach(item => aggregated.push(normalizeTermItem(item, targets[i].mod)));
+      });
+
+      activeTermsPool = aggregated;
+      refreshMatchingRound();
+    };
+
+    window.refreshMatchingRound = () => {
+      const countVal = document.getElementById('matchCountSelect').value;
+      const banner = document.getElementById('matchFeedbackBanner');
+      banner.classList.remove('visible');
+
+      matchAssignments = {};
+      selectedTermIdx = null;
+      selectedDefId = null;
+
+      if (!activeTermsPool.length) {
+        document.getElementById('matchTermsColumn').innerHTML = '<p style="color:var(--slate-600);">No terms available for this scope.</p>';
+        document.getElementById('matchDefsColumn').innerHTML = '';
+        return;
+      }
+
+      const shuffledPool = [...activeTermsPool].sort(() => 0.5 - Math.random());
+      const limit = countVal === 'all' ? shuffledPool.length : Math.min(parseInt(countVal, 10) || 6, shuffledPool.length);
+
+      currentMatchRound = shuffledPool.slice(0, limit).map((item, idx) => ({
+        idx,
+        defId: `def_${idx}`,
+        term: item.term,
+        definition: item.definition
+      }));
+
+      shuffledMatchDefs = [...currentMatchRound]
+        .map(x => ({ defId: x.defId, definition: x.definition }))
+        .sort(() => 0.5 - Math.random());
+
+      renderMatchingBoard();
+    };
+
+    function renderMatchingBoard(gradedState = null) {
+      const termsCol = document.getElementById('matchTermsColumn');
+      const defsCol = document.getElementById('matchDefsColumn');
+      termsCol.innerHTML = '';
+      defsCol.innerHTML = '';
+
+      const usedDefIds = new Set(Object.values(matchAssignments));
+
+      currentMatchRound.forEach(row => {
+        const assignedDefId = matchAssignments[row.idx] || '';
+        const assignedDefObj = shuffledMatchDefs.find(d => d.defId === assignedDefId);
+        let statusClass = '';
+        if (gradedState) {
+          statusClass = gradedState[row.idx] ? 'correct' : 'incorrect';
+        } else if (selectedTermIdx === row.idx) {
+          statusClass = 'selected-term';
+        }
+
+        const card = document.createElement('div');
+        card.className = `match-term-row ${statusClass}`;
+        card.ondragover = (e) => { e.preventDefault(); card.classList.add('drag-over'); };
+        card.ondragleave = () => card.classList.remove('drag-over');
+        card.ondrop = (e) => {
+          e.preventDefault();
+          card.classList.remove('drag-over');
+          const droppedDefId = e.dataTransfer.getData('text/plain');
+          if (droppedDefId) assignMatchPair(row.idx, droppedDefId);
+        };
+
+        card.innerHTML = `
+          <div class="match-term-header" onclick="selectMatchTerm(${row.idx})">
+            <span class="match-term-title">${row.term}</span>
+            <span style="font-size:0.75rem; color:var(--slate-600);">Click to select or drop definition</span>
+          </div>
+          <select class="cloze-select" style="width:100%; margin:0;" onchange="assignMatchPair(${row.idx}, this.value)">
+            <option value="">-- Select matching definition --</option>
+            ${shuffledMatchDefs.map((d, dIdx) => `
+              <option value="${d.defId}" ${assignedDefId === d.defId ? 'selected' : ''}>
+                ${dIdx + 1}. ${d.definition.length > 95 ? d.definition.slice(0, 95) + '...' : d.definition}
+              </option>
+            `).join('')}
+          </select>
+          ${assignedDefObj ? `
+            <div class="match-assigned-pill">
+              <span><strong>Matched:</strong> ${assignedDefObj.definition}</span>
+              <button type="button" class="clear-pair-btn" title="Clear match" onclick="clearMatchPair(${row.idx})">&times;</button>
+            </div>
+          ` : ''}
+        `;
+        termsCol.appendChild(card);
+      });
+
+      shuffledMatchDefs.forEach((d, dIdx) => {
+        const isUsed = usedDefIds.has(d.defId);
+        const isSelected = selectedDefId === d.defId;
+        const dCard = document.createElement('div');
+        dCard.className = `match-def-card ${isUsed ? 'used' : ''} ${isSelected ? 'selected-def' : ''}`;
+        dCard.draggable = true;
+        dCard.ondragstart = (e) => {
+          e.dataTransfer.setData('text/plain', d.defId);
+        };
+        dCard.onclick = () => selectMatchDefinition(d.defId);
+        dCard.innerHTML = `<strong>${dIdx + 1}.</strong> ${d.definition}`;
+        defsCol.appendChild(dCard);
+      });
+    }
+
+    window.selectMatchTerm = (termIdx) => {
+      selectedTermIdx = (selectedTermIdx === termIdx) ? null : termIdx;
+      if (selectedTermIdx !== null && selectedDefId !== null) {
+        assignMatchPair(selectedTermIdx, selectedDefId);
+        return;
+      }
+      renderMatchingBoard();
+    };
+
+    window.selectMatchDefinition = (defId) => {
+      selectedDefId = (selectedDefId === defId) ? null : defId;
+      if (selectedTermIdx !== null && selectedDefId !== null) {
+        assignMatchPair(selectedTermIdx, selectedDefId);
+        return;
+      }
+      renderMatchingBoard();
+    };
+
+    window.assignMatchPair = (termIdx, defId) => {
+      if (!defId) {
+        delete matchAssignments[termIdx];
+      } else {
+        // Ensure 1-to-1 pairing by unassigning this defId from any other term
+        Object.keys(matchAssignments).forEach(k => {
+          if (matchAssignments[k] === defId) delete matchAssignments[k];
+        });
+        matchAssignments[termIdx] = defId;
+      }
+      selectedTermIdx = null;
+      selectedDefId = null;
+      document.getElementById('matchFeedbackBanner').classList.remove('visible');
+      renderMatchingBoard();
+    };
+
+    window.clearMatchPair = (termIdx) => {
+      delete matchAssignments[termIdx];
+      renderMatchingBoard();
+    };
+
+    window.checkMatchingAnswers = () => {
+      if (!currentMatchRound.length) return;
+      let correctCount = 0;
+      const gradedState = {};
+      currentMatchRound.forEach(row => {
+        const isRight = matchAssignments[row.idx] === row.defId;
+        gradedState[row.idx] = isRight;
+        if (isRight) correctCount++;
+      });
+
+      renderMatchingBoard(gradedState);
+      const banner = document.getElementById('matchFeedbackBanner');
+      banner.className = `feedback-box ${correctCount === currentMatchRound.length ? 'success' : 'info'} visible`;
+      banner.innerHTML = `<strong>Matching Score:</strong> ${correctCount} / ${currentMatchRound.length} correct (${Math.round((correctCount / currentMatchRound.length) * 100)}%).`;
+    };
+
+    /* === TAB 5: SCENARIOS & CASE STUDIES === */
+    let activeScenario = null;
+    let scenarioHistory = [];
+    let lastChoiceFeedback = '';
+
+    function buildScenarios() {
+      const countEl = document.getElementById('scenCount');
+      const listEl = document.getElementById('scenarioListView');
+      if (countEl) countEl.textContent = sectionScenariosData.length;
+      if (!listEl) return;
+
+      closeScenarioPlayer();
+      listEl.innerHTML = '';
+
+      if (!sectionScenariosData.length) {
+        listEl.innerHTML = '<p style="color:var(--slate-600); font-style:italic;">No scenarios or case studies posted for this section yet.</p>';
+        return;
+      }
+
+      sectionScenariosData.forEach((scen, idx) => {
+        const isBranched = (scen.type || '').toLowerCase() === 'branched';
+        const pageCount = scen.pages ? Object.keys(scen.pages).length : 0;
+        const card = document.createElement('div');
+        card.className = 'scenario-card';
+        card.innerHTML = `
+          <div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <span class="scenario-type-badge ${isBranched ? 'branched' : ''}">${isBranched ? 'Branched Scenario' : 'Case Study'}</span>
+              <span style="font-size:0.78rem; color:var(--slate-600); font-weight:600;">${pageCount} Stages</span>
+            </div>
+            <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:6px;">${scen.title || `Scenario ${idx + 1}`}</h4>
+            <p style="font-size:0.9rem; color:var(--slate-600);">${scen.summary || ''}</p>
+          </div>
+          <button class="action-btn" onclick="startScenario(${idx})">Launch Activity &rarr;</button>
+        `;
+        listEl.appendChild(card);
+      });
+    }
+
+    window.startScenario = (idx) => {
+      activeScenario = sectionScenariosData[idx];
+      if (!activeScenario || !activeScenario.pages) return;
+      const firstKey = activeScenario.startPage || Object.keys(activeScenario.pages)[0];
+      scenarioHistory = [firstKey];
+      lastChoiceFeedback = '';
+
+      document.getElementById('scenarioListView').style.display = 'none';
+      document.getElementById('scenarioPlayerView').style.display = 'block';
+      document.getElementById('btnBackToScenarioList').style.display = 'inline-block';
+      renderScenarioPage();
+    };
+
+    window.closeScenarioPlayer = () => {
+      activeScenario = null;
+      scenarioHistory = [];
+      lastChoiceFeedback = '';
+      document.getElementById('scenarioListView').style.display = 'grid';
+      document.getElementById('scenarioPlayerView').style.display = 'none';
+      document.getElementById('btnBackToScenarioList').style.display = 'none';
+    };
+
+    function renderScenarioPage() {
+      const player = document.getElementById('scenarioPlayerView');
+      if (!activeScenario || !scenarioHistory.length) return;
+
+      const curKey = scenarioHistory[scenarioHistory.length - 1];
+      const page = activeScenario.pages[curKey];
+      if (!page) {
+        player.innerHTML = '<p style="color:var(--danger);">Missing scenario page node.</p>';
+        return;
+      }
+
+      const choices = Array.isArray(page.choices) ? page.choices : [];
+      const hasNext = Boolean(page.next && activeScenario.pages[page.next]);
+      const isEnd = !choices.length && !hasNext;
+
+      player.innerHTML = `
+        <div class="scenario-stage">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; border-bottom:1px solid var(--slate-200); padding-bottom:10px; margin-bottom:14px;">
+            <h4 style="color:var(--primary); font-size:1.15rem; margin:0;">${activeScenario.title}</h4>
+            <span class="section-badge">Step ${scenarioHistory.length}</span>
+          </div>
+
+          ${lastChoiceFeedback ? `
+            <div class="feedback-box info visible" style="margin-bottom:16px;">
+              <strong>Decision Outcome:</strong> ${lastChoiceFeedback}
+            </div>
+          ` : ''}
+
+          ${page.heading ? `<h5 style="font-size:1.05rem; color:var(--primary-light); margin-bottom:10px;">${page.heading}</h5>` : ''}
+          <div class="reading-content" style="margin-bottom:18px;">${page.body || ''}</div>
+
+          ${choices.length ? `
+            <div style="margin-top:14px;">
+              <div style="font-weight:700; color:var(--primary); margin-bottom:10px;">Select your next action:</div>
+              ${choices.map((ch, cIdx) => `
+                <button class="scenario-choice-btn" onclick="chooseScenarioOption(${cIdx})">${ch.label}</button>
+              `).join('')}
+            </div>
+          ` : ''}
+
+          ${isEnd ? `
+            <div class="callout-box" style="margin-top:16px;">
+              <div class="callout-title">Scenario Complete</div>
+              <p style="margin:0;">You have reached the end of this case path.</p>
+            </div>
+          ` : ''}
+
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px; padding-top:14px; border-top:1px solid var(--slate-200);">
+            <button class="action-btn secondary" ${scenarioHistory.length <= 1 ? 'disabled style="opacity:0.45;"' : ''} onclick="stepScenarioBack()">&larr; Previous Step</button>
+            <div style="display:flex; gap:8px;">
+              <button class="action-btn secondary" onclick="restartCurrentScenario()">↺ Restart</button>
+              ${hasNext ? `<button class="action-btn" onclick="advanceLinearScenario('${page.next}')">Continue &rarr;</button>` : ''}
+            </div>
+          </div>
+        </div>
+      `;
+      if (window.renderMath) window.renderMath();
+    }
+
+    window.chooseScenarioOption = (choiceIdx) => {
+      const curKey = scenarioHistory[scenarioHistory.length - 1];
+      const page = activeScenario.pages[curKey];
+      const choice = page && page.choices && page.choices[choiceIdx];
+      if (!choice || !choice.next) return;
+      lastChoiceFeedback = choice.feedback || '';
+      scenarioHistory.push(choice.next);
+      renderScenarioPage();
+    };
+
+    window.advanceLinearScenario = (nextKey) => {
+      lastChoiceFeedback = '';
+      scenarioHistory.push(nextKey);
+      renderScenarioPage();
+    };
+
+    window.stepScenarioBack = () => {
+      if (scenarioHistory.length > 1) {
+        scenarioHistory.pop();
+        lastChoiceFeedback = '';
+        renderScenarioPage();
+      }
+    };
+
+    window.restartCurrentScenario = () => {
+      if (!activeScenario) return;
+      const firstKey = activeScenario.startPage || Object.keys(activeScenario.pages)[0];
+      scenarioHistory = [firstKey];
+      lastChoiceFeedback = '';
+      renderScenarioPage();
+    };
+
+    /* === TAB 6: FLASHCARDS & PASSWORD-PROTECTED TEST REVIEW === */
+    let fcBaseDeck = [];
+    let fcWorkingDeck = [];
+    let fcIndex = 0;
+    let fcFlipped = false;
+    let fcShuffleOn = false;
+    let fcProgressMap = {}; // cardId -> 'mastered' | 'review'
+    let fcScopeKey = '';
+
+    function getCourseStoragePrefix() {
+      const code = (manifestData && manifestData.courseCode) ? manifestData.courseCode.replace(/\s+/g, '_') : 'OLM';
+      return `fc_prog_${code}`;
+    }
+
+    function loadFlashcardProgress(scopeKey) {
+      fcScopeKey = `${getCourseStoragePrefix()}_${scopeKey}`;
+      try {
+        const raw = localStorage.getItem(fcScopeKey);
+        fcProgressMap = raw ? JSON.parse(raw) : {};
+      } catch (e) {
+        fcProgressMap = {};
+      }
+    }
+
+    function saveFlashcardProgress() {
+      try {
+        localStorage.setItem(fcScopeKey, JSON.stringify(fcProgressMap));
+      } catch (e) { }
+    }
+
+    function initFlashcards() {
+      setFlashcardDeck(sectionFlashcardsData, `mod_${currentMod}`, `Section ${currentMod}`, 'Section Deck');
+    }
+
+    function setFlashcardDeck(cards, scopeId, scopeLabel, badgeText) {
+      fcBaseDeck = Array.isArray(cards) ? [...cards] : [];
+      document.getElementById('fcCount').textContent = fcBaseDeck.length;
+      document.getElementById('fcActiveScopeLabel').textContent = scopeLabel;
+      document.getElementById('fcDeckBadge').textContent = badgeText;
+
+      loadFlashcardProgress(scopeId);
+      rebuildWorkingFlashcardDeck();
+    }
+
+    function rebuildWorkingFlashcardDeck() {
+      fcWorkingDeck = [...fcBaseDeck];
+      if (fcShuffleOn && fcWorkingDeck.length > 1) {
+        for (let i = fcWorkingDeck.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [fcWorkingDeck[i], fcWorkingDeck[j]] = [fcWorkingDeck[j], fcWorkingDeck[i]];
+        }
+      }
+      fcIndex = 0;
+      fcFlipped = false;
+      renderFlashcard();
+    }
+
+    function updateFlashcardCompletedStat() {
+      const total = fcBaseDeck.length;
+      const completed = fcBaseDeck.filter(c => fcProgressMap[c.id] === 'mastered').length;
+      document.getElementById('fcCompletedStat').textContent = `Completed: ${completed} / ${total} cards`;
+    }
+
+    function renderFlashcard() {
+      updateFlashcardCompletedStat();
+      const emptyEl = document.getElementById('fcEmptyState');
+      const stageEl = document.getElementById('fcActiveStage');
+
+      if (!fcWorkingDeck.length) {
+        emptyEl.style.display = 'block';
+        stageEl.style.display = 'none';
+        return;
+      }
+      emptyEl.style.display = 'none';
+      stageEl.style.display = 'block';
+
+      const card = fcWorkingDeck[fcIndex];
+      const cardEl = document.getElementById('fcCardEl');
+      const status = fcProgressMap[card.id] || 'unseen';
+      const statusEl = document.getElementById('fcCardStatus');
+
+      cardEl.classList.toggle('is-back', fcFlipped);
+      document.getElementById('fcCardTag').textContent = card.tag || 'Concept';
+      document.getElementById('fcCardCounter').textContent = `Card ${fcIndex + 1} of ${fcWorkingDeck.length}`;
+      document.getElementById('fcCardRef').textContent = card.reference || '';
+
+      statusEl.className = `fc-status-pill ${status}`;
+      statusEl.textContent = status === 'mastered' ? '✓ Mastered' : (status === 'review' ? '↻ Needs Review' : 'Unseen');
+
+      document.getElementById('fcCardText').textContent = fcFlipped ? (card.back || '') : (card.front || '');
+      document.getElementById('fcFlipHint').innerHTML = `${fcFlipped ? 'Showing Answer (Click to see Question)' : 'Showing Question (Click to see Answer)'} &bull; ${card.reference || ''}`;
+
+      if (window.renderMath) window.renderMath();
+    }
+
+    window.flipFlashcard = () => {
+      if (!fcWorkingDeck.length) return;
+      fcFlipped = !fcFlipped;
+      renderFlashcard();
+    };
+
+    window.prevFlashcard = () => {
+      if (!fcWorkingDeck.length) return;
+      fcIndex = (fcIndex - 1 + fcWorkingDeck.length) % fcWorkingDeck.length;
+      fcFlipped = false;
+      renderFlashcard();
+    };
+
+    window.nextFlashcard = () => {
+      if (!fcWorkingDeck.length) return;
+      fcIndex = (fcIndex + 1) % fcWorkingDeck.length;
+      fcFlipped = false;
+      renderFlashcard();
+    };
+
+    window.markFlashcard = (status) => {
+      if (!fcWorkingDeck.length) return;
+      const card = fcWorkingDeck[fcIndex];
+      if (card && card.id) {
+        fcProgressMap[card.id] = status;
+        saveFlashcardProgress();
+      }
+      if (fcIndex < fcWorkingDeck.length - 1) {
+        fcIndex++;
+        fcFlipped = false;
+      }
+      renderFlashcard();
+    };
+
+    window.toggleFlashcardShuffle = () => {
+      fcShuffleOn = !fcShuffleOn;
+      const btn = document.getElementById('btnFcShuffle');
+      btn.textContent = `Shuffle: ${fcShuffleOn ? 'On' : 'Off'}`;
+      btn.classList.toggle('secondary', !fcShuffleOn);
+      rebuildWorkingFlashcardDeck();
+    };
+
+    window.resetFlashcardProgress = () => {
+      fcProgressMap = {};
+      saveFlashcardProgress();
+      fcIndex = 0;
+      fcFlipped = false;
+      renderFlashcard();
+    };
+
+    window.resetFlashcardToCurrentSection = () => {
+      document.getElementById('fcScopeDetails').open = false;
+      initFlashcards();
+    };
+
+    window.applyFlashcardScopeSelection = async () => {
+      const selectedChs = Array.from(document.getElementById('fcChapterMulti').selectedOptions).map(o => o.value);
+      const selectedSecs = Array.from(document.getElementById('fcSectionMulti').selectedOptions).map(o => o.value);
+
+      const targetMap = new Map();
+      const chapters = getManifestChapters();
+
+      selectedChs.forEach(chNum => {
+        const chObj = chapters.find(c => String(c.number ?? c.num ?? '').padStart(2, '0') === chNum);
+        if (chObj) {
+          (chObj.modules || []).forEach(m => {
+            const key = `${chNum}|${m.mod}`;
+            targetMap.set(key, { ch: chNum, mod: String(m.mod) });
+          });
+        }
+      });
+
+      selectedSecs.forEach(pair => {
+        const [chNum, modStr] = pair.split('|');
+        targetMap.set(pair, { ch: chNum, mod: modStr });
+      });
+
+      const targets = Array.from(targetMap.values());
+      if (!targets.length) return;
+
+      const results = await Promise.all(targets.map(t => fetchModuleAsset(t.ch, t.mod, 'flashcards')));
+      const combined = [];
+      results.forEach(res => {
+        const cards = Array.isArray(res.data) ? res.data : (res.data && Array.isArray(res.data.cards) ? res.data.cards : []);
+        combined.push(...cards);
+      });
+
+      const scopeId = `custom_${targets.map(t => t.mod).join('_')}`;
+      const label = `${targets.length} Section${targets.length > 1 ? 's' : ''} (${targets.map(t => t.mod).join(', ')})`;
+      document.getElementById('fcScopeDetails').open = false;
+      setFlashcardDeck(combined, scopeId, label, 'Custom Study Deck');
+    };
+
+    /* PASSWORD-PROTECTED TEST REVIEW MODAL */
+    window.openTestReviewModal = () => {
+      const modal = document.getElementById('testReviewModal');
+      const select = document.getElementById('trDeckSelect');
+      const errEl = document.getElementById('trErrorMsg');
+      errEl.style.display = 'none';
+      document.getElementById('trPasswordInput').value = '';
+
+      const reviews = (manifestData && Array.isArray(manifestData.testReviews)) ? manifestData.testReviews : [];
+      select.innerHTML = '';
+
+      if (!reviews.length) {
+        select.innerHTML = '<option value="">No Test Review decks configured in manifest.json</option>';
+      } else {
+        reviews.forEach((rev, idx) => {
+          const opt = document.createElement('option');
+          opt.value = String(idx);
+          opt.textContent = rev.title || `Exam Review ${idx + 1}`;
+          select.appendChild(opt);
+        });
+      }
+      modal.classList.add('open');
+    };
+
+    window.closeTestReviewModal = () => {
+      document.getElementById('testReviewModal').classList.remove('open');
+    };
+
+    window.submitTestReviewUnlock = async () => {
+      const reviews = (manifestData && Array.isArray(manifestData.testReviews)) ? manifestData.testReviews : [];
+      const idx = parseInt(document.getElementById('trDeckSelect').value, 10);
+      const pw = document.getElementById('trPasswordInput').value.trim();
+      const errEl = document.getElementById('trErrorMsg');
+
+      if (isNaN(idx) || !reviews[idx]) {
+        errEl.textContent = 'No exam review deck selected.';
+        errEl.style.display = 'block';
+        return;
+      }
+
+      const deckMeta = reviews[idx];
+      if (deckMeta.password && pw !== String(deckMeta.password)) {
+        errEl.textContent = 'Incorrect password. Please try again.';
+        errEl.style.display = 'block';
+        return;
+      }
+
+      const data = await fetchJsonCached(deckMeta.file);
+      const cards = Array.isArray(data) ? data : (data && Array.isArray(data.cards) ? data.cards : []);
+      if (!cards.length) {
+        errEl.textContent = `Could not load cards from ${deckMeta.file}.`;
+        errEl.style.display = 'block';
+        return;
+      }
+
+      closeTestReviewModal();
+      setFlashcardDeck(cards, `review_${deckMeta.id || idx}`, deckMeta.title, '🔒 Test Review Deck');
+    };
+
+    /* TAB SWITCHING */
+    window.switchView = (tab) => {
+      document.querySelectorAll('.tab-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.tab === tab);
+      });
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      const targetPanel = document.getElementById(`pane-${tab}`);
+      if (targetPanel) targetPanel.classList.add('active');
     };
 
     window.addEventListener('DOMContentLoaded', init);
@@ -2388,7 +3476,7 @@
         activeCarousels.push(new OLMCarousel(host, deckData));
       }
     }
-  
+
     async function loadDownloadsManifest() {
       const filesEl = document.getElementById('downloadsFilesList');
       const linksEl = document.getElementById('downloadsLinksList');
