@@ -1870,7 +1870,10 @@
           fetchModuleAsset(currentCh, currentMod, 'quiz'),
           fetchModuleAsset(currentCh, currentMod, 'slides'),
           fetchModuleAsset(currentCh, currentMod, 'terms'),
-          fetchModuleAsset(currentCh, currentMod, 'casestudies'),
+          (async () => {
+            const r1 = await fetchModuleAsset(currentCh, currentMod, 'case_studies');
+            return r1.data ? r1 : fetchModuleAsset(currentCh, currentMod, 'casestudies');
+          })(),
           fetchModuleAsset(currentCh, currentMod, 'scenarios'),
           fetchModuleAsset(currentCh, currentMod, 'flashcards')
         ]);
@@ -1887,11 +1890,13 @@
           sectionTermsData = Array.isArray(moduleData.glossary) ? moduleData.glossary : [];
         }
 
-        // Normalize *_casestudies.json
+        // Normalize *_case_studies.json / *_casestudies.json
         if (Array.isArray(caseStudiesRes.data)) {
           sectionCaseStudiesData = caseStudiesRes.data;
         } else if (caseStudiesRes.data && Array.isArray(caseStudiesRes.data.caseStudies)) {
           sectionCaseStudiesData = caseStudiesRes.data.caseStudies;
+        } else if (caseStudiesRes.data && Array.isArray(caseStudiesRes.data.case_studies)) {
+          sectionCaseStudiesData = caseStudiesRes.data.case_studies;
         } else {
           sectionCaseStudiesData = [];
         }
@@ -2791,12 +2796,31 @@
       banner.innerHTML = `<strong>Matching Score:</strong> ${correctCount} / ${currentMatchRound.length} correct (${Math.round((correctCount / currentMatchRound.length) * 100)}%).`;
     };
 
-    /* === TAB 5: SCENARIOS & CASE STUDIES (SEPARATE SOURCES + 4-PHASE BOTTLENECK + DOSSIER) === */
+    /* === TAB 5: SCENARIOS & CASE STUDIES (SEPARATE SOURCES + 4-PHASE BOTTLENECK + FORMATIVE/SUMMATIVE CASE STUDIES) === */
     let combinedScenarioItems = [];
     let activeScenario = null;
     let scenarioHistory = [];
     let lastChoiceFeedback = '';
     let activeScenSubtab = 'scenario';
+    let activeSummativeSample = [];
+
+    function shuffleMcqOptions(rawOpts, correctIdx) {
+      let mapped = (rawOpts || []).map((optText, origIdx) => ({
+        text: String(optText).replace(/^[A-Fa-f][\.\)]\s*/, '').trim(),
+        isCorrect: origIdx === correctIdx
+      }));
+      const hasAnchor = mapped.some(o => /all of the above|none of the above|both [a-d] and|neither [a-d]/i.test(o.text));
+      if (!hasAnchor && mapped.length > 1) {
+        for (let j = mapped.length - 1; j > 0; j--) {
+          const k = Math.floor(Math.random() * (j + 1));
+          [mapped[j], mapped[k]] = [mapped[k], mapped[j]];
+        }
+      }
+      return {
+        opts: mapped,
+        correctIdx: mapped.findIndex(o => o.isCorrect)
+      };
+    }
 
     function buildScenarios() {
       const countEl = document.getElementById('scenCount');
@@ -2940,12 +2964,156 @@
       activeScenario = null;
       scenarioHistory = [];
       lastChoiceFeedback = '';
+      activeSummativeSample = [];
       const listEl = document.getElementById('scenarioListView');
       const playerEl = document.getElementById('scenarioPlayerView');
       const backBtn = document.getElementById('btnBackToScenarioList');
       if (listEl) listEl.style.display = 'block';
       if (playerEl) playerEl.style.display = 'none';
       if (backBtn) backBtn.style.display = 'none';
+    };
+
+    function renderCaseFormativeHtml(questions, prefix) {
+      if (!Array.isArray(questions) || !questions.length) return '';
+      return `
+        <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--slate-200);">
+          <h5 style="color:var(--primary); font-size:1rem; margin-bottom:12px;">🎯 Formative Checkpoint (${questions.length} Question${questions.length > 1 ? 's' : ''})</h5>
+          ${questions.map((item, idx) => {
+            const qId = `${prefix}_fmt_${idx}_${item.id || idx}`;
+            const { opts, correctIdx } = shuffleMcqOptions(item.opts || item.options || [], item.correct);
+            return `
+              <div class="q-item">
+                <div class="q-title">${idx + 1}. ${item.q || item.question}</div>
+                <div class="option-group">
+                  ${opts.map((o, oIdx) => `
+                    <label class="opt-label" id="${qId}_opt_${oIdx}">
+                      <input type="radio" name="${qId}" value="${oIdx}" onchange="gradeCaseFormativeMCQ('${qId}', ${oIdx}, ${correctIdx})">
+                      <span>${o.text}</span>
+                    </label>
+                  `).join('')}
+                </div>
+                <div class="feedback-box info" id="${qId}_fb"><strong>Rationale:</strong> ${item.rationale || item.feedback || ''}</div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    window.gradeCaseFormativeMCQ = (qId, selected, correct) => {
+      document.querySelectorAll(`[id^="${qId}_opt_"]`).forEach(l => l.classList.remove('correct', 'incorrect'));
+      const chosen = document.getElementById(`${qId}_opt_${selected}`);
+      if (selected === correct) {
+        if (chosen) chosen.classList.add('correct');
+      } else {
+        if (chosen) chosen.classList.add('incorrect');
+        const corr = document.getElementById(`${qId}_opt_${correct}`);
+        if (corr) corr.classList.add('correct');
+      }
+      const fb = document.getElementById(`${qId}_fb`);
+      if (fb) fb.classList.add('visible');
+    };
+
+    function getCaseSummativeBank(scen) {
+      const nodesMap = scen.scenarioData || scen.pages || {};
+      const bank = [];
+      Object.values(nodesMap).forEach(p => {
+        if (Array.isArray(p.formative)) {
+          p.formative.forEach(q => bank.push(q));
+        }
+      });
+      if (Array.isArray(scen.summativeBank)) {
+        scen.summativeBank.forEach(q => bank.push(q));
+      }
+      return bank;
+    }
+
+    window.resampleCaseSummative = () => {
+      const container = document.getElementById('caseSummativeContainer');
+      if (!container || !activeScenario) return;
+
+      const bank = getCaseSummativeBank(activeScenario);
+      if (!bank.length) {
+        container.innerHTML = '';
+        return;
+      }
+
+      const sampleSize = activeScenario.summativeSampleCount || 4;
+      const shuffled = [...bank].sort(() => 0.5 - Math.random());
+      activeSummativeSample = shuffled.slice(0, Math.min(sampleSize, shuffled.length)).map((item, idx) => {
+        const { opts, correctIdx } = shuffleMcqOptions(item.opts || item.options || [], item.correct);
+        return {
+          qId: `cs_sum_${idx}_${item.id || idx}`,
+          q: item.q || item.question,
+          opts,
+          correctIdx,
+          rationale: item.rationale || item.feedback || ''
+        };
+      });
+
+      container.innerHTML = `
+        <div style="margin-top:24px; background:var(--slate-100); border:1.5px solid var(--primary-light); border-radius:10px; padding:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+            <div>
+              <h5 style="color:var(--primary); font-size:1.05rem; margin:0;">🏆 Summative Case Assessment (${activeSummativeSample.length} of ${bank.length} Bank Items)</h5>
+              <p style="font-size:0.84rem; color:var(--slate-600); margin-top:2px;">Answer all sampled items below, then submit to check your cumulative score.</p>
+            </div>
+            <button type="button" class="resample-btn" onclick="resampleCaseSummative()">🔄 Resample Questions</button>
+          </div>
+
+          ${activeSummativeSample.map((item, idx) => `
+            <div class="q-item" style="background:#fff;">
+              <div class="q-title">${idx + 1}. ${item.q}</div>
+              <div class="option-group">
+                ${item.opts.map((o, oIdx) => `
+                  <label class="opt-label" id="${item.qId}_opt_${oIdx}">
+                    <input type="radio" name="${item.qId}" value="${oIdx}">
+                    <span>${o.text}</span>
+                  </label>
+                `).join('')}
+              </div>
+              <div class="feedback-box info" id="${item.qId}_fb"><strong>Rationale:</strong> ${item.rationale}</div>
+            </div>
+          `).join('')}
+
+          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:12px;">
+            <button type="button" class="action-btn" onclick="gradeCaseSummative()">Submit Summative Assessment</button>
+            <span id="caseSummativeScoreBadge" class="section-badge" style="display:none; font-size:0.85rem; padding:5px 12px;"></span>
+          </div>
+        </div>
+      `;
+      if (window.renderMath) window.renderMath();
+    };
+
+    window.gradeCaseSummative = () => {
+      if (!activeSummativeSample.length) return;
+      let earned = 0;
+      activeSummativeSample.forEach(item => {
+        document.querySelectorAll(`[id^="${item.qId}_opt_"]`).forEach(l => l.classList.remove('correct', 'incorrect'));
+        const checked = document.querySelector(`input[name="${item.qId}"]:checked`);
+        const corrEl = document.getElementById(`${item.qId}_opt_${item.correctIdx}`);
+        if (corrEl) corrEl.classList.add('correct');
+
+        if (checked) {
+          const val = parseInt(checked.value, 10);
+          if (val === item.correctIdx) {
+            earned++;
+          } else {
+            const chosenEl = document.getElementById(`${item.qId}_opt_${val}`);
+            if (chosenEl) chosenEl.classList.add('incorrect');
+          }
+        }
+        const fb = document.getElementById(`${item.qId}_fb`);
+        if (fb) fb.classList.add('visible');
+      });
+
+      const badge = document.getElementById('caseSummativeScoreBadge');
+      if (badge) {
+        const pct = Math.round((earned / activeSummativeSample.length) * 100);
+        badge.style.display = 'inline-block';
+        badge.textContent = `Summative Score: ${earned} / ${activeSummativeSample.length} (${pct}%)`;
+        badge.classList.toggle('perfect', earned === activeSummativeSample.length);
+      }
     };
 
     function renderScenarioNode(nodeKey) {
@@ -2964,13 +3132,16 @@
       const nextTarget = (node.next !== undefined && node.next !== null) ? String(node.next) : '';
       const hasNext = Boolean(nextTarget && nodesMap[nextTarget]);
       const isEnd = !choices.length && !hasNext;
+      const isCaseStudy = (activeScenario.type || '').toLowerCase() === 'case_study' || activeScenario._sourceFile === 'casestudies';
       const hasDossier = Boolean(activeScenario.dossierHtml || activeScenario.dossier);
       const showDossierBtn = hasDossier && (node.showDossierRef !== false) && (choices.length > 0 || Array.isArray(node.auditPrompts));
-      const phaseText = node.phaseLabel || `Step ${scenarioHistory.length}`;
+      const phaseText = node.phaseLabel || (isCaseStudy ? `Page ${scenarioHistory.length} of ${Object.keys(nodesMap).length}` : `Step ${scenarioHistory.length}`);
 
       const calloutHtml = node.callout
         ? `<div class="scen-callout ${node.calloutType || 'info'}">${node.callout}</div>`
         : '';
+
+      const formativeHtml = renderCaseFormativeHtml(node.formative, `cs_${keyStr}`);
 
       const auditHtml = Array.isArray(node.auditPrompts) && node.auditPrompts.length
         ? `<div style="margin-top:16px;">
@@ -2999,6 +3170,8 @@
 
         <div class="reading-content" style="margin-bottom:16px;">${node.body || ''}</div>
 
+        ${formativeHtml}
+
         ${auditHtml}
 
         ${choices.length ? `
@@ -3012,7 +3185,9 @@
           </div>
         ` : ''}
 
-        ${isEnd && !Array.isArray(node.auditPrompts) ? `
+        ${isEnd && isCaseStudy ? `<div id="caseSummativeContainer"></div>` : ''}
+
+        ${isEnd && !isCaseStudy && !Array.isArray(node.auditPrompts) ? `
           <div class="scen-callout success" style="margin-top:16px;">
             <strong>Activity Complete:</strong> You have reached the end of this case path.
           </div>
@@ -3021,7 +3196,7 @@
         <div class="scen-footer-bar">
           <div style="display:flex; align-items:center; gap:12px;">
             <span class="page-indicator-badge">${phaseText}</span>
-            <button type="button" class="menu-link" style="background:none; border:none; cursor:pointer;" onclick="restartCurrentScenario()">↺ Restart Scenario</button>
+            <button type="button" class="menu-link" style="background:none; border:none; cursor:pointer;" onclick="restartCurrentScenario()">↺ Restart</button>
           </div>
           <div style="display:flex; gap:8px;">
             <button type="button" class="action-btn secondary" ${scenarioHistory.length <= 1 ? 'disabled style="opacity:0.45;"' : ''} onclick="stepScenarioBack()">&larr; Back</button>
@@ -3029,6 +3204,10 @@
           </div>
         </div>
       `;
+
+      if (isEnd && isCaseStudy) {
+        resampleCaseSummative();
+      }
 
       if (window.renderMath) window.renderMath();
     }
