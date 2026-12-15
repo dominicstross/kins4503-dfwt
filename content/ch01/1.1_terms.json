@@ -1,0 +1,78 @@
+[
+  {
+    "term": "Musculoskeletal System",
+    "definition": "The system of <b>bones</b>, <b>joints</b>, <b>muscles</b>, and <b>tendons</b> configured to enable human movement. Muscles pull against bones that rotate about joints, manifesting as pulling or pushing forces against external objects."
+  },
+  {
+    "term": "Axial Skeleton",
+    "definition": "The central skeletal division consisting of the <b>skull (cranium)</b>, <b>vertebral column</b> (vertebra C1 through the coccyx), <b>ribs</b>, and <b>sternum</b>."
+  },
+  {
+    "term": "Appendicular Skeleton",
+    "definition": "The skeletal division comprising the <b>shoulder (pectoral) girdle</b> (scapula and clavicle), bones of the arms, wrists, and hands, the <b>pelvic girdle</b> (coxal or innominate bones), and bones of the legs, ankles, and feet."
+  },
+  {
+    "term": "Synovial Joints",
+    "definition": "Bone junctions such as the elbow and knee that permit considerable movement due to <i>low friction</i> and a <i>large range of motion</i>. Articulating bone ends are covered with smooth <b>hyaline cartilage</b> and enclosed in a capsule filled with <b>synovial fluid</b>, typically supported by ligaments and cartilage."
+  },
+  {
+    "term": "Epimysium",
+    "definition": "The outer layer of fibrous connective tissue that covers each of the body's more than 430 skeletal muscles and is contiguous with the <b>tendons</b> at the ends of the muscle."
+  },
+  {
+    "term": "Periosteum",
+    "definition": "A specialized connective tissue covering all bones to which muscle <b>tendons</b> attach, allowing muscular contraction to pull on the tendon and, in turn, the bone."
+  },
+  {
+    "term": "Perimysium",
+    "definition": "The connective tissue layer beneath the epimysium that surrounds each <b>fasciculus</b>, or bundle of up to 150 muscle fibers."
+  },
+  {
+    "term": "Endomysium",
+    "definition": "The connective tissue that surrounds each individual muscle fiber and is encircled by and contiguous with the fiber's cell membrane, the <b>sarcolemma</b>."
+  },
+  {
+    "term": "Sarcolemma",
+    "definition": "The cell membrane of a muscle fiber that encircles and is contiguous with the endomysium and connects internally with the <b>transverse tubules (T-tubules)</b>."
+  },
+  {
+    "term": "Neuromuscular Junction",
+    "definition": "Also called the <b>motor end plate</b>, the junction between a motor neuron and the muscle fibers it innervates. Each muscle cell possesses only one of these junctions, though a single motor neuron may innervate hundreds or thousands of fibers."
+  },
+  {
+    "term": "Motor Unit",
+    "definition": "A single <b>motor neuron</b> together with all the muscle fibers it innervates, which contract simultaneously as a functional group when stimulated."
+  },
+  {
+    "term": "Sarcoplasm",
+    "definition": "The cytoplasm of a muscle fiber housing contractile protein filaments, other proteins, stored glycogen and fat particles, enzymes, and specialized organelles such as <b>mitochondria</b> and the <b>sarcoplasmic reticulum</b>."
+  },
+  {
+    "term": "Myofibrils",
+    "definition": "Hundreds of cylindrical structures, each about 1 mm in diameter, that dominate the sarcoplasm and contain the cell's contractile apparatus composed primarily of thick <b>myosin</b> and thin <b>actin</b> myofilaments."
+  },
+  {
+    "term": "Sarcomere",
+    "definition": "The smallest contractile unit of skeletal muscle, averaging about 2.5 mm in length in a relaxed fiber (approximately 4,500 per centimeter of muscle length). It organizes thick <b>myosin</b> filaments (anchored at the M-bridge) and thin <b>actin</b> filaments (anchored at the Z-lines), giving skeletal muscle its striated appearance."
+  },
+  {
+    "term": "Sarcoplasmic Reticulum",
+    "definition": "An intricate system of tubules running parallel to and surrounding each myofibril that terminates as vesicles near the Z-lines and stores <b>calcium ions</b> to regulate muscular contraction."
+  },
+  {
+    "term": "Transverse Tubules (T-Tubules)",
+    "definition": "Tubules running perpendicular to the sarcoplasmic reticulum and contiguous with the sarcolemma, allowing an electrical <b>action potential</b> to arrive nearly simultaneously from the cell surface to all depths of the muscle fiber for coordinated calcium release."
+  },
+  {
+    "term": "Sliding-Filament Theory",
+    "definition": "The mechanism of muscular contraction in which <b>actin</b> filaments at each end of a sarcomere slide inward over <b>myosin</b> filaments via repeated myosin crossbridge flexions, pulling the Z-lines toward the center of the sarcomere and shrinking both the H-zone and I-band."
+  },
+  {
+    "term": "Troponin and Tropomyosin",
+    "definition": "Regulatory proteins on the thin actin filament: <b>troponin</b> binds released calcium ions with high affinity, causing a shift in <b>tropomyosin</b> (situated along the actin double-helix groove) to expose the active binding site for myosin crossbridge attachment."
+  },
+  {
+    "term": "Adenosine Triphosphate (ATP)",
+    "definition": "The high-energy molecule whose hydrolysis to <b>adenosine diphosphate (ADP)</b> and phosphate—catalyzed by <b>myosin adenosine triphosphatase (ATPase)</b>—supplies energy for the crossbridge power stroke. Another molecule must replace ADP on the myosin globular head so the crossbridge can detach from actin and reset."
+  }
+]
