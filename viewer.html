@@ -1150,10 +1150,76 @@
       box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
     }
 
-    .scenario-choice-btn {
+    .scen-subtabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 2px solid var(--slate-200);
+      margin-bottom: 18px;
+    }
+
+    .scen-subtab-btn {
+      padding: 8px 16px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      background: var(--slate-100);
+      border: 1px solid var(--slate-200);
+      border-bottom: none;
+      border-radius: 8px 8px 0 0;
+      color: var(--slate-600);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .scen-subtab-btn.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .scen-subpane {
+      display: none;
+    }
+
+    .scen-subpane.active {
+      display: block;
+    }
+
+    .scen-callout {
+      padding: 14px 16px;
+      border-radius: 0 8px 8px 0;
+      border-left: 4px solid #0284c7;
+      background: #f0f9ff;
+      color: #0c4a6e;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    .scen-callout.warning {
+      border-left-color: #d97706;
+      background: #fffbeb;
+      color: #78350f;
+    }
+
+    .scen-callout.danger {
+      border-left-color: #dc2626;
+      background: #fef2f2;
+      color: #7f1d1d;
+    }
+
+    .scen-callout.success {
+      border-left-color: #16a34a;
+      background: #f0fdf4;
+      color: #14532d;
+    }
+
+    .scen-choice-btn {
       width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
       text-align: left;
-      padding: 12px 16px;
+      padding: 13px 16px;
       background: var(--slate-50);
       border: 1.5px solid var(--slate-300);
       border-radius: 8px;
@@ -1165,10 +1231,54 @@
       transition: all 0.15s ease;
     }
 
-    .scenario-choice-btn:hover {
+    .scen-choice-btn:hover {
       background: #eff6ff;
       border-color: var(--accent);
       color: var(--primary);
+      transform: translateX(2px);
+    }
+
+    .scen-choice-arrow {
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .scen-audit-box {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+
+    .scen-audit-box label {
+      display: block;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 6px;
+      font-size: 0.92rem;
+    }
+
+    .scen-audit-box textarea {
+      width: 100%;
+      min-height: 76px;
+      padding: 8px 10px;
+      border: 1px solid var(--slate-300);
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .scen-footer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--slate-200);
     }
 
     /* === FLASHCARDS ENGINE === */
@@ -1234,7 +1344,7 @@
       line-height: 1.65;
       color: var(--primary);
       white-space: pre-line;
-      my: auto;
+      margin: auto 0;
     }
 
     .fc-card.is-back .fc-card-body {
@@ -1334,16 +1444,11 @@
   <div class="container">
     <div class="view-tabs">
       <button class="tab-btn active" data-tab="lesson" onclick="switchView('lesson')">Interactive Lesson</button>
-      <button class="tab-btn" data-tab="activities" onclick="switchView('activities')">Applied Labs (<span
-          id="actCount">0</span>)</button>
-      <button class="tab-btn" data-tab="glossary" onclick="switchView('glossary')">Glossary (<span
-          id="glossCount">0</span>)</button>
-      <button class="tab-btn" data-tab="downloads" onclick="switchView('downloads')">Links &amp; Downloads (<span
-          id="dlCount">0</span>)</button>
-      <button class="tab-btn" data-tab="scenarios" onclick="switchView('scenarios')">Scenarios &amp; Case Studies (<span
-          id="scenCount">0</span>)</button>
-      <button class="tab-btn" data-tab="flashcards" onclick="switchView('flashcards')">Flashcards (<span
-          id="fcCount">0</span>)</button>
+      <button class="tab-btn" data-tab="activities" onclick="switchView('activities')">Applied Labs (<span id="actCount">0</span>)</button>
+      <button class="tab-btn" data-tab="glossary" onclick="switchView('glossary')">Glossary (<span id="glossCount">0</span>)</button>
+      <button class="tab-btn" data-tab="downloads" onclick="switchView('downloads')">Links &amp; Downloads (<span id="dlCount">0</span>)</button>
+      <button class="tab-btn" data-tab="scenarios" onclick="switchView('scenarios')">Scenarios &amp; Case Studies (<span id="scenCount">0</span>)</button>
+      <button class="tab-btn" data-tab="flashcards" onclick="switchView('flashcards')">Flashcards (<span id="fcCount">0</span>)</button>
     </div>
 
     <!-- TAB 1: INTERACTIVE LESSON (READING FIRST, SLIDES SECOND) -->
@@ -1448,8 +1553,7 @@
     <!-- TAB 2: APPLIED LABS -->
     <section id="pane-activities" class="panel">
       <h3 style="color: var(--primary); margin-bottom: 8px;">Applied Labs</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 12px;">Interactive lab tools, calculators,
-        and biomechanics simulations for this section.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 12px;">Interactive lab tools, calculators, and biomechanics simulations for this section.</p>
       <div id="activitiesGrid"
         style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top:16px;">
       </div>
@@ -1457,14 +1561,11 @@
 
     <!-- TAB 3: GLOSSARY & HYBRID MATCHING -->
     <section id="pane-glossary" class="panel">
-      <div
-        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
         <h3 style="color: var(--primary); margin:0;">Terminology Reference &amp; Matching Practice</h3>
         <div style="display:flex; gap:8px;">
-          <button class="action-btn" id="btnGlossModeRef" onclick="setGlossaryMode('reference')">📖 Reference
-            Table</button>
-          <button class="action-btn secondary" id="btnGlossModeMatch" onclick="setGlossaryMode('matching')">🧩 Term
-            Matching Activity</button>
+          <button class="action-btn" id="btnGlossModeRef" onclick="setGlossaryMode('reference')">📖 Reference Table</button>
+          <button class="action-btn secondary" id="btnGlossModeMatch" onclick="setGlossaryMode('matching')">🧩 Term Matching Activity</button>
         </div>
       </div>
 
@@ -1506,8 +1607,7 @@
         </div>
 
         <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">
-          <strong>Tip:</strong> Match each term using <em>either</em> its dropdown menu <em>or</em> by dragging/clicking
-          a definition card on the right onto a term on the left.
+          <strong>Tip:</strong> Match each term using <em>either</em> its dropdown menu <em>or</em> by dragging/clicking a definition card on the right onto a term on the left.
         </p>
 
         <div id="matchFeedbackBanner" class="feedback-box info" style="margin-bottom:14px;"></div>
@@ -1515,8 +1615,7 @@
         <div class="match-board">
           <div id="matchTermsColumn"></div>
           <div class="match-def-bank">
-            <div style="font-weight:700; font-size:0.88rem; color:var(--primary); margin-bottom:10px;">Definition Bank
-              (Click or Drag)</div>
+            <div style="font-weight:700; font-size:0.88rem; color:var(--primary); margin-bottom:10px;">Definition Bank (Click or Drag)</div>
             <div id="matchDefsColumn"></div>
           </div>
         </div>
@@ -1526,30 +1625,40 @@
     <!-- TAB 4: LINKS & DOWNLOADS -->
     <section id="pane-downloads" class="panel">
       <h3 style="color: var(--primary); margin-bottom: 8px;">Course &amp; Module Downloads</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Downloadable worksheets, templates,
-        and readings for this module and course.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Downloadable worksheets, templates, and readings for this module and course.</p>
       <div id="downloadsFilesList"></div>
 
       <h3 style="color: var(--primary); margin: 28px 0 8px;">External Reference Links</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Curated external websites, tools, and
-        supplemental resources.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Curated external websites, tools, and supplemental resources.</p>
       <div id="downloadsLinksList"></div>
     </section>
 
     <!-- TAB 5: SCENARIOS & CASE STUDIES -->
     <section id="pane-scenarios" class="panel">
-      <div
-        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
         <div>
           <h3 style="color: var(--primary); margin:0;">Scenarios &amp; Case Studies</h3>
-          <p style="color: var(--slate-600); font-size: 0.9rem; margin-top:2px;">Multi-page applied case studies and
-            branched clinical/coaching decision scenarios.</p>
+          <p style="color: var(--slate-600); font-size: 0.9rem; margin-top:2px;">Multi-stage branched clinical/coaching simulations and applied case studies.</p>
         </div>
-        <button class="action-btn secondary" id="btnBackToScenarioList" style="display:none;"
-          onclick="closeScenarioPlayer()">&larr; All Scenarios</button>
+        <button class="action-btn secondary" id="btnBackToScenarioList" style="display:none;" onclick="closeScenarioPlayer()">&larr; All Scenarios &amp; Case Studies</button>
       </div>
 
-      <div id="scenarioListView" class="scenario-list-grid"></div>
+      <div id="scenarioListView">
+        <div id="branchedScenariosSection" style="margin-bottom:28px;">
+          <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--slate-200);">
+            🧭 Interactive Branched Scenarios
+          </h4>
+          <div id="branchedScenariosGrid" class="scenario-list-grid"></div>
+        </div>
+
+        <div id="caseStudiesSection">
+          <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--slate-200);">
+            📋 Applied Case Studies
+          </h4>
+          <div id="caseStudiesGrid" class="scenario-list-grid"></div>
+        </div>
+      </div>
+
       <div id="scenarioPlayerView" style="display:none;"></div>
     </section>
 
@@ -1558,17 +1667,13 @@
       <div class="toolbar-card">
         <div class="toolbar-group">
           <span class="section-badge" id="fcDeckBadge">Section Deck</span>
-          <span style="font-weight:700; font-size:0.9rem; color:var(--primary);" id="fcCompletedStat">Completed: 0 / 0
-            cards</span>
+          <span style="font-weight:700; font-size:0.9rem; color:var(--primary);" id="fcCompletedStat">Completed: 0 / 0 cards</span>
         </div>
         <div class="toolbar-group">
-          <button class="action-btn secondary" id="btnFcReviewFilter" onclick="toggleNeedsReviewFilter()">Needs Review
-            Only (0)</button>
-          <button class="action-btn secondary" id="btnFcShuffle" onclick="toggleFlashcardShuffle()">Shuffle:
-            Off</button>
+          <button class="action-btn secondary" id="btnFcReviewFilter" onclick="toggleNeedsReviewFilter()">Needs Review Only (0)</button>
+          <button class="action-btn secondary" id="btnFcShuffle" onclick="toggleFlashcardShuffle()">Shuffle: Off</button>
           <button class="action-btn secondary" onclick="resetFlashcardProgress()">↺ Reset Progress</button>
-          <button class="action-btn" style="background:var(--primary);" onclick="openTestReviewModal()">🔒 Test
-            Review</button>
+          <button class="action-btn" style="background:var(--primary);" onclick="openTestReviewModal()">🔒 Test Review</button>
         </div>
       </div>
 
@@ -1579,8 +1684,7 @@
         </summary>
         <div style="margin-top:12px; display:grid; grid-template-columns: 1fr 1fr; gap:14px;">
           <div>
-            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Chapter(s) (Ctrl/Cmd+Click for
-              multiple):</label>
+            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Chapter(s) (Ctrl/Cmd+Click for multiple):</label>
             <select id="fcChapterMulti" class="fc-multi-select" multiple></select>
           </div>
           <div>
@@ -1595,8 +1699,7 @@
       </details>
 
       <!-- Flashcard Display Stage -->
-      <div id="fcEmptyState"
-        style="display:none; background:#fff; border:1px solid var(--slate-200); border-radius:8px; padding:24px; text-align:center; color:var(--slate-600);">
+      <div id="fcEmptyState" style="display:none; background:#fff; border:1px solid var(--slate-200); border-radius:8px; padding:24px; text-align:center; color:var(--slate-600);">
         No flashcards available for the selected filter.
       </div>
 
@@ -1608,7 +1711,7 @@
               <span id="fcCardCounter">Card 1 of 1</span>
               <span class="fc-status-pill unseen" id="fcCardStatus">Unseen</span>
             </div>
-            <div class="fc-card-body" id="fcCardText" style="margin: auto 0;">Loading flashcards...</div>
+            <div class="fc-card-body" id="fcCardText">Loading flashcards...</div>
             <div style="font-size:0.78rem; color:var(--slate-600); text-align:right; margin-top:14px;" id="fcFlipHint">
               Click card or press Space to flip
             </div>
@@ -1629,20 +1732,16 @@
   <div class="modal-backdrop" id="testReviewModal">
     <div class="modal-box">
       <h3 style="color:var(--primary); margin-bottom:6px;">🔒 Unlock Test Review Deck</h3>
-      <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">Select an exam review deck and enter the
-        instructor password.</p>
+      <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">Select an exam review deck and enter the instructor password.</p>
       <div style="margin-bottom:10px;">
         <label class="toolbar-label" style="display:block; margin-bottom:4px;">Exam Deck:</label>
         <select id="trDeckSelect" class="styled-select" style="width:100%; max-width:none;"></select>
       </div>
       <div style="margin-bottom:12px;">
         <label class="toolbar-label" style="display:block; margin-bottom:4px;">Password:</label>
-        <input type="password" id="trPasswordInput"
-          style="width:100%; padding:8px 10px; border:1px solid var(--slate-300); border-radius:6px;"
-          placeholder="Enter exam review password" onkeydown="if(event.key==='Enter') submitTestReviewUnlock()">
+        <input type="password" id="trPasswordInput" style="width:100%; padding:8px 10px; border:1px solid var(--slate-300); border-radius:6px;" placeholder="Enter exam review password" onkeydown="if(event.key==='Enter') submitTestReviewUnlock()">
       </div>
-      <div id="trErrorMsg"
-        style="display:none; color:var(--danger); font-size:0.84rem; font-weight:600; margin-bottom:10px;"></div>
+      <div id="trErrorMsg" style="display:none; color:var(--danger); font-size:0.84rem; font-weight:600; margin-bottom:10px;"></div>
       <div style="display:flex; justify-content:flex-end; gap:8px;">
         <button class="action-btn secondary" onclick="closeTestReviewModal()">Cancel</button>
         <button class="action-btn" onclick="submitTestReviewUnlock()">Unlock Deck</button>
@@ -1677,6 +1776,7 @@
     // Memory caches for zero-lag cross-section aggregation
     const jsonCache = {};
     let sectionTermsData = [];
+    let sectionCaseStudiesData = [];
     let sectionScenariosData = [];
     let sectionFlashcardsData = [];
 
@@ -1721,6 +1821,16 @@
       return { data: null, base: null };
     }
 
+    async function fetchInBatches(items, batchSize, fn) {
+      const results = [];
+      for (let i = 0; i < items.length; i += batchSize) {
+        const chunk = items.slice(i, i + batchSize);
+        const chunkRes = await Promise.all(chunk.map(fn));
+        results.push(...chunkRes);
+      }
+      return results;
+    }
+
     function getManifestChapters() {
       if (!manifestData || !Array.isArray(manifestData.units)) return [];
       const chapters = [];
@@ -1736,7 +1846,6 @@
       currentMod = params.get('mod') || '1.1';
 
       try {
-        // Load manifest.json first for course navigation, cross-section selectors, and Test Review decks
         manifestData = await fetchJsonCached('content/manifest.json');
         if (manifestData) {
           const seq = [];
@@ -1757,10 +1866,11 @@
         activeModuleBase = contentResult.base || '';
 
         // Parallel fetch companion JSONs for current section
-        const [quizRes, slidesRes, termsRes, scenariosRes, fcRes] = await Promise.all([
+        const [quizRes, slidesRes, termsRes, caseStudiesRes, scenariosRes, fcRes] = await Promise.all([
           fetchModuleAsset(currentCh, currentMod, 'quiz'),
           fetchModuleAsset(currentCh, currentMod, 'slides'),
           fetchModuleAsset(currentCh, currentMod, 'terms'),
+          fetchModuleAsset(currentCh, currentMod, 'casestudies'),
           fetchModuleAsset(currentCh, currentMod, 'scenarios'),
           fetchModuleAsset(currentCh, currentMod, 'flashcards')
         ]);
@@ -1768,7 +1878,7 @@
         quizData = quizRes.data;
         companionSlidesData = slidesRes.data;
 
-        // Normalize *_terms.json (supports either [...] or { terms: [...] } or moduleData.glossary fallback)
+        // Normalize *_terms.json
         if (Array.isArray(termsRes.data)) {
           sectionTermsData = termsRes.data;
         } else if (termsRes.data && Array.isArray(termsRes.data.terms)) {
@@ -1777,7 +1887,16 @@
           sectionTermsData = Array.isArray(moduleData.glossary) ? moduleData.glossary : [];
         }
 
-        // Normalize *_scenarios.json (supports either [...] or { scenarios: [...] })
+        // Normalize *_casestudies.json
+        if (Array.isArray(caseStudiesRes.data)) {
+          sectionCaseStudiesData = caseStudiesRes.data;
+        } else if (caseStudiesRes.data && Array.isArray(caseStudiesRes.data.caseStudies)) {
+          sectionCaseStudiesData = caseStudiesRes.data.caseStudies;
+        } else {
+          sectionCaseStudiesData = [];
+        }
+
+        // Normalize *_scenarios.json
         if (Array.isArray(scenariosRes.data)) {
           sectionScenariosData = scenariosRes.data;
         } else if (scenariosRes.data && Array.isArray(scenariosRes.data.scenarios)) {
@@ -1786,7 +1905,7 @@
           sectionScenariosData = [];
         }
 
-        // Normalize *_flashcards.json (supports { cards: [...] } or [...])
+        // Normalize *_flashcards.json
         if (Array.isArray(fcRes.data)) {
           sectionFlashcardsData = fcRes.data;
         } else if (fcRes.data && Array.isArray(fcRes.data.cards)) {
@@ -2508,7 +2627,7 @@
         targets.push({ ch: chNum, mod: modStr });
       }
 
-      const results = await Promise.all(targets.map(t => fetchModuleAsset(t.ch, t.mod, 'terms')));
+      const results = await fetchInBatches(targets, 10, t => fetchModuleAsset(t.ch, t.mod, 'terms'));
       const aggregated = [];
       results.forEach((res, i) => {
         const list = Array.isArray(res.data) ? res.data : (res.data && Array.isArray(res.data.terms) ? res.data.terms : []);
@@ -2640,7 +2759,6 @@
       if (!defId) {
         delete matchAssignments[termIdx];
       } else {
-        // Ensure 1-to-1 pairing by unassigning this defId from any other term
         Object.keys(matchAssignments).forEach(k => {
           if (matchAssignments[k] === defId) delete matchAssignments[k];
         });
@@ -2673,156 +2791,286 @@
       banner.innerHTML = `<strong>Matching Score:</strong> ${correctCount} / ${currentMatchRound.length} correct (${Math.round((correctCount / currentMatchRound.length) * 100)}%).`;
     };
 
-    /* === TAB 5: SCENARIOS & CASE STUDIES === */
+    /* === TAB 5: SCENARIOS & CASE STUDIES (SEPARATE SOURCES + 4-PHASE BOTTLENECK + DOSSIER) === */
+    let combinedScenarioItems = [];
     let activeScenario = null;
     let scenarioHistory = [];
     let lastChoiceFeedback = '';
+    let activeScenSubtab = 'scenario';
 
     function buildScenarios() {
       const countEl = document.getElementById('scenCount');
-      const listEl = document.getElementById('scenarioListView');
-      if (countEl) countEl.textContent = sectionScenariosData.length;
-      if (!listEl) return;
+      const branchedGrid = document.getElementById('branchedScenariosGrid');
+      const caseGrid = document.getElementById('caseStudiesGrid');
+      if (!branchedGrid || !caseGrid) return;
 
       closeScenarioPlayer();
-      listEl.innerHTML = '';
+      branchedGrid.innerHTML = '';
+      caseGrid.innerHTML = '';
 
-      if (!sectionScenariosData.length) {
-        listEl.innerHTML = '<p style="color:var(--slate-600); font-style:italic;">No scenarios or case studies posted for this section yet.</p>';
-        return;
+      const rawAll = [
+        ...sectionScenariosData.map(item => ({ ...item, _sourceFile: 'scenarios' })),
+        ...sectionCaseStudiesData.map(item => ({ ...item, _sourceFile: 'casestudies' }))
+      ];
+
+      combinedScenarioItems = rawAll;
+      if (countEl) countEl.textContent = combinedScenarioItems.length;
+
+      const branchedList = [];
+      const caseList = [];
+
+      combinedScenarioItems.forEach((item, globalIdx) => {
+        const isBranched = (item.type || '').toLowerCase() === 'branched'
+          || Boolean(item.scenarioData)
+          || (item._sourceFile === 'scenarios' && (item.type || '').toLowerCase() !== 'case_study');
+
+        if (isBranched) {
+          branchedList.push({ item, globalIdx });
+        } else {
+          caseList.push({ item, globalIdx });
+        }
+      });
+
+      if (!branchedList.length) {
+        branchedGrid.innerHTML = '<p style="color:var(--slate-600); font-style:italic;">No branched scenarios posted for this section yet.</p>';
+      } else {
+        branchedList.forEach(({ item, globalIdx }) => {
+          branchedGrid.appendChild(createScenarioCard(item, globalIdx, true));
+        });
       }
 
-      sectionScenariosData.forEach((scen, idx) => {
-        const isBranched = (scen.type || '').toLowerCase() === 'branched';
-        const pageCount = scen.pages ? Object.keys(scen.pages).length : 0;
-        const card = document.createElement('div');
-        card.className = 'scenario-card';
-        card.innerHTML = `
-          <div>
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-              <span class="scenario-type-badge ${isBranched ? 'branched' : ''}">${isBranched ? 'Branched Scenario' : 'Case Study'}</span>
-              <span style="font-size:0.78rem; color:var(--slate-600); font-weight:600;">${pageCount} Stages</span>
-            </div>
-            <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:6px;">${scen.title || `Scenario ${idx + 1}`}</h4>
-            <p style="font-size:0.9rem; color:var(--slate-600);">${scen.summary || ''}</p>
+      if (!caseList.length) {
+        caseGrid.innerHTML = '<p style="color:var(--slate-600); font-style:italic;">No applied case studies posted for this section yet.</p>';
+      } else {
+        caseList.forEach(({ item, globalIdx }) => {
+          caseGrid.appendChild(createScenarioCard(item, globalIdx, false));
+        });
+      }
+    }
+
+    function createScenarioCard(scen, globalIdx, isBranched) {
+      const nodesMap = scen.scenarioData || scen.pages || {};
+      const nodeCount = Object.keys(nodesMap).length;
+      const card = document.createElement('div');
+      card.className = 'scenario-card';
+      card.innerHTML = `
+        <div>
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <span class="scenario-type-badge ${isBranched ? 'branched' : ''}">${isBranched ? 'Branched Scenario' : 'Case Study'}</span>
+            <span style="font-size:0.78rem; color:var(--slate-600); font-weight:600;">${nodeCount} ${isBranched ? 'Nodes' : 'Pages'}</span>
           </div>
-          <button class="action-btn" onclick="startScenario(${idx})">Launch Activity &rarr;</button>
-        `;
-        listEl.appendChild(card);
-      });
+          <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:6px;">${scen.title || `Activity ${globalIdx + 1}`}</h4>
+          <p style="font-size:0.9rem; color:var(--slate-600);">${scen.summary || ''}</p>
+        </div>
+        <button class="action-btn" onclick="startScenario(${globalIdx})">${isBranched ? 'Launch Scenario' : 'Open Case Study'} &rarr;</button>
+      `;
+      return card;
     }
 
     window.startScenario = (idx) => {
-      activeScenario = sectionScenariosData[idx];
-      if (!activeScenario || !activeScenario.pages) return;
-      const firstKey = activeScenario.startPage || Object.keys(activeScenario.pages)[0];
+      activeScenario = combinedScenarioItems[idx];
+      if (!activeScenario) return;
+      const nodesMap = activeScenario.scenarioData || activeScenario.pages;
+      if (!nodesMap) return;
+
+      const keys = Object.keys(nodesMap);
+      const firstKey = (activeScenario.startNode !== undefined)
+        ? String(activeScenario.startNode)
+        : (activeScenario.startPage !== undefined ? String(activeScenario.startPage) : keys[0]);
+
       scenarioHistory = [firstKey];
       lastChoiceFeedback = '';
+      activeScenSubtab = 'scenario';
 
       document.getElementById('scenarioListView').style.display = 'none';
-      document.getElementById('scenarioPlayerView').style.display = 'block';
+      const player = document.getElementById('scenarioPlayerView');
+      player.style.display = 'block';
       document.getElementById('btnBackToScenarioList').style.display = 'inline-block';
-      renderScenarioPage();
+
+      const hasDossier = Boolean(activeScenario.dossierHtml || activeScenario.dossier);
+      const dossierContent = activeScenario.dossierHtml
+        || (activeScenario.dossier && activeScenario.dossier.body)
+        || '<p>No baseline dossier provided for this scenario.</p>';
+
+      player.innerHTML = `
+        <div class="scenario-stage">
+          <div style="margin-bottom:12px;">
+            <h4 style="color:var(--primary); font-size:1.2rem; margin:0;">${activeScenario.title}</h4>
+          </div>
+
+          ${hasDossier ? `
+            <div class="scen-subtabs">
+              <button type="button" id="tab-scenario-btn" class="scen-subtab-btn active" onclick="switchScenarioSubtab('scenario')">Interactive Scenario</button>
+              <button type="button" id="tab-dossier-btn" class="scen-subtab-btn" onclick="switchScenarioSubtab('dossier')">Athlete Dossier [Reference]</button>
+            </div>
+          ` : ''}
+
+          <div id="scen-pane-scenario" class="scen-subpane active">
+            <div id="scen-app-stage"></div>
+          </div>
+
+          ${hasDossier ? `
+            <div id="scen-pane-dossier" class="scen-subpane">
+              <div class="reading-content">${dossierContent}</div>
+              <div style="margin-top:20px; padding-top:14px; border-top:1px solid var(--slate-200);">
+                <button type="button" class="action-btn" onclick="switchScenarioSubtab('scenario')">&larr; Return to Current Scenario Decision</button>
+              </div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+
+      renderScenarioNode(firstKey);
+    };
+
+    window.switchScenarioSubtab = (tabName) => {
+      activeScenSubtab = tabName;
+      const btnScen = document.getElementById('tab-scenario-btn');
+      const btnDoss = document.getElementById('tab-dossier-btn');
+      const paneScen = document.getElementById('scen-pane-scenario');
+      const paneDoss = document.getElementById('scen-pane-dossier');
+
+      if (btnScen) btnScen.classList.toggle('active', tabName === 'scenario');
+      if (btnDoss) btnDoss.classList.toggle('active', tabName === 'dossier');
+      if (paneScen) paneScen.classList.toggle('active', tabName === 'scenario');
+      if (paneDoss) paneDoss.classList.toggle('active', tabName === 'dossier');
     };
 
     window.closeScenarioPlayer = () => {
       activeScenario = null;
       scenarioHistory = [];
       lastChoiceFeedback = '';
-      document.getElementById('scenarioListView').style.display = 'grid';
-      document.getElementById('scenarioPlayerView').style.display = 'none';
-      document.getElementById('btnBackToScenarioList').style.display = 'none';
+      const listEl = document.getElementById('scenarioListView');
+      const playerEl = document.getElementById('scenarioPlayerView');
+      const backBtn = document.getElementById('btnBackToScenarioList');
+      if (listEl) listEl.style.display = 'block';
+      if (playerEl) playerEl.style.display = 'none';
+      if (backBtn) backBtn.style.display = 'none';
     };
 
-    function renderScenarioPage() {
-      const player = document.getElementById('scenarioPlayerView');
-      if (!activeScenario || !scenarioHistory.length) return;
+    function renderScenarioNode(nodeKey) {
+      const stage = document.getElementById('scen-app-stage');
+      if (!activeScenario || !stage) return;
 
-      const curKey = scenarioHistory[scenarioHistory.length - 1];
-      const page = activeScenario.pages[curKey];
-      if (!page) {
-        player.innerHTML = '<p style="color:var(--danger);">Missing scenario page node.</p>';
+      const nodesMap = activeScenario.scenarioData || activeScenario.pages || {};
+      const keyStr = String(nodeKey);
+      const node = nodesMap[keyStr];
+      if (!node) {
+        stage.innerHTML = `<p style="color:var(--danger);">Missing scenario node (${keyStr}).</p>`;
         return;
       }
 
-      const choices = Array.isArray(page.choices) ? page.choices : [];
-      const hasNext = Boolean(page.next && activeScenario.pages[page.next]);
+      const choices = Array.isArray(node.choices) ? node.choices : [];
+      const nextTarget = (node.next !== undefined && node.next !== null) ? String(node.next) : '';
+      const hasNext = Boolean(nextTarget && nodesMap[nextTarget]);
       const isEnd = !choices.length && !hasNext;
+      const hasDossier = Boolean(activeScenario.dossierHtml || activeScenario.dossier);
+      const showDossierBtn = hasDossier && (node.showDossierRef !== false) && (choices.length > 0 || Array.isArray(node.auditPrompts));
+      const phaseText = node.phaseLabel || `Step ${scenarioHistory.length}`;
 
-      player.innerHTML = `
-        <div class="scenario-stage">
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; border-bottom:1px solid var(--slate-200); padding-bottom:10px; margin-bottom:14px;">
-            <h4 style="color:var(--primary); font-size:1.15rem; margin:0;">${activeScenario.title}</h4>
-            <span class="section-badge">Step ${scenarioHistory.length}</span>
+      const calloutHtml = node.callout
+        ? `<div class="scen-callout ${node.calloutType || 'info'}">${node.callout}</div>`
+        : '';
+
+      const auditHtml = Array.isArray(node.auditPrompts) && node.auditPrompts.length
+        ? `<div style="margin-top:16px;">
+            ${node.auditPrompts.map((p, idx) => `
+              <div class="scen-audit-box">
+                <label for="audit_inp_${idx}">${p.label || `Prompt ${idx + 1}`}</label>
+                <textarea id="audit_inp_${idx}" placeholder="${p.placeholder || 'Enter your physiological justification...'}"></textarea>
+              </div>
+            `).join('')}
+          </div>`
+        : '';
+
+      stage.innerHTML = `
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
+          <h5 style="font-size:1.1rem; color:var(--primary); margin:0;">${node.heading || node.title || ''}</h5>
+          ${showDossierBtn ? `<button type="button" class="action-btn secondary" onclick="switchScenarioSubtab('dossier')">📋 View Baseline Dossier &amp; Metrics</button>` : ''}
+        </div>
+
+        ${lastChoiceFeedback ? `
+          <div class="scen-callout info">
+            <strong>Outcome Note:</strong> ${lastChoiceFeedback}
           </div>
+        ` : ''}
 
-          ${lastChoiceFeedback ? `
-            <div class="feedback-box info visible" style="margin-bottom:16px;">
-              <strong>Decision Outcome:</strong> ${lastChoiceFeedback}
-            </div>
-          ` : ''}
+        ${calloutHtml}
 
-          ${page.heading ? `<h5 style="font-size:1.05rem; color:var(--primary-light); margin-bottom:10px;">${page.heading}</h5>` : ''}
-          <div class="reading-content" style="margin-bottom:18px;">${page.body || ''}</div>
+        <div class="reading-content" style="margin-bottom:16px;">${node.body || ''}</div>
 
-          ${choices.length ? `
-            <div style="margin-top:14px;">
-              <div style="font-weight:700; color:var(--primary); margin-bottom:10px;">Select your next action:</div>
-              ${choices.map((ch, cIdx) => `
-                <button class="scenario-choice-btn" onclick="chooseScenarioOption(${cIdx})">${ch.label}</button>
-              `).join('')}
-            </div>
-          ` : ''}
+        ${auditHtml}
 
-          ${isEnd ? `
-            <div class="callout-box" style="margin-top:16px;">
-              <div class="callout-title">Scenario Complete</div>
-              <p style="margin:0;">You have reached the end of this case path.</p>
-            </div>
-          ` : ''}
+        ${choices.length ? `
+          <div style="margin-top:14px;">
+            ${choices.map((ch, cIdx) => `
+              <button type="button" class="scen-choice-btn" onclick="chooseScenarioOption(${cIdx})">
+                <span>${ch.label}</span>
+                <span class="scen-choice-arrow">&rarr;</span>
+              </button>
+            `).join('')}
+          </div>
+        ` : ''}
 
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px; padding-top:14px; border-top:1px solid var(--slate-200);">
-            <button class="action-btn secondary" ${scenarioHistory.length <= 1 ? 'disabled style="opacity:0.45;"' : ''} onclick="stepScenarioBack()">&larr; Previous Step</button>
-            <div style="display:flex; gap:8px;">
-              <button class="action-btn secondary" onclick="restartCurrentScenario()">↺ Restart</button>
-              ${hasNext ? `<button class="action-btn" onclick="advanceLinearScenario('${page.next}')">Continue &rarr;</button>` : ''}
-            </div>
+        ${isEnd && !Array.isArray(node.auditPrompts) ? `
+          <div class="scen-callout success" style="margin-top:16px;">
+            <strong>Activity Complete:</strong> You have reached the end of this case path.
+          </div>
+        ` : ''}
+
+        <div class="scen-footer-bar">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <span class="page-indicator-badge">${phaseText}</span>
+            <button type="button" class="menu-link" style="background:none; border:none; cursor:pointer;" onclick="restartCurrentScenario()">↺ Restart Scenario</button>
+          </div>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="action-btn secondary" ${scenarioHistory.length <= 1 ? 'disabled style="opacity:0.45;"' : ''} onclick="stepScenarioBack()">&larr; Back</button>
+            ${hasNext ? `<button type="button" class="action-btn" onclick="advanceLinearScenario('${nextTarget}')">${node.nextLabel || 'Continue'} &rarr;</button>` : ''}
           </div>
         </div>
       `;
+
       if (window.renderMath) window.renderMath();
     }
 
     window.chooseScenarioOption = (choiceIdx) => {
       const curKey = scenarioHistory[scenarioHistory.length - 1];
-      const page = activeScenario.pages[curKey];
-      const choice = page && page.choices && page.choices[choiceIdx];
-      if (!choice || !choice.next) return;
+      const nodesMap = activeScenario.scenarioData || activeScenario.pages || {};
+      const node = nodesMap[curKey];
+      const choice = node && node.choices && node.choices[choiceIdx];
+      if (!choice || choice.next === undefined || choice.next === null) return;
+
+      const nextKey = String(choice.next);
       lastChoiceFeedback = choice.feedback || '';
-      scenarioHistory.push(choice.next);
-      renderScenarioPage();
+      scenarioHistory.push(nextKey);
+      renderScenarioNode(nextKey);
     };
 
     window.advanceLinearScenario = (nextKey) => {
+      const keyStr = String(nextKey);
       lastChoiceFeedback = '';
-      scenarioHistory.push(nextKey);
-      renderScenarioPage();
+      scenarioHistory.push(keyStr);
+      renderScenarioNode(keyStr);
     };
 
     window.stepScenarioBack = () => {
       if (scenarioHistory.length > 1) {
         scenarioHistory.pop();
         lastChoiceFeedback = '';
-        renderScenarioPage();
+        renderScenarioNode(scenarioHistory[scenarioHistory.length - 1]);
       }
     };
 
     window.restartCurrentScenario = () => {
       if (!activeScenario) return;
-      const firstKey = activeScenario.startPage || Object.keys(activeScenario.pages)[0];
+      const nodesMap = activeScenario.scenarioData || activeScenario.pages || {};
+      const firstKey = (activeScenario.startNode !== undefined)
+        ? String(activeScenario.startNode)
+        : (activeScenario.startPage !== undefined ? String(activeScenario.startPage) : Object.keys(nodesMap)[0]);
       scenarioHistory = [firstKey];
       lastChoiceFeedback = '';
-      renderScenarioPage();
+      switchScenarioSubtab('scenario');
+      renderScenarioNode(firstKey);
     };
 
     /* === TAB 6: FLASHCARDS & PASSWORD-PROTECTED TEST REVIEW === */
@@ -3056,7 +3304,7 @@
       const targets = Array.from(targetMap.values());
       if (!targets.length) return;
 
-      const results = await Promise.all(targets.map(t => fetchModuleAsset(t.ch, t.mod, 'flashcards')));
+      const results = await fetchInBatches(targets, 10, t => fetchModuleAsset(t.ch, t.mod, 'flashcards'));
       const combined = [];
       results.forEach((res, idx) => {
         const rawCards = Array.isArray(res.data) ? res.data : (res.data && Array.isArray(res.data.cards) ? res.data.cards : []);
@@ -3216,7 +3464,7 @@
           const isNativeFs = (document.fullscreenElement === wrapEl);
           const isPseudoFs = wrapEl.classList.contains('olm-pseudo-fs');
           if (isNativeFs) {
-            await document.exitFullscreen().catch(() => { });
+            await document.exitFullscreen().catch(() => {});
           } else if (isPseudoFs) {
             wrapEl.classList.remove('olm-pseudo-fs');
             syncLabel();
@@ -3369,7 +3617,7 @@
 
         this.els.playBtn.addEventListener('click', () => {
           if (this.audio.paused) {
-            this.audio.play().catch(() => { });
+            this.audio.play().catch(() => {});
           } else {
             this.audio.pause();
           }
@@ -3513,7 +3761,7 @@
       destroy() {
         if (this.wrap) {
           if (document.fullscreenElement === this.wrap) {
-            document.exitFullscreen().catch(() => { });
+            document.exitFullscreen().catch(() => {});
           }
           this.wrap.classList.remove('olm-pseudo-fs');
         }
@@ -3620,12 +3868,12 @@
         if (countEl) countEl.textContent = String(files.length + links.length);
 
         if (files.length === 0) {
-          filesEl.innerHTML = '<p style="color: var(--slate-500); font-style: italic;">No downloadable files posted for this module yet.</p>';
+          filesEl.innerHTML = '<p style="color: var(--slate-600); font-style: italic;">No downloadable files posted for this module yet.</p>';
         } else {
           filesEl.innerHTML = `<table class="data-table">
             <thead><tr><th>Document</th><th style="width:14%;">Scope</th><th style="width:14%;">Type / Size</th><th style="width:16%;">Action</th></tr></thead>
             <tbody>${files.map(f => `<tr>
-              <td><strong>${f.title}</strong><div style="font-size:0.8rem;color:var(--slate-500);">${f.filename}</div></td>
+              <td><strong>${f.title}</strong><div style="font-size:0.8rem;color:var(--slate-600);">${f.filename}</div></td>
               <td><span style="background:var(--slate-100);padding:2px 8px;border-radius:999px;font-size:0.78rem;font-weight:600;">${badgeLabel(f.scope)}</span></td>
               <td>${f.ext} &middot; ${f.size}</td>
               <td><a href="${f.path}" download style="display:inline-block;padding:6px 12px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;font-weight:600;font-size:0.85rem;">Download</a></td>
@@ -3634,7 +3882,7 @@
         }
 
         if (links.length === 0) {
-          linksEl.innerHTML = '<p style="color: var(--slate-500); font-style: italic;">No external links posted for this module yet.</p>';
+          linksEl.innerHTML = '<p style="color: var(--slate-600); font-style: italic;">No external links posted for this module yet.</p>';
         } else {
           linksEl.innerHTML = `<table class="data-table">
             <thead><tr><th>Resource</th><th style="width:14%;">Scope</th><th style="width:16%;">Action</th></tr></thead>
@@ -3647,8 +3895,8 @@
         }
       } catch (err) {
         if (countEl) countEl.textContent = '0';
-        filesEl.innerHTML = '<p style="color: var(--slate-500); font-style: italic;">No downloadable files available.</p>';
-        linksEl.innerHTML = '<p style="color: var(--slate-500); font-style: italic;">No external links available.</p>';
+        filesEl.innerHTML = '<p style="color: var(--slate-600); font-style: italic;">No downloadable files available.</p>';
+        linksEl.innerHTML = '<p style="color: var(--slate-600); font-style: italic;">No external links available.</p>';
       }
     }
     loadDownloadsManifest();
