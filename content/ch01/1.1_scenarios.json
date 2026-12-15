@@ -1,98 +1,173 @@
 [
   {
-    "id": "scen-1.1-case1",
-    "title": "Axial Loading, Force Transmission, and Sarcomere Alignment in a Collegiate Gymnast",
-    "type": "case_study",
-    "summary": "Analyze how high-impact gymnastics landings, connective tissue force transmission, and sarcomere length-tension mechanics govern bone adaptation and muscular force production.",
-    "startPage": "p1",
-    "pages": {
-      "p1": {
-        "heading": "Stage 1: Skeletal Loading and Joint Mechanics",
-        "body": "<p>A 19-year-old collegiate gymnast presents for an off-season musculoskeletal evaluation. Her sport involves explosive movements with hard landings, which places high-strength and high-power demands on her <strong>axial skeleton</strong> (cranium, vertebral column of 7 cervical, 12 thoracic, 5 lumbar, 5 fused sacral, and 3 to 5 coccygeal vertebrae, ribs, and sternum) and <strong>appendicular skeleton</strong> (pectoral and pelvic girdles and limb bones).</p><ul><li><strong>Joint Classification:</strong> Her sport movements occur primarily at low-friction <strong>synovial joints</strong> lined with smooth hyaline cartilage and synovial fluid, including multiaxial ball-and-socket joints (shoulder and hip), biaxial joints (wrist and ankle), and the knee hinge joint whose axis of rotation shifts throughout its range of motion.</li><li><strong>Adult Bone Adaptation:</strong> Heavy loads and explosive impact movements stimulate increases in bone density and bone mineral content, especially when the axial skeleton is loaded.</li><li><strong>Adaptation Timeline:</strong> Because the adaptation period of bone is longer than that of skeletal muscle, her training stimulus must be varied in frequency, intensity, and type.</li></ul>",
-        "next": "p2"
-      },
-      "p2": {
-        "heading": "Stage 2: Force Transmission Through Connective Tissue",
-        "body": "<p>During vaulting and tumbling, her skeletal muscles can only pull—never push—against bones that rotate about joints and act as levers to exert pushing or pulling forces against the floor and apparatus. Generating force without injury depends on intact connective tissue continuity across all of the body's more than 430 skeletal muscles.</p><ul><li><strong>Muscle Fiber &amp; Endomysium:</strong> Individual cylindrical muscle fibers (50 to 100 &micro;m in diameter, multinucleated on the periphery) are surrounded by <strong>endomysium</strong>, which is encircled by and contiguous with the fiber membrane, the <strong>sarcolemma</strong>.</li><li><strong>Fasciculi &amp; Perimysium:</strong> Up to 150 muscle fibers are grouped into bundles called fasciculi, each wrapped in <strong>perimysium</strong>.</li><li><strong>Epimysium to Periosteum:</strong> The outer fibrous <strong>epimysium</strong> covers the entire muscle and is contiguous with all internal connective tissues and the <strong>tendon</strong>, which attaches to bone <strong>periosteum</strong> so cellular tension is transmitted directly to the skeleton.</li></ul>",
-        "next": "p3"
-      },
-      "p3": {
-        "heading": "Stage 3: Excitation–Contraction Coupling and Sarcomere Alignment",
-        "body": "<p>To stick a landing, the gymnast's cerebral cortex activates motor neurons in the peripheral nervous system. Each muscle fiber has a single <strong>neuromuscular junction</strong> (motor end plate), while one motor neuron innervates hundreds or thousands of fibers to form a <strong>motor unit</strong> that contracts together.</p><ul><li><strong>Calcium Release:</strong> An electrical action potential travels across the sarcolemma and down perpendicular <strong>T-tubules</strong> (transverse tubules), triggering vesicles of the <strong>sarcoplasmic reticulum</strong> near the Z-lines to release calcium ions nearly simultaneously throughout all myofibrils.</li><li><strong>Crossbridge Formation:</strong> Calcium binds to <strong>troponin</strong> along the thin actin filament (6 nm diameter), shifting <strong>tropomyosin</strong> out of the double-helix groove so thick myosin globular heads (16 nm diameter) can bind actin.</li><li><strong>Length–Tension Alignment:</strong> Force at any instant depends on the number of crossbridges bound cross-sectionally. In a stretched muscle (elongated I-bands and H-zone) or an overly contracted muscle (excessive actin overlap), force potential is low; optimal partial contraction aligns actin and myosin for high force potential.</li></ul>",
-        "next": "p4"
-      },
-      "p4": {
-        "heading": "Stage 4: Applied Programming and Recovery Takeaway",
-        "body": "<p>During each power stroke, the enzyme <strong>myosin adenosine triphosphatase (ATPase)</strong> hydrolyzes <strong>adenosine triphosphate (ATP)</strong> to adenosine diphosphate (ADP) and phosphate to pull actin inward, shortening the H-zone and I-band as Z-lines move toward the center of the ~2.5 mm <strong>sarcomere</strong>. Another ATP molecule must replace ADP on the myosin head for detachment and resetting, and relaxation occurs when motor nerve stimulation stops and calcium is pumped back into the sarcoplasmic reticulum.</p><ul><li><strong>Programming Prescription:</strong> Pair heavy axial resistance training with controlled impact progressions, varying frequency, intensity, and exercise type so skeletal remodeling keeps pace with faster muscular adaptations.</li><li><strong>Biomechanical Cueing:</strong> Train strength across intermediate joint ranges where crossbridge–actin alignment is maximized before progressing to extreme stretched or shortened positions.</li></ul>"
-      }
-    }
-  },
-  {
-    "id": "scen-1.1-branch1",
-    "title": "Troubleshooting Force Production and Skeletal Adaptation in a Resistance Program",
+    "id": "scen-1.1-bottleneck-01",
+    "title": "Osteogenic Loading, Lever Mechanics, and Sarcomere Alignment in a Collegiate Gymnast",
     "type": "branched",
-    "summary": "Make evidence-based coaching and biomechanical decisions regarding axial bone loading, sarcomere length-tension positioning, and muscle contraction mechanics.",
-    "startPage": "p1",
-    "pages": {
-      "p1": {
-        "heading": "Stage 1: Designing the Bone-Mineral Density Stimulus",
-        "body": "<p>You are coaching an adult recreational athlete whose primary goals are to increase bone mineral content and improve lower-body force production. You must choose the foundational structure of the 12-week resistance training plan.</p>",
+    "summary": "Navigate axial skeleton remodeling, synovial joint mechanics, and sliding-filament force regulation across a 4-phase return-to-sport progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 19-year-old female collegiate gymnast is returning to full vault, floor tumbling, and strength training after a 6-week off-season break. She reports mild stiffness across her lower back (lumbar vertebrae region), reduced pushing power out of deep knee flexion on vault takeoffs, and early muscular cramping during repeated floor passes. Baseline musculoskeletal screening evaluates her axial and appendicular loading history, synovial joint kinematics, and force output across joint angles.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Axial Skeleton Loading Frequency</td><td>1 session/week (bodyweight only)</td><td>Varied frequency, intensity, &amp; type</td></tr><tr><td>Lumbar &amp; Lower-Limb Stiffness</td><td>Mild stiffness after hard landings</td><td>Pain-free axial &amp; appendicular tolerance</td></tr><tr><td>Midrange Isometric Force Output</td><td>High force potential (partial flexion)</td><td>Optimal crossbridge–actin alignment</td></tr><tr><td>Deep-Stretch Isometric Force Output</td><td>Low force potential (fully stretched)</td><td>Controlled transition through stretched ROM</td></tr><tr><td>Repeated-Bout Recovery</td><td>Cramping &amp; slow relaxation late in routine</td><td>Smooth ATP-driven detachment &amp; Ca<sup>2+</sup> reuptake</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 19-year-old female collegiate gymnast is returning to full vault, floor tumbling, and strength training after a 6-week off-season break. She reports mild stiffness across her lower back (lumbar vertebrae region), reduced pushing power out of deep knee flexion on vault takeoffs, and early muscular cramping during repeated floor passes. Baseline musculoskeletal screening evaluates her axial and appendicular loading history, synovial joint kinematics, and force output across joint angles.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Axial Skeleton Loading Frequency</td><td>1 session/week (bodyweight only)</td><td>Varied frequency, intensity, &amp; type</td></tr><tr><td>Lumbar &amp; Lower-Limb Stiffness</td><td>Mild stiffness after hard landings</td><td>Pain-free axial &amp; appendicular tolerance</td></tr><tr><td>Midrange Isometric Force Output</td><td>High force potential (partial flexion)</td><td>Optimal crossbridge–actin alignment</td></tr><tr><td>Deep-Stretch Isometric Force Output</td><td>Low force potential (fully stretched)</td><td>Controlled transition through stretched ROM</td></tr><tr><td>Repeated-Bout Recovery</td><td>Cramping &amp; slow relaxation late in routine</td><td>Smooth ATP-driven detachment &amp; Ca<sup>2+</sup> reuptake</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Program Design & Skeletal Loading",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must design the first 4 weeks of her return-to-sport musculoskeletal program. Remember that muscles can only pull against bones rotating about synovial joints to manifest external pushing forces, and that adult bone density and mineral content respond to heavy loads and explosive impact movements—though bone has a longer adaptation period than skeletal muscle. Select your Phase 1 protocol:</p>",
         "choices": [
           {
-            "label": "Prescribe heavy, axially loaded resistance exercises and vary frequency, intensity, and type over time",
-            "next": "p2a",
-            "feedback": "Heavy loads and axial skeleton loading increase bone density and bone mineral content, and varying the stimulus accounts for bone's longer adaptation period compared to skeletal muscle."
+            "label": "Option A: Isolate limb muscles on single-joint machines at light loads, completely avoiding axial skeleton loading and landing impacts for 4 weeks.",
+            "next": "3"
           },
           {
-            "label": "Use only light, single-joint isolation exercises with an unchanging weekly routine",
-            "next": "p2b",
-            "feedback": "Adult bone adaptations depend on heavy loads or explosive impact movements, axial skeleton loading, and varied frequency, intensity, and type."
+            "label": "Option B: Prescribe progressive axial-loading resistance exercises and controlled impact landings with varied frequency, intensity, and stimulus type while emphasizing midrange joint angles.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Immediately assign 6 days/week of maximal-height hard landings and heavy axial squats to force rapid bone mineral content gains alongside fast muscle adaptation.",
+            "next": "4"
           }
         ]
       },
-      "p2a": {
-        "heading": "Stage 2: Optimizing Sarcomere Force Potential",
-        "body": "<p>The athlete's skeletal loading plan is well structured, but during heavy squats and presses, the athlete notices that force output feels weakest at the very bottom (fully stretched) and very top (fully contracted) positions. How do you explain this mechanism?</p>",
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Midrange pushing force improved cleanly; axial loading frequency progressed from 1 to 3 varied sessions/week with zero increase in lumbar stiffness.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My takeoff push feels much stronger in the midrange, and my lower back feels stable even after controlled landings.\" By varying loading frequency, intensity, and stimulus type, the program respected bone's longer adaptation period while training bony levers at joint angles where actin–myosin crossbridge alignment is optimal.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Isolated limb endurance improved, but axial skeleton loading remained at 0–1 sessions/week and vault push-off power stagnated.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My arms and quads feel fine on the machines, but when I hit the vault board my spine and hips still feel unprepared.\" Avoiding axial skeleton loading and explosive impact movements deprived her vertebral column and lower-limb bones of the mechanical stimulus needed to increase bone density and mineral content.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Lumbar stiffness worsened around the 5 lumbar vertebrae and intervertebral disks; deep-stretch takeoff force dropped further.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My lower back is throbbing after every landing, and I feel stuck at the bottom of my squat.\" Because bone adapts more slowly than skeletal muscle, unvaried high-frequency axial loading overloaded her spine, while forcing maximal effort in overly stretched positions—where elongated I-bands and H-zones reduce crossbridge–actin alignment—yielded low force potential.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Complication & Contractile Fatigue",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, conference competition is approaching and practice volume surges. During back-to-back floor tumbling passes, the gymnast reports that her calves and quadriceps feel \"locked up\" and fail to relax smoothly between skills, reducing her rebound speed. How do you modify her training and recovery structure?</p>",
         "choices": [
           {
-            "label": "Explain that force potential peaks at intermediate sarcomere lengths where crossbridge–actin alignment is optimal",
-            "next": "p3a",
-            "feedback": "Force at any instant is dictated by the number of crossbridges bound between actin and myosin; both excessive stretch and excessive actin overlap reduce crossbridge–actin alignment."
+            "label": "Option A: Remove rest pauses between tumbling passes and push through the stiffness to force motor units to adapt to continuous crossbridge cycling.",
+            "next": "8"
           },
           {
-            "label": "Advise the athlete that muscles produce maximal force when the sarcomere is maximally shortened",
-            "next": "p3b",
-            "feedback": "In a fully contracted muscle, overlapping actin filaments reduce the potential for crossbridge–actin alignment, lowering force potential."
+            "label": "Option B: Structure brief work bouts with adequate recovery intervals to restore ATP and sarcoplasmic reticulum calcium reuptake, while maintaining varied axial resistance.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Halt all resistance training and tumbling for 3 weeks, substituting only passive stretching to eliminate muscular tension.",
+            "next": "7"
           }
         ]
       },
-      "p2b": {
-        "heading": "Stage 2: Addressing Stagnant Skeletal Adaptation",
-        "body": "<p>After 8 weeks on the light, unchanging isolation routine, the athlete has seen minor muscular improvements, but bone mineral content has not changed. How should you modify the program?</p>",
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Smooth relaxation restored between passes; repeated-bout power output stabilized with consistent cardiovascular and respiratory support.",
+        "body": "<p>Adequate recovery intervals preserved myofibrillar ATP—allowing a new ATP molecule to replace ADP on the myosin globular head for detachment—and enabled calcium ions to be pumped back into the sarcoplasmic reticulum when motor nerve stimulation stopped. Oxygen and nutrient delivery alongside carbon dioxide and metabolic waste removal supported sustained neuromuscular performance.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Muscle cramping subsided, but tension transmission across the epimysium–perimysium–endomysium–tendon chain and bone loading stimulus declined.",
+        "body": "<p>Eliminating resistance and impact loading removed the immediate fatigue, but also stripped away the mechanical stress required for ongoing adult bone remodeling and coordinated motor unit activation across her >430 skeletal muscles.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Severe cramping and delayed relaxation persisted; crossbridge cycling stalled and landing mechanics deteriorated.",
+        "body": "<p>Without sufficient recovery, ATP availability for myosin–actin uncoupling and active myosin ATPase cycling declined, while calcium reuptake into the sarcoplasmic reticulum lagged. As a result, actin and myosin filaments could not efficiently return to their unbound resting state between high-intensity efforts.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-competition evaluation, synovial joint range of motion across her uniaxial (elbow), biaxial (wrist, ankle), and multiaxial (shoulder, hip) joints is assessed alongside knee control (noting its shifting axis of rotation), lumbar tolerance, and repeated-bout recovery. Make your final clearance decision:</p>",
         "choices": [
           {
-            "label": "Introduce progressive axial loading and varied heavy/impact stimuli across synovial joints",
-            "next": "p3a",
-            "feedback": "Loading the axial skeleton with heavy resistance and varying frequency, intensity, and type provides the mechanical stimulus required for adult bone remodeling."
+            "label": "Option A: Issue modified clearance for non-impact skills only, holding her out of vault and tumbling despite restored midrange force and recovery.",
+            "next": "11"
           },
           {
-            "label": "Keep the same light isolation exercises and simply move the weights faster",
-            "next": "p3c",
-            "feedback": "Without heavy loads, explosive impact, or axial skeleton loading, the skeletal stimulus remains insufficient to increase bone density."
+            "label": "Option B: Clear for unrestricted all-around competition with double daily hard-landing sessions right up to meet day.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full competition clearance with continued variation in axial-loading frequency, intensity, and type plus structured recovery.",
+            "next": "10"
           }
         ]
       },
-      "p3a": {
-        "heading": "Stage 3: Optimal Resolution — Coordinated Neuromuscular and Skeletal Adaptation",
-        "body": "<p>By combining heavy, varied axial loading with intermediate-range force development, the athlete maximizes both skeletal and neuromuscular adaptations.</p><ul><li><strong>Neuromuscular Activation:</strong> Action potentials from the cerebral cortex travel down motor neurons to neuromuscular junctions, triggering T-tubule and sarcoplasmic reticulum calcium release, troponin–tropomyosin shifting, and ATP-fueled crossbridge cycling.</li><li><strong>Force &amp; Bone Remodeling:</strong> Tension transmitted through the endomysium, perimysium, epimysium, tendon, and periosteum pulls on bony levers while stimulating long-term increases in bone density and bone mineral content.</li></ul>"
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full All-Around Competition",
+        "body": "<p>The gymnast demonstrates pain-free axial and appendicular loading, strong bony lever force conversion, optimal midrange sarcomere alignment, and smooth excitation–contraction coupling and relaxation.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Skeletal Remodeling</td><td>Tolerates vault &amp; floor landings</td><td>Varied axial loading frequency, intensity, &amp; type</td></tr><tr><td>Joint &amp; Lever Mechanics</td><td>Full synovial ROM &amp; crisp push-off</td><td>Muscles pull on bony levers across uniaxial/biaxial/multiaxial joints</td></tr><tr><td>Crossbridge Cycling</td><td>Sustained power &amp; clean relaxation</td><td>Intact T-tubule Ca<sup>2+</sup> release, ATP hydrolysis, &amp; SR Ca<sup>2+</sup> reuptake</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
       },
-      "p3b": {
-        "heading": "Stage 3: Course Correction — Length–Tension and Crossbridge Cycling",
-        "body": "<p>Clarifying the sliding-filament theory corrects the athlete's misconception about peak force positioning.</p><ul><li><strong>Sarcomere Alignment:</strong> During contraction, actin slides over myosin, shortening the H-zone and I-band as Z-lines move inward. Force is highest during partial contraction where crossbridge–actin alignment is optimal, not when actin overlap crowds the center.</li><li><strong>ATP &amp; Relaxation:</strong> Myosin ATPase breaks down ATP for the power stroke, and a second ATP molecule is required to detach the myosin head so cycling—or relaxation via calcium reuptake into the sarcoplasmic reticulum—can occur.</li></ul>"
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Event Restrictions",
+        "body": "<p>The gymnast is cleared only for low-impact routines, losing competitive preparation on vault and tumbling due to conservative loading or missed osteogenic progression earlier in the block.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Skeletal Remodeling</td><td>Sub-optimal impact readiness</td><td>Insufficient axial skeleton &amp; landing stimulus</td></tr><tr><td>Joint &amp; Lever Mechanics</td><td>Pain-free but under-loaded</td><td>Limited high-force bony lever demand</td></tr><tr><td>Crossbridge Cycling</td><td>Adequate at low volume</td><td>Protected by reduced bout density</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
       },
-      "p3c": {
-        "heading": "Stage 3: Remediation — Rebuilding the Osteogenic Stimulus",
-        "body": "<p>Light, non-axial exercises fail to challenge the adult skeleton enough to trigger bone remodeling.</p><ul><li><strong>Core Principle:</strong> Adult bone density and bone mineral content respond to heavy resistance loads or explosive impact movements, particularly when the axial skeleton is loaded.</li><li><strong>Variation Rule:</strong> Because bone adapts more slowly than skeletal muscle, coaches must systematically vary training frequency, intensity, and exercise type.</li></ul>"
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Excessive unvaried hard landings and insufficient recovery between bouts overwhelmed bone's slower adaptation timeline and impaired contractile relaxation, requiring a medical hold.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Skeletal Remodeling</td><td>Lumbar &amp; lower-limb overload</td><td>Bone adaptation period lagged behind muscle stress</td></tr><tr><td>Joint &amp; Lever Mechanics</td><td>Guarded movement &amp; low force</td><td>Poor crossbridge alignment in stretched positions</td></tr><tr><td>Crossbridge Cycling</td><td>Persistent cramping &amp; fatigue</td><td>Inadequate ATP uncoupling &amp; SR Ca<sup>2+</sup> reuptake</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the musculoskeletal and cellular mechanisms behind your clinical and programming decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how bone's longer adaptation period compared with skeletal muscle—and the role of ATP and sarcoplasmic reticulum calcium reuptake in the sliding-filament theory—drove the outcomes of your Phase 1 and Phase 2 choices."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the gymnast's readiness either stabilized or deteriorated, referencing specific baseline metrics from the Athlete Dossier (such as axial loading frequency, midrange vs. deep-stretch force potential, and repeated-bout relaxation)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this mesocycle under an acute 2-week schedule compression, how would you vary axial-loading frequency, intensity, and stimulus type while preserving ATP-driven crossbridge cycling and synovial joint health?"
+          }
+        ]
       }
     }
   }

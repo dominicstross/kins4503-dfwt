@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-1.1-01",
+    "title": "Case Study 1: Bony Levers, Joint Axes, and Adult Bone Remodeling in a Collegiate Gymnast",
+    "type": "case_study",
+    "summary": "Apply synovial joint classifications, bony lever mechanics, and osteogenic loading principles to a collegiate gymnast returning from wrist and lower-back stress.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old female collegiate gymnast is transitioning back to full floor and vault training after an off-season rest period. Baseline musculoskeletal evaluation highlights high-impact landings on the appendicular lower limbs (femur, patella, tibia, fibula, tarsals, metatarsals, and phalanges) and upper-body pushing forces through the wrist and shoulder, alongside mild stiffness across the 5 lumbar vertebrae of the axial skeleton.</p><ul><li><strong>Primary Joint Demands:</strong> Wrist (biaxial), elbow (uniaxial), knee (shifting-axis hinge), and shoulder/hip (multiaxial ball-and-socket).</li><li><strong>Training Goal:</strong> Safely restore bone mineral content and explosive landing tolerance without overloading the axial skeleton too rapidly.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.1-01-p1-q1",
+            "q": "Which structural joint type permits the large range of motion and low-friction rotation required for this gymnast's elbow, wrist, shoulder, and knee movements?",
+            "opts": [
+              "Synovial joints",
+              "Fibrous joints",
+              "Cartilaginous joints",
+              "Vertebral sutures"
+            ],
+            "correct": 0,
+            "rationale": "Sport and exercise movements occur mainly at synovial joints, which feature smooth hyaline cartilage and a synovial fluid-filled capsule for low friction and large range of motion."
+          },
+          {
+            "id": "cs-1.1-01-p1-q2",
+            "q": "How are the gymnast's wrist and ankle joints classified based on the number of perpendicular axes about which rotation occurs?",
+            "opts": [
+              "Biaxial joints",
+              "Uniaxial joints",
+              "Multiaxial joints",
+              "Nonaxial joints"
+            ],
+            "correct": 0,
+            "rationale": "Biaxial joints such as the ankle and wrist allow movement about two perpendicular axes, whereas the elbow is uniaxial and the shoulder and hip are multiaxial."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>During vaulting and floor tumbling, skeletal muscles can only pull against their bony attachments—they never push directly against the mat or vault. Instead, muscles pull on bones that rotate about synovial joints, using the skeleton's approximately 206 bones as a system of levers to convert internal muscle pulling forces into external pushing forces. Furthermore, adult bone adapts to mechanical stress from heavy loads and explosive impact movements with hard landings, but bone has a longer adaptation period than skeletal muscle.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-01-p2-q1",
+            "q": "How does the gymnast's musculoskeletal system generate an external pushing force against the vaulting table when skeletal muscles can only pull?",
+            "opts": [
+              "Muscles pull on bones that rotate about joints, converting internal pulling tension into external pushing forces through bony levers",
+              "Muscles reverse crossbridge polarity to push directly against the periosteum",
+              "Synovial fluid expands inside the joint capsule to push the articulating bones apart",
+              "Fibrous joints transmit compressive muscle pushes directly to the ground"
+            ],
+            "correct": 0,
+            "rationale": "Muscles can only pull, not push; through the system of bony levers rotating about joints, internal pulling forces manifest as external pulling or pushing forces."
+          },
+          {
+            "id": "cs-1.1-01-p2-q2",
+            "q": "Why must the gymnast's return-to-impact progression avoid sudden spikes in axial skeleton loading?",
+            "opts": [
+              "Bone has a longer adaptation period than skeletal muscle, so loading frequency, intensity, and type must be varied gradually",
+              "Axial bones such as the lumbar vertebrae cannot remodel in adults",
+              "Skeletal muscle adapts more slowly than bone and limits joint range of motion",
+              "Only cartilaginous joints respond to heavy resistance or impact training"
+            ],
+            "correct": 0,
+            "rationale": "Because the adaptation period of bone is longer than that of skeletal muscle, it is important to vary the stimulus in frequency, intensity, and type."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Implement a progressive resistance and controlled-impact program that loads the axial skeleton (vertebrae C1 through coccyx, ribs, and sternum) and appendicular limbs while varying stimulus frequency, intensity, and type. Include heavy-load resistance exercises alongside gradually progressed explosive movements and landings to stimulate increased bone density and bone mineral content while respecting bone's slower remodeling timeline.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-01-p3-q1",
+            "q": "Which two programming factors specifically influence osteogenic adaptations in the adult skeleton during this training block?",
+            "opts": [
+              "Whether the axial skeleton is loaded and how frequently loading occurs",
+              "Whether fibrous skull sutures are mobilized and stretched daily",
+              "Isolating uniaxial joints without loading the appendicular skeleton",
+              "Eliminating all explosive movements with hard landings"
+            ],
+            "correct": 0,
+            "rationale": "Bone density and mineral content respond to heavy loads and explosive impact movements, with axial skeleton loading and loading frequency acting as key influencing factors."
+          },
+          {
+            "id": "cs-1.1-01-p3-q2",
+            "q": "Which anatomical detail should be considered when prescribing loaded knee flexion exercises for this gymnast?",
+            "opts": [
+              "The knee's axis of rotation actually changes throughout its joint range of motion",
+              "The knee is a fibrous joint with virtually no movement",
+              "The knee rotates strictly about three perpendicular axes like a ball-and-socket joint",
+              "The patella is part of the axial skeleton rather than the appendicular skeleton"
+            ],
+            "correct": 0,
+            "rationale": "Although the knee is often called a hinge joint, its axis of rotation changes throughout the joint range of motion."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.1-02",
+    "title": "Case Study 2: Connective Tissue Force Transmission and Motor Unit Activation in a Track Sprinter",
+    "type": "case_study",
+    "summary": "Trace neural activation from the cerebral cortex through motor units and nested connective tissue layers to bone in a 100 m sprinter.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 19-year-old male collegiate 100 m sprinter is learning how maximal force developed inside individual muscle fibers (50–100 &mu;m in diameter) translates into powerful block starts. His program targets both lower-limb musculature (with proximal and distal bone attachments) and trunk musculature (with superior and inferior bone attachments) among the body's more than 430 skeletal muscles.</p><ul><li><strong>Neural Pathway:</strong> Cerebral cortex &rarr; peripheral nervous system motor neurons &rarr; neuromuscular junction (motor end plate).</li><li><strong>Connective Tissue Sheaths:</strong> Epimysium, perimysium (around fasciculi of up to 150 fibers), and endomysium.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.1-02-p1-q1",
+            "q": "How are the bone attachment sites named for the sprinter's trunk muscles compared with his limb muscles?",
+            "opts": [
+              "Trunk muscles have superior and inferior attachments; limb muscles have proximal and distal attachments",
+              "Trunk muscles have proximal and distal attachments; limb muscles have superior and inferior attachments",
+              "Both trunk and limb muscles use only proximal and distal attachments",
+              "Trunk muscles attach only to hyaline cartilage rather than bone periosteum"
+            ],
+            "correct": 0,
+            "rationale": "Limb muscles have proximal (closer to trunk) and distal (farther from trunk) attachments, whereas trunk muscles have superior (closer to head) and inferior (closer to feet) attachments."
+          },
+          {
+            "id": "cs-1.1-02-p1-q2",
+            "q": "How many neuromuscular junctions does each individual skeletal muscle fiber possess?",
+            "opts": [
+              "Only one neuromuscular junction",
+              "Between 50 and 100 neuromuscular junctions",
+              "Up to 150 neuromuscular junctions per fasciculus",
+              "One at the proximal tendon and one at the distal tendon"
+            ],
+            "correct": 0,
+            "rationale": "Each muscle cell has only one neuromuscular junction (motor end plate), even though a single motor neuron innervates hundreds or thousands of muscle fibers."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>When the sprinter's cerebral cortex initiates a sprint start, a motor neuron stimulates all the muscle fibers in its motor unit to contract together. Tension developed inside each cylindrical muscle fiber is transmitted through the sarcolemma to the surrounding endomysium, across the perimysium enclosing each fasciculus, and into the outer epimysium. Because all three connective tissue layers are contiguous with the tendon, force is transmitted seamlessly to the bone's periosteum.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-02-p2-q1",
+            "q": "What structural feature allows tension generated inside a single muscle fiber to pull on the sprinter's femur or tibia?",
+            "opts": [
+              "Epimysium, perimysium, and endomysium are all contiguous with the tendon, which attaches to the bone periosteum",
+              "The sarcolemma detaches from the endomysium and pulls directly on hyaline cartilage",
+              "Motor neurons physically anchor myofibrils to the bone marrow",
+              "Fasciculi float independently without connecting to the epimysium"
+            ],
+            "correct": 0,
+            "rationale": "All three connective tissue layers (epimysium, perimysium, and endomysium) are contiguous with the tendon, which attaches to the bone periosteum to transmit cellular tension."
+          },
+          {
+            "id": "cs-1.1-02-p2-q2",
+            "q": "What happens when a single motor neuron in the sprinter's quadriceps discharges an action potential?",
+            "opts": [
+              "All of the muscle fibers innervated by that motor neuron contract together",
+              "Only the single muscle fiber closest to the epimysium contracts",
+              "Adjacent motor units automatically relax to reduce total force",
+              "The cardiovascular system stops delivering oxygen to the sarcomeres"
+            ],
+            "correct": 0,
+            "rationale": "A motor unit consists of a motor neuron and all the muscle fibers it innervates; all fibers of a motor unit contract together when stimulated."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Pair high-intensity sprint starts and heavy compound lifts to train coordinated cerebral cortex drive across large motor units while maintaining continuous cardiovascular and respiratory support for oxygen/nutrient delivery and carbon dioxide/metabolic waste removal. Progressive loading strengthens the integrated muscle–tendon–periosteum chain so high internal tension transfers efficiently into horizontal track propulsion.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-02-p3-q1",
+            "q": "Which connective tissue layer directly surrounds each fasciculus (bundle of up to 150 muscle fibers) in the sprinter's muscles?",
+            "opts": [
+              "Perimysium",
+              "Epimysium",
+              "Endomysium",
+              "Periosteum"
+            ],
+            "correct": 0,
+            "rationale": "Under the outer epimysium, muscle fibers are grouped into bundles (fasciculi) of up to 150 fibers surrounded by perimysium, while endomysium surrounds each individual fiber."
+          },
+          {
+            "id": "cs-1.1-02-p3-q2",
+            "q": "Which physiological systems provide continuous support for the sprinter's neuromuscular activity by delivering oxygen and nutrients and removing carbon dioxide and metabolic waste?",
+            "opts": [
+              "Cardiovascular and respiratory systems",
+              "Axial and appendicular skeletal systems",
+              "Fibrous and cartilaginous joint systems",
+              "Endomysium and sarcolemma membranes"
+            ],
+            "correct": 0,
+            "rationale": "Support for neuromuscular activity involves continuous oxygen and nutrient delivery and carbon dioxide and metabolic waste removal by the cardiovascular and respiratory systems."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.1-03",
+    "title": "Case Study 3: Sarcomere Architecture and Length–Tension Alignment in Resistance Rehabilitation",
+    "type": "case_study",
+    "summary": "Evaluate sarcomere banding, myofilament geometry, and crossbridge–actin overlap across stretched, optimal, and shortened muscle positions.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 22-year-old basketball player recovering from immobilization is performing controlled biceps and quadriceps strengthening. At the microscopic level, his sarcoplasm is dominated by hundreds of myofibrils (~1 mm in diameter), each composed of repeating sarcomeres averaging ~2.5 mm in length in a relaxed fiber (~4,500 per cm of muscle length).</p><ul><li><strong>Thick Filaments (Myosin):</strong> ~16 nm diameter, up to 200 myosin molecules (globular head, hinge point, fibrous tail) anchored at the central M-bridge.</li><li><strong>Thin Filaments (Actin):</strong> ~6 nm diameter, double helix anchored at Z-lines; six actin filaments surround each myosin filament.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.1-03-p1-q1",
+            "q": "In a relaxed sarcomere, which band appears dark under magnification due to the alignment of thick myosin filaments?",
+            "opts": [
+              "A-band",
+              "I-band",
+              "Z-line",
+              "Sarcoplasm"
+            ],
+            "correct": 0,
+            "rationale": "The dark A-band corresponds with the alignment of the myosin filaments, whereas the light I-band contains only actin filaments across two adjacent sarcomeres."
+          },
+          {
+            "id": "cs-1.1-03-p1-q2",
+            "q": "What is the geometric arrangement of thick and thin myofilaments inside the sarcomere lattice?",
+            "opts": [
+              "Six actin filaments surround each myosin filament, and three myosin filaments surround each actin filament",
+              "Three actin filaments surround each myosin filament, and six myosin filaments surround each actin filament",
+              "One actin filament pairs exclusively with one myosin filament",
+              "Myosin filaments anchor at Z-lines while actin filaments anchor at the M-bridge"
+            ],
+            "correct": 0,
+            "rationale": "In the sarcomere lattice, six actin filaments surround each myosin filament, and each actin filament is surrounded by three myosin filaments."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>During rehabilitation exercises, instantaneous force potential depends directly on the number of myosin crossbridges bound to actin filaments cross-sectionally at that instant. When the muscle is overly stretched, the I-bands and H-zone are elongated and crossbridge–actin alignment is reduced, yielding low force potential. At partial contraction, optimal crossbridge–actin alignment produces high force potential; when fully contracted, excessive actin overlap again reduces crossbridge–actin alignment and lowers force potential.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-03-p2-q1",
+            "q": "What happens to the H-zone and I-band as actin filaments slide inward over myosin filaments during contraction?",
+            "opts": [
+              "Both the H-zone and the I-band decrease as Z-lines are pulled toward the center of the sarcomere",
+              "The A-band shrinks while the H-zone and I-band elongate",
+              "The Z-lines move away from the M-bridge to lengthen the sarcomere",
+              "Only the M-bridge shortens while the I-band remains constant"
+            ],
+            "correct": 0,
+            "rationale": "During contraction, actin slides over myosin toward the center of the sarcomere, pulling the Z-lines inward and causing both the H-zone and I-band to shrink."
+          },
+          {
+            "id": "cs-1.1-03-p2-q2",
+            "q": "Why is force potential low when a muscle is either heavily stretched or fully contracted?",
+            "opts": [
+              "Both extremes reduce optimal crossbridge–actin alignment, lowering the number of bound myosin crossbridges",
+              "Myosin filaments shorten at full contraction and break at full stretch",
+              "The M-bridge detaches from the myofibril at intermediate lengths",
+              "Actin filaments dissolve when Z-lines move closer together"
+            ],
+            "correct": 0,
+            "rationale": "Force produced at any instant is directly dictated by the number of myosin crossbridges bound to actin; both overstretching and excessive actin overlap at full contraction reduce crossbridge–actin alignment."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Emphasize controlled midrange repetitions where the I-bands and H-zone are moderately shortened and crossbridge–actin alignment is optimal, while gradually restoring full joint range of motion. Over time, training-induced protein synthesis adds functional contractile proteins within the myofibrils, increasing crossbridge capacity across the athlete's working range of motion.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-03-p3-q1",
+            "q": "What dictates the exact amount of force a muscle produces at any instant during a rehabilitation repetition?",
+            "opts": [
+              "The number of myosin crossbridges bound to actin filaments cross-sectionally at that instant",
+              "The total number of nuclei on the periphery of the muscle fiber",
+              "The diameter of the sarcoplasmic reticulum vesicles alone",
+              "The length of the bone periosteum"
+            ],
+            "correct": 0,
+            "rationale": "The amount of force produced by a muscle at any instant in time is directly related to the number of myosin crossbridges bound to actin filaments cross-sectionally at that instant."
+          },
+          {
+            "id": "cs-1.1-03-p3-q2",
+            "q": "Which region in the center of the sarcomere contains only thick myosin filaments in a relaxed fiber?",
+            "opts": [
+              "H-zone",
+              "I-band",
+              "Z-line",
+              "Sarcolemma"
+            ],
+            "correct": 0,
+            "rationale": "The H-zone is the central area of the sarcomere where only myosin filaments are present, centered around the M-bridge."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-1.1-04",
+    "title": "Case Study 4: Excitation–Contraction Coupling, ATPase Cycling, and Relaxation in High-Intensity Training",
+    "type": "case_study",
+    "summary": "Analyze how T-tubules, sarcoplasmic reticulum calcium release, troponin-tropomyosin shifting, and ATP hydrolysis drive the five phases of the sliding-filament theory.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old collegiate rower is performing repeated high-intensity ergometer intervals and resistance sets. Every coordinated contraction requires electrical signals at the sarcolemma to travel perpendicular to the myofibrils through transverse tubules (T-tubules) that terminate near Z-lines between two vesicles of the sarcoplasmic reticulum (SR).</p><ul><li><strong>Resting State:</strong> Minimal calcium ions in the myofibril; most calcium is stored in SR vesicles; actin binding sites remain covered.</li><li><strong>Key Biochemical Substrates:</strong> Calcium ions (Ca<sup>2+</sup>), adenosine triphosphate (ATP), and the enzyme myosin adenosine triphosphatase (ATPase).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-1.1-04-p1-q1",
+            "q": "How does an action potential at the muscle fiber surface trigger a nearly simultaneous contraction across all depths of the fiber?",
+            "opts": [
+              "T-tubules are contiguous with the sarcolemma and conduct the action potential inward to signal SR calcium release",
+              "Calcium ions diffuse slowly from the bone periosteum into the sarcoplasm",
+              "Motor neurons penetrate through the Z-lines directly into each sarcomere",
+              "Mitochondria generate electrical impulses inside the H-zone"
+            ],
+            "correct": 0,
+            "rationale": "Because T-tubules run between myofibrils and are contiguous with the sarcolemma, an action potential arrives nearly simultaneously throughout all depths of the muscle fiber to trigger coordinated SR calcium release."
+          },
+          {
+            "id": "cs-1.1-04-p1-q2",
+            "q": "During the resting phase before motor nerve stimulation, why do very few myosin crossbridges form strong bonds with actin?",
+            "opts": [
+              "Little calcium is present in the myofibril, so the actin binding site remains covered",
+              "All ATP has been permanently depleted from the sarcoplasm",
+              "Myosin globular heads are detached from their fibrous tails",
+              "Tropomyosin is permanently bound to the M-bridge"
+            ],
+            "correct": 0,
+            "rationale": "Under normal resting conditions, most calcium is stored in the sarcoplasmic reticulum, keeping the actin binding site covered so myosin and actin interact only in a weak bond."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Once SR vesicles release calcium ions, calcium binds to troponin along the actin filament, causing tropomyosin to shift out of the double-helix groove and expose the active binding sites. Myosin ATPase then hydrolyzes ATP to ADP and phosphate to power the crossbridge pulling action (power stroke). Because each flexion moves actin only a tiny distance, a new ATP molecule must replace ADP on the myosin globular head to detach it and reset for the recharge phase. When motor nerve stimulation stops, calcium is pumped back into the SR for relaxation.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-04-p2-q1",
+            "q": "What is the specific molecular role of calcium ions during the excitation–contraction coupling phase?",
+            "opts": [
+              "Calcium binds with troponin, causing tropomyosin to shift and expose the active binding site on actin",
+              "Calcium directly hydrolyzes ATP into ADP and phosphate on the myosin head",
+              "Calcium replaces ADP on the myosin head to force detachment from actin",
+              "Calcium permanently blocks the neuromuscular junction"
+            ],
+            "correct": 0,
+            "rationale": "Calcium binds to troponin along the actin filament, causing a shift in tropomyosin that exposes the actin binding site for rapid myosin crossbridge attachment."
+          },
+          {
+            "id": "cs-1.1-04-p2-q2",
+            "q": "What happens if another ATP molecule is NOT available to replace ADP on the myosin crossbridge globular head after the power stroke?",
+            "opts": [
+              "The myosin head cannot detach from the active actin site and return to its original position",
+              "Troponin immediately pumps calcium out of the myofibril",
+              "Tropomyosin shifts back over actin while the myosin head is still pulling",
+              "The T-tubules disconnect from the sarcolemma"
+            ],
+            "correct": 0,
+            "rationale": "Another molecule of ATP must replace ADP on the myosin globular head in order for the head to detach from the active actin site and reset."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Structure high-intensity rowing intervals with adequate recovery periods so ATP availability, active myosin ATPase, and SR calcium pumping capacity are maintained across repeated efforts. Beyond driving crossbridge cycling, regulated calcium release also supports glycolytic and oxidative energy metabolism as well as protein synthesis and degradation during training adaptation.</p>",
+        "formative": [
+          {
+            "id": "cs-1.1-04-p3-q1",
+            "q": "Which three requirements must remain available in the myofibril for the recharge phase to repeat measurable muscle shortening?",
+            "opts": [
+              "Myofibrillar calcium, ATP to uncouple myosin from actin, and sufficient active myosin ATPase",
+              "Synovial fluid, hyaline cartilage, and periosteum",
+              "Troponin breakdown, epimysium stretching, and resting nerve silence",
+              "Fibrous joint sutures, glycogen depletion, and ADP accumulation"
+            ],
+            "correct": 0,
+            "rationale": "Continued crossbridge cycling during the recharge phase requires calcium in the myofibril, ATP to uncouple myosin from actin, and sufficient active myosin ATPase to catalyze ATP breakdown."
+          },
+          {
+            "id": "cs-1.1-04-p3-q2",
+            "q": "What triggers the relaxation phase at the end of a rowing stroke when motor nerve stimulation stops?",
+            "opts": [
+              "Calcium is pumped back into the sarcoplasmic reticulum, returning actin and myosin to their unbound state",
+              "Myosin ATPase destroys troponin along the actin filament",
+              "T-tubules release additional calcium into the H-zone",
+              "ATP hydrolysis accelerates the power stroke"
+            ],
+            "correct": 0,
+            "rationale": "When motor nerve stimulation stops, calcium is pumped back into the sarcoplasmic reticulum, preventing actin–myosin linkage and returning the filaments to their unbound state."
+          }
+        ]
+      }
+    }
+  }
+]
