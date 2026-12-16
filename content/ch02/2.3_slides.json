@@ -104,6 +104,58 @@
       "image": "content/ch02/images/2.3/slide_08.webp",
       "alt": "Sarcomere Length and Force-Length Relationship",
       "transcript": "Slide eight addresses the force-length relationship of skeletal muscle, which is rooted in sarcomere micro-architecture. When a muscle is situated at its resting length, actin and myosin filaments sit in optimal juxtaposition. Here, the maximum possible number of crossbridge binding sites are available, enabling the muscle to generate its peak active tension. If a muscle is stretched substantially beyond resting length, the actin filaments are pulled away from the center of the sarcomere. Because fewer myosin heads can physically engage with actin binding sites, force capability drops significantly. Conversely, when a muscle contracts too far below resting length, actin filaments from opposite ends overlap centrally, interfering with crossbridge cycling and reducing force production once again. Whether designing strength exercises or evaluating athletic postures, keeping joints positioned where prime movers operate near optimal resting length ensures maximal force output."
+    },
+    {
+      "heading": "Joint Angle and Dynamic Torque Variation",
+      "description": "",
+      "bullets": [
+        "Internal muscular forces are manifested externally as rotational torque about articular joint axes",
+        "Torque capacity fluctuates continuously across a joint's range of motion due to dynamic leverage shifts",
+        "The perpendicular moment arm of muscle tendons changes continuously as bone angles rotate",
+        "Human strength curves represent an interaction between muscle length-tension status and changing joint leverage"
+      ],
+      "image": "content/ch02/images/2.3/slide_09.webp",
+      "alt": "Joint Angle and Dynamic Torque Variation",
+      "transcript": "Because human limbs rotate around joint fulcrums, internal muscular forces are always expressed externally as torque. When we test an athlete, we cannot simply talk about 'muscle force' in isolation; we must evaluate torque versus joint angle. The torque an athlete can produce changes continuously across the range of motion. Why does this happen? It is an interaction of two dynamic variables. First, as the joint angle changes, the operating length of the muscle changes, shifting along the length-tension curve we just discussed. Second, the anatomical moment arm—the perpendicular distance from the tendon's line of pull to the joint axis of rotation—changes continuously as bones rotate. For example, during an elbow curl, the moment arm of the biceps brachii changes from small at full extension, to its maximum near 90 degrees of flexion, and decreases again as the arm closes. This mechanical reality explains why every exercise has distinct sticking points where external resistive torque temporarily exceeds internal muscular torque capacity."
+    },
+    {
+      "heading": "Contraction Velocity and the Force-Velocity Curve",
+      "description": "",
+      "bullets": [
+        "A.V. Hill's classic experiments demonstrate that concentric muscle force declines as contraction velocity increases",
+        "The concentric force-velocity relationship is nonlinear, with the steepest force drop occurring at lower speeds",
+        "At high movement speeds, crossbridges cannot cycle rapidly enough to develop maximal tension",
+        "Athletes use movement mechanics, such as the arm swing in vertical jumping, to slow muscle shortening and amplify force"
+      ],
+      "image": "content/ch02/images/2.3/slide_10.webp",
+      "alt": "Contraction Velocity and the Force-Velocity Curve",
+      "transcript": "Now let's examine one of the foundational laws of muscle physiology: the force-velocity relationship, established by Nobel laureate A.V. Hill. Hill's experiments demonstrated that as the velocity of concentric muscle shortening increases, the force that muscle can generate decreases in a hyperbolic, nonlinear fashion. The decline in force capability is steepest over the lower range of movement speeds. At the molecular level, when actin filaments slide past myosin at extreme speeds, crossbridges simply do not have enough time to attach, pull, detach, and reattach, meaning fewer crossbridges are bound at any single instant. Elite athletes intuitively use biomechanical strategies to exploit this curve. In a countermovement vertical jump, the violent upward arm swing exerts a downward inertial force at the shoulders. This downward force momentarily resists body elevation, forcing the hip and knee extensors to contract slightly more slowly, allowing them to operate at a higher force-producing portion of the force-velocity curve for a longer duration."
+    },
+    {
+      "heading": "Muscle Action Typology and Joint Angular Velocity",
+      "description": "",
+      "bullets": [
+        "Concentric actions involve muscle shortening where internal contractile force exceeds external resistive force",
+        "Eccentric actions involve muscle lengthening where external resistance exceeds contractile force, yielding peak forces",
+        "Isometric actions maintain constant muscle length when internal contractile force exactly balances external resistance",
+        "Eccentric torque increases with angular velocity up to ~90°/s (1.57 rad/s), enabling 'cheating' techniques at sticking points"
+      ],
+      "image": "content/ch02/images/2.3/slide_11.webp",
+      "alt": "Muscle Action Typology and Joint Angular Velocity",
+      "transcript": "Slide eleven classifies muscle actions and examines how joint angular velocity influences torque across different contraction types. We use the term 'muscle action' rather than 'contraction,' because contraction implies shortening, whereas muscles can exert tension while lengthening or remaining static. In concentric actions, internal force exceeds external resistance and the muscle shortens—as in swimming or cycling. In eccentric actions, external force exceeds internal force and the muscle lengthens under tension, controlling descent and absorbing energy. In isometric actions, internal and external forces are equal, maintaining constant length, like the abdominals stabilizing the spine during a sit-up. Looking at the torque-velocity curve, concentric torque declines as angular velocity rises. However, during eccentric actions, torque capability actually increases as angular velocity rises up to approximately 90 degrees per second, after which it gradually levels off. This means human muscle achieves its greatest force during eccentric actions—which is why lifters lean back at the sticking point of a bicep curl to recruit isometric and eccentric support."
+    },
+    {
+      "heading": "Strength-to-Mass Ratio and Allometric Body Scaling",
+      "description": "",
+      "bullets": [
+        "The strength-to-mass ratio directly dictates an athlete's capability to accelerate their own body mass",
+        "Muscle force scales with cross-sectional area (L²), whereas body mass scales with volume (L³)",
+        "Smaller athletes naturally possess a higher pound-for-pound strength-to-mass ratio than larger athletes",
+        "Classic allometric scaling divides load lifted by body weight to the two-thirds power (BW^2/3) to compare across classes"
+      ],
+      "image": "content/ch02/images/2.3/slide_12.webp",
+      "alt": "Strength-to-Mass Ratio and Allometric Body Scaling",
+      "transcript": "We conclude Section 2.3 with the strength-to-mass ratio and allometric scaling. In sprinting, jumping, and gymnastics, performance depends directly on the ratio of muscular force to the mass of the body parts being accelerated. If an athlete adds 15 percent body mass through training but increases force output by only 10 percent, their strength-to-mass ratio drops, impairing acceleration. It has long been observed that smaller athletes are stronger pound for pound than larger athletes. Geometry explains why: maximal contractile force is proportional to muscle cross-sectional area, which scales with the square of linear dimensions, or L-squared. In contrast, body mass scales with volume, which scales with the cube of linear dimensions, or L-cubed. As an athlete grows larger, body mass increases much faster than strength. To compare lifters across weight classes equitably, dividing load by raw body weight unfairly penalizes heavier athletes; instead, the classic formula divides load by body weight raised to the two-thirds power, normalizing cross-sectional area against volume."
     }
   ]
 }

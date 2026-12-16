@@ -1444,11 +1444,16 @@
   <div class="container">
     <div class="view-tabs">
       <button class="tab-btn active" data-tab="lesson" onclick="switchView('lesson')">Interactive Lesson</button>
-      <button class="tab-btn" data-tab="activities" onclick="switchView('activities')">Applied Labs (<span id="actCount">0</span>)</button>
-      <button class="tab-btn" data-tab="glossary" onclick="switchView('glossary')">Glossary (<span id="glossCount">0</span>)</button>
-      <button class="tab-btn" data-tab="downloads" onclick="switchView('downloads')">Links &amp; Downloads (<span id="dlCount">0</span>)</button>
-      <button class="tab-btn" data-tab="scenarios" onclick="switchView('scenarios')">Scenarios &amp; Case Studies (<span id="scenCount">0</span>)</button>
-      <button class="tab-btn" data-tab="flashcards" onclick="switchView('flashcards')">Flashcards (<span id="fcCount">0</span>)</button>
+      <button class="tab-btn" data-tab="activities" onclick="switchView('activities')">Applied Labs (<span
+          id="actCount">0</span>)</button>
+      <button class="tab-btn" data-tab="glossary" onclick="switchView('glossary')">Glossary (<span
+          id="glossCount">0</span>)</button>
+      <button class="tab-btn" data-tab="downloads" onclick="switchView('downloads')">Links &amp; Downloads (<span
+          id="dlCount">0</span>)</button>
+      <button class="tab-btn" data-tab="scenarios" onclick="switchView('scenarios')">Scenarios &amp; Case Studies (<span
+          id="scenCount">0</span>)</button>
+      <button class="tab-btn" data-tab="flashcards" onclick="switchView('flashcards')">Flashcards (<span
+          id="fcCount">0</span>)</button>
     </div>
 
     <!-- TAB 1: INTERACTIVE LESSON (READING FIRST, SLIDES SECOND) -->
@@ -1553,7 +1558,8 @@
     <!-- TAB 2: APPLIED LABS -->
     <section id="pane-activities" class="panel">
       <h3 style="color: var(--primary); margin-bottom: 8px;">Applied Labs</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 12px;">Interactive lab tools, calculators, and biomechanics simulations for this section.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 12px;">Interactive lab tools, calculators,
+        and biomechanics simulations for this section.</p>
       <div id="activitiesGrid"
         style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-top:16px;">
       </div>
@@ -1561,11 +1567,14 @@
 
     <!-- TAB 3: GLOSSARY & HYBRID MATCHING -->
     <section id="pane-glossary" class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
         <h3 style="color: var(--primary); margin:0;">Terminology Reference &amp; Matching Practice</h3>
         <div style="display:flex; gap:8px;">
-          <button class="action-btn" id="btnGlossModeRef" onclick="setGlossaryMode('reference')">📖 Reference Table</button>
-          <button class="action-btn secondary" id="btnGlossModeMatch" onclick="setGlossaryMode('matching')">🧩 Term Matching Activity</button>
+          <button class="action-btn" id="btnGlossModeRef" onclick="setGlossaryMode('reference')">📖 Reference
+            Table</button>
+          <button class="action-btn secondary" id="btnGlossModeMatch" onclick="setGlossaryMode('matching')">🧩 Term
+            Matching Activity</button>
         </div>
       </div>
 
@@ -1607,7 +1616,8 @@
         </div>
 
         <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">
-          <strong>Tip:</strong> Match each term using <em>either</em> its dropdown menu <em>or</em> by dragging/clicking a definition card on the right onto a term on the left.
+          <strong>Tip:</strong> Match each term using <em>either</em> its dropdown menu <em>or</em> by dragging/clicking
+          a definition card on the right onto a term on the left.
         </p>
 
         <div id="matchFeedbackBanner" class="feedback-box info" style="margin-bottom:14px;"></div>
@@ -1615,7 +1625,8 @@
         <div class="match-board">
           <div id="matchTermsColumn"></div>
           <div class="match-def-bank">
-            <div style="font-weight:700; font-size:0.88rem; color:var(--primary); margin-bottom:10px;">Definition Bank (Click or Drag)</div>
+            <div style="font-weight:700; font-size:0.88rem; color:var(--primary); margin-bottom:10px;">Definition Bank
+              (Click or Drag)</div>
             <div id="matchDefsColumn"></div>
           </div>
         </div>
@@ -1625,34 +1636,41 @@
     <!-- TAB 4: LINKS & DOWNLOADS -->
     <section id="pane-downloads" class="panel">
       <h3 style="color: var(--primary); margin-bottom: 8px;">Course &amp; Module Downloads</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Downloadable worksheets, templates, and readings for this module and course.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Downloadable worksheets, templates,
+        and readings for this module and course.</p>
       <div id="downloadsFilesList"></div>
 
       <h3 style="color: var(--primary); margin: 28px 0 8px;">External Reference Links</h3>
-      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Curated external websites, tools, and supplemental resources.</p>
+      <p style="color: var(--slate-600); font-size: 0.92rem; margin-bottom: 16px;">Curated external websites, tools, and
+        supplemental resources.</p>
       <div id="downloadsLinksList"></div>
     </section>
 
     <!-- TAB 5: SCENARIOS & CASE STUDIES -->
     <section id="pane-scenarios" class="panel">
-      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
         <div>
           <h3 style="color: var(--primary); margin:0;">Scenarios &amp; Case Studies</h3>
-          <p style="color: var(--slate-600); font-size: 0.9rem; margin-top:2px;">Multi-stage branched clinical/coaching simulations and applied case studies.</p>
+          <p style="color: var(--slate-600); font-size: 0.9rem; margin-top:2px;">Multi-stage branched clinical/coaching
+            simulations and applied case studies.</p>
         </div>
-        <button class="action-btn secondary" id="btnBackToScenarioList" style="display:none;" onclick="closeScenarioPlayer()">&larr; All Scenarios &amp; Case Studies</button>
+        <button class="action-btn secondary" id="btnBackToScenarioList" style="display:none;"
+          onclick="closeScenarioPlayer()">&larr; All Scenarios &amp; Case Studies</button>
       </div>
 
       <div id="scenarioListView">
         <div id="branchedScenariosSection" style="margin-bottom:28px;">
-          <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--slate-200);">
+          <h4
+            style="color:var(--primary); font-size:1.05rem; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--slate-200);">
             🧭 Interactive Branched Scenarios
           </h4>
           <div id="branchedScenariosGrid" class="scenario-list-grid"></div>
         </div>
 
         <div id="caseStudiesSection">
-          <h4 style="color:var(--primary); font-size:1.05rem; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--slate-200);">
+          <h4
+            style="color:var(--primary); font-size:1.05rem; margin-bottom:10px; padding-bottom:6px; border-bottom:1px solid var(--slate-200);">
             📋 Applied Case Studies
           </h4>
           <div id="caseStudiesGrid" class="scenario-list-grid"></div>
@@ -1667,13 +1685,17 @@
       <div class="toolbar-card">
         <div class="toolbar-group">
           <span class="section-badge" id="fcDeckBadge">Section Deck</span>
-          <span style="font-weight:700; font-size:0.9rem; color:var(--primary);" id="fcCompletedStat">Completed: 0 / 0 cards</span>
+          <span style="font-weight:700; font-size:0.9rem; color:var(--primary);" id="fcCompletedStat">Completed: 0 / 0
+            cards</span>
         </div>
         <div class="toolbar-group">
-          <button class="action-btn secondary" id="btnFcReviewFilter" onclick="toggleNeedsReviewFilter()">Needs Review Only (0)</button>
-          <button class="action-btn secondary" id="btnFcShuffle" onclick="toggleFlashcardShuffle()">Shuffle: Off</button>
+          <button class="action-btn secondary" id="btnFcReviewFilter" onclick="toggleNeedsReviewFilter()">Needs Review
+            Only (0)</button>
+          <button class="action-btn secondary" id="btnFcShuffle" onclick="toggleFlashcardShuffle()">Shuffle:
+            Off</button>
           <button class="action-btn secondary" onclick="resetFlashcardProgress()">↺ Reset Progress</button>
-          <button class="action-btn" style="background:var(--primary);" onclick="openTestReviewModal()">🔒 Test Review</button>
+          <button class="action-btn" style="background:var(--primary);" onclick="openTestReviewModal()">🔒 Test
+            Review</button>
         </div>
       </div>
 
@@ -1684,7 +1706,8 @@
         </summary>
         <div style="margin-top:12px; display:grid; grid-template-columns: 1fr 1fr; gap:14px;">
           <div>
-            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Chapter(s) (Ctrl/Cmd+Click for multiple):</label>
+            <label class="toolbar-label" style="display:block; margin-bottom:4px;">Select Chapter(s) (Ctrl/Cmd+Click for
+              multiple):</label>
             <select id="fcChapterMulti" class="fc-multi-select" multiple></select>
           </div>
           <div>
@@ -1699,7 +1722,8 @@
       </details>
 
       <!-- Flashcard Display Stage -->
-      <div id="fcEmptyState" style="display:none; background:#fff; border:1px solid var(--slate-200); border-radius:8px; padding:24px; text-align:center; color:var(--slate-600);">
+      <div id="fcEmptyState"
+        style="display:none; background:#fff; border:1px solid var(--slate-200); border-radius:8px; padding:24px; text-align:center; color:var(--slate-600);">
         No flashcards available for the selected filter.
       </div>
 
@@ -1732,16 +1756,20 @@
   <div class="modal-backdrop" id="testReviewModal">
     <div class="modal-box">
       <h3 style="color:var(--primary); margin-bottom:6px;">🔒 Unlock Test Review Deck</h3>
-      <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">Select an exam review deck and enter the instructor password.</p>
+      <p style="font-size:0.86rem; color:var(--slate-600); margin-bottom:14px;">Select an exam review deck and enter the
+        instructor password.</p>
       <div style="margin-bottom:10px;">
         <label class="toolbar-label" style="display:block; margin-bottom:4px;">Exam Deck:</label>
         <select id="trDeckSelect" class="styled-select" style="width:100%; max-width:none;"></select>
       </div>
       <div style="margin-bottom:12px;">
         <label class="toolbar-label" style="display:block; margin-bottom:4px;">Password:</label>
-        <input type="password" id="trPasswordInput" style="width:100%; padding:8px 10px; border:1px solid var(--slate-300); border-radius:6px;" placeholder="Enter exam review password" onkeydown="if(event.key==='Enter') submitTestReviewUnlock()">
+        <input type="password" id="trPasswordInput"
+          style="width:100%; padding:8px 10px; border:1px solid var(--slate-300); border-radius:6px;"
+          placeholder="Enter exam review password" onkeydown="if(event.key==='Enter') submitTestReviewUnlock()">
       </div>
-      <div id="trErrorMsg" style="display:none; color:var(--danger); font-size:0.84rem; font-weight:600; margin-bottom:10px;"></div>
+      <div id="trErrorMsg"
+        style="display:none; color:var(--danger); font-size:0.84rem; font-weight:600; margin-bottom:10px;"></div>
       <div style="display:flex; justify-content:flex-end; gap:8px;">
         <button class="action-btn secondary" onclick="closeTestReviewModal()">Cancel</button>
         <button class="action-btn" onclick="submitTestReviewUnlock()">Unlock Deck</button>
@@ -2979,9 +3007,9 @@
         <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--slate-200);">
           <h5 style="color:var(--primary); font-size:1rem; margin-bottom:12px;">🎯 Formative Checkpoint (${questions.length} Question${questions.length > 1 ? 's' : ''})</h5>
           ${questions.map((item, idx) => {
-            const qId = `${prefix}_fmt_${idx}_${item.id || idx}`;
-            const { opts, correctIdx } = shuffleMcqOptions(item.opts || item.options || [], item.correct);
-            return `
+        const qId = `${prefix}_fmt_${idx}_${item.id || idx}`;
+        const { opts, correctIdx } = shuffleMcqOptions(item.opts || item.options || [], item.correct);
+        return `
               <div class="q-item">
                 <div class="q-title">${idx + 1}. ${item.q || item.question}</div>
                 <div class="option-group">
@@ -2995,7 +3023,7 @@
                 <div class="feedback-box info" id="${qId}_fb"><strong>Rationale:</strong> ${item.rationale || item.feedback || ''}</div>
               </div>
             `;
-          }).join('')}
+      }).join('')}
         </div>
       `;
     }
@@ -3610,7 +3638,7 @@
     class OLMCarousel {
       constructor(containerEl, data) {
         this.container = containerEl;
-        this.title = data.title || 'Interactive Slide Presentation';
+        this.title = data.title || 'Slide Presentation';
         this.slides = Array.isArray(data.slides) ? data.slides : [];
         this.rootYoutubeId = extractYouTubeId(data.youtube || data.youtubeUrl || data.videoUrl);
         this.rootDescription = data.description || '';
@@ -3643,7 +3671,7 @@
           const isNativeFs = (document.fullscreenElement === wrapEl);
           const isPseudoFs = wrapEl.classList.contains('olm-pseudo-fs');
           if (isNativeFs) {
-            await document.exitFullscreen().catch(() => {});
+            await document.exitFullscreen().catch(() => { });
           } else if (isPseudoFs) {
             wrapEl.classList.remove('olm-pseudo-fs');
             syncLabel();
@@ -3796,7 +3824,7 @@
 
         this.els.playBtn.addEventListener('click', () => {
           if (this.audio.paused) {
-            this.audio.play().catch(() => {});
+            this.audio.play().catch(() => { });
           } else {
             this.audio.pause();
           }
@@ -3940,7 +3968,7 @@
       destroy() {
         if (this.wrap) {
           if (document.fullscreenElement === this.wrap) {
-            document.exitFullscreen().catch(() => {});
+            document.exitFullscreen().catch(() => { });
           }
           this.wrap.classList.remove('olm-pseudo-fs');
         }
