@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-3.1-bottleneck-01",
+    "title": "Bioenergetics, ATP Hydrolysis, and Metabolic Specificity in a Collegiate Sprinter",
+    "type": "branched",
+    "summary": "Manage macronutrient catabolism, exergonic-to-endergonic ATP coupling, and specialized ATPase demands across a 4-phase sprint conditioning progression.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old female collegiate 400 m sprinter is entering a 4-week high-intensity preseason conditioning block. She reports rapid muscular fatigue within seconds of maximal sprint efforts, sluggish muscle relaxation between repeated bouts, and poor post-session recovery. Her intake notes show inconsistent carbohydrate, protein, and fat consumption, and she is unsure how dietary macronutrients support both on-track contraction and off-track muscle protein synthesis.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Macronutrient Fueling (CHO / PRO / Fat)</td><td>Irregular intake before &amp; after training</td><td>Consistent chemical bond substrate for ATP</td></tr><tr><td>Intramuscular ATP Store Capacity</td><td>Strictly limited (depletes in seconds)</td><td>Continuous ATP-producing resynthesis</td></tr><tr><td>Repeated-Bout Relaxation</td><td>Sluggish Ca<sup>2+</sup> clearance between sprints</td><td>Active calcium ATPase SR pumping</td></tr><tr><td>Crossbridge &amp; Sarcolemmal Function</td><td>Early drop in sprint force output</td><td>Sustained myosin &amp; Na<sup>+</sup>/K<sup>+</sup> ATPase</td></tr><tr><td>Anabolic Remodeling Status</td><td>Minimal post-training protein synthesis</td><td>Coupled catabolic energy &rarr; anabolic growth</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old female collegiate 400 m sprinter is entering a 4-week high-intensity preseason conditioning block. She reports rapid muscular fatigue within seconds of maximal sprint efforts, sluggish muscle relaxation between repeated bouts, and poor post-session recovery. Her intake notes show inconsistent carbohydrate, protein, and fat consumption, and she is unsure how dietary macronutrients support both on-track contraction and off-track muscle protein synthesis.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Macronutrient Fueling (CHO / PRO / Fat)</td><td>Irregular intake before &amp; after training</td><td>Consistent chemical bond substrate for ATP</td></tr><tr><td>Intramuscular ATP Store Capacity</td><td>Strictly limited (depletes in seconds)</td><td>Continuous ATP-producing resynthesis</td></tr><tr><td>Repeated-Bout Relaxation</td><td>Sluggish Ca<sup>2+</sup> clearance between sprints</td><td>Active calcium ATPase SR pumping</td></tr><tr><td>Crossbridge &amp; Sarcolemmal Function</td><td>Early drop in sprint force output</td><td>Sustained myosin &amp; Na<sup>+</sup>/K<sup>+</sup> ATPase</td></tr><tr><td>Anabolic Remodeling Status</td><td>Minimal post-training protein synthesis</td><td>Coupled catabolic energy &rarr; anabolic growth</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Bioenergetic & Metabolic Programming",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must establish the first 4 weeks of her bioenergetic conditioning and fueling plan. Remember that skeletal muscle cannot directly use glucose or fatty acids to pull on actin filaments; exergonic catabolism of macronutrient bonds must transfer energy into adenosine triphosphate (ATP) to drive endergonic muscle contraction and anabolic protein synthesis. Select your Phase 1 intervention:</p>",
+        "choices": [
+          {
+            "label": "Option A: Focus exclusively on low-intensity steady-state jogging while cutting dietary carbohydrates and fats to force direct protein catabolism.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Pair metabolically specific sprint/resistance sessions with consistent carbohydrate, protein, and fat intake so catabolic bond breakdown continually replenishes ATP for endergonic contraction and anabolic growth.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Prescribe daily maximal-effort sprints with zero structured rest and severe caloric restriction, assuming muscles can convert heat directly into contractile work.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Sprint repeatability improved and post-training anabolic protein synthesis markers stabilized alongside consistent ATP resynthesis.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"My legs feel much fresher during repeated sprints, and I'm recovering between sessions.\" By coupling exergonic macronutrient bond breakdown to continuous ATP replenishment, the program supported both endergonic crossbridge cycling and anabolic synthesis of new proteins from amino acids.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Aerobic endurance improved slightly, but maximal sprint power stagnated and amino acids were diverted away from anabolic protein synthesis.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"I can jog longer, but my 400 m speed feels flat and I'm not building strength.\" Neglecting metabolic specificity and restricting key macronutrients limited the exergonic energy transfer needed for high-output sprint ATP hydrolysis and anabolic muscle growth.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Rapid mid-workout ATP depletion forced premature drop-offs in force output and impaired post-session anabolic tissue repair.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"I hit a wall after just a few seconds of sprinting and feel completely drained.\" Biological systems cannot use free heat to power endergonic work; without adequate ATP coupling, both muscular activity and muscle growth stalled.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Complication & ATPase Demand Surge",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, conference qualifying heats begin and high-intensity interval volume increases. During back-to-back maximal sprint repeats, the athlete's muscles fail to relax smoothly between reps and sarcolemmal excitability drops—reflecting high simultaneous ATP demand across myosin ATPase, calcium ATPase, and sodium-potassium ATPase against a strictly limited intramuscular ATP store. How do you adjust her training?</p>",
+        "choices": [
+          {
+            "label": "Option A: Eliminate rest intervals between all-out sprints so the athlete trains through depleted intramuscular ATP stores without resynthesis.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Structure work-to-rest intervals that match ATP hydrolysis kinetics, allowing continuous ATP-producing systems to replenish ATP for myosin, calcium, and sodium-potassium ATPases.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Suspend all high-intensity sprint and resistance work for 3 weeks, replacing training with passive rest only.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Smooth muscle relaxation and consistent sprint force restored across repeated intervals.",
+        "body": "<p>Controlled recovery intervals allowed continuous ATP resynthesis to keep pace with hydrolysis (ATP + H<sub>2</sub>O &rarr; ADP + P<sub>i</sub> + H<sup>+</sup>). With adequate ATP, myosin ATPase sustained crossbridge recycling, calcium ATPase pumped calcium back into the sarcoplasmic reticulum for relaxation, and sodium-potassium ATPase maintained sarcolemmal gradients after depolarization.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Acute fatigue resolved, but metabolically specific sprint conditioning and high-rate ATPase turnover regressed.",
+        "body": "<p>Removing all high-intensity work eliminated acute ATP depletion, but also removed the training stimulus needed to condition rapid ATP hydrolysis and resynthesis kinetics for 400 m competition.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Intramuscular ATP depleted within seconds, stalling crossbridge detachment, SR calcium pumping, and sarcolemmal recovery.",
+        "body": "<p>Because skeletal muscle stores ATP in only small, strictly limited quantities, eliminating recovery outstripped cellular ATP-producing systems. Even secondary cleavage of ADP to AMP could not sustain myosin ATPase, calcium ATPase, and sodium-potassium ATPase activity.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-competition evaluation, you review the sprinter's macronutrient fueling consistency, repeated-bout ATP resynthesis, relaxation kinetics, and overall metabolic readiness. Make your final clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Issue modified clearance for light submaximal tempo runs only, withholding her from full 400 m sprint competition.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for unrestricted competition while prescribing fasted, back-to-back maximal depletion sessions right before race day.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full competition clearance with metabolically specific sprint pacing, adequate macronutrient substrate, and structured recovery to sustain ATP resynthesis.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Competition",
+        "body": "<p>The sprinter demonstrates strong bioenergetic coupling, sustained ATP hydrolysis and resynthesis across repeated heats, and healthy anabolic recovery.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Metabolic Coupling</td><td>Balanced catabolism &amp; anabolism</td><td>Exergonic macronutrient breakdown drives ATP for endergonic work</td></tr><tr><td>ATP Hydrolysis &amp; Enzymes</td><td>Sustained force &amp; crisp relaxation</td><td>Myosin, Ca<sup>2+</sup>, and Na<sup>+</sup>/K<sup>+</sup> ATPases adequately fueled</td></tr><tr><td>ATP Pool Management</td><td>No premature depletion</td><td>Continuous resynthesis offsets limited intramuscular ATP stores</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared with Volume Restrictions",
+        "body": "<p>The athlete is restricted to submaximal efforts due to conservative detours that under-prepared her for maximal-intensity ATP turnover.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Metabolic Coupling</td><td>Adequate for low intensity</td><td>Limited high-rate exergonic-to-endergonic demand</td></tr><tr><td>ATP Hydrolysis &amp; Enzymes</td><td>Protected at submax speeds</td><td>Reduced myosin &amp; Ca<sup>2+</sup> ATPase peak demand</td></tr><tr><td>ATP Pool Management</td><td>Unstressed at race pace</td><td>Insufficient metabolic specificity for 400 m</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Chronic under-fueling and unrecovered maximal bouts exhausted intramuscular ATP stores and impaired anabolic recovery, requiring a competition hold.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Metabolic Coupling</td><td>Catabolic–anabolic imbalance</td><td>Inadequate macronutrient substrate for ATP &amp; protein synthesis</td></tr><tr><td>ATP Hydrolysis &amp; Enzymes</td><td>Impaired contraction &amp; relaxation</td><td>Insufficient ATP for myosin, Ca<sup>2+</sup>, &amp; Na<sup>+</sup>/K<sup>+</sup> ATPases</td></tr><tr><td>ATP Pool Management</td><td>Rapid mid-bout depletion</td><td>ATP breakdown outpaced cellular resynthesis</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the bioenergetic and enzymatic mechanisms behind your programming decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how adenosine triphosphate (ATP) couples exergonic catabolic reactions to endergonic muscle contraction and anabolic protein synthesis, and why myosin ATPase, calcium ATPase, and sodium-potassium ATPase depend on continuous ATP resynthesis."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the sprinter's readiness stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (intramuscular ATP storage limits, Ca2+ relaxation kinetics, and macronutrient fueling)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this 4-week block with a compressed competition schedule, how would you structure interval rest and macronutrient intake to protect ATP hydrolysis (ATP + H2O -> ADP + Pi + H+) without inducing premature depletion?"
+          }
+        ]
+      }
+    }
+  }
+]

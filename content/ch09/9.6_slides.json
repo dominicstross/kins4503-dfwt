@@ -1,0 +1,96 @@
+{
+  "title": "9.6: 9.6 Fluid and Electrolytes",
+  "slides": [
+    {
+      "heading": "Water Functions, Hypohydration, and Vulnerable Groups",
+      "description": "",
+      "bullets": [
+        "Water is 45%–75% of body weight: lubricant, shock absorber, solvent, thermoregulator",
+        "Hypohydration raises core temp, HR, and RPE while lowering blood plasma volume",
+        "2%–3% weight loss degrades neuromuscular control, accuracy, power, strength, endurance",
+        "Higher risk: early-season/untrained, elderly, children, sickle cell trait, cystic fibrosis"
+      ],
+      "image": "content/ch09/images/9.6/slide_01.webp",
+      "alt": "Water Functions, Hypohydration, and Vulnerable Groups",
+      "transcript": "Welcome, class. Today we close Chapter 9 with Section 9.6: Fluid and Electrolytes. Water is the largest component of the human body, representing 45 to 75 percent of body weight, and it functions as a lubricant, shock absorber, building material, and solvent while regulating body temperature through sweat, transporting nutrients and wastes, and maintaining blood pressure. When sweat losses exceed fluid intake, athletes enter a hypohydrated state: blood plasma volume drops, core body temperature, heart rate, and perceived exertion climb, and sweat output can no longer keep up with rising core temperature unless fluids are replaced. Even mild dehydration of 2 to 3 percent body weight loss degrades motivation, neuromuscular control, accuracy, power, strength, and muscular endurance, while severe dehydration cuts stroke volume, cardiac output, blood pressure, and muscle blood flow, exacerbates exertional rhabdomyolysis, and raises heatstroke and mortality risk. Watch closely for early-season or less-trained athletes lacking heat acclimatization, older adults, individuals with sickle cell trait or cystic fibrosis, and children—who face greater environmental heat gain, higher exercise heat production, lower sweat heat dissipation, and blunted thirst. Next, let's examine daily water Adequate Intakes and sport-specific sweat losses."
+    },
+    {
+      "heading": "Fluid Balance AI and Sport-Specific Sweat Losses",
+      "description": "",
+      "bullets": [
+        "Water AI: 3.7 L men, 2.7 L women, 3.0 L pregnant, 3.8 L lactating (all fluids + food)",
+        "NFL 4.5-h two-a-day: backs/receivers 1.4 L/h (6.4 L) vs. linemen 2.25 L/h (10.1 L)",
+        "NBA 40-min game (21 min played): mean 2.2 L sweat loss across a 1.0–4.6 L range",
+        "Sedentary loss is ~0.3 L/h; hockey gear and wrestling diuretics/laxatives raise risk"
+      ],
+      "image": "content/ch09/images/9.6/slide_02.webp",
+      "alt": "Fluid Balance AI and Sport-Specific Sweat Losses",
+      "transcript": "How much water do people actually need each day? The Adequate Intake for total water—counting all beverages including coffee, tea, juice, and soda, plus moisture in foods—is 3.7 liters per day for men, 2.7 liters for women, 3.0 liters for pregnant women, and 3.8 liters for lactating women. Compare that baseline to athletic sweat losses! While sedentary respiration and sweat total only about 0.3 liters per hour, sport demands vary wildly. In an NFL study across 4.5 hours of two-a-day practices, backs and receivers averaging 93 kilograms lost 1.4 liters per hour for 6.4 liters total, whereas larger, heavily equipped linemen averaging 135.6 kilograms lost 2.25 liters per hour—a staggering 10.1 liters! Even within a single 40-minute NBA game with an average 21 minutes played, sweat losses ranged from 1.0 to 4.6 liters around a 2.2-liter mean. Layered hockey gear and unsafe weight-cutting via diuretics or laxatives in wrestling further elevate risk, proving every athlete needs an individualized hydration plan. Next, let's see how to measure hydration status."
+    },
+    {
+      "heading": "Preventing Dehydration: Weigh-Ins and Sweat Rate",
+      "description": "",
+      "bullets": [
+        "Prevent losses >2% body weight and replace sweat electrolytes",
+        "Standardized weigh-in: minimal dry clothing, post-voiding, pre- and postworkout",
+        "1 lb (0.45 kg) lost = 16 oz (0.5 L) fluid; >=2% loss = inadequate replacement",
+        "Sweat rate (1 h) = Pre Wt - Post Wt + Fluid Intake - Urine Produced"
+      ],
+      "image": "content/ch09/images/9.6/slide_03.webp",
+      "alt": "Preventing Dehydration: Weigh-Ins and Sweat Rate",
+      "transcript": "To prevent performance-impairing dehydration, athletes should avoid water weight losses exceeding 2 percent of body weight while restoring sweat-lost electrolytes. The fastest, most practical field tool is pre- to postworkout body weight tracking. Have athletes dry off, urinate, and step on the scale in minimal, lightweight clothing immediately before and after training, removing sweaty garments afterward. Each pound—or 0.45 kilograms—lost during practice represents 16 ounces, or 0.5 liters, of fluid deficit, and losing 2 percent or more signals inadequate fluid replacement; tracking weight across consecutive days also catches chronic dehydration. To build an individualized fluid plan, calculate hourly sweat rate during an intense 1-hour session using the textbook formula: preexercise body weight minus postexercise body weight, plus fluid intake during exercise, minus urine produced. Next, let's compare Table 9.10 biomarkers and urine assessment pitfalls."
+    },
+    {
+      "heading": "Hydration Biomarkers (Table 9.10) and Urine Pitfalls",
+      "description": "",
+      "bullets": [
+        "Body weight (<1% EUH) and plasma osmolality (<290 mOsmol): acute and chronic validity",
+        "USG (<1.020 g/ml) and urine osmolality (<700 mOsmol): high practicality, chronic only",
+        "Large hypotonic fluid boluses trigger copious urine before true rehydration occurs",
+        "Urine color is subjective; beets, B vitamins/carotenoids, dyes, and meds alter color"
+      ],
+      "image": "content/ch09/images/9.6/slide_04.webp",
+      "alt": "Hydration Biomarkers (Table 9.10) and Urine Pitfalls",
+      "transcript": "Table 9.10 compares five hydration biomarkers by practicality, acute versus chronic validity, and euhydrated cutoffs. Total body water has a less-than-2-percent cutoff and acute-plus-chronic validity, but low practicality. Plasma osmolality has medium practicality, acute-and-chronic validity, and a cutoff below 290 milliosmoles, whereas body weight offers high practicality and acute-and-chronic validity with a less-than-1-percent euhydrated cutoff. Both urine specific gravity—below 1.020 grams per milliliter—and urine osmolality—below 700 milliosmoles—have high practicality, but they reflect chronic hydration rather than acute shifts. Watch out for two classic pitfalls: first, drinking large volumes of hypotonic fluid immediately after dehydration triggers copious urine production long before the athlete is truly rehydrated, making USG and urine volume misleading; second, urine color is subjective and confounded by beets or blackberries (pink/red/brown), B vitamins or carotenoids (yellow/orange), and artificial drink dyes (blue/green). Next, let's examine sweat electrolytes and hyponatremia."
+    },
+    {
+      "heading": "Sweat Electrolytes, Potassium, and Hyponatremia",
+      "description": "",
+      "bullets": [
+        "Sweat electrolytes in order: sodium chloride > potassium > magnesium > calcium",
+        "Sweat Na varies from 0.2 to >12.5 g/L (10 to >544 mEq/L); aids fluid retention",
+        "Hyponatremia: <130 mmol/L swelling; <125 GI/neuro; <120 cerebral edema/death",
+        "<2% of U.S. adults meet K targets—eat tomatoes, citrus, melons, potatoes, bananas, milk"
+      ],
+      "image": "content/ch09/images/9.6/slide_05.webp",
+      "alt": "Sweat Electrolytes, Potassium, and Hyponatremia",
+      "transcript": "The major electrolytes lost in sweat are sodium chloride, followed in order by potassium, magnesium, and calcium—all essential for muscle contraction and nerve conduction, with sodium specifically helping the body retain ingested fluid. Because sweat sodium concentration spans from 0.2 to over 12.5 grams per liter, heavy salty sweaters may need higher-sodium foods, salted meals, and electrolyte sport drinks. Conversely, overhydrating during intense or prolonged exercise with plain water or low-sodium drinks dilutes blood sodium below 130 millimoles per liter, causing hyponatremia and intracellular swelling. Below 125 millimoles per liter, athletes develop headaches, nausea, vomiting, cramps, swollen hands and feet, restlessness, and disorientation; below 120, risk of cerebral edema, seizures, coma, brain stem herniation, respiratory arrest, and death escalates sharply. Prevent hyponatremia by ensuring athletes never weigh more postexercise than preexercise and by consuming sodium. Also, because sport drinks supply minimal potassium and fewer than 2 percent of U.S. adults meet potassium targets, encourage tomatoes, citrus fruits, melons, potatoes, bananas, and milk. Next, let's cover pre- and during-activity fluid guidelines."
+    },
+    {
+      "heading": "Before & During Activity: Adult IOM and Pediatric AAP Rules",
+      "description": "",
+      "bullets": [
+        "Prehydrate hours prior with USG <1.020 g/ml; provide cool fluids at 10–15 °C (50–59 °F)",
+        "Adults (IOM): 20–30 mEq/L Na (460–690 mg), 2–5 mEq/L K (78–195 mg), 5%–10% CHO",
+        "Multiple-transportable CHOs (glucose, fructose, maltodextrin) boost emptying & oxidation",
+        "Children (40 kg): 5 oz / 20 min; Adolescents (60 kg): 9 oz / 20 min (+90% w/ NaCl)"
+      ],
+      "image": "content/ch09/images/9.6/slide_06.webp",
+      "alt": "Before & During Activity: Adult IOM and Pediatric AAP Rules",
+      "transcript": "Because thirst lags behind sweat losses and many athletes arrive at practice already hypohydrated, coaches need systematic fluid guidelines. Before activity, verify a USG below 1.020 and prehydrate several hours ahead to allow fluid absorption and urine output. During training, always provide cool—not ice-cold—fluids at 10 to 15 degrees Celsius, or 50 to 59 degrees Fahrenheit. For adults in prolonged hot-weather activity, the IOM recommends a sport drink delivering 20 to 30 milliequivalents of sodium per liter with chloride as the anion, 2 to 5 milliequivalents of potassium per liter, and 5 to 10 percent carbohydrate; combining multiple-transportable carbohydrates like glucose, fructose, and maltodextrin speeds gastric emptying, absorption, and oxidation. For youth athletes, American Academy of Pediatrics guidelines enforce drinking every 20 minutes even without thirst: 5 ounces for an 88-pound child and 9 ounces for a 132-pound adolescent—and a flavored beverage with 15 to 20 millimoles per liter sodium chloride boosts voluntary hydration by 90 percent. Let's close with postexercise rehydration."
+    },
+    {
+      "heading": "After Activity: Standard vs. Aggressive Rehydration",
+      "description": "",
+      "bullets": [
+        "Normal recovery time: restore losses with regular salted meals, snacks, and water",
+        "Add extra salt to meals when sweat sodium losses are substantial",
+        "Significant dehydration or <12 h to next bout: consume 1.5 L (50 oz) per kg lost",
+        "Equivalent to 0.7 L (24 oz) per lb lost to offset obligatory urine output"
+      ],
+      "image": "content/ch09/images/9.6/slide_07.webp",
+      "alt": "After Activity: Standard vs. Aggressive Rehydration",
+      "transcript": "To close Section 9.6 and Chapter 9, let's look at postexercise rehydration. When an athlete has plenty of recovery time before the next training session, normal meals, sodium-containing snacks, and water will effectively restore both fluid and electrolyte losses—with extra salt added to food for heavy salty sweaters. However, when dehydration is significant or the athlete has less than 12 hours before the next exercise bout—such as during two-a-day practices or tournament weekends—a much more aggressive protocol is required. In that short recovery window, athletes should consume approximately 1.5 liters, or 50 ounces, of electrolyte-containing fluid for every kilogram of body weight lost—which equals 0.7 liters, or 24 ounces, per pound lost. Why 150 percent of the deficit instead of 100 percent? Because rapidly ingesting large volumes of fluid stimulates increased urine production, so extra electrolyte-rich fluid is needed to achieve complete rehydration before the next session. Thank you, class!"
+    }
+  ]
+}

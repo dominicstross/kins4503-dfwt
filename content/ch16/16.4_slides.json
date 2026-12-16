@@ -1,0 +1,83 @@
+{
+  "title": "16.4: 16.4 Variable-Resistance Training Methods",
+  "slides": [
+    {
+      "heading": "Three Overload Models and Joint Leverage",
+      "description": "",
+      "bullets": [
+        "Constant external loading (free weights) keeps load unchanged across the ROM, supporting realistic coordination.",
+        "Accommodating (semi-isokinetic) resistance controls speed, but Stone et al. note poor external validity.",
+        "In the back squat, muscle force is smallest at the bottom and greatest at the top due to changing joint leverage.",
+        "Constant external loading forces athletes to spend substantial concentric time decelerating near lockout."
+      ],
+      "image": "content/ch16/images/16.4/slide_01.webp",
+      "alt": "Three Overload Models and Joint Leverage",
+      "transcript": "Resistance training applies overload through three primary models: constant external resistance, accommodating resistance, and variable resistance. Constant external loading—best represented by traditional free weights—keeps the barbell mass unchanging throughout the range of motion, which closely mirrors real-life activities and promotes realistic skeletal muscle coordination. Accommodating resistance, sometimes called semi-isokinetic resistance, controls movement speed across the range of motion, but Stone and coworkers note that these devices have poor external validity and provide an inferior stimulus compared to multijoint free weights. Even with a constant barbell load, internal muscle force varies with joint mechanical advantage and inertia—for example, back squat force production is smallest at the bottom and greatest at the top, and much of the concentric phase is spent decelerating the bar."
+    },
+    {
+      "heading": "Variable-Resistance Goals and Implements",
+      "description": "",
+      "bullets": [
+        "Variable-resistance methods alter external load with joint angle to maximize force across the full ROM.",
+        "Key goals include matching joint leverage, overcoming mechanical disadvantages, and compensatory acceleration.",
+        "Squat and bench setups reduce resistance at the weak bottom position and increase it during ascent.",
+        "Modern strength and conditioning facilities most commonly combine chains or rubber bands with free weights."
+      ],
+      "image": "content/ch16/images/16.4/slide_02.webp",
+      "alt": "Variable-Resistance Goals and Implements",
+      "transcript": "To address fluctuating joint leverage and concentric deceleration, variable-resistance methods alter the applied load in conjunction with changes in joint angle. By reducing resistance at mechanically disadvantaged positions—such as the bottom of a back squat—and progressively increasing load as leverage improves during the ascent, variable resistance helps athletes match joint leverage, overcome angle-specific mechanical disadvantages, and achieve compensatory acceleration. In modern strength and conditioning facilities, the two most common implements used to modify constant-loaded free weight profiles are heavy chains and elastic rubber bands."
+    },
+    {
+      "heading": "Chain Rigging, Table 16.1, and Load Calculation",
+      "description": "",
+      "bullets": [
+        "Chains are popular in powerlifting, though long-term superiority remains largely unsubstantiated.",
+        "Suspend heavy chains from lighter supporting chains so links touch the floor only at bottom or chest height.",
+        "Chain resistance depends on structure, density, length, diameter, and link count (Table 16.1).",
+        "Prescribe barbell load by subtracting the top-and-bottom average chain load (120 kg - 5.55 kg = 114-115 kg)."
+      ],
+      "image": "content/ch16/images/16.4/slide_03.webp",
+      "alt": "Chain Rigging, Table 16.1, and Load Calculation",
+      "transcript": "Chain-supplemented bench presses and squats are especially popular among powerlifters, even though long-term superiority over traditional training remains largely unsubstantiated. Acute effectiveness depends heavily on rigging: heavy chains should be draped over lighter supporting chains so they do not touch the floor until the athlete reaches the bottom of the squat or chest height in the bench press. Baker recommends reserving chains for experienced intermediate and elite athletes with stable technique. Using Table 16.1—developed by Berning et al. and modified by McMaster et al.—coaches quantify chain mass by length and diameter, then average top and bottom chain loads. For a 120 kg 5RM bench press with 0 kg at the chest and 11.1 kg at lockout, subtract the 5.55 kg average to load 114 to 115 kg onto the barbell."
+    },
+    {
+      "heading": "Baker's Three Chain Velocity Mechanisms",
+      "description": "",
+      "bullets": [
+        "Suspended chains furl on descent and unfurl on ascent for a linear increase in applied resistance.",
+        "Bottom-end floor contact reduces load for faster acceleration while full complex load acts only at lockout.",
+        "Decreasing barbell mass as links pile may trigger within-repetition postactivation potentiation (PAP).",
+        "Eccentric unloading at the bottom may speed up the amortization phase and stretch-shortening cycle."
+      ],
+      "image": "content/ch16/images/16.4/slide_04.webp",
+      "alt": "Baker's Three Chain Velocity Mechanisms",
+      "transcript": "When chains are properly suspended from lighter supporting chains, they furl onto the floor during descent and unfurl during ascent, creating a linear increase in applied resistance. Baker proposes three distinct mechanisms by which this rigging enhances movement velocity. First, the full barbell-and-chain complex acts only at the top extended position, while floor contact at the bottom reduces load and allows faster initial acceleration. Second, as links pile on the floor and barbell mass drops, greater neuromuscular activation may produce a within-repetition postactivation potentiation effect. Third, eccentric unloading at the bottom may yield a quicker amortization phase and a more rapid stretch-shortening cycle when transitioning into concentric action."
+    },
+    {
+      "heading": "Resistance Band Evidence and Hooke's Law",
+      "description": "",
+      "bullets": [
+        "Wallace et al. (35% bands) increased peak power ~13%; Stevenson et al. (20%) increased concentric RFD.",
+        "Ebben & Jensen (10% bands) found no iEMG or GRF differences; longitudinal band studies remain minimal.",
+        "Hooke's law defines Tension = Stiffness (k) x Deformation (d) across linear and curvilinear regions.",
+        "A 3.2%-5.2% difference between equal bands can create an 8%-19% difference in mean tension."
+      ],
+      "image": "content/ch16/images/16.4/slide_05.webp",
+      "alt": "Resistance Band Evidence and Hooke's Law",
+      "transcript": "Research on pairing resistance bands with barbells shows promising acute power and rate-of-force-development effects alongside mixed findings. Wallace and coworkers reported an approximate 13% acute increase in back squat peak power when bands replaced 35% of total load, and Stevenson and colleagues found increased concentric RFD at 20% band load, supporting Baker and Newton's within-repetition PAP hypothesis. However, Ebben and Jensen found no iEMG or mean ground reaction force differences at 10% band load, and longitudinal evidence remains scarce. Mechanically, thermoplastic or elastomer composition determines stiffness, density, yield, and tensile strength. Per Hooke's law, tension equals stiffness times deformation across both linear and curvilinear regions—and a 3.2% to 5.2% difference between supposedly identical bands can cause an 8% to 19% difference in mean tension."
+    },
+    {
+      "heading": "Band Anchoring, Table 16.2, and Load Prescription",
+      "description": "",
+      "bullets": [
+        "Anchor bands from the barbell to customized squat-rack attachments or heavily weighted dumbbells.",
+        "Table 16.2 provides length-tension data and quadratic prediction equations across five band widths.",
+        "Subtract average band load from target 5RM (150 kg - 13.3 kg average = 136-137 kg on barbell).",
+        "Bands remain slack at the squat bottom and progressively stretch to peak combined load at lockout."
+      ],
+      "image": "content/ch16/images/16.4/slide_06.webp",
+      "alt": "Band Anchoring, Table 16.2, and Load Prescription",
+      "transcript": "To apply resistance bands to free weight lifts, anchor them between the barbell and customized squat-rack attachments or heavy dumbbells. Using Table 16.2's length-tension profiles or quadratic prediction equations, coaches measure band load at both ROM endpoints and subtract the average from the target barbell load. For example, an athlete with a 150 kg 5RM using bands that exert 0 kg at the bottom and 26.6 kg at lockout subtracts the 13.3 kg average to load 136 to 137 kg onto the bar. In the squat, bands are completely slack at the bottom position, progressively increase stretch resistance during the ascent to peak combined load at lockout, and gradually decrease tension as the athlete descends."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "12.4: 12.4 Test Selection",
+  "slides": [
+    {
+      "heading": "Test Selection Framework and Metabolic Specificity",
+      "description": "",
+      "bullets": [
+        "Selection relies on sport knowledge, practical experience, and specificity",
+        "Consider energy systems, movement patterns, experience, training, age, sex, environment",
+        "Match tests to phosphagen, glycolytic, and oxidative energy system demands",
+        "Basketball is predominantly anaerobic—simulate game sprint distances and directions"
+      ],
+      "image": "content/ch12/images/12.4/slide_01.webp",
+      "alt": "Test Selection Framework and Metabolic Specificity",
+      "transcript": "Welcome, class. Today we examine Section 12.4: Test Selection. Once we understand validity and reliability, how do we choose the right tests for a given athlete? Strength and conditioning professionals must combine their sport knowledge base with practical experience, systematically weighing sport specificity—both metabolic energy systems and biomechanical movement patterns—alongside athlete experience, training status, age, sex, and environmental conditions. Starting with metabolic energy system specificity, a valid test must emulate the energy requirements of the sport being assessed. That requires a thorough understanding of the phosphagen, glycolytic, and oxidative energy systems and their interrelationships. For example, when selecting a running ability test for basketball, you must recognize that basketball is predominantly an anaerobic running sport and know the actual distances and directions of sprints in a game. Next, let's look at biomechanical movement pattern specificity across sports and positions."
+    },
+    {
+      "heading": "Biomechanical Movement and Positional Specificity",
+      "description": "",
+      "bullets": [
+        "Tests gain validity when replicating key sport movements and force vectors",
+        "Vertical jump is specific to basketball and volleyball, not hockey",
+        "Football defensive lineman: bench press and 10-yd (9 m) sprint (5–15 yd pursuit)",
+        "Football wide receiver: 30- to 100-yd (27–91 m) sprint tests over pushing strength"
+      ],
+      "image": "content/ch12/images/12.4/slide_02.webp",
+      "alt": "Biomechanical Movement and Positional Specificity",
+      "transcript": "All else being equal, the closer a test mimics an important movement in the sport, the more valid it is. Consider sport-level differences: the vertical jump test is highly specific to basketball and volleyball because both involve vertical jumping during play, yet it is far less relevant to hockey, which does not involve vertical jumping. Even within the same sport, positional demands diverge sharply. In American football, a defensive lineman needs pushing strength to move opposing linemen and 5- to 15-yard sprint speed to reach the quarterback—making the bench press and a 10-yard (9-meter) sprint test ideal. By contrast, a wide receiver depends less on pushing strength and must sprint 30 to 100 yards (27 to 91 meters) rapidly, making longer 30- to 100-yard sprint tests far more relevant. Next, let's examine how athlete experience and training status govern test selection."
+    },
+    {
+      "heading": "Experience and Training Status Alignment",
+      "description": "",
+      "bullets": [
+        "Technique-intensive tests suit experienced athletes, not novices or tryouts",
+        "27-yd (25 m) one-leg hop test is valid for experienced long jumpers, not novices",
+        "Match tests to recent training status (avoid 3-mi run for interval-trained baseball)",
+        "Do not test parallel squat strength in an athlete trained solely on leg press"
+      ],
+      "image": "content/ch12/images/12.4/slide_03.webp",
+      "alt": "Experience and Training Status Alignment",
+      "transcript": "Even a sport-specific test can fail if it mismatches the athlete's technical experience or current training status. For a well-trained, experienced athlete, a technique-intensive test is often ideal because poor technique will not confound the score. However, for a novice or someone trying out for a sport, technique limitations invalidate the test—for instance, counting the number of one-leg hops needed to travel 27 yards (25 meters) is a valid and reliable plyometric test for an experienced long jumper, but not for a novice. Similarly, testers must respect recent training status: asking a baseball player to run a 3-mile (4.8-kilometer) test one week before fall practice is inappropriate when the player has been doing interval training and short runs, just as a parallel squat test is unsuitable for an athlete who has trained exclusively on the leg press. Next, let's examine age and sex considerations."
+    },
+    {
+      "heading": "Age and Sex Considerations in Testing",
+      "description": "",
+      "bullets": [
+        "Age and sex directly influence test validity, reliability, and differentiation",
+        "1.5-mi (2.4 km) run is valid for college adults, unsuitable for preadolescents",
+        "Max chin-ups may fail to differentiate elbow flexion endurance in females",
+        "Modified prone pull-up (feet supported) provides a more valid female test"
+      ],
+      "image": "content/ch12/images/12.4/slide_04.webp",
+      "alt": "Age and Sex Considerations in Testing",
+      "transcript": "Both age and sex can alter the validity and reliability of a field test. Take the 1.5-mile (2.4-kilometer) run: it is a valid and reliable test of aerobic power for college-aged men and women, yet it may be inappropriate for preadolescents because they often lack both the experience and interest needed for sustained running. Sex differences in upper-body pulling strength pose a similar challenge. While a maximum-repetition chin-up test can validly measure elbow flexion muscular endurance in male wrestlers, it may fail to differentiate endurance levels among female athletes. Switching to a modified prone pull-up with the feet supported provides a far more valid and discriminating assessment of upper-body muscular endurance for females. Let's close Section 12.4 by examining environmental factors—heat, humidity, cold, and altitude."
+    },
+    {
+      "heading": "Environmental Factors: Temperature, Humidity, and Altitude",
+      "description": "",
+      "bullets": [
+        "Heat (~80 °F) and humidity (>50%) impair endurance/sprints and underestimate VO2max",
+        "Cold also impairs outdoor runs; use indoor track, treadmill, or cycle when needed",
+        "Adjust aerobic norms >1,900 ft (580 m); VO2max drops ~5% per 3,000 ft up to ~9,000 ft",
+        "Strength/power unaffected by altitude; allow >=10 days acclimatization and log conditions"
+      ],
+      "image": "content/ch12/images/12.4/slide_05.webp",
+      "alt": "Environmental Factors: Temperature, Humidity, and Altitude",
+      "transcript": "Finally, environmental conditions can compromise both athlete safety and test validity. High ambient temperature approaching 80 degrees Fahrenheit, especially with humidity above 50 percent, impairs aerobic endurance and intermittent sprint performance and causes the 1.5-mile run to underestimate maximal oxygen uptake. Cold temperatures can also impair run times, so when outdoor temperatures fluctuate widely, move aerobic testing to an indoor track, treadmill, or stationary cycle. Altitude likewise impairs aerobic endurance tests—though not strength and power tests. Aerobic norms must be adjusted above 1,900 feet (580 meters), as maximal oxygen uptake drops by roughly 5 percent per 3,000 feet (910 meters) up to about 9,000 feet (2,740 meters), and even more sharply above that. Sea-level athletes need at least 10 days to acclimatize before aerobic testing, and testers should always measure and document environmental conditions. Thank you, class!"
+    }
+  ]
+}

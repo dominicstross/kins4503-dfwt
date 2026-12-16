@@ -1,0 +1,83 @@
+{
+  "title": "Module 13.2 Slide Presentation",
+  "slides": [
+    {
+      "heading": "Post-Testing Analysis and Improvement Score Limits",
+      "description": "",
+      "bullets": [
+        "Four analyses: training change, past-group comparison, group standing, and norms",
+        "Difference score and percent change track pre-to-post program effectiveness",
+        "Limitation 1: trained athletes have a smaller window of adaptation than novices",
+        "Limitation 2: deliberate submaximal pretesting effort inflates gain scores"
+      ],
+      "image": "content/ch13/images/13.2/slide_01.webp",
+      "alt": "Post-Testing Analysis and Improvement Score Limits",
+      "transcript": "Welcome, class! Today we wrap up Chapter 13 with Section 13.2: Statistical Evaluation of Test Data. Once you have selected valid, reliable tests and collected your athletes' scores, there are four primary ways to analyze those numbers: tracking individual or group change over weeks, months, or years; comparing performance against similar groups tested in the past; examining how each athlete's scores relate to the team; and comparing individual scores against local, state, national, or international norms. Coaches often evaluate program effectiveness using a difference score—the change between two testing dates—or percent change. However, relying solely on degree of improvement has two major pitfalls. First, well-trained athletes start with a smaller window of adaptation, so they naturally improve less than untrained athletes who start with low baseline scores. Second, some athletes deliberately hold back on pretraining tests to make their posttraining gains look larger, so coaches must encourage maximal effort on both pre- and posttests. Next, let's look at descriptive statistics and central tendency."
+    },
+    {
+      "heading": "Descriptive Statistics and Measures of Central Tendency",
+      "description": "",
+      "bullets": [
+        "Descriptive statistics summarizes a known population (e.g., an entire team tested)",
+        "Three categories: central tendency, variability, and percentile rank",
+        "Mean (average) is most common; median (middle score) resists extreme outliers",
+        "Mode (most frequent score) is least useful and absent if all scores are unique"
+      ],
+      "image": "content/ch13/images/13.2/slide_02.webp",
+      "alt": "Descriptive Statistics and Measures of Central Tendency",
+      "transcript": "Statistics is the science of collecting, classifying, analyzing, and interpreting numerical data, and it branches into descriptive, inferential, and magnitude-based approaches. Descriptive statistics summarizes a large data set when all information about a population—such as every athlete on a roster—is known. It breaks down into three categories: central tendency, variability, and percentile rank. Central tendency identifies the values around which scores cluster. The mean is the arithmetic average and the most commonly used measure, but it can be pulled upward or downward by one or two extreme scores. In skewed distributions, the median—the middlemost score when values are arranged in order of magnitude, or the average of the two middle scores if the count is even—better represents typical team ability because half the group falls above it and half below. Finally, the mode is simply the score occurring with the greatest frequency; if no score repeats, there is no mode, making it the least useful measure of central tendency. Next, let's examine variability, standard deviation, and z scores."
+    },
+    {
+      "heading": "Variability, Z Scores, and Percentile Rank",
+      "description": "",
+      "bullets": [
+        "Range (low to high) uses only extremes; standard deviation (SD) measures mean dispersion",
+        "SD is most useful on a normal bell-shaped curve (Figure 13.21)",
+        "z = (x - mean) / SD: 4.6 s sprint vs. 5.00 s mean and 0.33 s SD yields z = -1.2",
+        "Percentile rank (ordinal): 75th percentile means 75% of the group scored lower"
+      ],
+      "image": "content/ch13/images/13.2/slide_03.webp",
+      "alt": "Variability, Z Scores, and Percentile Rank",
+      "transcript": "Variability describes how dispersed scores are within a group. The range—the interval from lowest to highest score—is easy to grasp, but because it relies only on two extreme values, a tight cluster with one outlier can look identical to a widely spread group. A far better metric is the standard deviation, or SD, which quantifies dispersion around the mean and is most useful when scores follow a normal bell-shaped distribution as shown in Figure 13.21. From the mean and SD, we can compute a z score using Equation 13.2: z equals an individual score minus the group mean, divided by the standard deviation. For instance, if an athlete runs the 40-yard sprint in 4.6 seconds when the team mean is 5.00 seconds and the SD is 0.33 seconds, their z score is negative 1.2—meaning 1.2 standard deviation units faster than the team average. Plotting z scores across tests as in Figure 13.22 highlights weaknesses like endurance, flexibility, or body composition at a glance. Finally, percentile rank orders scores from lowest to highest to show the percentage of test takers scoring below an athlete—so the 75th percentile means 75 percent of the group scored lower. Next, let's compare inferential and magnitude statistics."
+    },
+    {
+      "heading": "Inferential Statistics and Smallest Worthwhile Change",
+      "description": "",
+      "bullets": [
+        "Inferential statistics generalizes from a representative sample to a population",
+        "Example: 9th-grade gym class sample inferring school-wide 9th-grade boys' fitness",
+        "Magnitude statistics evaluates practical, clinically meaningful change for athletes",
+        "Smallest worthwhile change (SWC) = 0.2 x between-subjects SD (e.g., 0.2 x 10 cm = 2 cm)"
+      ],
+      "image": "content/ch13/images/13.2/slide_04.webp",
+      "alt": "Inferential Statistics and Smallest Worthwhile Change",
+      "transcript": "While descriptive statistics covers a known population, inferential statistics allows practitioners to draw general conclusions about a larger population from a smaller sample—such as testing one 9th-grade boys' gym class to infer fitness across all 9th-grade boys in the school. The essential assumption here is that the sample is truly representative of the population. However, in applied strength and conditioning, scientists and coaches increasingly favor magnitude-based statistics because they answer a more practical question: did a change occur that actually matters clinically and competitively to the athlete? One key magnitude metric is the smallest worthwhile change, or SWC—the smallest practically important change a valid and reliable test can detect. SWC is typically calculated as 0.2 times the between-subjects standard deviation. For example, if a group of female athletes has a vertical jump standard deviation of 10 centimeters, the smallest worthwhile change is 0.2 times 10, or 2 centimeters. Next, let's calculate and interpret effect size."
+    },
+    {
+      "heading": "Effect Size Calculation and Magnitude Thresholds",
+      "description": "",
+      "bullets": [
+        "Effect size (ES) = (x posttest - x pretest) / SD pretest (Equation 13.3)",
+        "Quantifies group training change or compares between athletic groups",
+        "Example: 1RM bench press 104.5 to 111.7 kg (SD 5.7 kg) yields ES = 1.26",
+        "Reference scale: 0.2 small, 0.6 moderate, 1.2 large, 2.0 very large"
+      ],
+      "image": "content/ch13/images/13.2/slide_05.webp",
+      "alt": "Effect Size Calculation and Magnitude Thresholds",
+      "transcript": "A second essential magnitude statistic is effect size, or ES, which quantifies group performance changes following a training program or compares differences between groups of athletes. Using Equation 13.3, effect size equals the posttest mean minus the pretest mean, divided by the pretest standard deviation. Let's walk through the textbook example: suppose a group of athletes starts with a mean bench press 1RM of 104.5 kilograms and a pretest standard deviation of 5.7 kilograms. After a 12-week training intervention, their mean bench press 1RM rises to 111.7 kilograms. Subtracting 104.5 from 111.7 gives a 7.2-kilogram gain, and dividing by 5.7 yields an effect size of 1.26. How do we interpret 1.26? Using standard practitioner reference thresholds—0.2 for a small effect, 0.6 for moderate, 1.2 for large, and 2.0 for very large—an effect size of 1.26 tells the strength and conditioning professional that the 12-week program produced a large training effect. Next, let's put all of these tools together into a six-step athletic profile."
+    },
+    {
+      "heading": "Developing an Athletic Profile: Six-Step Workflow",
+      "description": "",
+      "bullets": [
+        "Steps 1–2: select sport-specific tests, sequence validly with rest (>=10 min push/sit-ups)",
+        "Steps 3–4: test as many athletes as possible; compute SWC and build internal team norms",
+        "Step 5: conduct repeat pre/post testing and present visual profiles with figures",
+        "Step 6: identify individual strengths/weaknesses to design targeted training programs"
+      ],
+      "image": "content/ch13/images/13.2/slide_06.webp",
+      "alt": "Developing an Athletic Profile: Six-Step Workflow",
+      "transcript": "To close Chapter 13, let's integrate everything into developing an athletic profile—a group of sport- and position-specific test results that reflect an athlete's training status. The textbook outlines six clear steps. Step 1: select tests closely tied to the sport's physical demands—for example, pulling strength, pushing strength, and local muscular endurance for wrestlers. Step 2: choose valid, reliable tests, sequence them properly, and allow sufficient recovery—such as separating maximal-repetition push-up and sit-up tests by at least 10 minutes of rest so fatigue does not distort scores. Step 3: administer the battery to as many athletes as possible. Step 4: calculate each test's smallest worthwhile change, compare scores to norms, and archive standardized results to develop your own team norms. Step 5: conduct repeat pre- and posttraining testing and build visual profiles with figures. Finally, Step 6: use those profiles meaningfully to pinpoint strengths and weaknesses and design individualized training programs. Thank you, class!"
+    }
+  ]
+}

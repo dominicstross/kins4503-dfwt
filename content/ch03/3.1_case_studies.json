@@ -1,0 +1,410 @@
+[
+  {
+    "id": "cs-3.1-01",
+    "title": "Case Study 1: Bioenergetics, Macronutrient Energy Flow, and Catabolic–Anabolic Coupling",
+    "type": "case_study",
+    "summary": "Trace how dietary macronutrient chemical bond breakdown fuels protein synthesis and muscular work in a collegiate track athlete.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 19-year-old female collegiate 400 m sprinter is beginning a strength and hypertrophy block. She consumes adequate dietary carbohydrates, proteins, and fats, yet asks why her muscles cannot directly use food molecules like glucose or fatty acids to pull on actin filaments during squats and sprints.</p><ul><li><strong>Primary Dietary Macronutrients:</strong> Carbohydrates, proteins, and fats containing chemical energy in molecular bonds.</li><li><strong>Training Goal:</strong> Support both mechanical muscle contraction and structural synthesis of new contractile proteins (actin and myosin) from amino acids.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-3.1-01-p1-q1",
+            "q": "What does bioenergetics formally study in this sprinter's training program?",
+            "opts": [
+              "The flow of energy in a biological system, converting macronutrient chemical energy into biologically usable forms",
+              "The mechanical leverage of bones rotating around synovial joints",
+              "The electrical conduction velocity of the sinoatrial node",
+              "The anatomical planes used to classify resistance exercises"
+            ],
+            "correct": 0,
+            "rationale": "Bioenergetics is the flow of energy in a biological system and concerns primarily the conversion of macronutrients (carbohydrates, proteins, and fats) into biologically usable forms of energy."
+          },
+          {
+            "id": "cs-3.1-01-p1-q2",
+            "q": "Which process describes the breakdown of whole dietary protein into individual amino acids?",
+            "opts": [
+              "Catabolism",
+              "Anabolism",
+              "Endergonic synthesis",
+              "Depolarization"
+            ],
+            "correct": 0,
+            "rationale": "Catabolism is the breakdown of large molecules into smaller molecules, such as breaking down protein into amino acids, and is associated with the release of energy."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Breaking chemical bonds in dietary macronutrients releases stored chemical energy through catabolism. However, synthesizing larger molecules—such as building new muscle proteins from smaller amino acids—is an anabolic process that cannot occur spontaneously without an energy input. Anabolic pathways depend directly on the energy liberated by catabolic reactions, transferred through an intermediate coupling molecule rather than floating freely as heat.</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-01-p2-q1",
+            "q": "How is the synthesis of new structural contractile proteins (actin and myosin) from amino acids classified?",
+            "opts": [
+              "Anabolism",
+              "Catabolism",
+              "Hydrolysis",
+              "Exergonic cleavage"
+            ],
+            "correct": 0,
+            "rationale": "Anabolism is the building-up process of synthesizing larger molecules from smaller molecules, such as forming protein from amino acids."
+          },
+          {
+            "id": "cs-3.1-01-p2-q2",
+            "q": "Where do anabolic reactions obtain the energy required to build larger cellular structures?",
+            "opts": [
+              "From the energy released by catabolic reactions",
+              "Directly from heat dissipating across the sarcolemma",
+              "From passive diffusion of oxygen across alveoli",
+              "From spontaneous bond formation without energy transfer"
+            ],
+            "correct": 0,
+            "rationale": "The synthesis of larger molecules from smaller molecules in anabolic processes is accomplished using the energy released from catabolic reactions."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Educate the athlete on metabolically specific training and adequate macronutrient intake so catabolic bond breakdown continually supplies energy for adenosine triphosphate (ATP) replenishment. With consistent ATP availability, both muscular activity during training and subsequent anabolic muscle growth can proceed effectively.</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-01-p3-q1",
+            "q": "Why are muscular activity and muscle growth impossible without an adequate supply of ATP?",
+            "opts": [
+              "ATP serves as the intermediate molecule that transfers energy from catabolic reactions to drive anabolic and contractile processes",
+              "ATP is the sole structural protein that forms thick myofilaments",
+              "ATP replaces dietary carbohydrates, proteins, and fats completely",
+              "ATP prevents catabolic reactions from occurring in skeletal muscle"
+            ],
+            "correct": 0,
+            "rationale": "Energy derived from catabolic or exergonic reactions is used to drive anabolic or endergonic reactions through the intermediate molecule ATP; without adequate ATP, muscular activity and muscle growth are impossible."
+          },
+          {
+            "id": "cs-3.1-01-p3-q2",
+            "q": "What provides the energy necessary for the body to perform biological work?",
+            "opts": [
+              "The breakdown of chemical bonds in carbohydrates, proteins, and fats",
+              "The direct mechanical impact of food molecules against actin filaments",
+              "The elimination of all catabolic pathways during rest",
+              "Passive storage of macronutrients without bond cleavage"
+            ],
+            "correct": 0,
+            "rationale": "It is the breakdown of the chemical bonds in dietary macronutrients—carbohydrates, proteins, and fats—that provides the energy necessary to perform biological work."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-3.1-02",
+    "title": "Case Study 2: Exergonic vs. Endergonic Reactions and Integrated Metabolism",
+    "type": "case_study",
+    "summary": "Connect exergonic energy release to endergonic muscle contraction and total biological metabolism in a collegiate rower.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old male collegiate rower is learning how his body's metabolism supports both high-force ergometer strokes and post-training tissue remodeling. He often hears teammates describe metabolism simply as \"burning calories fast or slow,\" rather than as an integrated biochemical network.</p><ul><li><strong>Energy-Releasing Demand:</strong> Continuous breakdown of nutrient bonds to liberate free energy.</li><li><strong>Energy-Requiring Demand:</strong> Skeletal muscle contraction during rowing strokes and cellular protein synthesis during recovery.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-3.1-02-p1-q1",
+            "q": "In exercise science, how is metabolism formally defined?",
+            "opts": [
+              "The total of all catabolic (exergonic) and anabolic (endergonic) reactions in a biological system",
+              "Only the rate at which fat is oxidized during resting sleep",
+              "The speed of nerve impulse conduction along motor neurons",
+              "The mechanical work performed on a barbell divided by time"
+            ],
+            "correct": 0,
+            "rationale": "Metabolism is defined as the total of all the catabolic or exergonic and anabolic or endergonic reactions in a biological system."
+          },
+          {
+            "id": "cs-3.1-02-p1-q2",
+            "q": "How are skeletal muscle contraction and anabolic cellular synthesis classified energetically?",
+            "opts": [
+              "Endergonic reactions",
+              "Exergonic reactions",
+              "Catabolic reactions",
+              "Passive diffusion reactions"
+            ],
+            "correct": 0,
+            "rationale": "Endergonic reactions require an input of energy to proceed and include both anabolic processes and the contraction of skeletal muscle."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Exergonic reactions release energy into their surroundings and are generally catabolic. If that liberated energy simply dissipated across the cell as free heat, endergonic processes like myofilament sliding and tissue synthesis would starve. Instead, biological systems couple exergonic reactions to endergonic work through adenosine triphosphate (ATP), the universal intermediate energy currency.</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-02-p2-q1",
+            "q": "Which type of reaction releases energy and is generally catabolic?",
+            "opts": [
+              "Exergonic reaction",
+              "Endergonic reaction",
+              "Anabolic synthesis",
+              "Phosphorylation of ADP to ATP"
+            ],
+            "correct": 0,
+            "rationale": "Exergonic reactions are energy-releasing reactions and are generally catabolic."
+          },
+          {
+            "id": "cs-3.1-02-p2-q2",
+            "q": "Why must biological systems use an intermediate chemical carrier like ATP rather than letting exergonic energy travel freely as heat?",
+            "opts": [
+              "Free heat would dissipate and fail to drive endergonic processes such as muscle contraction",
+              "Heat cannot cross the sarcoplasmic reticulum membrane",
+              "ATP converts endergonic reactions into catabolic reactions",
+              "Muscle fibers only contract when intracellular temperature drops"
+            ],
+            "correct": 0,
+            "rationale": "Energy released from exergonic catabolic reactions would dissipate if released freely as heat; ATP captures and transfers that energy directly to endergonic biological work."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Design the rower's conditioning and strength sessions around metabolic specificity—matching exercise intensity and duration to how his energy systems stress ATP hydrolysis and resynthesis. Understanding this exergonic-to-endergonic coupling ensures targeted adaptation without outstripping cellular energy supply.</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-02-p3-q1",
+            "q": "What is the primary coaching benefit of understanding how exercise affects ATP hydrolysis and resynthesis?",
+            "opts": [
+              "It enables the design of metabolically specific training programs tailored to sport demands",
+              "It eliminates the need for dietary macronutrients",
+              "It converts Type IIx fibers directly into bone periosteum",
+              "It prevents exergonic reactions from occurring during exercise"
+            ],
+            "correct": 0,
+            "rationale": "Metabolic specificity of training is based on understanding energy transfer in biological systems and how exercise affects ATP hydrolysis and resynthesis."
+          },
+          {
+            "id": "cs-3.1-02-p3-q2",
+            "q": "Which molecule acts as the universal energy currency coupling exergonic and endergonic reactions in all living cells?",
+            "opts": [
+              "Adenosine triphosphate (ATP)",
+              "Troponin",
+              "Hemoglobin",
+              "Acetylcholine"
+            ],
+            "correct": 0,
+            "rationale": "Adenosine triphosphate (ATP) is the universal intermediate energy currency that transfers energy from exergonic reactions to endergonic reactions."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-3.1-03",
+    "title": "Case Study 3: ATP Molecular Structure and Hydrolysis Energetics (Equation 3.1)",
+    "type": "case_study",
+    "summary": "Analyze the chemical structure of ATP and the hydrolysis reaction (Equation 3.1) powering cellular work in a resistance-trained athlete.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 20-year-old undergraduate kinesiology student and recreational weightlifter is reviewing Figure 3.1 and Equation 3.1 in lab to understand why adenosine triphosphate (ATP) is classified as a high-energy molecule. He is asked to identify the structural subunits of ATP and trace what happens when water cleaves its terminal bonds.</p><ul><li><strong>Structural Components:</strong> Adenine (nitrogen-containing base) + ribose (five-carbon sugar) = adenosine, linked to three phosphate groups.</li><li><strong>Hydrolysis Reaction (Equation 3.1):</strong> ATP + H<sub>2</sub>O &rarr; ADP + P<sub>i</sub> + H<sup>+</sup> (catalyzed by ATPase).</li></ul>",
+        "formative": [
+          {
+            "id": "cs-3.1-03-p1-q1",
+            "q": "Which two components combine to form the structural unit adenosine within an ATP molecule?",
+            "opts": [
+              "Adenine (a nitrogen-containing base) and ribose (a five-carbon sugar)",
+              "Inorganic phosphate and a hydrogen ion",
+              "Myosin ATPase and water",
+              "Two strands of actin in a double helix"
+            ],
+            "correct": 0,
+            "rationale": "Adenosine is the combination of adenine (a nitrogen-containing base) and ribose (a five-carbon sugar), to which three phosphate groups are attached."
+          },
+          {
+            "id": "cs-3.1-03-p1-q2",
+            "q": "Why is the breakdown of ATP to yield energy referred to as hydrolysis?",
+            "opts": [
+              "Because the reaction requires one molecule of water",
+              "Because it occurs only in the presence of oxygen",
+              "Because it synthesizes larger proteins from amino acids",
+              "Because it takes place exclusively inside bone periosteum"
+            ],
+            "correct": 0,
+            "rationale": "The breakdown of one molecule of ATP to yield energy is called hydrolysis because it requires one molecule of water (H2O)."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>ATP is classified as a high-energy molecule because it stores large amounts of chemical potential energy in the bonds linking its two terminal phosphate groups. When ATPase catalyzes ATP hydrolysis with one molecule of water, the terminal phosphate bond is cleaved, yielding adenosine diphosphate (ADP, with two remaining phosphate groups), an inorganic phosphate molecule (P<sub>i</sub>), a hydrogen ion (H<sup>+</sup>), and free energy. If cellular energy demands remain high, further hydrolysis of ADP cleaves the second phosphate group to yield adenosine monophosphate (AMP).</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-03-p2-q1",
+            "q": "Why is ATP classified as a high-energy molecule?",
+            "opts": [
+              "It stores large amounts of energy in the chemical bonds of its two terminal phosphate groups",
+              "It contains a five-carbon ribose sugar that burns directly as heat",
+              "It is stored in unlimited quantities inside every skeletal muscle fiber",
+              "Its nitrogen-containing base cannot be broken down"
+            ],
+            "correct": 0,
+            "rationale": "ATP is classified as a high-energy molecule because it stores large amounts of energy in the chemical bonds linking the two terminal phosphate groups."
+          },
+          {
+            "id": "cs-3.1-03-p2-q2",
+            "q": "What are the products of the primary ATP hydrolysis reaction shown in Equation 3.1?",
+            "opts": [
+              "Adenosine diphosphate (ADP), inorganic phosphate (Pi), and a hydrogen ion (H+)",
+              "Adenosine monophosphate (AMP), water, and carbon dioxide",
+              "Adenine, ribose, and three free amino acids",
+              "Glucose, glycogen, and lactic acid"
+            ],
+            "correct": 0,
+            "rationale": "Equation 3.1 shows that ATP + H2O (catalyzed by ATPase) yields ADP (two phosphate groups), inorganic phosphate (Pi), and a hydrogen ion (H+), releasing energy."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Apply this biochemical model when interpreting high-intensity training sets: biological work is driven primarily by the hydrolysis of ATP and secondarily by further hydrolysis of ADP to AMP. Structuring appropriate work and recovery intervals ensures the cell can continuously rephosphorylate ADP and AMP back into ATP.</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-03-p3-q1",
+            "q": "What molecule is produced when a second phosphate group is cleaved from ADP during further hydrolysis?",
+            "opts": [
+              "Adenosine monophosphate (AMP)",
+              "Adenosine triphosphate (ATP)",
+              "Inorganic ribose",
+              "Myosin heavy chain"
+            ],
+            "correct": 0,
+            "rationale": "Further hydrolysis of ADP cleaves the second phosphate group and yields adenosine monophosphate (AMP)."
+          },
+          {
+            "id": "cs-3.1-03-p3-q2",
+            "q": "Which reaction contributes primarily—and which contributes secondarily—to the energy released for biological work?",
+            "opts": [
+              "Hydrolysis of ATP primarily, and hydrolysis of ADP secondarily",
+              "Hydrolysis of AMP primarily, and hydrolysis of ribose secondarily",
+              "Anabolic protein synthesis primarily, and water cleavage secondarily",
+              "Sodium-potassium diffusion primarily, and calcium storage secondarily"
+            ],
+            "correct": 0,
+            "rationale": "The energy released primarily from the hydrolysis of ATP and secondarily from ADP results in biological work."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-3.1-04",
+    "title": "Case Study 4: Specialized ATPases and Intramuscular ATP Storage Limitations",
+    "type": "case_study",
+    "summary": "Examine how myosin ATPase, calcium ATPase, and sodium-potassium ATPase consume limited intramuscular ATP pools during intense exercise.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 22-year-old male basketball player performs repeated maximal-effort court sprints and vertical jumps. Each high-intensity repetition requires rapid ATP breakdown not only for crossbridge cycling, but also for resetting calcium ions and restoring sarcolemmal ion gradients between contractions.</p><ul><li><strong>Resting Intramuscular ATP Pool:</strong> Stored in only small, strictly limited quantities—enough for only a few seconds of intense effort.</li><li><strong>Enzymatic Catalysts:</strong> A family of adenosine triphosphatases (ATPases) located at distinct cellular sites.</li></ul>",
+        "formative": [
+          {
+            "id": "cs-3.1-04-p1-q1",
+            "q": "Which family of enzymes catalyzes the breakdown of ATP at a rate fast enough to support exercise?",
+            "opts": [
+              "Adenosine triphosphatases (ATPases)",
+              "Carbonic anhydrases",
+              "Acetylcholinesterases",
+              "Tropomyosin kinases"
+            ],
+            "correct": 0,
+            "rationale": "The hydrolysis of ATP is catalyzed by the presence of an enzyme family called adenosine triphosphatases (ATPases)."
+          },
+          {
+            "id": "cs-3.1-04-p1-q2",
+            "q": "Which specific enzyme catalyzes ATP hydrolysis on the myosin head for crossbridge recycling?",
+            "opts": [
+              "Myosin ATPase",
+              "Calcium ATPase",
+              "Sodium-potassium ATPase",
+              "Troponin ATPase"
+            ],
+            "correct": 0,
+            "rationale": "Myosin ATPase is the specific enzyme located on the myosin head that catalyzes ATP hydrolysis for crossbridge recycling."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>During each sprint and jump, three specialized ATPase enzymes consume ATP simultaneously: (1) myosin ATPase powers crossbridge stroke and detachment; (2) calcium ATPase actively pumps calcium ions back into the sarcoplasmic reticulum so the muscle can relax; and (3) sodium-potassium ATPase maintains the sarcolemmal concentration gradient after action potential depolarization. Because skeletal muscle cells store ATP in only very limited amounts, this rapid multi-site hydrolysis would deplete intracellular ATP within seconds if ATP-producing systems were not operating continuously.</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-04-p2-q1",
+            "q": "What is the specific cellular role of calcium ATPase during muscle activity and relaxation?",
+            "opts": [
+              "Hydrolyzing ATP to pump calcium ions back into the sarcoplasmic reticulum",
+              "Splitting ATP on the myosin globular head to pull actin",
+              "Restoring the sarcolemmal sodium-potassium gradient after depolarization",
+              "Converting dietary fats into glycogen"
+            ],
+            "correct": 0,
+            "rationale": "Calcium ATPase hydrolyzes ATP to actively pump calcium back into the sarcoplasmic reticulum, enabling muscle relaxation."
+          },
+          {
+            "id": "cs-3.1-04-p2-q2",
+            "q": "Which enzyme hydrolyzes ATP to maintain the sarcolemmal electrochemical concentration gradient after depolarization?",
+            "opts": [
+              "Sodium-potassium ATPase",
+              "Myosin ATPase",
+              "Calcium ATPase",
+              "Adenosine monophosphate"
+            ],
+            "correct": 0,
+            "rationale": "Sodium-potassium ATPase hydrolyzes ATP to maintain the sarcolemmal concentration gradient after depolarization."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Program repeated sprint and jump bouts with deliberate recovery intervals and progressive metabolic conditioning so the athlete's ATP-producing energy systems continuously replenish the small intramuscular ATP pool. Maintaining rapid ATP resynthesis sustains myosin, calcium, and sodium-potassium ATPase activity across all four quarters of play.</p>",
+        "formative": [
+          {
+            "id": "cs-3.1-04-p3-q1",
+            "q": "Why must ATP-producing processes operate continuously within skeletal muscle cells during exercise?",
+            "opts": [
+              "Because muscle cells store ATP in only limited amounts while activity requires a constant supply of ATP",
+              "Because resting muscle fibers contain no ATPase enzymes",
+              "Because ATP cannot be hydrolyzed more than once per workout",
+              "Because calcium ATPase destroys ATP permanently without producing ADP"
+            ],
+            "correct": 0,
+            "rationale": "Because muscle cells store ATP only in limited amounts and physical activity requires a constant supply of ATP for muscle actions, ATP-producing processes must occur continuously in the cell."
+          },
+          {
+            "id": "cs-3.1-04-p3-q2",
+            "q": "If intracellular ATP is not replenished as fast as it is hydrolyzed during maximal effort, what happens to muscular contraction?",
+            "opts": [
+              "ATP is depleted within seconds and muscular contraction cannot be sustained",
+              "Myosin ATPase switches to hydrolyzing ribose directly",
+              "Calcium ATPase reverses direction to pump actin out of the cell",
+              "Muscular force increases indefinitely without ATP"
+            ],
+            "correct": 0,
+            "rationale": "Without continuous ATP resynthesis, the small intramuscular ATP store would be depleted within seconds of intense exercise, halting muscular contraction."
+          }
+        ]
+      }
+    }
+  }
+]

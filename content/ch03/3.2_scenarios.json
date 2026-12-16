@@ -1,0 +1,174 @@
+[
+  {
+    "id": "scen-3.2-bottleneck-01",
+    "title": "Phosphagen Recovery, Lactate Clearance, and Threshold Progression in a Collegiate 400 m Runner",
+    "type": "branched",
+    "summary": "Manage phosphagen replenishment, fast glycolysis, lactate clearance, and LT/OBLA progression across a 4-phase metabolic conditioning block.",
+    "startNode": "0",
+    "dossierHtml": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old male collegiate 400 m runner (75 kg) is entering a 4-week pre-season metabolic conditioning block. He reports severe leg heaviness and mechanical breakdown during the final 100 m of 400 m time trials (~50 s), sluggish recovery between repeated 150 m sprints, and lingering fatigue when sitting passively between bouts. Baseline metabolic testing evaluates his resting and post-trial blood lactate, lactate threshold (LT), onset of blood lactate accumulation (OBLA), and phosphagen/glycolytic readiness.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Resting Blood Lactate</td><td>1.4 mmol/L</td><td>0.5–2.2 mmol/L</td></tr><tr><td>5-Min Post-400 m Peak Lactate</td><td>22.4 mmol/L</td><td>Severe fatigue: 20–25 mmol/L</td></tr><tr><td>Lactate Threshold (LT)</td><td>57% VO<sub>2</sub>max</td><td>Untrained: 50%–60%; Trained: 70%–80%</td></tr><tr><td>OBLA (4.0 mmol/L)</td><td>72% VO<sub>2</sub>max</td><td>Rightward shift with training</td></tr><tr><td>Phosphagen Reserve Profile</td><td>~85 g body ATP; CP 4–6&times; ATP</td><td>Aerobic CP rephosphorylation between bouts</td></tr></tbody></table>",
+    "scenarioData": {
+      "0": {
+        "heading": "Step 0: Baseline Athlete Dossier",
+        "phaseLabel": "Baseline Dossier",
+        "showDossierRef": false,
+        "body": "<h4>Athlete Profile &amp; Baseline Metrics</h4><p>A 20-year-old male collegiate 400 m runner (75 kg) is entering a 4-week pre-season metabolic conditioning block. He reports severe leg heaviness and mechanical breakdown during the final 100 m of 400 m time trials (~50 s), sluggish recovery between repeated 150 m sprints, and lingering fatigue when sitting passively between bouts. Baseline metabolic testing evaluates his resting and post-trial blood lactate, lactate threshold (LT), onset of blood lactate accumulation (OBLA), and phosphagen/glycolytic readiness.</p><table class=\"data-table\"><thead><tr><th>Metric</th><th>Baseline Value</th><th>Reference / Target</th></tr></thead><tbody><tr><td>Resting Blood Lactate</td><td>1.4 mmol/L</td><td>0.5–2.2 mmol/L</td></tr><tr><td>5-Min Post-400 m Peak Lactate</td><td>22.4 mmol/L</td><td>Severe fatigue: 20–25 mmol/L</td></tr><tr><td>Lactate Threshold (LT)</td><td>57% VO<sub>2</sub>max</td><td>Untrained: 50%–60%; Trained: 70%–80%</td></tr><tr><td>OBLA (4.0 mmol/L)</td><td>72% VO<sub>2</sub>max</td><td>Rightward shift with training</td></tr><tr><td>Phosphagen Reserve Profile</td><td>~85 g body ATP; CP 4–6&times; ATP</td><td>Aerobic CP rephosphorylation between bouts</td></tr></tbody></table>",
+        "next": "1",
+        "nextLabel": "Begin Phase 1 Assessment"
+      },
+      "1": {
+        "heading": "Phase 1: Initial Metabolic Conditioning & Recovery Design",
+        "phaseLabel": "Phase 1 of 4",
+        "body": "<p>You must design the first 4 weeks of his conditioning program. Remember that all three energy systems operate simultaneously (governed primarily by intensity and secondarily by duration), creatine phosphate (CP) requires aerobic recovery to rephosphorylate free creatine via the law of mass action, and lactate is cleared faster with active recovery than passive rest. Select your Phase 1 protocol:</p>",
+        "choices": [
+          {
+            "label": "Option A: Restrict training to low-intensity jogging at 45% VO2max with passive seated rest after occasional strides, avoiding intensities near LT or OBLA.",
+            "next": "3"
+          },
+          {
+            "label": "Option B: Pair brief maximal sprints with adequate recovery for oxidative CP rephosphorylation, add light active recovery after glycolytic bouts, and include sessions near LT and OBLA.",
+            "next": "2"
+          },
+          {
+            "label": "Option C: Prescribe maximal 400 m repeats on 45-second passive seated rest to force tolerance of \"lactic acid\" accumulation.",
+            "next": "4"
+          }
+        ]
+      },
+      "2": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> LT shifted rightward from 57% to 68% VO<sub>2</sub>max; 150 m repeat velocity stabilized and post-bout lactate cleared rapidly with light jogging.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Staying moving between hard runs kept my legs from locking up, and I can hold my stride through 350 meters.\" Adequate rest allowed the oxidative system to reverse the creatine kinase reaction and rephosphorylate free creatine to CP, while light active recovery accelerated lactate clearance via Type I/cardiac oxidation and the Cori cycle.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "3": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Resting lactate remained 1.4 mmol/L, but LT stalled at 58% VO<sub>2</sub>max and 400 m late-race velocity faded.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Easy jogging feels effortless, yet my legs still hit a wall whenever I try to run at race pace.\" Staying far below LT and OBLA failed to recruit larger Type II motor units or stimulate the mitochondrial adaptations needed to shift the lactate curve rightward.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "4": {
+        "heading": "Phase 1 Outcome: 4-Week Reassessment",
+        "phaseLabel": "Phase 1 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Kinematic &amp; Metric Shift:</strong> Peak blood lactate surged to 24.6 mmol/L with severe fatigue; 400 m repeat times slowed by over 4 seconds.",
+        "body": "<p><strong>Athlete Feedback:</strong> \"Sitting still after those 400s made my legs feel heavier every rep until I could barely finish.\" Short passive rest prevented CP rephosphorylation, slowed lactate clearance, and drove H<sup>+</sup> accumulation from ATP hydrolysis—inducing metabolic acidosis that inhibited PFK and impaired calcium binding to troponin.</p>",
+        "next": "5",
+        "nextLabel": "Advance to Phase 2 (4 Weeks Later)"
+      },
+      "5": {
+        "heading": "Phase 2: Mid-Season Schedule Compression & Substrate Challenge",
+        "phaseLabel": "Phase 2 of 4",
+        "body": "<p>Four weeks later, the conference meet schedule compresses: the runner must race a 400 m prelim and return 60 minutes later for the 4&times;400 m relay. Meanwhile, an assistant suggests adding daily 95-minute steady-state runs to \"build an aerobic base.\" How do you manage his training and race-day recovery?</p>",
+        "choices": [
+          {
+            "label": "Option A: Add daily 95-minute glycogen-depleting runs on top of maximal 400 m sprints and mandate passive sitting during the 60-minute meet turnaround.",
+            "next": "8"
+          },
+          {
+            "label": "Option B: Maintain carbohydrate-supported anaerobic and threshold work (avoiding >90-minute glycogen depletion) and prescribe light active recovery between the prelim and relay.",
+            "next": "6"
+          },
+          {
+            "label": "Option C: Halt all high-intensity running and threshold work for 2 weeks, substituting only static stretching before the meet.",
+            "next": "7"
+          }
+        ]
+      },
+      "6": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Physiological Response:</strong> Blood lactate returned near baseline within 1 hour via active recovery; muscle glycogen remained preserved for its 3-net-ATP glycolytic advantage.",
+        "body": "<p>Because carbohydrate is the only macronutrient capable of anaerobic metabolism, preserving muscle glycogen (3 net ATP vs. 2 net ATP from blood glucose) sustained fast glycolysis without forcing prolonged (&gt;90 min) amino acid oxidation (3%–18% energy) and toxic ammonia accumulation. Active recovery and bicarbonate (HCO<sub>3</sub><sup>&minus;</sup>) buffering restored readiness within the 60-minute window.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "7": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Physiological Response:</strong> Fatigue subsided, but Type II glycolytic readiness and high-intensity threshold pace declined.",
+        "body": "<p>Removing all high-intensity work eliminated acute acidosis, but reduced recruitment of large Type II motor units and blunted the rightward shift of LT and OBLA needed for competitive 400 m pacing.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "8": {
+        "heading": "Phase 2 Outcome: Adaptation Response",
+        "phaseLabel": "Phase 2 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Physiological Response:</strong> Glycogen stores depleted, amino acid oxidation rose with toxic ammonia buildup, and 60-minute lactate clearance stalled.",
+        "body": "<p>Adding &gt;90-minute runs depleted muscle glycogen, forcing greater reliance on slower fat oxidation and 3%–18% protein oxidation (producing urea and fatigue-linked ammonia), while passive sitting left blood lactate elevated past the 5-minute peak into the relay warm-up.</p>",
+        "next": "9",
+        "nextLabel": "Proceed to Final Clearance Evaluation"
+      },
+      "9": {
+        "heading": "Phase 3: Final Readiness & Clearance Evaluation",
+        "phaseLabel": "Phase 3 of 4",
+        "body": "<p>At final pre-meet evaluation, you review the athlete's LT/OBLA progression, 60-minute active-recovery lactate clearance, and phosphagen-to-glycolytic power across 400 m race-pace efforts. Make your final competition clearance decision:</p>",
+        "choices": [
+          {
+            "label": "Option A: Clear him only for the open 400 m prelim and scratch him from the 4x400 m relay despite adequate 1-hour clearance metrics.",
+            "next": "11"
+          },
+          {
+            "label": "Option B: Clear for both events while adding an extra 90-minute endurance run the morning of competition.",
+            "next": "12"
+          },
+          {
+            "label": "Option C: Grant full clearance for both the 400 m and 4x400 m relay with structured warm-down active recovery and carbohydrate fueling.",
+            "next": "10"
+          }
+        ]
+      },
+      "10": {
+        "heading": "Phase 3 Resolution: Full Performance Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "success",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Full Double-Event Competition",
+        "body": "<p>The runner demonstrates a rightward-shifted LT and OBLA, preserved muscle glycogen for fast glycolysis, rapid CP rephosphorylation, and efficient 60-minute active-recovery lactate clearance.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Phosphagen Kinetics</td><td>Rapid 150–400 m start &amp; recovery</td><td>Law of mass action &amp; oxidative CP rephosphorylation</td></tr><tr><td>Glycolysis &amp; Acidosis Control</td><td>Sustained final-100 m velocity</td><td>3 net ATP from glycogen; LDH regenerates NAD<sup>+</sup>; HCO<sub>3</sub><sup>&minus;</sup> &amp; active clearance</td></tr><tr><td>Threshold &amp; Oxidative Support</td><td>LT shifted toward 70%–80% VO<sub>2</sub>max</td><td>Increased mitochondria &amp; reduced catecholamine surge</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "11": {
+        "heading": "Phase 3 Resolution: Modified Clearance",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "warning",
+        "callout": "<strong>Clearance Status:</strong> Cleared for Open 400 m Only",
+        "body": "<p>The athlete competes in the open 400 m but is held out of the 4&times;400 m relay due to conservative under-conditioning of LT/OBLA and Type II glycolytic capacity earlier in the block.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Phosphagen Kinetics</td><td>Adequate for single bout</td><td>Protected by reduced repeat density</td></tr><tr><td>Glycolysis &amp; Acidosis Control</td><td>Incomplete late-race tolerance</td><td>Limited high-intensity Type II motor unit recruitment</td></tr><tr><td>Threshold &amp; Oxidative Support</td><td>Minimal LT/OBLA shift</td><td>Insufficient training near LT and 4.0 mmol/L OBLA</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "12": {
+        "heading": "Phase 3 Resolution: Medical Hold / Sidelined",
+        "phaseLabel": "Phase 3 of 4",
+        "calloutType": "danger",
+        "callout": "<strong>Clearance Status:</strong> Withheld from Competition",
+        "body": "<p>Severe muscle glycogen depletion, unbuffered H<sup>+</sup> accumulation from ATP hydrolysis, and ammonia-associated fatigue from excessive prolonged running require withdrawing the athlete from competition.</p><table class=\"data-table\"><thead><tr><th>Physiological Domain</th><th>Final Outcome</th><th>Mechanism</th></tr></thead><tbody><tr><td>Phosphagen Kinetics</td><td>Impaired repeat sprint output</td><td>Insufficient recovery for CP rephosphorylation</td></tr><tr><td>Glycolysis &amp; Acidosis Control</td><td>Severe acidosis (20–25+ mmol/L)</td><td>H<sup>+</sup> from ATP hydrolysis impairs troponin Ca<sup>2+</sup> binding &amp; PFK</td></tr><tr><td>Threshold &amp; Oxidative Support</td><td>Glycogen depletion &amp; ammonia fatigue</td><td>&gt;90-min bouts elevate amino acid oxidation (3%–18%) &amp; toxic ammonia</td></tr></tbody></table>",
+        "next": "13",
+        "nextLabel": "Proceed to Phase 4 Audit"
+      },
+      "13": {
+        "heading": "Phase 4: Synthesis & Physiological Audit",
+        "phaseLabel": "Phase 4 of 4",
+        "body": "<p>Complete the three reflection prompts below to audit the bioenergetic mechanisms behind your clinical and programming decisions.</p>",
+        "auditPrompts": [
+          {
+            "label": "1. Mechanism Analysis: Explain how the law of mass action in the phosphagen system, H+ accumulation from ATP hydrolysis (rather than lactic acid), and active recovery via the Cori cycle drove the outcomes of your Phase 1 and Phase 2 choices."
+          },
+          {
+            "label": "2. The Pivot Point: Identify where the runner's readiness either stabilized or deteriorated, citing specific baseline metrics from the Athlete Dossier (resting vs. 5-min peak blood lactate, LT %VO2max, and OBLA at 4.0 mmol/L)."
+          },
+          {
+            "label": "3. Counter-Factual Prescription: If you had to re-run this 4-week block with only 2 weeks before a championship double (400 m + 4x400 m relay), how would you balance LT/OBLA work, muscle glycogen preservation, and active recovery?"
+          }
+        ]
+      }
+    }
+  }
+]

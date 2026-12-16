@@ -1,0 +1,470 @@
+[
+  {
+    "id": "cs-3.2-01",
+    "title": "Case Study 1: Phosphagen System, ATP/CP Stores, and Mass Action in a 60 m Sprinter",
+    "type": "case_study",
+    "summary": "Analyze intramuscular ATP and creatine phosphate reserves, Type II fiber bioenergetics, and law of mass action control during maximal sprint bouts.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 19-year-old collegiate 60 m sprinter (72 kg) performs repeated 5-second maximal-effort sprints (30–40 m) with short 45-second rest intervals. Muscle biopsy profiling indicates a high proportion of Type II (fast-twitch) muscle fibers, while performance testing shows a sharp drop in sprint velocity by repetition 4. Baseline textbook bioenergetic benchmarks estimate whole-body resting ATP stores at 80–100 g (about 3 ounces) and resting skeletal muscle creatine phosphate (CP) concentrations at 4 to 6 times higher than resting ATP.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-01-p1-q1",
+            "q": "Approximately how much ATP is stored in the entire human body at any given time?",
+            "opts": [
+              "80 to 100 g (about 3 ounces)",
+              "500 to 600 g (about 18 ounces)",
+              "1,000 to 1,200 g (about 2.5 pounds)",
+              "10 to 20 g (about 0.5 ounces)"
+            ],
+            "correct": 0,
+            "rationale": "The body stores only about 80 to 100 g (roughly 3 ounces) of ATP at any given time, which is insufficient as a large exercise reserve."
+          },
+          {
+            "id": "cs-3.2-01-p1-q2",
+            "q": "How do resting skeletal muscle creatine phosphate (CP) concentrations compare to resting ATP concentrations?",
+            "opts": [
+              "CP concentrations are 4 to 6 times higher than ATP",
+              "CP concentrations are equal to ATP",
+              "CP concentrations are 4 to 6 times lower than ATP",
+              "CP concentrations are 50 to 60 times higher than ATP"
+            ],
+            "correct": 0,
+            "rationale": "Under normal circumstances, skeletal muscle CP (phosphocreatine) concentrations are 4 to 6 times higher than ATP concentrations."
+          },
+          {
+            "id": "cs-3.2-01-p1-q3",
+            "q": "Why does this sprinter's high proportion of Type II muscle fibers support rapid ATP replenishment during a 5-second sprint?",
+            "opts": [
+              "Type II fibers contain higher concentrations of CP than Type I fibers",
+              "Type II fibers rely exclusively on mitochondrial beta oxidation",
+              "Type II fibers store 10 times more intramuscular ATP than Type I fibers",
+              "Type II fibers bypass the creatine kinase reaction"
+            ],
+            "correct": 0,
+            "rationale": "Type II (fast-twitch) muscle fibers contain higher concentrations of CP than Type I (slow-twitch) fibers, enabling faster ATP replenishment during explosive anaerobic work."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>During maximal 5-second sprints, ATP is hydrolyzed to ADP and Pi in the sarcoplasm without oxygen. Even under experimentally induced muscle fatigue, intracellular ATP decreases by no more than 50% to 60% of preexercise levels because baseline ATP is required for basic cell viability. To defend ATP levels, <strong>creatine kinase</strong> catalyzes <code>ADP + CP &rlhar; ATP + Creatine</code>, and <strong>adenylate kinase (myokinase)</strong> catalyzes <code>2ADP &rlhar; ATP + AMP</code>. Both near-equilibrium reactions are governed by the <strong>law of mass action</strong>, where rising sarcoplasmic ADP immediately drives ATP regeneration.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-01-p2-q1",
+            "q": "Up to what percentage can intracellular ATP concentrations decrease during experimentally induced muscle fatigue?",
+            "opts": [
+              "50% to 60% of preexercise levels",
+              "100% complete depletion",
+              "5% to 10% of preexercise levels",
+              "85% to 95% of preexercise levels"
+            ],
+            "correct": 0,
+            "rationale": "ATP stores cannot be completely depleted because basic cellular functions require ATP; concentrations drop by up to 50% to 60% during severe fatigue."
+          },
+          {
+            "id": "cs-3.2-01-p2-q2",
+            "q": "Which reaction is catalyzed by adenylate kinase (myokinase), and why is its non-ATP product metabolically important?",
+            "opts": [
+              "2ADP &rlhar; ATP + AMP; AMP is a powerful stimulant of glycolysis",
+              "ADP + CP &rlhar; ATP + Creatine; creatine directly stimulates beta oxidation",
+              "ATP + H2O &rarr; ADP + Pi; Pi blocks phosphofructokinase",
+              "Pyruvate + NADH &rarr; Lactate + NAD+; NAD+ halts the Krebs cycle"
+            ],
+            "correct": 0,
+            "rationale": "Adenylate kinase combines two ADP molecules to form ATP and AMP, and AMP acts as a powerful allosteric stimulant of glycolysis."
+          },
+          {
+            "id": "cs-3.2-01-p2-q3",
+            "q": "What primary principle governs the direction and rate of the creatine kinase and adenylate kinase reactions?",
+            "opts": [
+              "The law of mass action (reactant and product concentrations in solution)",
+              "Oxygen availability as the terminal electron acceptor in the sarcoplasm",
+              "Hormone-sensitive lipase activation by circulating catecholamines",
+              "Liver gluconeogenesis via the Cori cycle"
+            ],
+            "correct": 0,
+            "rationale": "Near-equilibrium phosphagen reactions are controlled by the law of mass action, where rising ADP and Pi concentrations drive the reactions toward ATP replenishment."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Extend rest intervals between maximal 5-second sprints so that glycolysis and the oxidative system can become the primary ATP suppliers during recovery and rephosphorylate free creatine back into creatine phosphate via the reversible creatine kinase reaction. Keep single maximal-velocity efforts brief so the phosphagen system delivers ATP at its maximal rate without premature CP depletion across sets.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-01-p3-q1",
+            "q": "During recovery between sprints, how is free creatine converted back into creatine phosphate?",
+            "opts": [
+              "Glycolysis and the oxidative system supply ATP to reverse the creatine kinase reaction",
+              "Adenylate kinase converts AMP directly into creatine phosphate",
+              "Lactate dehydrogenase transfers a phosphate group from lactate to creatine",
+              "Beta oxidation directly phosphorylates creatine in the sarcoplasm"
+            ],
+            "correct": 0,
+            "rationale": "When exercise ceases or intensity drops, glycolysis and the oxidative system replenish ATP, allowing the reversible creatine kinase reaction to rephosphorylate free creatine to CP."
+          },
+          {
+            "id": "cs-3.2-01-p3-q2",
+            "q": "How does the phosphagen system compare to glycolysis and the oxidative system in rate versus capacity?",
+            "opts": [
+              "Highest rate of ATP production, lowest total capacity",
+              "Lowest rate of ATP production, highest total capacity",
+              "Moderate rate of ATP production, moderate total capacity",
+              "Highest rate of ATP production, highest total capacity"
+            ],
+            "correct": 0,
+            "rationale": "The phosphagen system achieves the highest rate of ATP resynthesis via a single-step reaction in the sarcoplasm, but has the lowest total storage capacity."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-3.2-02",
+    "title": "Case Study 2: Fast Glycolysis, Lactate Clearance, and Metabolic Acidosis in a 400 m Hurdler",
+    "type": "case_study",
+    "summary": "Distinguish lactate from metabolic acidosis, evaluate Type II vs. Type I lactate kinetics, and prescribe active recovery for a 400 m hurdler.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 21-year-old female 400 m hurdler completes a maximal-effort 55-second time trial. Her resting blood lactate was 1.1 mmol/L (normal resting range: 0.5–2.2 mmol/L). Immediately post-run her blood lactate measures 16.4 mmol/L, and 5 minutes post-exercise it peaks at 22.8 mmol/L—within the 20–25 mmol/L range associated with severe fatigue. She asks whether \"lactic acid\" caused the burning sensation in her legs during the final 100 m.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-02-p1-q1",
+            "q": "What is the normal resting blood and wet muscle lactate concentration range?",
+            "opts": [
+              "0.5 to 2.2 mmol/L (and 0.5 to 2.2 mmol/kg wet muscle)",
+              "4.0 to 6.0 mmol/L",
+              "10.0 to 12.5 mmol/L",
+              "20.0 to 25.0 mmol/L"
+            ],
+            "correct": 0,
+            "rationale": "Normal resting lactate concentration is 0.5 to 2.2 mmol/L in blood and 0.5 to 2.2 mmol per kilogram of wet muscle."
+          },
+          {
+            "id": "cs-3.2-02-p1-q2",
+            "q": "Why did this hurdler's blood lactate peak approximately 5 minutes after stopping the time trial?",
+            "opts": [
+              "Time is required to buffer and transport lactate from muscle tissue into the blood",
+              "Glycolysis accelerates for 5 minutes after exercise ends",
+              "The Cori cycle produces additional lactate in the liver post-exercise",
+              "Type I fibers convert glycogen into lactic acid during passive standing"
+            ],
+            "correct": 0,
+            "rationale": "Peak blood lactate concentrations occur roughly 5 minutes post-exercise due to the time required to buffer and transport lactate from muscle tissue to the blood."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>In the sarcoplasm, pyruvate is reduced to <strong>lactate</strong> (not lactic acid) by <strong>lactate dehydrogenase</strong> while oxidizing NADH to NAD+ to sustain fast glycolysis. Because intracellular pH is near 7.0 and the phosphoglycerate kinase step leaves a carboxylate (COO&minus;) group, no proton exists to dissociate from lactate. Instead, <strong>H+ accumulation from ATP hydrolysis</strong> drives <strong>metabolic acidosis</strong>, lowering pH, inhibiting glycolytic enzymes, and interfering with calcium binding to troponin and crossbridge recycling (alongside interstitial K+ and Pi). Type II fibers produce lactate at up to 0.5 mmol&middot;g&minus;1&middot;s&minus;1 versus 0.25 mmol&middot;g&minus;1&middot;s&minus;1 in Type I fibers.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-02-p2-q1",
+            "q": "Why does lactic acid NOT accumulate or cause metabolic acidosis in contracting human skeletal muscle?",
+            "opts": [
+              "At physiological pH (~7), lactate (COO-) is formed without a dissociable H+, and ATP hydrolysis supplies most H+",
+              "Lactate dehydrogenase directly converts lactic acid into creatine phosphate",
+              "Lactic acid is immediately exhaled through the lungs as CO2",
+              "Type II muscle fibers cannot perform glycolysis"
+            ],
+            "correct": 0,
+            "rationale": "Because physiological pH is near 7 and phosphoglycerate kinase leaves a carboxylate group, lactate is formed rather than lactic acid; H+ from ATP hydrolysis drives acidosis while lactate production actually retards it."
+          },
+          {
+            "id": "cs-3.2-02-p2-q2",
+            "q": "How do Type II muscle fibers compare to Type I muscle fibers in maximal rate of lactate production?",
+            "opts": [
+              "Type II is 0.5 mmol/g/s versus 0.25 mmol/g/s in Type I",
+              "Type I is 0.5 mmol/g/s versus 0.25 mmol/g/s in Type II",
+              "Both fiber types have identical maximal rates of 0.5 mmol/g/s",
+              "Type I fibers cannot produce lactate under any condition"
+            ],
+            "correct": 0,
+            "rationale": "Maximal lactate production is 0.5 mmol·g^-1·s^-1 in Type II fibers and 0.25 mmol·g^-1·s^-1 in Type I fibers, reflecting greater glycolytic enzyme concentration and activity in Type II fibers."
+          },
+          {
+            "id": "cs-3.2-02-p2-q3",
+            "q": "How does metabolic acidosis (elevated H+) directly impair skeletal muscle contraction?",
+            "opts": [
+              "It interferes with calcium binding to troponin, crossbridge recycling, and metabolic enzyme turnover",
+              "It increases resting ATP stores above 100 g",
+              "It converts Type I fibers into Type IIx fibers",
+              "It accelerates myosin ATPase activity above maximal rates"
+            ],
+            "correct": 0,
+            "rationale": "Reduced intracellular pH inhibits glycolytic and energy-system enzyme turnover and interferes with excitation-contraction coupling (Ca2+ binding to troponin and crossbridge cycling)."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Replace passive sitting between 400 m repeats and post-trial with light <strong>active recovery</strong> (easy jogging or spinning). Bicarbonate (HCO3&minus;) buffers excess H+ (forming H2CO3), while active recovery accelerates blood lactate clearance compared to passive rest by promoting lactate oxidation in Type I skeletal and cardiac muscle fibers and hepatic conversion back to glucose via the <strong>Cori cycle</strong>, returning blood lactate toward baseline within ~1 hour.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-02-p3-q1",
+            "q": "What happens to circulating lactate in the Cori cycle?",
+            "opts": [
+              "Lactate is transported in the blood to the liver and converted back into glucose",
+              "Lactate is converted directly into creatine phosphate in the kidneys",
+              "Lactate is stored permanently in adipocytes as triglycerides",
+              "Lactate is broken down into urea and ammonia in the spleen"
+            ],
+            "correct": 0,
+            "rationale": "In the Cori cycle, lactate travels via the blood to the liver, where it is converted to glucose through gluconeogenesis."
+          },
+          {
+            "id": "cs-3.2-02-p3-q2",
+            "q": "Why is light active recovery prescribed instead of passive rest after maximal-effort sprints or swims?",
+            "opts": [
+              "Light postexercise activity significantly increases blood lactate clearance rates",
+              "Passive rest prevents Type I and cardiac muscle fibers from oxidizing lactate",
+              "Active recovery stops bicarbonate buffering in the bloodstream",
+              "Active recovery increases blood lactate above 30 mmol/L"
+            ],
+            "correct": 0,
+            "rationale": "Light activity during the postexercise period increases blood lactate clearance rates compared to passive recovery, as demonstrated in competitive swimmers."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-3.2-03",
+    "title": "Case Study 3: Glycolytic ATP Yield, Allosteric Regulation, LT, and OBLA in an Endurance Cyclist",
+    "type": "case_study",
+    "summary": "Calculate net glycolytic ATP yields, apply allosteric enzyme regulation, and interpret LT and OBLA shifts during incremental cycling.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 22-year-old male recreational cyclist undergoes a graded cycle ergometer VO2max test with serial blood lactate sampling. His abrupt rise in blood lactate above baseline—his <strong>lactate threshold (LT)</strong>—occurs at 56% of VO2max (typical for untrained individuals: 50%–60% VO2max), and his blood lactate reaches 4.0 mmol/L—the <strong>onset of blood lactate accumulation (OBLA)</strong>—at 74% of VO2max. He consumes a pre-test carbohydrate meal, raising both blood glucose and muscle glycogen availability.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-03-p1-q1",
+            "q": "At what blood lactate concentration does the onset of blood lactate accumulation (OBLA) occur?",
+            "opts": [
+              "4 mmol/L",
+              "0.5 mmol/L",
+              "2.2 mmol/L",
+              "20 mmol/L"
+            ],
+            "correct": 0,
+            "rationale": "OBLA is the second inflection point on the lactate accumulation curve, occurring when blood lactate concentration reaches 4 mmol/L."
+          },
+          {
+            "id": "cs-3.2-03-p1-q2",
+            "q": "How does this cyclist's LT (56% VO2max) compare to typical values for untrained individuals versus aerobically trained athletes?",
+            "opts": [
+              "It falls within the untrained range (50%–60% VO2max), below the trained range (70%–80% VO2max)",
+              "It exceeds the aerobically trained athlete range (70%–80% VO2max)",
+              "It is abnormally low because untrained individuals reach LT at 80% VO2max",
+              "LT is fixed at 40% VO2max regardless of training status"
+            ],
+            "correct": 0,
+            "rationale": "LT typically begins at 50% to 60% of VO2max in untrained individuals and at 70% to 80% of VO2max in aerobically trained athletes."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Glycolysis produces 4 gross ATP via <strong>substrate-level phosphorylation</strong> at <strong>phosphoglycerate kinase</strong> and <strong>pyruvate kinase</strong>. Starting from <strong>blood glucose</strong> costs 1 ATP at <strong>hexokinase</strong> and 1 ATP at <strong>phosphofructokinase (PFK)</strong>, yielding <strong>2 net ATP</strong>; starting from <strong>muscle glycogen</strong> (via glycogen phosphorylase) bypasses hexokinase, yielding <strong>3 net ATP</strong>. Allosteric control governs flux: glucose-6-phosphate inhibits hexokinase; PFK (the rate-limiting step) is inhibited by ATP, citrate, and free fatty acids (and markedly low pH) but activated by AMP, ammonia, and a slight pH drop; pyruvate kinase is inhibited by ATP and acetyl-CoA and activated by AMP and fructose-1,6-bisphosphate. LT and OBLA reflect progressive recruitment of larger motor units containing glycolytic Type II fibers.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-03-p2-q1",
+            "q": "Why does glycolysis starting from muscle glycogen yield 3 net ATP compared to 2 net ATP from blood glucose?",
+            "opts": [
+              "Muscle glycogenolysis via glycogen phosphorylase yields already-phosphorylated glucose, bypassing the 1-ATP hexokinase step",
+              "Muscle glycogen produces 6 gross ATP instead of 4 gross ATP",
+              "Blood glucose skips the pyruvate kinase substrate-level phosphorylation step",
+              "Muscle glycogen bypasses the phosphofructokinase (PFK) step"
+            ],
+            "correct": 0,
+            "rationale": "Glycogenolysis produces phosphorylated glucose without hydrolyzing ATP at hexokinase, so only 1 ATP (at PFK) is invested against 4 gross ATP, yielding 3 net ATP."
+          },
+          {
+            "id": "cs-3.2-03-p2-q2",
+            "q": "Which enzyme is the rate-limiting step of glycolysis, and which signals allosterically activate it?",
+            "opts": [
+              "Phosphofructokinase (PFK); activated by AMP, ammonia, and a slight decrease in pH",
+              "Hexokinase; activated by glucose-6-phosphate and high ATP",
+              "Pyruvate kinase; activated by acetyl-CoA and citrate",
+              "Lactate dehydrogenase; activated by free fatty acids"
+            ],
+            "correct": 0,
+            "rationale": "PFK is the most important rate-limiting regulator of glycolysis; it is inhibited by ATP and activated by AMP, ammonia, and a slight pH decrease."
+          },
+          {
+            "id": "cs-3.2-03-p2-q3",
+            "q": "What neuromuscular event corresponds to the break points at LT and OBLA as exercise intensity increases?",
+            "opts": [
+              "Progressive recruitment of intermediate and large motor units containing Type II fibers",
+              "Complete shutdown of all Type I slow-twitch motor units",
+              "Exhaustion of all intramuscular creatine phosphate within 1 second",
+              "Activation of hormone-sensitive lipase in the liver"
+            ],
+            "correct": 0,
+            "rationale": "The breaks in the lactate accumulation curve correspond to recruiting intermediate and large motor units (typically Type II fibers), which are suited for anaerobic metabolism and lactate production."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Incorporate structured endurance sessions at intensities near or above the cyclist's LT and OBLA. Over 8–12 weeks, increased mitochondrial content and reduced catecholamine release at high intensities shift both the LT (toward 70%–80% VO2max) and OBLA (4 mmol/L) curves to the right, allowing him to sustain higher power outputs with lower blood lactate accumulation.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-03-p3-q1",
+            "q": "What physiological adaptations shift the LT and OBLA curve to the right following training near or above LT/OBLA?",
+            "opts": [
+              "Reduced catecholamine release at high intensities and increased mitochondrial content",
+              "Decreased capillary density and lower Krebs cycle enzyme activity",
+              "Conversion of muscle glycogen into triglycerides",
+              "Permanent inhibition of pyruvate dehydrogenase"
+            ],
+            "correct": 0,
+            "rationale": "Training near or above LT/OBLA reduces catecholamine release at high exercise intensities and increases mitochondrial content, shifting LT and OBLA rightward."
+          },
+          {
+            "id": "cs-3.2-03-p3-q2",
+            "q": "Which two glycolytic enzymes directly resynthesize ATP via substrate-level phosphorylation?",
+            "opts": [
+              "Phosphoglycerate kinase and pyruvate kinase",
+              "Hexokinase and phosphofructokinase",
+              "Lactate dehydrogenase and glycogen phosphorylase",
+              "Creatine kinase and adenylate kinase"
+            ],
+            "correct": 0,
+            "rationale": "The two substrate-level phosphorylation steps in glycolysis are catalyzed by phosphoglycerate kinase and pyruvate kinase, producing 4 gross ATP per glucose."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "cs-3.2-04",
+    "title": "Case Study 4: Oxidative System Substrates, Krebs/ETC Yield, and Rate vs. Capacity in a Marathoner",
+    "type": "case_study",
+    "summary": "Evaluate resting-to-exercise substrate shifts, Krebs cycle and ETC ATP yields, beta oxidation, and the rate-versus-capacity continuum in prolonged running.",
+    "startPage": "p1",
+    "summativeSampleCount": 4,
+    "pages": {
+      "p1": {
+        "heading": "Page 1: Client Profile & Assessment Data",
+        "body": "<p>A 26-year-old marathoner (64 kg) is preparing for a 2 hour 45 minute race. At rest prior to training, ~70% of her ATP is derived from fats and ~30% from carbohydrate. During high-intensity aerobic track intervals, carbohydrate provides nearly 100% of her energy. However, after 90 minutes of continuous steady-state marathon running, muscle glycogen declines and substrate reliance shifts back toward fat oxidation alongside a measurable 3%–18% contribution from amino acids.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-04-p1-q1",
+            "q": "Approximately what percentage of ATP is derived from fats versus carbohydrates at rest?",
+            "opts": [
+              "~70% from fats and ~30% from carbohydrate",
+              "~30% from fats and ~70% from carbohydrate",
+              "~50% from fats and ~50% from protein",
+              "~95% from carbohydrate and ~5% from fats"
+            ],
+            "correct": 0,
+            "rationale": "At rest, approximately 70% of ATP produced by the oxidative system is derived from fats and 30% from carbohydrate."
+          },
+          {
+            "id": "cs-3.2-04-p1-q2",
+            "q": "What percentage of energy requirements can amino acid (protein) oxidation supply during prolonged exercise exceeding 90 minutes?",
+            "opts": [
+              "3% to 18%",
+              "40% to 55%",
+              "0% under all conditions",
+              "70% to 80%"
+            ],
+            "correct": 0,
+            "rationale": "While protein contributes minimally during short-term exercise, amino acids may supply 3% to 18% of energy requirements during prolonged bouts (>90 minutes) or starvation."
+          }
+        ],
+        "next": "p2"
+      },
+      "p2": {
+        "heading": "Page 2: Physiological & Biomechanical Analysis",
+        "body": "<p>Inside the mitochondria, pyruvate is converted to acetyl-CoA by <strong>pyruvate dehydrogenase</strong> (releasing CO2 and NADH). Two turns of the <strong>Krebs cycle</strong> per glucose generate 2 ATP (via GTP), 6 NADH, and 2 FADH2; the rate-limiting enzyme <strong>isocitrate dehydrogenase</strong> is stimulated by ADP and inhibited by ATP. In the <strong>electron transport chain (ETC)</strong>, cytochromes build a proton gradient with oxygen as the final electron acceptor (forming water), yielding 3 ATP per NADH and 2 ATP per FADH2—totaling <strong>38 net ATP</strong> from blood glucose (or <strong>39 net ATP</strong> from muscle glycogen), with oxidative phosphorylation accounting for &gt;90% of ATP synthesis. Meanwhile, <strong>hormone-sensitive lipase</strong> releases free fatty acids for <strong>beta oxidation</strong>, yielding &gt;300 ATP per triglyceride (three 16-carbon palmitic acids), while branched-chain amino acid oxidation produces urea and toxic <strong>ammonia</strong>.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-04-p2-q1",
+            "q": "What is the total net ATP yield from complete oxidation of one molecule of blood glucose versus one molecule of muscle glycogen?",
+            "opts": [
+              "~38 ATP from blood glucose and 39 ATP from muscle glycogen",
+              "2 ATP from blood glucose and 3 ATP from muscle glycogen",
+              "24 ATP from blood glucose and 26 ATP from muscle glycogen",
+              "Over 300 ATP from blood glucose and 350 ATP from muscle glycogen"
+            ],
+            "correct": 0,
+            "rationale": "Complete oxidation via glycolysis, the Krebs cycle, and the ETC yields approximately 38 ATP from blood glucose and 39 ATP from muscle glycogen (which bypasses hexokinase)."
+          },
+          {
+            "id": "cs-3.2-04-p2-q2",
+            "q": "Which enzyme catalyzes the rate-limiting step of the Krebs cycle?",
+            "opts": [
+              "Isocitrate dehydrogenase (converting isocitrate to alpha-ketoglutarate)",
+              "Hormone-sensitive lipase",
+              "Phosphofructokinase",
+              "Pyruvate kinase"
+            ],
+            "correct": 0,
+            "rationale": "Isocitrate dehydrogenase catalyzes the rate-limiting conversion of isocitrate to alpha-ketoglutarate in the Krebs cycle and is stimulated by ADP and inhibited by ATP."
+          },
+          {
+            "id": "cs-3.2-04-p2-q3",
+            "q": "Which amino acids are primarily oxidized in skeletal muscle during prolonged activity, and what fatigue-associated waste product is formed?",
+            "opts": [
+              "Branched-chain amino acids (leucine, isoleucine, valine); ammonia (alongside urea)",
+              "Alanine only; creatine phosphate",
+              "Palmitic acid; lactic acid",
+              "Glutamate only; bicarbonate"
+            ],
+            "correct": 0,
+            "rationale": "Skeletal muscle primarily oxidizes branched-chain amino acids (leucine, isoleucine, valine), eliminating nitrogenous waste via urea and toxic ammonia, which is associated with fatigue."
+          }
+        ],
+        "next": "p3"
+      },
+      "p3": {
+        "heading": "Page 3: Evidence-Based Prescription & Outcome",
+        "body": "<p><strong>Prescription:</strong> Because energy system contribution depends primarily on exercise intensity and secondarily on duration—and because rate and capacity are inversely related—build marathon pacing around the oxidative system's massive capacity (fat oxidation &gt;300 ATP per triglyceride, slowest rate) while preserving carbohydrate stores for higher-intensity surges. All three systems remain active simultaneously, shifting smoothly across pace changes without ever operating in total isolation.</p>",
+        "formative": [
+          {
+            "id": "cs-3.2-04-p3-q1",
+            "q": "Which energy pathway has the greatest total capacity for ATP production, and what is its relative rate?",
+            "opts": [
+              "Fat oxidation; highest total capacity but slowest rate of ATP production",
+              "Phosphagen system; highest total capacity and fastest rate",
+              "Fast glycolysis; highest total capacity and slowest rate",
+              "Protein oxidation; highest total capacity and fastest rate"
+            ],
+            "correct": 0,
+            "rationale": "Rate and capacity are inversely related: fat oxidation yields >300 ATP per triglyceride for the greatest capacity, but operates at the slowest rate of ATP production."
+          },
+          {
+            "id": "cs-3.2-04-p3-q2",
+            "q": "During a marathon, how do the three biological energy systems contribute to total ATP production?",
+            "opts": [
+              "All three systems are active simultaneously, with intensity primarily and duration secondarily dictating contribution",
+              "The oxidative system supplies 100% of ATP while phosphagen and glycolysis turn completely off",
+              "Each system operates sequentially in strict isolation for fixed 30-minute blocks",
+              "Only fat oxidation operates during the first 10 seconds of the race"
+            ],
+            "correct": 0,
+            "rationale": "At no time during rest or exercise does any single energy system provide 100% of ATP; all three work simultaneously based primarily on intensity and secondarily on duration."
+          }
+        ]
+      }
+    }
+  }
+]

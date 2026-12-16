@@ -1,0 +1,119 @@
+{
+  "title": "18.1: 18.1 Plyometric Mechanics and Physiology",
+  "slides": [
+    {
+      "heading": "Plyometric Foundations and Power Models",
+      "description": "",
+      "bullets": [
+        "Plyometric exercise enables a muscle to reach maximal force in the shortest possible time (plio = more, metric = measure)",
+        "Practically defined as a quick, powerful movement using a prestretch or countermovement involving the stretch-shortening cycle (SSC)",
+        "Aims to increase subsequent movement power (force-speed relationship) via elastic components and the stretch reflex",
+        "Increased force and power production are explained by two proposed models: mechanical and neurophysiological"
+      ],
+      "image": "content/ch18/images/18.1/slide_01.webp",
+      "alt": "Plyometric Foundations and Power Models",
+      "transcript": "Welcome to Section 18.1 on Plyometric Mechanics and Physiology. Functional movements and athletic success depend not only on proper function of all active muscles, but also on the speed at which those muscular forces are used—a force-speed relationship we define as power. Plyometric exercise refers to activities that enable a muscle to reach maximal force in the shortest possible time. The word itself combines Greek roots meaning 'more' and 'measure'—literally, to increase measurement. Practically, a plyometric exercise is a quick, powerful movement using a prestretch, or countermovement, that engages the stretch-shortening cycle, or SSC. Its purpose is to increase the power of subsequent movements by harnessing both the natural elastic components of muscle and tendon and the stretch reflex. When used correctly, plyometric training consistently improves muscle force and power production, and that improvement is best explained by two proposed models: the mechanical model and the neurophysiological model. Let's examine the mechanical model first."
+    },
+    {
+      "heading": "Mechanical Model and Series Elastic Component",
+      "description": "",
+      "bullets": [
+        "In the mechanical model (Hill, Figure 18.1), rapid stretch stores elastic energy in musculotendinous components",
+        "The series elastic component (SEC)—primarily tendons with some muscular components—acts as the workhorse spring",
+        "An immediate concentric muscle action releases stored elastic energy as the SEC returns to its unstretched configuration",
+        "Delayed concentric action, an overly long eccentric phase, or excessive joint motion dissipates stored energy as heat"
+      ],
+      "image": "content/ch18/images/18.1/slide_02.webp",
+      "alt": "Mechanical Model and Series Elastic Component",
+      "transcript": "In the mechanical model of plyometric exercise, illustrated by Hill's description in Figure 18.1, elastic energy in the musculotendinous components increases during a rapid stretch and is temporarily stored. Of the mechanical model's elements, the series elastic component—or SEC—is the workhorse of plyometric exercise. Although the SEC includes some muscular components, tendons make up the majority of it. When the musculotendinous unit is stretched during an eccentric muscle action, the SEC behaves like a spring: it lengthens and stores elastic energy. If the muscle begins a concentric action immediately afterward, that stored elastic energy is released, contributing to total force production as the muscles and tendons naturally recoil to their unstretched configuration. However, timing and range of motion are critical. If a concentric muscle action does not follow immediately, or if the eccentric phase lasts too long or moves through too great a range about the joint, the stored elastic energy dissipates and is lost as heat. Next, let's look at the neurophysiological model."
+    },
+    {
+      "heading": "Neurophysiological Model and Stretch Reflex",
+      "description": "",
+      "bullets": [
+        "Potentiation alters contractile force-velocity characteristics via the involuntary stretch reflex (Figure 18.2)",
+        "Muscle spindles—proprioceptive organs sensitive to stretch rate and magnitude—reflexively increase agonist muscle activity",
+        "Long delays or overly large joint motion between stretch and concentric action negate stretch-reflex potentiation",
+        "Both mechanical and neurophysiological models contribute to force gains, though each model's exact share remains uncertain"
+      ],
+      "image": "content/ch18/images/18.1/slide_03.webp",
+      "alt": "Neurophysiological Model and Stretch Reflex",
+      "transcript": "The neurophysiological model explains how the stretch reflex potentiates—meaning it changes the force-velocity characteristics of the muscle's contractile components caused by stretch—the subsequent concentric muscle action, as shown in Figure 18.2. The stretch reflex is the body's involuntary response to an external stimulus that stretches the muscles. This reflexive component is driven primarily by muscle spindles, which are proprioceptive organs sensitive to both the rate and magnitude of a stretch. When a quick stretch is detected, muscle spindles trigger a reflexive increase in agonist muscle activity, raising the force the muscle produces. Just like the mechanical model, if too much time passes between the stretch and the concentric action, or if the movement spans too large a range of motion, the potentiating ability of the stretch reflex is negated. While both models clearly contribute to the increased force seen in plyometric exercise, the exact degree to which each model contributes remains uncertain and warrants further research. Now let's put both models together in the stretch-shortening cycle."
+    },
+    {
+      "heading": "Stretch-Shortening Cycle: Three Phases",
+      "description": "",
+      "bullets": [
+        "Phase I (Eccentric): preloads agonist, stores SEC elastic energy, and stimulates muscle spindles via Type Ia afferents (Figure 18.3a)",
+        "Phase II (Amortization): brief transition from eccentric end to concentric start as Type Ia afferents synapse with alpha motor neurons",
+        "Amortization must stay short; if prolonged, SEC energy dissipates as heat and stretch-reflex potentiation is lost (Figure 18.3b)",
+        "Phase III (Concentric): stored SEC energy and alpha motor neuron drive boost force, as in gastrocnemius ankle plantar flexion (Figure 18.3c)"
+      ],
+      "image": "content/ch18/images/18.1/slide_04.webp",
+      "alt": "Stretch-Shortening Cycle: Three Phases",
+      "transcript": "The stretch-shortening cycle, or SSC, combines the energy storage of the SEC with stimulation of the stretch reflex to maximize muscle recruitment in minimal time across three phases in Table 18.1. Phase I is the eccentric phase, which preloads the agonist muscle group—like a long jumper from foot touchdown to the bottom of the movement in Figure 18.3a. During this phase, the SEC stores elastic energy and stretched muscle spindles send signals to the ventral root of the spinal cord via Type Ia afferent nerve fibers. Phase II is the amortization, or transition, phase—from when eccentric movement stops until concentric movement begins, shown in Figure 18.3b. During this brief delay, Type Ia afferent nerves synapse with alpha motor neurons in the ventral root, which then signal the agonist muscle. Amortization is the most crucial phase for power: if it lasts too long, stored energy dissipates as heat and the stretch reflex fails to boost concentric activity. Phase III is the concentric phase, shown in Figure 18.3c, where stored SEC energy and alpha motor neuron stimulation combine—as when the gastrocnemius rapidly stretches, pauses briefly, and concentrically plantar flexes the ankle to push off."
+    },
+    {
+      "heading": "Stretch Rate and Vertical Jump Continuum",
+      "description": "",
+      "bullets": [
+        "A higher musculotendinous stretch rate produces greater muscle recruitment and activity during the concentric phase",
+        "Static squat jump (90° hip and knee flexion) lacks an eccentric phase, yielding no SEC storage or stretch-reflex potentiation",
+        "Countermovement jump adds a rapid partial-squat eccentric phase, storing elastic energy and stimulating the stretch reflex",
+        "Approach jump uses an even quicker, more forceful eccentric phase, producing the highest vertical jump height"
+      ],
+      "image": "content/ch18/images/18.1/slide_05.webp",
+      "alt": "Stretch Rate and Vertical Jump Continuum",
+      "transcript": "To see why stretch rate is so vital to plyometric exercise, consider how a higher musculotendinous stretch rate produces greater muscle recruitment and activity during the SSC concentric phase. We can illustrate this directly with three vertical jump tests: the static squat jump, the countermovement jump, and the approach jump with several steps. In the static squat jump, the athlete settles into 90 degrees of hip flexion and 90 degrees of knee flexion and then jumps upward. Because there is essentially no eccentric phase, this jump does not use stored elastic energy and is too slow for stretch-reflex potentiation, resulting in the lowest jump height. Next, the countermovement jump introduces a rapid eccentric element—a partial squat—followed immediately by a rapid concentric jump up, allowing the athlete to store elastic energy in the stretched musculotendinous unit and stimulate the stretch reflex. Finally, the approach jump uses an even quicker, more forceful eccentric phase than the countermovement jump. That higher rate of stretch during the eccentric phase drives a further increase in vertical jump height, giving the approach jump the highest performance of the three."
+    },
+    {
+      "heading": "Slide 6",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch18/images/18.1/slide_06.webp",
+      "alt": "Slide 6"
+    },
+    {
+      "heading": "Slide 7",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch18/images/18.1/slide_07.webp",
+      "alt": "Slide 7"
+    },
+    {
+      "heading": "Slide 8",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch18/images/18.1/slide_08.webp",
+      "alt": "Slide 8"
+    },
+    {
+      "heading": "Slide 9",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch18/images/18.1/slide_09.webp",
+      "alt": "Slide 9"
+    },
+    {
+      "heading": "Slide 10",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch18/images/18.1/slide_10.webp",
+      "alt": "Slide 10"
+    },
+    {
+      "heading": "Slide 11",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch18/images/18.1/slide_11.webp",
+      "alt": "Slide 11"
+    },
+    {
+      "heading": "Slide 12",
+      "description": "",
+      "bullets": [],
+      "image": "content/ch18/images/18.1/slide_12.webp",
+      "alt": "Slide 12"
+    }
+  ]
+}

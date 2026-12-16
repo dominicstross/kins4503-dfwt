@@ -1,0 +1,109 @@
+{
+  "title": "13.1: 13.1 Measuring Parameters of Athletic Performance",
+  "slides": [
+    {
+      "heading": "Maximum Muscular Strength (Low-Speed Strength)",
+      "description": "",
+      "bullets": [
+        "Quantified via dynamic 1RM (bench press, bench pull, back squat), isometric, or isokinetic tests",
+        "1RM protocol: warm-up sets -> ~50% estimated 1RM -> 1-5 min rest -> 3-5 attempts",
+        "1RM bench pull: closed pronated wide grip, feet off floor, bar touches bench underside",
+        "Low-speed strength efforts last ~2-4 s and rely primarily on ATP and phosphocreatine"
+      ],
+      "image": "content/ch13/images/13.1/slide_01.webp",
+      "alt": "Maximum Muscular Strength (Low-Speed Strength)",
+      "transcript": "Welcome, class. Today we begin Chapter 13 with Section 13.1: Measuring Parameters of Athletic Performance. Athletes rely on distinct physical abilities—called components of athletic performance—and our job as strength and conditioning professionals is to measure each one accurately. We start with maximum muscular strength, which reflects low-speed strength because movements are relatively slow, lasting two to four seconds and fueled primarily by intramuscular ATP and phosphocreatine. While isometric transducers and isokinetic devices can measure maximal force, dynamic 1-repetition maximum—or 1RM—tests like the bench press, bench pull, and back squat are the tests of choice because they require no expensive equipment and reflect dynamic sport demands. After light-to-moderate warm-up sets, start the first 1RM attempt at roughly 50 percent of estimated 1RM, allow 1 to 5 minutes of recovery depending on difficulty, and pinpoint the true 1RM within three to five attempts. Note the strict form in the 1RM bench pull: wide closed pronated grip, feet off the ground, head on the bench, touching the underside of the bench, and lowering to full elbow extension without touching the floor. Next, let's examine high-speed muscular power."
+    },
+    {
+      "heading": "Anaerobic Power: Jumps, RSI, and Margaria-Kalamen",
+      "description": "",
+      "bullets": [
+        "Explosive ~1 s tests: 1RM power clean (high skill), standing long jump, vertical jump",
+        "Same jump height at heavier body mass = higher power (force x velocity)",
+        "Static vertical jump (110 deg, 2-3 s hold) yields eccentric utilization ratio",
+        "RSI = jump height / contact time (20/30/40 cm); Margaria-Kalamen P = (w x h) / t"
+      ],
+      "image": "content/ch13/images/13.1/slide_02.webp",
+      "alt": "Anaerobic Power: Jumps, RSI, and Margaria-Kalamen",
+      "transcript": "In contrast to low-speed strength, high-speed muscular strength—or maximal anaerobic muscular power—measures how much force muscle can exert at maximal speed over roughly one second. Examples include the 1RM power clean—where high technical demands can cause two athletes with identical power capacity to score differently—the standing long jump, and the vertical jump using a chalk wall or Vertec. Remember a key biomechanical principle: jump height reflects takeoff velocity, so an athlete who gains body mass during training and still jumps the exact same height has actually increased mechanical power output because propelling a heavier mass at the same speed requires more power. To isolate concentric power from stretch-shortening elastic energy, the static vertical jump holds a 110-degree knee angle for two to three seconds before jumping; dividing countermovement jump height by static jump height gives the eccentric utilization ratio. For reactive plyometric power, the Reactive Strength Index drops off 20, 30, or 40 centimeter boxes onto a contact mat at least 0.2 meters away and divides jump height by contact time. Finally, the Margaria-Kalamen stair sprint measures power in watts as weight in newtons times vertical rise from the third to ninth step divided by time. Next, let's cover the Wingate test, anaerobic capacity, and local muscular endurance."
+    },
+    {
+      "heading": "Wingate, Anaerobic Capacity, and Muscular Endurance",
+      "description": "",
+      "bullets": [
+        "Wingate 30-s cycle test (90-110 rpm): peak power, 5-s average power, fatigue index",
+        "Anaerobic capacity (30-90 s phosphagen + glycolytic): 300-yd (274 m) shuttle, 5-min rest",
+        "Partial curl-up: 90 deg knees, 40 bpm (20/min), age-adjusted tape, max 75 reps",
+        "Push-up (Army 2-min vs. ACSM failure) and YMCA bench press (80/35 lb, 30 reps/min)"
+      ],
+      "image": "content/ch13/images/13.1/slide_03.webp",
+      "alt": "Wingate, Anaerobic Capacity, and Muscular Endurance",
+      "transcript": "When athletes are restricted from running or compete in non-weight-bearing sports like rowing or cycling, the 30-second Wingate anaerobic cycle ergometer test offers an ideal alternative: once the athlete hits 90 to 110 rpm, resistance proportional to body weight is applied, and power is calculated across 5-second intervals to yield peak power, average power, and a fatigue index. Moving from brief maximal power to moderate-duration anaerobic capacity—lasting 30 to 90 seconds and combining the phosphagen and anaerobic glycolytic systems—we use the 300-yard, or 274-meter, shuttle: six 50-yard round trips between lines 25 yards apart, averaging two trials separated by a 5-minute rest. For local muscular endurance—repeated submaximal contractions without rest—we use three key field tests: the partial curl-up at 40 beats per minute (20 curl-ups per minute, max 75, with tape at 4.7 inches for under 45 or 3.1 inches for 45 and older), the push-up test contrasting the 2-minute Army standard against the continuous ACSM standard (using a 4-inch foam roller for females), and the YMCA bench press test at 80 pounds for males and 35 pounds for females at 30 repetitions per minute. Next, let's turn to aerobic capacity."
+    },
+    {
+      "heading": "Aerobic Capacity Field Protocols",
+      "description": "",
+      "bullets": [
+        "Aerobic power (ml/kg/min) estimated via 1.5-mile (2.4 km) or 12-minute run",
+        "Yo-Yo IRT1 (10 km/h) vs. IRT2 (13 km/h): 2 x 20 m shuttles with 10-s recovery",
+        "IRT ends after two consecutive failures to reach the line on the beep",
+        "MAS test: 25 m cones, +1 km/h every 2 min (+0.5 half stage); VO2max = 3.5 x MAS"
+      ],
+      "image": "content/ch13/images/13.1/slide_04.webp",
+      "alt": "Aerobic Capacity Field Protocols",
+      "transcript": "Aerobic capacity—also called aerobic power—is the maximum rate of energy production via substrate oxidation, expressed in milliliters of oxygen per kilogram of body weight per minute. Because direct laboratory gas analysis is rarely practical for teams, we rely on validated field protocols. Traditional steady-state tests include the 1.5-mile run—or 3-kilometer alternative—and the 12-minute run, where total distance equals laps times 400 meters. For team-sport athletes who perform repeated high-intensity bursts, the Yo-Yo intermittent recovery test is far more specific: athletes run two 20-meter shuttles at increasing speeds separated by a 10-second active recovery jog around a 5-meter cone. IRT1 starts at 10 kilometers per hour and is recommended for most strength and conditioning settings, while IRT2 starts at 13 kilometers per hour; the test ends on the second missed line. Finally, the Maximal Aerobic Speed—or MAS—test places cones every 25 meters around a track, increases speed by 1 kilometer per hour every 2 minutes from an initial 8 to 12 kilometers per hour until two consecutive missed cones, credits 0.5 kilometers per hour for a completed half stage, and estimates VO2max as 3.5 times MAS. Next, let's examine agility and speed."
+    },
+    {
+      "heading": "Agility and Straight-Line Speed Testing",
+      "description": "",
+      "bullets": [
+        "Agility: rapid whole-body change of direction or speed to a sport-specific stimulus",
+        "Change-of-direction tests: T-test (no foot crossing), Hexagon (18 hops), Pro Agility, 505",
+        "Speed (<100 m): 10-yd (9.3 m) acceleration vs. 40-yd (37.1 m) maximum speed",
+        "Stopwatch times run up to 0.24 s faster than electronic timing—use electronic gates"
+      ],
+      "image": "content/ch13/images/13.1/slide_05.webp",
+      "alt": "Agility and Straight-Line Speed Testing",
+      "transcript": "Notice how the modern definition of agility goes beyond simple stop-and-start mechanics to include cognitive and perceptual factors—defining agility as a rapid, whole-body change of direction or speed in response to a sport-specific stimulus. In practice, field tests like the T-test, Hexagon test, Pro Agility 20-yard shuttle, and 505 Agility test measure physical change-of-direction speed. Remember key disqualifiers: in the T-test, athletes must face forward, touch cone bases, and never cross their feet; in the Hexagon test, they perform three clockwise revolutions for 18 double-leg hops facing one direction. For linear speed, tests should not exceed 100 meters so that anaerobic or aerobic capacity doesn't confound velocity; 10 yards captures acceleration while 40 yards captures maximum speed, with at least 20 yards of deceleration space and 2 minutes of rest between trials. Crucially, handheld stopwatches produce times up to 0.24 seconds faster than electronic timing because of start reaction-time delay and finish anticipation—so always use electronic timing gates and split times whenever available. Next, let's cover flexibility and balance."
+    },
+    {
+      "heading": "Flexibility, Movement Screens, Balance, and Stability",
+      "description": "",
+      "bullets": [
+        "Flexibility: goniometers and sit-and-reach (15-in./38 cm mark; no ballistic bouncing)",
+        "Overhead squat: qualitative pass/fail across >=5 lateral reps (2x shoulder grip)",
+        "Balance (equilibrium over base) vs. stability (recovery after disturbance)",
+        "BESS (6 conditions x 20 s eyes closed) and SEBT (8 lines at 45 deg, >=4 practice trials)"
+      ],
+      "image": "content/ch13/images/13.1/slide_06.webp",
+      "alt": "Flexibility, Movement Screens, Balance, and Stability",
+      "transcript": "Flexibility—the range of motion about a joint—is measured with manual or electric goniometers or the sit-and-reach test. Always precede flexibility tests with a standardized nonballistic warm-up and static stretching, and never allow ballistic bouncing. In the floor-taped sit-and-reach, feet sit 12 inches apart with heels at the 15-inch mark, and you must stick with the exact same method—tape or box—across all retests. For a broader movement competency screen, the overhead squat uses a dowel held at twice shoulder-width across at least five repetitions viewed from the side, scored qualitatively as pass or fail. Turning to balance and stability, balance maintains center of gravity over the base of support, whereas stability is the ability to return to a desired position after a disturbance. The Balance Error Scoring System—or BESS—tests double-leg, single-leg nondominant, and tandem stances on both firm and foam surfaces for 20 seconds each with eyes closed and hands on hips, summing errors like opening eyes or >30 degrees of hip movement. The Star Excursion Balance Test uses eight lines at 45-degree increments, requiring at least four practice trials and 15 seconds of rest between reaches. Next, let's look at body composition and anthropometry."
+    },
+    {
+      "heading": "Body Composition and Anthropometry",
+      "description": "",
+      "bullets": [
+        "Two-compartment model: skinfolds (r = 0.99) vs. DEXA and hydrostatic gold standards",
+        "Skinfolds: dry skin pre-exercise, 1-2 s read to 0.5 mm, <=10% retest, SEE +/-3% to +/-5%",
+        "Anthropometry: stadiometer height (0.25 in./0.5 cm); morning certified balance scale",
+        "Spring-loaded Gulick tape across 7 girth sites; waist girth flags chronic disease risk"
+      ],
+      "image": "content/ch13/images/13.1/slide_07.webp",
+      "alt": "Body Composition and Anthropometry",
+      "transcript": "While DEXA and hydrostatic weighing are the gold standards for body composition, trained testers achieve a 0.99 validity and reliability correlation using constant-pressure skinfold calipers within a two-compartment fat-and-lean model. Measure on dry skin before exercise, place the prongs 0.5 to 1 inch from your fingers, and read the dial to the nearest 0.5 millimeter within 1 to 2 seconds; repeat if two trials differ by more than 10 percent. After calculating body density and percent body fat across population-specific equations from the eight anatomical sites, always report a range rather than a single number to account for the minimum standard error of the estimate of plus or minus 3 to 5 percent—so 24 percent becomes a 21 to 27 percent range. For anthropometry, measure shoeless height on a stadiometer to the nearest quarter-inch or half-centimeter, weigh athletes in minimal dry clothing on a certified balance scale in the morning after elimination and before food or fluids—avoiding salty foods the day prior—and use a spring-loaded Gulick tape across the seven standardized girth sites, noting that high waist circumference flags elevated cardiometabolic risk. Let's close with testing condition standardization."
+    },
+    {
+      "heading": "Standardizing Testing Conditions",
+      "description": "",
+      "bullets": [
+        "Hold environment, ground surface (never wet vs. dry), and equipment identical",
+        "Use same squat rack pin heights and consistent jumping or sit-and-reach devices",
+        "Never test after fatiguing workouts; require normal hydration and no pre-test creatine",
+        "Test at same time of day with general dynamic + specific submaximal warm-up"
+      ],
+      "image": "content/ch13/images/13.1/slide_08.webp",
+      "alt": "Standardizing Testing Conditions",
+      "transcript": "To close Section 13.1, remember that even the best protocol fails if testing conditions vary from pretest to posttest. Keep environmental conditions and ground surfaces identical—never test on wet grass one day and dry turf the next. Lock in equipment setups: use the same squat racks with identical safety-pin heights for each athlete, and never switch jumping devices or sit-and-reach methods between sessions. Athletes must never be tested after fatiguing sport practices or workouts; they should arrive normally hydrated with standard nutrition and must abstain from pre-test ergogenic supplements like creatine monohydrate that can artificially boost anaerobic scores. Schedule retests at the same time of day to control circadian rhythm, and lead every session with a standardized general dynamic warm-up, specific submaximal practice, and familiarization trials—plus nonballistic stretching before flexibility tests. Document every setup detail so your longitudinal data stay truly valid and reliable. Thank you, class!"
+    }
+  ]
+}
