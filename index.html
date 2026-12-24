@@ -11,6 +11,15 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
     rel="stylesheet">
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      const saved = localStorage.getItem('kins-theme');
+      if (saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
   <style>
     :root {
       --primary: #8b1526;
@@ -25,6 +34,17 @@
       /* Darker Gold Hover */
       --accent-bg: #fcf7ea;
       /* Soft Gold Tint */
+      --bg-page: #f9f8f7;
+      --bg-surface: #ffffff;
+      --bg-surface-hover: #f9f8f7;
+      --bg-open-summary: #fffdf7;
+      --border-color: #e3dfdc;
+      --border-hover: #cfc9c4;
+      --text-main: #1f1a18;
+      --text-muted: #6e655f;
+      --text-subtle: #99908a;
+      --badge-bg: #f2f0ee;
+      --badge-text: #332c28;
       --slate-50: #f9f8f7;
       --slate-100: #f2f0ee;
       --slate-200: #e3dfdc;
@@ -42,6 +62,32 @@
       --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.15), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
 
+    /* Dark Theme Overrides */
+    [data-theme="dark"] {
+      --bg-page: #0f0d0c;
+      --bg-surface: #1a1615;
+      --bg-surface-hover: #241e1c;
+      --bg-open-summary: #221c18;
+      --border-color: #2f2825;
+      --border-hover: #4a3f3a;
+      --text-main: #f3efec;
+      --text-muted: #b0a69f;
+      --text-subtle: #827871;
+      --badge-bg: #2a2320;
+      --badge-text: #e6dfd9;
+      --accent-bg: #2b2312;
+      --slate-50: #141110;
+      --slate-100: #221d1b;
+      --slate-200: #2f2825;
+      --slate-300: #4a3f3a;
+      --slate-400: #827871;
+      --slate-500: #b0a69f;
+      --slate-700: #e6dfd9;
+      --slate-800: #f3efec;
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+    }
+
     * {
       box-sizing: border-box;
       margin: 0;
@@ -50,20 +96,48 @@
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--slate-50);
-      color: var(--slate-800);
+      background-color: var(--bg-page);
+      color: var(--text-main);
       line-height: 1.5;
       padding-bottom: 60px;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     /* Top Banner */
     .top-bar {
+      position: relative;
       background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
       color: #fff;
       padding: 40px 24px 48px;
       text-align: center;
       border-bottom: 4px solid var(--accent);
       box-shadow: var(--shadow-md);
+    }
+
+    /* Theme Toggle Button */
+    .theme-toggle {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 9999px;
+      padding: 6px 12px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: var(--accent);
     }
 
     .top-bar-inner {
@@ -126,7 +200,7 @@
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      border-bottom: 2px solid var(--slate-200);
+      border-bottom: 2px solid var(--border-color);
       padding-bottom: 10px;
       margin-bottom: 16px;
     }
@@ -139,25 +213,29 @@
       letter-spacing: 0.05em;
     }
 
+    [data-theme="dark"] .unit-title {
+      color: #e05268;
+    }
+
     .unit-tag {
       font-size: 0.85rem;
       font-weight: 600;
-      color: var(--slate-500);
+      color: var(--text-muted);
     }
 
     /* Chapter Accordion Styling */
     details.chapter-accordion {
-      background: #fff;
-      border: 1px solid var(--slate-200);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
       border-radius: 12px;
       margin-bottom: 14px;
       box-shadow: var(--shadow-sm);
       overflow: hidden;
-      transition: border-color 0.15s ease;
+      transition: border-color 0.15s ease, background-color 0.2s ease;
     }
 
     details.chapter-accordion:hover {
-      border-color: var(--slate-300);
+      border-color: var(--border-hover);
     }
 
     details.chapter-accordion[open] {
@@ -166,35 +244,37 @@
     }
 
     /* Summary / Clickable Header */
-    summary.chapter-summary {
-      list-style: none;
+    summary {
+      cursor: pointer;
+      user-select: none;
+      padding: 16px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 18px 24px;
-      cursor: pointer;
-      user-select: none;
-      background: #fff;
+      font-weight: 700;
+      color: var(--text-main);
+      list-style: none;
+      background: var(--bg-surface);
       transition: background 0.15s ease;
     }
 
-    summary.chapter-summary::-webkit-details-marker {
+    summary::-webkit-details-marker {
       display: none;
     }
 
-    summary.chapter-summary:hover {
-      background: var(--slate-50);
+    summary:hover {
+      background: var(--bg-surface-hover);
     }
 
-    details.chapter-accordion[open] summary.chapter-summary {
-      border-bottom: 1px solid var(--slate-100);
-      background: #fffdf7;
+    details.chapter-accordion[open] summary {
+      border-bottom: 1px solid var(--border-color);
+      background: var(--bg-open-summary);
     }
 
     .summary-left {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
     }
 
     .chapter-badge {
@@ -212,143 +292,36 @@
     .chapter-name {
       font-size: 1.05rem;
       font-weight: 700;
-      color: var(--slate-800);
+      color: var(--text-main);
     }
 
-    .summary-right {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .chapter-counts {
+    .module-count {
       font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--slate-500);
+      color: var(--text-muted);
+      background: var(--badge-bg);
+      padding: 3px 8px;
+      border-radius: 9999px;
     }
 
-    .accordion-arrow {
-      font-size: 0.9rem;
-      color: var(--slate-400);
-      transition: transform 0.2s ease, color 0.15s ease;
-    }
-
-    details.chapter-accordion[open] .accordion-arrow {
+    details[open] summary .chapter-chevron {
       transform: rotate(90deg);
       color: var(--accent);
     }
 
-    /* Accordion Body */
-    .accordion-content {
-      padding: 20px 24px 24px;
-      background: var(--slate-50);
-    }
-
-    /* Grid of Modules */
-    .module-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 14px;
-    }
-
-    .mod-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      border: 1px solid var(--slate-200);
-      border-radius: 8px;
-      padding: 16px;
-      background: #fff;
-      text-decoration: none;
-      color: inherit;
-      transition: all 0.15s ease-in-out;
-    }
-
-    .mod-card.active:hover {
-      border-color: var(--primary);
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-md);
-    }
-
-    .mod-card.disabled {
-      background: var(--slate-100);
-      border-color: var(--slate-200);
-      cursor: not-allowed;
-      opacity: 0.75;
-    }
-
-    .mod-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 8px;
-    }
-
-    .mod-num {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.8rem;
-      font-weight: 700;
-      color: var(--primary);
-      background: var(--accent-bg);
-      padding: 2px 8px;
-      border-radius: 4px;
-    }
-
-    .mod-card.disabled .mod-num {
-      color: var(--slate-500);
-      background: var(--slate-200);
-    }
-
-    .mod-status {
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--slate-500);
-    }
-
-    .mod-status.ready {
-      color: var(--success);
-      background: var(--success-bg);
-      padding: 2px 8px;
-      border-radius: 4px;
-    }
-
-    .mod-title {
-      font-size: 0.95rem;
-      font-weight: 600;
-      color: var(--slate-800);
-      line-height: 1.4;
-      margin-bottom: 12px;
-    }
-
-    .mod-arrow {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--primary);
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .mod-card.disabled .mod-arrow {
-      display: none;
-    }
-
-    footer {
-      text-align: center;
+    .chapter-chevron {
+      display: inline-block;
+      transition: transform 0.2s ease, color 0.15s ease;
       font-size: 0.85rem;
-      color: var(--slate-400);
-      margin-top: 48px;
+      color: var(--text-muted);
     }
-  </style>
 
-  <style>
+    /* Module List */
     .module-list {
       display: flex;
       flex-direction: column;
       gap: 8px;
       padding: 12px 16px;
+      background: var(--bg-page);
     }
 
     .module-card {
@@ -356,11 +329,11 @@
       align-items: center;
       justify-content: space-between;
       padding: 12px 16px;
-      background: #fff;
-      border: 1px solid var(--slate-200);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-color);
       border-radius: 8px;
       text-decoration: none;
-      color: var(--slate-800);
+      color: var(--text-main);
       transition: all 0.15s ease;
     }
 
@@ -370,6 +343,10 @@
       transform: translateX(4px);
     }
 
+    [data-theme="dark"] .module-card:hover {
+      border-color: var(--accent);
+    }
+
     .module-card-body {
       display: flex;
       align-items: center;
@@ -377,8 +354,8 @@
     }
 
     .module-id-badge {
-      background: var(--slate-100);
-      color: var(--slate-700);
+      background: var(--badge-bg);
+      color: var(--badge-text);
       font-size: 0.75rem;
       font-weight: 700;
       padding: 4px 8px;
@@ -391,13 +368,18 @@
       color: var(--primary);
     }
 
+    [data-theme="dark"] .module-card:hover .module-id-badge {
+      background: var(--accent);
+      color: #141112;
+    }
+
     .module-title-text {
       font-weight: 600;
       font-size: 0.95rem;
     }
 
     .module-arrow {
-      color: var(--slate-400);
+      color: var(--text-subtle);
       font-weight: bold;
     }
 
@@ -405,51 +387,25 @@
       color: var(--primary);
     }
 
-    summary {
-      cursor: pointer;
-      user-select: none;
-      padding: 16px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-weight: 700;
-      color: var(--slate-800);
-      list-style: none;
+    [data-theme="dark"] .module-card:hover .module-arrow {
+      color: var(--accent);
     }
 
-    summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .summary-left {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .module-count {
-      font-size: 0.8rem;
-      color: var(--slate-500);
-      background: var(--slate-100);
-      padding: 3px 8px;
-      border-radius: 9999px;
-    }
-
-    details[open] summary .chapter-chevron {
-      transform: rotate(90deg);
-    }
-
-    .chapter-chevron {
-      display: inline-block;
-      transition: transform 0.2s ease;
+    footer {
+      text-align: center;
       font-size: 0.85rem;
-      color: var(--slate-500);
+      color: var(--text-subtle);
+      margin-top: 48px;
     }
   </style>
 </head>
 
 <body>
   <header class="top-bar">
+    <button id="themeToggle" type="button" class="theme-toggle" title="Toggle light/dark theme">
+      <span id="themeIcon">🌙</span>
+      <span id="themeLabel">Dark</span>
+    </button>
     <div class="top-bar-inner">
       <img src="icons/dfwtrectangle.png" alt="KINS 4503 - DFWT: Design of Fitness & WT" class="header-icon">
       <div id="courseInst" class="inst-pill">Southeastern University</div>
@@ -459,12 +415,37 @@
   </header>
 
   <main class="container" id="unitsContainer">
-    <div style="text-align: center; padding: 48px; color: var(--slate-500); font-weight: 500;">
+    <div style="text-align: center; padding: 48px; color: var(--text-muted); font-weight: 500;">
       Loading course curriculum...
     </div>
   </main>
 
   <script>
+    // Theme Toggle Logic
+    const themeToggle = document.getElementById("themeToggle");
+    const themeIcon = document.getElementById("themeIcon");
+    const themeLabel = document.getElementById("themeLabel");
+
+    function updateThemeUI() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      themeIcon.textContent = isDark ? "☀️" : "🌙";
+      themeLabel.textContent = isDark ? "Light" : "Dark";
+    }
+
+    updateThemeUI();
+
+    themeToggle.addEventListener("click", () => {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        document.documentElement.removeAttribute("data-theme");
+        localStorage.setItem("kins-theme", "light");
+      } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+        localStorage.setItem("kins-theme", "dark");
+      }
+      updateThemeUI();
+    });
+
     async function loadCoursePortal() {
       const container = document.getElementById("unitsContainer");
       try {
@@ -527,7 +508,7 @@
               </summary>
               <div class="chapter-content">
                 <div class="module-list">
-                  ${modLinksHtml || '<div style="padding:12px; color:var(--slate-400); font-size:0.9rem;">Modules in development.</div>'}
+                  ${modLinksHtml || '<div style="padding:12px; color:var(--text-subtle); font-size:0.9rem;">Modules in development.</div>'}
                 </div>
               </div>
             `;
@@ -548,7 +529,6 @@
         `;
       }
     }
-
 
     async function loadCourseWideDownloads() {
       const container = document.getElementById("unitsContainer") || document.querySelector("main.container") || document.querySelector(".container");
@@ -581,7 +561,7 @@
             <a href="${f.path}" download class="module-card">
               <div class="module-card-body">
                 <span class="module-id-badge">${f.ext || "FILE"}</span>
-                <span class="module-title-text">${f.title} <span style="color:var(--slate-400); font-size:0.82rem;">(${f.size})</span></span>
+                <span class="module-title-text">${f.title} <span style="color:var(--text-subtle); font-size:0.82rem;">(${f.size})</span></span>
               </div>
               <span class="module-arrow">&darr;</span>
             </a>
@@ -592,7 +572,7 @@
             <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="module-card">
               <div class="module-card-body">
                 <span class="module-id-badge">LINK</span>
-                <span class="module-title-text">${l.title}${l.description ? ` <span style="color:var(--slate-500); font-size:0.84rem; font-weight:400;">— ${l.description}</span>` : ""}</span>
+                <span class="module-title-text">${l.title}${l.description ? ` <span style="color:var(--text-muted); font-size:0.84rem; font-weight:400;">— ${l.description}</span>` : ""}</span>
               </div>
               <span class="module-arrow">&nearr;</span>
             </a>
