@@ -6,11 +6,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Interactive OLM Engine</title>
 
+  <!-- Dynamic Favicon (swapped automatically by JS below) -->
+  <link id="dynamic-favicon" rel="icon" type="image/png" href="icons/default-favicon.png">
+
   <!-- KaTeX for physiological formulas -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"
     onload="window.renderMath = () => renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}]});"></script>
+
+  <!-- Auto-Swap Course Favicon & Header Icon -->
+  <script>
+    window.COURSE_ICONS = {
+      'KINS 2203': 'icons/ik-favicon.png',
+      'KINS2203':  'icons/ik-favicon.png',
+      'IK':        'icons/ik-favicon.png',
+
+      'KINS 4013': 'icons/kp1-favicon.png',
+      'KINS4013':  'icons/kp1-favicon.png',
+      'KP1':       'icons/kp1-favicon.png',
+
+      'KINS 4403': 'icons/px-favicon.png',
+      'KINS4403':  'icons/px-favicon.png',
+      'PX':        'icons/px-favicon.png',
+
+      'KINS 4023': 'icons/kp2-favicon.png',
+      'KINS4023':  'icons/kp2-favicon.png',
+      'KP2':       'icons/kp2-favicon.png',
+
+      'KINS 4503': 'icons/dfwt-favicon.png',
+      'KINS4503':  'icons/dfwt-favicon.png',
+      'DFWT':      'icons/dfwt-favicon.png',
+
+      'SRMT 3603': 'icons/ss-favicon.png',
+      'SRMT3603':  'icons/ss-favicon.png',
+      'S&S':       'icons/ss-favicon.png',
+
+      'KINS 5703': 'icons/ak-favicon.png',
+      'KINS5703':  'icons/ak-favicon.png',
+      'AK':        'icons/ak-favicon.png',
+
+      'KINS 5233': 'icons/ssc-favicon.png',
+      'KINS5233':  'icons/ssc-favicon.png',
+      'SSC':       'icons/ssc-favicon.png'
+    };
+
+    window.setCourseIcon = function(courseText) {
+      if (!courseText) return;
+      const upper = courseText.toUpperCase();
+      let iconPath = 'icons/default-favicon.png';
+
+      // Match the course code or abbreviation inside the string
+      for (const [key, path] of Object.entries(window.COURSE_ICONS)) {
+        if (upper.includes(key)) {
+          iconPath = path;
+          break;
+        }
+      }
+
+      // 1. Update browser tab favicon
+      let fav = document.getElementById('dynamic-favicon');
+      if (!fav) {
+        fav = document.createElement('link');
+        fav.id = 'dynamic-favicon';
+        fav.rel = 'icon';
+        fav.type = 'image/png';
+        document.head.appendChild(fav);
+      }
+      fav.href = iconPath;
+
+      // 2. Also update the visible header icon if it exists on the page
+      const headerImg = document.getElementById('courseIcon');
+      if (headerImg) {
+        headerImg.src = iconPath;
+      }
+    };
+
+    // Automatically check #courseTitle when the page loads
+    // and watch for dynamic JS updates to #courseTitle
+    document.addEventListener('DOMContentLoaded', () => {
+      const courseEl = document.getElementById('courseTitle');
+      if (!courseEl) return;
+
+      window.setCourseIcon(courseEl.textContent);
+
+      const observer = new MutationObserver(() => {
+        window.setCourseIcon(courseEl.textContent);
+      });
+      observer.observe(courseEl, { childList: true, characterData: true, subtree: true });
+    });
+  </script>
 
   <style>
     :root {
