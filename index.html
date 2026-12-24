@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>KINS 4503 - Online Learning Modules | Southeastern University</title>
+  <link rel="icon" type="image/png" href="icons/dfwtrectangle.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -12,26 +13,27 @@
     rel="stylesheet">
   <style>
     :root {
-      --primary: #17324d;
-      --primary-light: #234567;
-      --accent: #2563eb;
-      --accent-hover: #1d4ed8;
-      --accent-bg: #eff6ff;
-      --slate-50: #f8fafc;
-      --slate-100: #f1f5f9;
-      --slate-200: #e2e8f0;
-      --slate-300: #cbd5e1;
-      --slate-400: #94a3b8;
-      --slate-500: #64748b;
-      --slate-600: #475569;
-      --slate-700: #334155;
-      --slate-800: #1e293b;
-      --slate-900: #0f172a;
+      --primary: #8b1526;        /* DFWT Crimson */
+      --primary-dark: #141112;   /* Deep Charcoal / Black */
+      --primary-light: #a61c30;  /* Lighter Crimson */
+      --accent: #c99c2c;         /* Athletic Gold */
+      --accent-hover: #a87e1b;   /* Darker Gold Hover */
+      --accent-bg: #fcf7ea;      /* Soft Gold Tint */
+      --slate-50: #f9f8f7;
+      --slate-100: #f2f0ee;
+      --slate-200: #e3dfdc;
+      --slate-300: #cfc9c4;
+      --slate-400: #99908a;
+      --slate-500: #6e655f;
+      --slate-600: #4d4540;
+      --slate-700: #332c28;
+      --slate-800: #1f1a18;
+      --slate-900: #120e0d;
       --success: #15803d;
       --success-bg: #dcfce7;
-      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.06);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.12), 0 2px 4px -2px rgb(0 0 0 / 0.08);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.15), 0 4px 6px -4px rgb(0 0 0 / 0.1);
     }
 
     * {
@@ -50,9 +52,9 @@
 
     /* Top Banner */
     .top-bar {
-      background: linear-gradient(135deg, var(--primary) 0%, #0c1a29 100%);
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
       color: #fff;
-      padding: 48px 24px;
+      padding: 40px 24px 48px;
       text-align: center;
       border-bottom: 4px solid var(--accent);
       box-shadow: var(--shadow-md);
@@ -63,17 +65,29 @@
       margin: 0 auto;
     }
 
+    /* Centered Header Icon */
+    .header-icon {
+      display: block;
+      margin: 0 auto 20px;
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+    }
+
     .inst-pill {
       display: inline-block;
       font-size: 0.8rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(201, 156, 44, 0.16);
+      color: #f6e3a8;
       padding: 6px 14px;
       border-radius: 9999px;
       margin-bottom: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(201, 156, 44, 0.45);
     }
 
     .top-bar h1 {
@@ -86,7 +100,7 @@
 
     .top-bar p {
       font-size: 1.1rem;
-      color: var(--slate-300);
+      color: #e6dfd9;
       max-width: 720px;
       margin: 0 auto;
     }
@@ -168,7 +182,7 @@
 
     details.chapter-accordion[open] summary.chapter-summary {
       border-bottom: 1px solid var(--slate-100);
-      background: #fafcff;
+      background: #fffdf7;
     }
 
     .summary-left {
@@ -245,7 +259,7 @@
     }
 
     .mod-card.active:hover {
-      border-color: var(--accent);
+      border-color: var(--primary);
       transform: translateY(-2px);
       box-shadow: var(--shadow-md);
     }
@@ -268,7 +282,7 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.8rem;
       font-weight: 700;
-      color: var(--accent);
+      color: var(--primary);
       background: var(--accent-bg);
       padding: 2px 8px;
       border-radius: 4px;
@@ -305,7 +319,7 @@
     .mod-arrow {
       font-size: 0.8rem;
       font-weight: 600;
-      color: var(--accent);
+      color: var(--primary);
       display: flex;
       align-items: center;
       gap: 4px;
@@ -345,7 +359,7 @@
     }
 
     .module-card:hover {
-      border-color: var(--accent);
+      border-color: var(--primary);
       background: var(--accent-bg);
       transform: translateX(4px);
     }
@@ -367,8 +381,8 @@
     }
 
     .module-card:hover .module-id-badge {
-      background: #dbeafe;
-      color: var(--accent);
+      background: #f3e2b3;
+      color: var(--primary);
     }
 
     .module-title-text {
@@ -382,7 +396,7 @@
     }
 
     .module-card:hover .module-arrow {
-      color: var(--accent);
+      color: var(--primary);
     }
 
     summary {
@@ -427,15 +441,15 @@
     }
   </style>
 </head>
-
 <body>
   <header class="top-bar">
-    <div class="top-bar-inner">
-      <div id="courseInst" class="inst-pill">Southeastern University</div>
-      <h1 id="courseTitle">DFWT - KINS 4503 Design of Fitness and Weight Training</h1>
-      <p id="courseDesc">Interactive Online Learning Modules (OLMs)</p>
-    </div>
-  </header>
+  <div class="top-bar-inner">
+    <img src="icons/dfwtrectangle.png" alt="KINS 4503 - DFWT: Design of Fitness & WT" class="header-icon">
+    <div class="inst-pill">Southeastern University</div>
+    <h1>KINS 4503 - Online Learning Modules</h1>
+    <!-- ...existing subtitle <p>... -->
+  </div>
+</header>
 
   <main class="container" id="unitsContainer">
     <div style="text-align: center; padding: 48px; color: var(--slate-500); font-weight: 500;">
