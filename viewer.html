@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Interactive OLM Engine</title>
+  <title>OLMs</title>
 
   <!-- Dynamic Favicon (swapped automatically by JS below) -->
   <link id="dynamic-favicon" rel="icon" type="image/png" href="icons/default-favicon.png">
@@ -19,39 +19,39 @@
   <script>
     window.COURSE_ICONS = {
       'KINS 2203': 'icons/ik-favicon.png',
-      'KINS2203':  'icons/ik-favicon.png',
-      'IK':        'icons/ik-favicon.png',
+      'KINS2203': 'icons/ik-favicon.png',
+      'IK': 'icons/ik-favicon.png',
 
       'KINS 4013': 'icons/kp1-favicon.png',
-      'KINS4013':  'icons/kp1-favicon.png',
-      'KP1':       'icons/kp1-favicon.png',
+      'KINS4013': 'icons/kp1-favicon.png',
+      'KP1': 'icons/kp1-favicon.png',
 
       'KINS 4403': 'icons/px-favicon.png',
-      'KINS4403':  'icons/px-favicon.png',
-      'PX':        'icons/px-favicon.png',
+      'KINS4403': 'icons/px-favicon.png',
+      'PX': 'icons/px-favicon.png',
 
       'KINS 4023': 'icons/kp2-favicon.png',
-      'KINS4023':  'icons/kp2-favicon.png',
-      'KP2':       'icons/kp2-favicon.png',
+      'KINS4023': 'icons/kp2-favicon.png',
+      'KP2': 'icons/kp2-favicon.png',
 
       'KINS 4503': 'icons/dfwt-favicon.png',
-      'KINS4503':  'icons/dfwt-favicon.png',
-      'DFWT':      'icons/dfwt-favicon.png',
+      'KINS4503': 'icons/dfwt-favicon.png',
+      'DFWT': 'icons/dfwt-favicon.png',
 
       'SRMT 3603': 'icons/ss-favicon.png',
-      'SRMT3603':  'icons/ss-favicon.png',
-      'S&S':       'icons/ss-favicon.png',
+      'SRMT3603': 'icons/ss-favicon.png',
+      'S&S': 'icons/ss-favicon.png',
 
       'KINS 5703': 'icons/ak-favicon.png',
-      'KINS5703':  'icons/ak-favicon.png',
-      'AK':        'icons/ak-favicon.png',
+      'KINS5703': 'icons/ak-favicon.png',
+      'AK': 'icons/ak-favicon.png',
 
       'KINS 5233': 'icons/ssc-favicon.png',
-      'KINS5233':  'icons/ssc-favicon.png',
-      'SSC':       'icons/ssc-favicon.png'
+      'KINS5233': 'icons/ssc-favicon.png',
+      'SSC': 'icons/ssc-favicon.png'
     };
 
-    window.setCourseIcon = function(courseText) {
+    window.setCourseIcon = function (courseText) {
       if (!courseText) return;
       const upper = courseText.toUpperCase();
       let iconPath = 'icons/default-favicon.png';
@@ -1500,7 +1500,8 @@
   <header>
     <div class="header-top">
       <div style="display: flex; align-items: center; gap: 12px;">
-        <img id="courseIcon" src="dfwtrectangle.png" alt="Course Icon" style="width: 48px; height: 48px; border-radius: 8px; flex-shrink: 0;">
+        <img id="courseIcon" src="dfwtrectangle.png" alt="Course Icon"
+          style="width: 48px; height: 48px; border-radius: 8px; flex-shrink: 0;">
         <div class="header-titles">
           <h1 id="moduleTitle">Loading Module...</h1>
           <p id="courseTitle">Course Module</p>
